@@ -1718,12 +1718,6 @@
     },
     "555:2:4": {
       "episode_key": "vikingové: valhalla:s2:e4",
-      "claim": {
-        "worker_id": "5d45bd4cc61c49d1bef11bb6ee1f46a5-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T13:14:25.476084+00:00",
-        "lease_expires_at": "2026-11-29T19:14:25.476086+00:00"
-      },
       "source": {
         "source_id": "24683739",
         "source_url": "https://sdilej.cz/24683739/vikings.valhalla.s02e04.1080p.web.h264-cakes-cz-titulky.mkv",
@@ -1753,22 +1747,29 @@
         "display_name": "Vikings: Valhalla S02E04 The Thaw 1080p",
         "prepared_at": "2026-11-29T13:14:27.410280+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31535653",
-        "size_bytes": 2116007234
-      },
-      "transfer_receipt": {
-        "target_video_id": "31535653",
-        "size_bytes": 2116007234,
-        "source_bytes_read": 2116007234,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31535653",
         "source_bytes_read": 2116007234,
         "elapsed_seconds": 169.198,
         "finished_at": "2026-11-29T13:17:23.996412+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31535653",
+          "size_bytes": 2116007234,
+          "source_bytes_read": 2116007234,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "24683739",
+        "source_url": "https://sdilej.cz/24683739/vikings.valhalla.s02e04.1080p.web.h264-cakes-cz-titulky.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31535653",
+        "display_name": "Vikings: Valhalla S02E04 The Thaw 1080p",
+        "uploaded_at": "2026-11-29T13:17:44.566235+00:00"
       }
     }
   },
@@ -1777,5 +1778,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T13:17:23.996433+00:00"
+  "updated_at": "2026-11-29T13:17:44.566256+00:00"
 }
