@@ -1091459,12 +1091459,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "3b9e03af69ec47e790a80f18c64a1bfb-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T17:20:12.236776+00:00",
-        "lease_expires_at": "2026-11-29T23:20:12.236785+00:00"
-      },
       "source": {
         "source_id": "33222343",
         "source_url": "https://sdilej.cz/33222343/csi-vegas-s01e09-1080p-cz.mkv",
@@ -1091489,22 +1091483,29 @@
         "display_name": "CSI: Vegas S01E09 Waiting in the Wings 1080p CZ Dabing",
         "prepared_at": "2026-11-29T17:20:21.176430+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31540665",
-        "size_bytes": 523091016
-      },
-      "transfer_receipt": {
-        "target_video_id": "31540665",
-        "size_bytes": 523091016,
-        "source_bytes_read": 523091016,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31540665",
         "source_bytes_read": 523091016,
         "elapsed_seconds": 74.374,
         "finished_at": "2026-11-29T17:22:13.414032+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31540665",
+          "size_bytes": 523091016,
+          "source_bytes_read": 523091016,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33222343",
+        "source_url": "https://sdilej.cz/33222343/csi-vegas-s01e09-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31540665",
+        "display_name": "CSI: Vegas S01E09 Waiting in the Wings 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T17:22:22.173461+00:00"
       }
     },
     "68:1:1": {
@@ -1091819,7 +1091820,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T17:22:13.414052+00:00",
+  "updated_at": "2026-11-29T17:22:22.173476+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
