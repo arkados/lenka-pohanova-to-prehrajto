@@ -1092780,12 +1092780,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "ea85b81615424674be664f42540637b6-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T19:10:09.445808+00:00",
-        "lease_expires_at": "2026-11-30T01:10:09.445822+00:00"
-      },
       "source": {
         "source_id": "24157374",
         "source_url": "https://sdilej.cz/24157374/zamek-a-klic-s01e06-cerne-dvere.mkv",
@@ -1092810,22 +1092804,29 @@
         "display_name": "Locke & Key S01E06 The Black Door 1080p CZ Dabing",
         "prepared_at": "2026-11-29T19:10:17.392621+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31547166",
-        "size_bytes": 798444281
-      },
-      "transfer_receipt": {
-        "target_video_id": "31547166",
-        "size_bytes": 798444281,
-        "source_bytes_read": 798444281,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31547166",
         "source_bytes_read": 798444281,
         "elapsed_seconds": 276.197,
         "finished_at": "2026-11-29T19:15:20.384926+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31547166",
+          "size_bytes": 798444281,
+          "source_bytes_read": 798444281,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "24157374",
+        "source_url": "https://sdilej.cz/24157374/zamek-a-klic-s01e06-cerne-dvere.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31547166",
+        "display_name": "Locke & Key S01E06 The Black Door 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T19:15:29.995749+00:00"
       }
     },
     "143:1:7": {
@@ -1092880,7 +1092881,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T19:15:20.384950+00:00",
+  "updated_at": "2026-11-29T19:15:29.995766+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
