@@ -1096827,12 +1096827,6 @@
     },
     "1346:1:3": {
       "episode_key": "4400:s1:e3",
-      "claim": {
-        "worker_id": "12d44437b91a4dcf9bd56124bbd6079a-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T22:31:52.253310+00:00",
-        "lease_expires_at": "2026-11-30T04:31:52.253318+00:00"
-      },
       "source": {
         "source_id": "33542152",
         "source_url": "https://sdilej.cz/33542152/the-4400-s01e03-shromazdeni.mkv",
@@ -1096857,22 +1096851,29 @@
         "display_name": "The 4400 S01E03 Becoming 1080p CZ Dabing",
         "prepared_at": "2026-11-29T22:32:05.570063+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31552110",
-        "size_bytes": 916845474
-      },
-      "transfer_receipt": {
-        "target_video_id": "31552110",
-        "size_bytes": 916845474,
-        "source_bytes_read": 916845474,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31552110",
         "source_bytes_read": 916845474,
         "elapsed_seconds": 117.474,
         "finished_at": "2026-11-29T22:34:38.539761+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31552110",
+          "size_bytes": 916845474,
+          "source_bytes_read": 916845474,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33542152",
+        "source_url": "https://sdilej.cz/33542152/the-4400-s01e03-shromazdeni.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31552110",
+        "display_name": "The 4400 S01E03 Becoming 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T22:34:47.607099+00:00"
       }
     },
     "1346:1:2": {
@@ -1096918,7 +1096919,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T22:34:38.539780+00:00",
+  "updated_at": "2026-11-29T22:34:47.607116+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
