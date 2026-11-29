@@ -1094398,12 +1094398,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "55a4c1215d3a4de9a59c3658e9126611-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T21:18:32.232988+00:00",
-        "lease_expires_at": "2026-11-30T03:18:32.232997+00:00"
-      },
       "source": {
         "source_id": "33849490",
         "source_url": "https://sdilej.cz/33849490/ospala-dira-sleepy-hollow-s01e09-czdab.avi",
@@ -1094428,22 +1094422,29 @@
         "display_name": "Sleepy Hollow S01E09 Sanctuary SD CZ Dabing",
         "prepared_at": "2026-11-29T21:18:39.643135+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31550095",
-        "size_bytes": 385755136
-      },
-      "transfer_receipt": {
-        "target_video_id": "31550095",
-        "size_bytes": 385755136,
-        "source_bytes_read": 385755136,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31550095",
         "source_bytes_read": 385755136,
         "elapsed_seconds": 29.861,
         "finished_at": "2026-11-29T21:19:34.362289+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31550095",
+          "size_bytes": 385755136,
+          "source_bytes_read": 385755136,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33849490",
+        "source_url": "https://sdilej.cz/33849490/ospala-dira-sleepy-hollow-s01e09-czdab.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31550095",
+        "display_name": "Sleepy Hollow S01E09 Sanctuary SD CZ Dabing",
+        "uploaded_at": "2026-11-29T21:19:42.277217+00:00"
       }
     },
     "1390:1:11": {
@@ -1094515,7 +1094516,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T21:19:34.362321+00:00",
+  "updated_at": "2026-11-29T21:19:42.277232+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
