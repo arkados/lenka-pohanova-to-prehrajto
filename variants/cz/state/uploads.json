@@ -1047940,12 +1047940,6 @@
     },
     "42:7:7": {
       "episode_key": "dračí princ:s7:e7",
-      "claim": {
-        "worker_id": "1917ad060601440fb136189aba9643b7-worker-0",
-        "run_id": "46178500005",
-        "claimed_at": "2026-11-29T00:23:34.956944+00:00",
-        "lease_expires_at": "2026-11-29T06:23:34.956985+00:00"
-      },
       "source": {
         "source_id": "35405852",
         "source_url": "https://sdilej.cz/35405852/draci-princ-s07e07-cz.mkv",
@@ -1047969,7 +1047963,18 @@
         },
         "display_name": "The Dragon Prince S07E07 The Titan and the King 1080p CZ Dabing",
         "prepared_at": "2026-11-29T00:23:54.854796+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35405852:https://sdilej.cz/35405852/draci-princ-s07e07-cz.mkv",
+        "at": "2026-11-29T00:24:12.150607+00:00",
+        "retry_after": "2026-11-29T06:24:12.150607+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T00:24:12.150675+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1047977,7 +1047982,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T00:24:01.243836+00:00",
+  "updated_at": "2026-11-29T00:24:12.150681+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1049054,8 +1049059,13 @@
         {
           "identity": "42:7:6",
           "at": "2026-11-29T00:24:01.243787+00:00"
+        },
+        {
+          "identity": "42:7:7",
+          "at": "2026-11-29T00:24:12.150607+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-11-29T00:34:12.150607+00:00"
     }
   }
 }
