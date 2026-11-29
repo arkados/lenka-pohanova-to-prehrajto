@@ -1060289,12 +1060289,6 @@
     },
     "430:1:1": {
       "episode_key": "bludičky:s1:e1",
-      "claim": {
-        "worker_id": "9291d7b4a1f746d9ba59a747253fc00c-worker-0",
-        "run_id": "46207285230",
-        "claimed_at": "2026-11-29T03:49:12.803546+00:00",
-        "lease_expires_at": "2026-11-29T09:49:12.803557+00:00"
-      },
       "source": {
         "source_id": "33062639",
         "source_url": "https://sdilej.cz/33062639/bludicky-s01e01-pad-duvery.mkv",
@@ -1060319,22 +1060313,29 @@
         "display_name": "Bludičky S01E01 Pád důvěry 720p CZ Dabing",
         "prepared_at": "2026-11-29T03:49:21.522168+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31523305",
-        "size_bytes": 2787685895
-      },
-      "transfer_receipt": {
-        "target_video_id": "31523305",
-        "size_bytes": 2787685895,
-        "source_bytes_read": 2787685895,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31523305",
         "source_bytes_read": 2787685895,
         "elapsed_seconds": 165.815,
         "finished_at": "2026-11-29T03:52:39.285656+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31523305",
+          "size_bytes": 2787685895,
+          "source_bytes_read": 2787685895,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33062639",
+        "source_url": "https://sdilej.cz/33062639/bludicky-s01e01-pad-duvery.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31523305",
+        "display_name": "Bludičky S01E01 Pád důvěry 720p CZ Dabing",
+        "uploaded_at": "2026-11-29T03:52:47.452887+00:00"
       }
     },
     "430:1:2": {
@@ -1060418,7 +1060419,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T03:52:39.285675+00:00",
+  "updated_at": "2026-11-29T03:52:47.452903+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
