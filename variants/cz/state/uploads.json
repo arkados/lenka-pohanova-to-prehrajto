@@ -1091302,12 +1091302,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "f17338b8f1c64b7286de3fba95310be9-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T17:18:06.632324+00:00",
-        "lease_expires_at": "2026-11-29T23:18:06.632336+00:00"
-      },
       "source": {
         "source_id": "33222337",
         "source_url": "https://sdilej.cz/33222337/csi-vegas-s01e07-1080p-cz.mkv",
@@ -1091332,22 +1091326,29 @@
         "display_name": "CSI: Vegas S01E07 In the Blood 1080p CZ Dabing",
         "prepared_at": "2026-11-29T17:18:28.686415+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31540621",
-        "size_bytes": 524824950
-      },
-      "transfer_receipt": {
-        "target_video_id": "31540621",
-        "size_bytes": 524824950,
-        "source_bytes_read": 524824950,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31540621",
         "source_bytes_read": 524824950,
         "elapsed_seconds": 43.651,
         "finished_at": "2026-11-29T17:19:48.089925+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31540621",
+          "size_bytes": 524824950,
+          "source_bytes_read": 524824950,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33222337",
+        "source_url": "https://sdilej.cz/33222337/csi-vegas-s01e07-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31540621",
+        "display_name": "CSI: Vegas S01E07 In the Blood 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T17:19:58.104097+00:00"
       }
     },
     "4719:1:8": {
@@ -1091723,7 +1091724,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T17:19:48.089943+00:00",
+  "updated_at": "2026-11-29T17:19:58.104114+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
