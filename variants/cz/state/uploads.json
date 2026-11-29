@@ -1092253,12 +1092253,6 @@
     },
     "293:1:6": {
       "episode_key": "halo:s1:e6",
-      "claim": {
-        "worker_id": "24afefbdff9d49868bc66b61d361549e-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T18:16:34.834373+00:00",
-        "lease_expires_at": "2026-11-30T00:16:34.834382+00:00"
-      },
       "source": {
         "source_id": "35044248",
         "source_url": "https://sdilej.cz/35044248/halo-s01e06-utecha-cz.mkv",
@@ -1092282,7 +1092276,18 @@
         },
         "display_name": "Halo S01E06 Solace 4K CZ Dabing",
         "prepared_at": "2026-11-29T18:16:42.286447+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35044248:https://sdilej.cz/35044248/halo-s01e06-utecha-cz.mkv",
+        "at": "2026-11-29T18:16:50.199421+00:00",
+        "retry_after": "2026-11-30T00:16:50.199421+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T18:16:50.199461+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1092290,7 +1092295,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T18:16:42.286470+00:00",
+  "updated_at": "2026-11-29T18:16:50.199467+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1093496,8 +1093501,8 @@
     "293": {
       "recent_failures": [
         {
-          "identity": "293:1:1",
-          "at": "2026-11-29T17:25:58.635382+00:00"
+          "identity": "293:1:6",
+          "at": "2026-11-29T18:16:50.199421+00:00"
         }
       ]
     }
