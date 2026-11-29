@@ -1093856,12 +1093856,6 @@
     },
     "656:1:4": {
       "episode_key": "duna: proroctví:s1:e4",
-      "claim": {
-        "worker_id": "4c133f6241394666b2b1b593669a3eda-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T20:22:09.653644+00:00",
-        "lease_expires_at": "2026-11-30T02:22:09.653653+00:00"
-      },
       "source": {
         "source_id": "32473525",
         "source_url": "https://sdilej.cz/32473525/duna-proroctvi-s01e04-dvakrat-zrozeny-cz-dabing-ultra-hd.mkv",
@@ -1093885,7 +1093879,18 @@
         },
         "display_name": "Dune: Prophecy S01E04 Twice Born 4K CZ Dabing",
         "prepared_at": "2026-11-29T20:22:42.234943+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32473525:https://sdilej.cz/32473525/duna-proroctvi-s01e04-dvakrat-zrozeny-cz-dabing-ultra-hd.mkv",
+        "at": "2026-11-29T20:22:49.993277+00:00",
+        "retry_after": "2026-11-30T02:22:49.993277+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T20:22:49.993351+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "656:1:5": {
       "episode_key": "duna: proroctví:s1:e5",
@@ -1093940,7 +1093945,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T20:22:42.234965+00:00",
+  "updated_at": "2026-11-29T20:22:49.993356+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1095176,8 +1095181,13 @@
         {
           "identity": "656:1:5",
           "at": "2026-11-29T20:22:35.982549+00:00"
+        },
+        {
+          "identity": "656:1:4",
+          "at": "2026-11-29T20:22:49.993277+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-11-29T20:32:49.993277+00:00"
     }
   }
 }
