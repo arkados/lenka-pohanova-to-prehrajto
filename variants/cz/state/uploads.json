@@ -1058045,12 +1058045,6 @@
     },
     "433:1:1": {
       "episode_key": "volha:s1:e1",
-      "claim": {
-        "worker_id": "d8fa898a5a3e453a8868d66cc5a70b25-worker-0",
-        "run_id": "46207285230",
-        "claimed_at": "2026-11-29T03:09:23.540227+00:00",
-        "lease_expires_at": "2026-11-29T09:09:23.540246+00:00"
-      },
       "source": {
         "source_id": "25687161",
         "source_url": "https://sdilej.cz/25687161/volha-s01e01-fhd-cz.mkv",
@@ -1058075,22 +1058069,29 @@
         "display_name": "Volha S01E01 Foxteriéry 1080p CZ Dabing",
         "prepared_at": "2026-11-29T03:09:44.698970+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31522562",
-        "size_bytes": 1369819686
-      },
-      "transfer_receipt": {
-        "target_video_id": "31522562",
-        "size_bytes": 1369819686,
-        "source_bytes_read": 1369819686,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31522562",
         "source_bytes_read": 1369819686,
         "elapsed_seconds": 82.913,
         "finished_at": "2026-11-29T03:11:52.688703+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31522562",
+          "size_bytes": 1369819686,
+          "source_bytes_read": 1369819686,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25687161",
+        "source_url": "https://sdilej.cz/25687161/volha-s01e01-fhd-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31522562",
+        "display_name": "Volha S01E01 Foxteriéry 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T03:12:15.477515+00:00"
       }
     },
     "433:1:2": {
@@ -1058187,7 +1058188,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T03:12:08.612457+00:00",
+  "updated_at": "2026-11-29T03:12:15.477533+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
