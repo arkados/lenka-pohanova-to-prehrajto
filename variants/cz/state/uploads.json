@@ -1097049,12 +1097049,6 @@
     },
     "1346:4:1": {
       "episode_key": "4400:s4:e1",
-      "claim": {
-        "worker_id": "fc537f5241284030afdff9e6005c8535-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T22:41:45.891888+00:00",
-        "lease_expires_at": "2026-11-30T04:41:45.891896+00:00"
-      },
       "source": {
         "source_id": "33543589",
         "source_url": "https://sdilej.cz/33543589/the-4400-s04e01-grahamuv-hnev.mkv",
@@ -1097079,22 +1097073,29 @@
         "display_name": "The 4400 S04E01 The Wrath of Graham 1080p CZ Dabing",
         "prepared_at": "2026-11-29T22:41:53.528489+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31552327",
-        "size_bytes": 917814560
-      },
-      "transfer_receipt": {
-        "target_video_id": "31552327",
-        "size_bytes": 917814560,
-        "source_bytes_read": 917814560,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31552327",
         "source_bytes_read": 917814560,
         "elapsed_seconds": 208.277,
         "finished_at": "2026-11-29T22:46:01.074626+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31552327",
+          "size_bytes": 917814560,
+          "source_bytes_read": 917814560,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33543589",
+        "source_url": "https://sdilej.cz/33543589/the-4400-s04e01-grahamuv-hnev.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31552327",
+        "display_name": "The 4400 S04E01 The Wrath of Graham 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T22:46:09.739494+00:00"
       }
     },
     "1346:4:2": {
@@ -1097242,7 +1097243,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T22:46:01.074647+00:00",
+  "updated_at": "2026-11-29T22:46:09.739511+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
