@@ -1072477,12 +1072477,6 @@
     },
     "2325:6:9": {
       "episode_key": "policajtka barbie:s6:e9",
-      "claim": {
-        "worker_id": "69f0efd4a0e74ab587ca1530fbacfb92-worker-0",
-        "run_id": "46240687154",
-        "claimed_at": "2026-11-29T08:03:07.907387+00:00",
-        "lease_expires_at": "2026-11-29T14:03:07.907400+00:00"
-      },
       "source": {
         "source_id": "15643402",
         "source_url": "https://sdilej.cz/15643402/policajtka.barbie.06x09.dvb-c.cz.avi",
@@ -1072507,22 +1072501,29 @@
         "display_name": "Candice Renoir S06E09 L'union fait la force (1) SD CZ Dabing",
         "prepared_at": "2026-11-29T08:03:25.012512+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31529571",
-        "size_bytes": 821931368
-      },
-      "transfer_receipt": {
-        "target_video_id": "31529571",
-        "size_bytes": 821931368,
-        "source_bytes_read": 821931368,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31529571",
         "source_bytes_read": 821931368,
         "elapsed_seconds": 62.058,
         "finished_at": "2026-11-29T08:05:16.955223+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31529571",
+          "size_bytes": 821931368,
+          "source_bytes_read": 821931368,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "15643402",
+        "source_url": "https://sdilej.cz/15643402/policajtka.barbie.06x09.dvb-c.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31529571",
+        "display_name": "Candice Renoir S06E09 L'union fait la force (1) SD CZ Dabing",
+        "uploaded_at": "2026-11-29T08:05:28.371156+00:00"
       }
     }
   },
@@ -1072531,7 +1072532,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T08:05:16.955244+00:00",
+  "updated_at": "2026-11-29T08:05:28.371174+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
