@@ -1662,12 +1662,6 @@
     },
     "555:2:1": {
       "episode_key": "vikingové: valhalla:s2:e1",
-      "claim": {
-        "worker_id": "6decdcbf07f34e39b2c0265cf82ac0af-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T13:09:22.899519+00:00",
-        "lease_expires_at": "2026-11-29T19:09:22.899520+00:00"
-      },
       "source": {
         "source_id": "32365454",
         "source_url": "https://sdilej.cz/32365454/vikings.valhalla.s02e01-cztit-v-obraze-1080p.mkv",
@@ -1697,22 +1691,29 @@
         "display_name": "Vikings: Valhalla S02E01 The Web of Fate 1080p",
         "prepared_at": "2026-11-29T13:09:34.299893+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31535569",
-        "size_bytes": 904494838
-      },
-      "transfer_receipt": {
-        "target_video_id": "31535569",
-        "size_bytes": 904494838,
-        "source_bytes_read": 904494838,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31535569",
         "source_bytes_read": 904494838,
         "elapsed_seconds": 143.778,
         "finished_at": "2026-11-29T13:12:14.984762+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31535569",
+          "size_bytes": 904494838,
+          "source_bytes_read": 904494838,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "32365454",
+        "source_url": "https://sdilej.cz/32365454/vikings.valhalla.s02e01-cztit-v-obraze-1080p.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31535569",
+        "display_name": "Vikings: Valhalla S02E01 The Web of Fate 1080p",
+        "uploaded_at": "2026-11-29T13:12:24.717111+00:00"
       }
     }
   },
@@ -1721,5 +1722,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T13:12:14.984783+00:00"
+  "updated_at": "2026-11-29T13:12:24.717134+00:00"
 }
