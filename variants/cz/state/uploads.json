@@ -1094329,12 +1094329,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "4c772a8572504cb4a1a4363eb89c23a3-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T21:16:05.160129+00:00",
-        "lease_expires_at": "2026-11-30T03:16:05.160136+00:00"
-      },
       "source": {
         "source_id": "25013315",
         "source_url": "https://sdilej.cz/25013315/ospala-dira-1x06-pojidac-hrichu.mkv",
@@ -1094359,22 +1094353,29 @@
         "display_name": "Sleepy Hollow S01E06 The Sin Eater 1080p CZ Dabing",
         "prepared_at": "2026-11-29T21:16:12.429886+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31550049",
-        "size_bytes": 791324112
-      },
-      "transfer_receipt": {
-        "target_video_id": "31550049",
-        "size_bytes": 791324112,
-        "source_bytes_read": 791324112,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31550049",
         "source_bytes_read": 791324112,
         "elapsed_seconds": 157.24,
         "finished_at": "2026-11-29T21:19:27.917240+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31550049",
+          "size_bytes": 791324112,
+          "source_bytes_read": 791324112,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25013315",
+        "source_url": "https://sdilej.cz/25013315/ospala-dira-1x06-pojidac-hrichu.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31550049",
+        "display_name": "Sleepy Hollow S01E06 The Sin Eater 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T21:19:49.312688+00:00"
       }
     },
     "1234:1:1": {
@@ -1094516,7 +1094517,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T21:19:42.277232+00:00",
+  "updated_at": "2026-11-29T21:19:49.312703+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
