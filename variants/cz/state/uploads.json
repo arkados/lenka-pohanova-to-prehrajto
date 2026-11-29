@@ -1080590,12 +1080590,6 @@
     },
     "1259:2:1": {
       "episode_key": "vražedná konstelace:s2:e1",
-      "claim": {
-        "worker_id": "32638b86aff5447da61bd2d396362466-worker-0",
-        "run_id": "46240687154",
-        "claimed_at": "2026-11-29T10:31:40.442406+00:00",
-        "lease_expires_at": "2026-11-29T16:31:40.442416+00:00"
-      },
       "source": {
         "source_id": "14628738",
         "source_url": "https://sdilej.cz/14628738/vrazedna-konstelace-s02e01-hevc-1080i-cz.mp4",
@@ -1080620,22 +1080614,29 @@
         "display_name": "Springfloden S02E01 1080p CZ Dabing",
         "prepared_at": "2026-11-29T10:31:47.940060+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31532336",
-        "size_bytes": 431330780
-      },
-      "transfer_receipt": {
-        "target_video_id": "31532336",
-        "size_bytes": 431330780,
-        "source_bytes_read": 431330780,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31532336",
         "source_bytes_read": 431330780,
         "elapsed_seconds": 42.687,
         "finished_at": "2026-11-29T10:33:10.109896+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31532336",
+          "size_bytes": 431330780,
+          "source_bytes_read": 431330780,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "14628738",
+        "source_url": "https://sdilej.cz/14628738/vrazedna-konstelace-s02e01-hevc-1080i-cz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31532336",
+        "display_name": "Springfloden S02E01 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T10:33:39.594920+00:00"
       }
     },
     "1259:2:2": {
@@ -1080681,7 +1080682,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T10:33:32.746052+00:00",
+  "updated_at": "2026-11-29T10:33:39.594936+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
