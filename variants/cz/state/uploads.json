@@ -1088600,12 +1088600,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "d507d7cd98eb448883052d9948dd3e2c-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T14:14:07.292376+00:00",
-        "lease_expires_at": "2026-11-29T20:14:07.292391+00:00"
-      },
       "source": {
         "source_id": "31921616",
         "source_url": "https://sdilej.cz/31921616/rod-guinnessu-s01e07-2025-cz.mp4",
@@ -1088630,22 +1088624,29 @@
         "display_name": "House of Guinness S01E07 1080p CZ Dabing",
         "prepared_at": "2026-11-29T14:14:23.029853+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31536772",
-        "size_bytes": 676649995
-      },
-      "transfer_receipt": {
-        "target_video_id": "31536772",
-        "size_bytes": 676649995,
-        "source_bytes_read": 676649995,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31536772",
         "source_bytes_read": 676649995,
         "elapsed_seconds": 137.663,
         "finished_at": "2026-11-29T14:17:19.132257+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31536772",
+          "size_bytes": 676649995,
+          "source_bytes_read": 676649995,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31921616",
+        "source_url": "https://sdilej.cz/31921616/rod-guinnessu-s01e07-2025-cz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31536772",
+        "display_name": "House of Guinness S01E07 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T14:17:27.074584+00:00"
       }
     },
     "2057:1:8": {
@@ -1088748,7 +1088749,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T14:17:19.132280+00:00",
+  "updated_at": "2026-11-29T14:17:27.074604+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
