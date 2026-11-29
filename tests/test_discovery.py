@@ -182,3 +182,37 @@ def test_short_episode_samples_stay_inside_original(monkeypatch):
     monkeypatch.setattr(detector, "_detect_at", sample)
     detector.detect_consensus("private", 100)
     assert offsets == [25, 50, 75]
+
+
+def test_single_czech_source_is_probed_once_across_duplicate_search_rows(czech_row, monkeypatch):
+    from lenka_sync.series.episodes import EpisodeSourceProvider
+    from lenka_sync.media.models import Candidate, LanguageTier
+    from lenka_sync.series import quality
+
+    item = Episode.from_dict(czech_row["episode"])
+    source = Candidate("123", "https://sdilej.cz/123/test.mkv",
+                       f"{item.series_title} {item.code} CZ", width=1280, height=720,
+                       size_bytes=800_000_000, duration_sec=1320)
+    source.language_tier = LanguageTier.CZECH_AUDIO
+    provider = EpisodeSourceProvider(None, detector=object(), request_gap_seconds=0)
+    media_checks = []
+    audio_checks = []
+    monkeypatch.setattr(provider, "_search_page",
+                        lambda *_: {"candidates": [source.to_dict()] * 2, "next": None})
+    def inspect(_episode, candidate):
+        media_checks.append(candidate.source_id)
+        return candidate
+
+    def verify(_episode, candidate):
+        audio_checks.append(candidate.source_id)
+        return candidate
+
+    def unexpected_rank(*args, **kwargs):
+        pytest.fail("A single candidate should not need a comparative key")
+
+    monkeypatch.setattr(provider, "_inspect", inspect)
+    monkeypatch.setattr(provider, "_verify_language", verify)
+    monkeypatch.setattr(quality, "sorted", unexpected_rank, raising=False)
+    selected = provider.discover(item)
+    assert selected.source_id == "123"
+    assert media_checks == audio_checks == ["123"]
