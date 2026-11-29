@@ -1067662,12 +1067662,6 @@
     },
     "5946:1:8": {
       "episode_key": "scott pilgrim jde na věc:s1:e8",
-      "claim": {
-        "worker_id": "789cab12c3b44aab987690660026f044-worker-0",
-        "run_id": "46225010012",
-        "claimed_at": "2026-11-29T06:24:03.072941+00:00",
-        "lease_expires_at": "2026-11-29T12:24:03.072948+00:00"
-      },
       "source": {
         "source_id": "34949954",
         "source_url": "https://sdilej.cz/34949954/scott-pilgrim-jde-na-vec-s01e08-cz-dabing-1080p-full-hd.mkv",
@@ -1067691,7 +1067685,18 @@
         },
         "display_name": "Scott Pilgrim Takes Off S01E08 The World vs Scott Pilgrim 1080p CZ Dabing",
         "prepared_at": "2026-11-29T06:24:19.587359+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34949954:https://sdilej.cz/34949954/scott-pilgrim-jde-na-vec-s01e08-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-29T06:24:27.285236+00:00",
+        "retry_after": "2026-11-29T12:24:27.285236+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T06:24:27.285278+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1067699,7 +1067704,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T06:24:19.587374+00:00",
+  "updated_at": "2026-11-29T06:24:27.285283+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1068799,16 +1068804,8 @@
     "5946": {
       "recent_failures": [
         {
-          "identity": "5946:1:4",
-          "at": "2026-11-29T01:55:32.521957+00:00"
-        },
-        {
-          "identity": "5946:1:5",
-          "at": "2026-11-29T01:55:57.651375+00:00"
-        },
-        {
-          "identity": "5946:1:6",
-          "at": "2026-11-29T01:56:22.488312+00:00"
+          "identity": "5946:1:8",
+          "at": "2026-11-29T06:24:27.285236+00:00"
         }
       ],
       "retry_after": "2026-11-29T02:06:22.488312+00:00"
