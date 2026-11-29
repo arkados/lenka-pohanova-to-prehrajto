@@ -1090791,12 +1090791,6 @@
     },
     "3350:1:2": {
       "episode_key": "sean combs: zúčtování:s1:e2",
-      "claim": {
-        "worker_id": "ae2400ac0f104070bb87f7e643a3fa38-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T16:38:38.875214+00:00",
-        "lease_expires_at": "2026-11-29T22:38:38.875224+00:00"
-      },
       "source": {
         "source_id": "32580998",
         "source_url": "https://sdilej.cz/32580998/sean-combs-zuctovani-s01e02-cz.mkv",
@@ -1090820,7 +1090814,18 @@
         },
         "display_name": "Sean Combs: The Reckoning S01E02 What Goes Down Must Come Up 1080p CZ Dabing",
         "prepared_at": "2026-11-29T16:38:46.663176+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32580998:https://sdilej.cz/32580998/sean-combs-zuctovani-s01e02-cz.mkv",
+        "at": "2026-11-29T16:38:56.014553+00:00",
+        "retry_after": "2026-11-29T22:38:56.014553+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T16:38:56.014599+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1090828,7 +1090833,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T16:38:46.663193+00:00",
+  "updated_at": "2026-11-29T16:38:56.014605+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1092024,6 +1092029,10 @@
         {
           "identity": "3350:1:1",
           "at": "2026-11-29T16:38:24.453946+00:00"
+        },
+        {
+          "identity": "3350:1:2",
+          "at": "2026-11-29T16:38:56.014553+00:00"
         }
       ]
     }
