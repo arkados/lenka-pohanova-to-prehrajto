@@ -1047902,12 +1047902,6 @@
     },
     "42:7:6": {
       "episode_key": "dračí princ:s7:e6",
-      "claim": {
-        "worker_id": "d8c3cda50c4d484caad55832af3e62d3-worker-0",
-        "run_id": "46178500005",
-        "claimed_at": "2026-11-29T00:23:26.230822+00:00",
-        "lease_expires_at": "2026-11-29T06:23:26.230836+00:00"
-      },
       "source": {
         "source_id": "35405850",
         "source_url": "https://sdilej.cz/35405850/draci-princ-s07e06-cz.mkv",
@@ -1047931,7 +1047925,18 @@
         },
         "display_name": "The Dragon Prince S07E06 Inversion 1080p CZ Dabing",
         "prepared_at": "2026-11-29T00:23:43.300348+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35405850:https://sdilej.cz/35405850/draci-princ-s07e06-cz.mkv",
+        "at": "2026-11-29T00:24:01.243787+00:00",
+        "retry_after": "2026-11-29T06:24:01.243787+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T00:24:01.243831+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "42:7:7": {
       "episode_key": "dračí princ:s7:e7",
@@ -1047972,7 +1047977,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T00:23:54.854815+00:00",
+  "updated_at": "2026-11-29T00:24:01.243836+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1049045,6 +1049050,10 @@
         {
           "identity": "42:7:5",
           "at": "2026-11-29T00:23:14.904824+00:00"
+        },
+        {
+          "identity": "42:7:6",
+          "at": "2026-11-29T00:24:01.243787+00:00"
         }
       ]
     }
