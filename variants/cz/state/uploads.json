@@ -1060397,12 +1060397,6 @@
     },
     "430:1:3": {
       "episode_key": "bludičky:s1:e3",
-      "claim": {
-        "worker_id": "ae768f1c6f244d7597ff90684103cdce-worker-0",
-        "run_id": "46207285230",
-        "claimed_at": "2026-11-29T03:50:41.527368+00:00",
-        "lease_expires_at": "2026-11-29T09:50:41.527375+00:00"
-      },
       "source": {
         "source_id": "33562391",
         "source_url": "https://sdilej.cz/33562391/bludicky-s01e03-03-2010-cz-dab-1080p-v-zajmu-ditete.mkv",
@@ -1060428,22 +1060422,29 @@
         "display_name": "Bludičky S01E03 V zájmu dítěte 1080p CZ Dabing",
         "prepared_at": "2026-11-29T03:50:49.958772+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31523338",
-        "size_bytes": 3021752591
-      },
-      "transfer_receipt": {
-        "target_video_id": "31523338",
-        "size_bytes": 3021752591,
-        "source_bytes_read": 3021752591,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31523338",
         "source_bytes_read": 3021752591,
         "elapsed_seconds": 155.804,
         "finished_at": "2026-11-29T03:53:58.736829+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31523338",
+          "size_bytes": 3021752591,
+          "source_bytes_read": 3021752591,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33562391",
+        "source_url": "https://sdilej.cz/33562391/bludicky-s01e03-03-2010-cz-dab-1080p-v-zajmu-ditete.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31523338",
+        "display_name": "Bludičky S01E03 V zájmu dítěte 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T03:54:11.803657+00:00"
       }
     }
   },
@@ -1060452,7 +1060453,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T03:54:06.174989+00:00",
+  "updated_at": "2026-11-29T03:54:11.803674+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
