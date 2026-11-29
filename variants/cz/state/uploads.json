@@ -1091359,12 +1091359,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "6f2a714133454ee69c1e07806a85820f-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T17:18:13.378250+00:00",
-        "lease_expires_at": "2026-11-29T23:18:13.378265+00:00"
-      },
       "source": {
         "source_id": "33222340",
         "source_url": "https://sdilej.cz/33222340/csi-vegas-s01e08-1080p-cz.mkv",
@@ -1091389,22 +1091383,29 @@
         "display_name": "CSI: Vegas S01E08 Pipe Cleaner 1080p CZ Dabing",
         "prepared_at": "2026-11-29T17:18:49.410651+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31540630",
-        "size_bytes": 525931053
-      },
-      "transfer_receipt": {
-        "target_video_id": "31540630",
-        "size_bytes": 525931053,
-        "source_bytes_read": 525931053,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31540630",
         "source_bytes_read": 525931053,
         "elapsed_seconds": 55.694,
         "finished_at": "2026-11-29T17:20:28.301663+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31540630",
+          "size_bytes": 525931053,
+          "source_bytes_read": 525931053,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33222340",
+        "source_url": "https://sdilej.cz/33222340/csi-vegas-s01e08-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31540630",
+        "display_name": "CSI: Vegas S01E08 Pipe Cleaner 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T17:20:44.848114+00:00"
       }
     },
     "4719:1:10": {
@@ -1091770,7 +1091771,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T17:20:35.968366+00:00",
+  "updated_at": "2026-11-29T17:20:44.848129+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
