@@ -1053312,12 +1053312,6 @@
     },
     "5946:1:4": {
       "episode_key": "scott pilgrim jde na věc:s1:e4",
-      "claim": {
-        "worker_id": "e513f4a486754fe8969a7adeb2f378c1-worker-0",
-        "run_id": "46207285230",
-        "claimed_at": "2026-11-29T01:55:09.986143+00:00",
-        "lease_expires_at": "2026-11-29T07:55:09.986151+00:00"
-      },
       "source": {
         "source_id": "34949903",
         "source_url": "https://sdilej.cz/34949903/scott-pilgrim-jde-na-vec-s01e04-cz-dabing-1080p-full-hd.mkv",
@@ -1053341,7 +1053335,18 @@
         },
         "display_name": "Scott Pilgrim Takes Off S01E04 Whatever 1080p CZ Dabing",
         "prepared_at": "2026-11-29T01:55:25.118765+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34949903:https://sdilej.cz/34949903/scott-pilgrim-jde-na-vec-s01e04-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-29T01:55:32.521957+00:00",
+        "retry_after": "2026-11-29T07:55:32.521957+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T01:55:32.521997+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1053349,7 +1053354,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T01:55:25.118783+00:00",
+  "updated_at": "2026-11-29T01:55:32.522002+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1054447,6 +1054452,14 @@
         {
           "identity": "1177:1:1",
           "at": "2026-11-29T00:25:38.698906+00:00"
+        }
+      ]
+    },
+    "5946": {
+      "recent_failures": [
+        {
+          "identity": "5946:1:4",
+          "at": "2026-11-29T01:55:32.521957+00:00"
         }
       ]
     }
