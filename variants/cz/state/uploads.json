@@ -1090715,12 +1090715,6 @@
     },
     "2139:1:2": {
       "episode_key": "slunečno, místy vraždy:s1:e2",
-      "claim": {
-        "worker_id": "91afd432c870470c868a0173479bb41e-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T16:37:40.490173+00:00",
-        "lease_expires_at": "2026-11-29T22:37:40.490190+00:00"
-      },
       "source": {
         "source_id": "13367227",
         "source_url": "https://sdilej.cz/13367227/slunecno-misty-vrazdy-s01e02-cz-dab.avi",
@@ -1090744,7 +1090738,18 @@
         },
         "display_name": "The Glades S01E02 Bird in the Hand SD CZ Dabing",
         "prepared_at": "2026-11-29T16:37:48.201443+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "13367227:https://sdilej.cz/13367227/slunecno-misty-vrazdy-s01e02-cz-dab.avi",
+        "at": "2026-11-29T16:37:56.659136+00:00",
+        "retry_after": "2026-11-29T22:37:56.659136+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T16:37:56.659175+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1090752,7 +1090757,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T16:37:48.201459+00:00",
+  "updated_at": "2026-11-29T16:37:56.659180+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1091932,6 +1091937,14 @@
         {
           "identity": "2057:1:2",
           "at": "2026-11-29T13:23:43.242671+00:00"
+        }
+      ]
+    },
+    "2139": {
+      "recent_failures": [
+        {
+          "identity": "2139:1:2",
+          "at": "2026-11-29T16:37:56.659136+00:00"
         }
       ]
     }
