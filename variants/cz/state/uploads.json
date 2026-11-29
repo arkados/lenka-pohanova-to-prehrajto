@@ -1072351,12 +1072351,6 @@
     },
     "2325:6:8": {
       "episode_key": "policajtka barbie:s6:e8",
-      "claim": {
-        "worker_id": "c331f123bd974ba5a3f783f827cbc0b4-worker-0",
-        "run_id": "46225010012",
-        "claimed_at": "2026-11-29T07:59:28.484547+00:00",
-        "lease_expires_at": "2026-11-29T13:59:28.484557+00:00"
-      },
       "source": {
         "source_id": "15643378",
         "source_url": "https://sdilej.cz/15643378/policajtka.barbie.06x08.dvb-c.cz.avi",
@@ -1072381,22 +1072375,29 @@
         "display_name": "Candice Renoir S06E08 À la guerre comme à la guerre SD CZ Dabing",
         "prepared_at": "2026-11-29T07:59:42.828837+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31529463",
-        "size_bytes": 842608756
-      },
-      "transfer_receipt": {
-        "target_video_id": "31529463",
-        "size_bytes": 842608756,
-        "source_bytes_read": 842608756,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31529463",
         "source_bytes_read": 842608756,
         "elapsed_seconds": 82.251,
         "finished_at": "2026-11-29T08:01:32.649223+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31529463",
+          "size_bytes": 842608756,
+          "source_bytes_read": 842608756,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "15643378",
+        "source_url": "https://sdilej.cz/15643378/policajtka.barbie.06x08.dvb-c.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31529463",
+        "display_name": "Candice Renoir S06E08 À la guerre comme à la guerre SD CZ Dabing",
+        "uploaded_at": "2026-11-29T08:01:42.816880+00:00"
       }
     }
   },
@@ -1072405,7 +1072406,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T08:01:32.649242+00:00",
+  "updated_at": "2026-11-29T08:01:42.816897+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
