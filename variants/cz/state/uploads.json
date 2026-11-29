@@ -1067796,12 +1067796,6 @@
     },
     "106:1:3": {
       "episode_key": "generace v:s1:e3",
-      "claim": {
-        "worker_id": "a02d3408a89241a2b44bc35153c73808-worker-0",
-        "run_id": "46225010012",
-        "claimed_at": "2026-11-29T06:25:58.717975+00:00",
-        "lease_expires_at": "2026-11-29T12:25:58.717983+00:00"
-      },
       "source": {
         "source_id": "34709002",
         "source_url": "https://sdilej.cz/34709002/generace-v-gen-v-s01e03-cz-dabing-2160p-uhd.mkv",
@@ -1067825,7 +1067819,18 @@
         },
         "display_name": "Gen V S01E03 #ThinkBrink 4K CZ Dabing",
         "prepared_at": "2026-11-29T06:26:38.765762+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34709002:https://sdilej.cz/34709002/generace-v-gen-v-s01e03-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-11-29T06:26:55.218909+00:00",
+        "retry_after": "2026-11-29T12:26:55.218909+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T06:26:55.218945+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1067833,7 +1067838,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T06:26:45.053124+00:00",
+  "updated_at": "2026-11-29T06:26:55.218952+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1068946,6 +1068951,14 @@
         }
       ],
       "retry_after": "2026-11-29T02:06:22.488312+00:00"
+    },
+    "106": {
+      "recent_failures": [
+        {
+          "identity": "106:1:3",
+          "at": "2026-11-29T06:26:55.218909+00:00"
+        }
+      ]
     }
   }
 }
