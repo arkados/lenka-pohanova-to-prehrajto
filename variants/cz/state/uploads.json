@@ -1077681,12 +1077681,6 @@
     },
     "2923:1:4": {
       "episode_key": "bookmaker:s1:e4",
-      "claim": {
-        "worker_id": "5356f8a4333f4bf5887d8f5aaf3e9ffa-worker-0",
-        "run_id": "46240687154",
-        "claimed_at": "2026-11-29T09:36:10.480619+00:00",
-        "lease_expires_at": "2026-11-29T15:36:10.480629+00:00"
-      },
       "source": {
         "source_id": "35252850",
         "source_url": "https://sdilej.cz/35252850/bookie-s01e04-some-whales-nix-the-vig.mkv",
@@ -1077711,22 +1077705,29 @@
         "display_name": "Bookie S01E04 Some Whales Nix the Vig 1080p CZ Dabing",
         "prepared_at": "2026-11-29T09:36:20.501064+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31531292",
-        "size_bytes": 483283783
-      },
-      "transfer_receipt": {
-        "target_video_id": "31531292",
-        "size_bytes": 483283783,
-        "source_bytes_read": 483283783,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31531292",
         "source_bytes_read": 483283783,
         "elapsed_seconds": 39.939,
         "finished_at": "2026-11-29T09:37:37.094882+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31531292",
+          "size_bytes": 483283783,
+          "source_bytes_read": 483283783,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35252850",
+        "source_url": "https://sdilej.cz/35252850/bookie-s01e04-some-whales-nix-the-vig.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31531292",
+        "display_name": "Bookie S01E04 Some Whales Nix the Vig 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T09:37:57.508120+00:00"
       }
     },
     "2923:1:5": {
@@ -1077794,7 +1077795,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T09:37:50.439430+00:00",
+  "updated_at": "2026-11-29T09:37:57.508135+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
