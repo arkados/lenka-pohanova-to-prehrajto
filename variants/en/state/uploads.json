@@ -2066,12 +2066,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "99b090803ffc456abe6ad542a6dbf20d-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T14:17:39.044949+00:00",
-        "lease_expires_at": "2026-11-29T20:17:39.044951+00:00"
-      },
       "source": {
         "source_id": "29283350",
         "source_url": "https://sdilej.cz/29283350/vikings.valhalla.s03e03.1080p.web.h264-ethel.mkv",
@@ -2101,22 +2095,29 @@
         "display_name": "Vikings: Valhalla S03E03 Lost 1080p",
         "prepared_at": "2026-11-29T14:17:41.560326+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31536833",
-        "size_bytes": 1800588731
-      },
-      "transfer_receipt": {
-        "target_video_id": "31536833",
-        "size_bytes": 1800588731,
-        "source_bytes_read": 1800588731,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31536833",
         "source_bytes_read": 1800588731,
         "elapsed_seconds": 271.784,
         "finished_at": "2026-11-29T14:22:22.023659+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31536833",
+          "size_bytes": 1800588731,
+          "source_bytes_read": 1800588731,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29283350",
+        "source_url": "https://sdilej.cz/29283350/vikings.valhalla.s03e03.1080p.web.h264-ethel.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31536833",
+        "display_name": "Vikings: Valhalla S03E03 Lost 1080p",
+        "uploaded_at": "2026-11-29T14:22:37.946343+00:00"
       }
     },
     "555:3:5": {
@@ -2187,5 +2188,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T14:22:22.023684+00:00"
+  "updated_at": "2026-11-29T14:22:37.946363+00:00"
 }
