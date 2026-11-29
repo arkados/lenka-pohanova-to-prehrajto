@@ -2384,12 +2384,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "62d415f9691d4cff9b9e9f31b2297341-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T20:09:07.181282+00:00",
-        "lease_expires_at": "2026-11-30T02:09:07.181284+00:00"
-      },
       "source": {
         "source_id": "31421781",
         "source_url": "https://sdilej.cz/31421781/rise-of-the-raven-hunyadi-s01e02-cztit-1080p.mkv",
@@ -2419,22 +2413,29 @@
         "display_name": "Hunyadi S01E02 Királyok királya 1080p",
         "prepared_at": "2026-11-29T20:09:09.403940+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31548542",
-        "size_bytes": 1340823829
-      },
-      "transfer_receipt": {
-        "target_video_id": "31548542",
-        "size_bytes": 1340823829,
-        "source_bytes_read": 1340823829,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31548542",
         "source_bytes_read": 1340823829,
         "elapsed_seconds": 212.704,
         "finished_at": "2026-11-29T20:12:53.771845+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31548542",
+          "size_bytes": 1340823829,
+          "source_bytes_read": 1340823829,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "31421781",
+        "source_url": "https://sdilej.cz/31421781/rise-of-the-raven-hunyadi-s01e02-cztit-1080p.mkv",
+        "audio_language": "hu"
+      },
+      "upload": {
+        "target_video_id": "31548542",
+        "display_name": "Hunyadi S01E02 Királyok királya 1080p",
+        "uploaded_at": "2026-11-29T20:13:03.413926+00:00"
       }
     },
     "612:1:6": {
@@ -2541,5 +2542,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T20:12:53.771860+00:00"
+  "updated_at": "2026-11-29T20:13:03.413942+00:00"
 }
