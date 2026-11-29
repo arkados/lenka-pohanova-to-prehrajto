@@ -1090753,12 +1090753,6 @@
     },
     "3350:1:1": {
       "episode_key": "sean combs: zúčtování:s1:e1",
-      "claim": {
-        "worker_id": "6a0b468b5af0460e95e8decb3a7a8a1d-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T16:38:08.898483+00:00",
-        "lease_expires_at": "2026-11-29T22:38:08.898498+00:00"
-      },
       "source": {
         "source_id": "32580924",
         "source_url": "https://sdilej.cz/32580924/sean-combs-zuctovani-s01e01-cz.mkv",
@@ -1090782,7 +1090776,18 @@
         },
         "display_name": "Sean Combs: The Reckoning S01E01 Pain vs Love 1080p CZ Dabing",
         "prepared_at": "2026-11-29T16:38:16.674896+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32580924:https://sdilej.cz/32580924/sean-combs-zuctovani-s01e01-cz.mkv",
+        "at": "2026-11-29T16:38:24.453946+00:00",
+        "retry_after": "2026-11-29T22:38:24.453946+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T16:38:24.453984+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1090790,7 +1090795,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T16:38:16.674914+00:00",
+  "updated_at": "2026-11-29T16:38:24.453990+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1091978,6 +1091983,14 @@
         {
           "identity": "2139:1:2",
           "at": "2026-11-29T16:37:56.659136+00:00"
+        }
+      ]
+    },
+    "3350": {
+      "recent_failures": [
+        {
+          "identity": "3350:1:1",
+          "at": "2026-11-29T16:38:24.453946+00:00"
         }
       ]
     }
