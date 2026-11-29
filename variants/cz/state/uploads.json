@@ -1092709,12 +1092709,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "c4fbe8caa7e94e068e9d451afa711fe0-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T19:06:10.567507+00:00",
-        "lease_expires_at": "2026-11-30T01:06:10.567522+00:00"
-      },
       "source": {
         "source_id": "24157342",
         "source_url": "https://sdilej.cz/24157342/zamek-a-klic-s01e05-rodokmen.mkv",
@@ -1092739,22 +1092733,29 @@
         "display_name": "Locke & Key S01E05 Family Tree 1080p CZ Dabing",
         "prepared_at": "2026-11-29T19:06:39.054874+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31547114",
-        "size_bytes": 806862561
-      },
-      "transfer_receipt": {
-        "target_video_id": "31547114",
-        "size_bytes": 806862561,
-        "source_bytes_read": 806862561,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31547114",
         "source_bytes_read": 806862561,
         "elapsed_seconds": 144.883,
         "finished_at": "2026-11-29T19:09:46.177290+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31547114",
+          "size_bytes": 806862561,
+          "source_bytes_read": 806862561,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "24157342",
+        "source_url": "https://sdilej.cz/24157342/zamek-a-klic-s01e05-rodokmen.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31547114",
+        "display_name": "Locke & Key S01E05 Family Tree 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T19:09:57.082176+00:00"
       }
     },
     "143:1:6": {
@@ -1092781,7 +1092782,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T19:09:46.177309+00:00",
+  "updated_at": "2026-11-29T19:09:57.082192+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
