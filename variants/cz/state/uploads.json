@@ -1092328,12 +1092328,6 @@
     },
     "293:1:8": {
       "episode_key": "halo:s1:e8",
-      "claim": {
-        "worker_id": "e92a01250e2e4881aca5430322067b0e-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T18:21:31.850745+00:00",
-        "lease_expires_at": "2026-11-30T00:21:31.850755+00:00"
-      },
       "source": {
         "source_id": "35044292",
         "source_url": "https://sdilej.cz/35044292/halo-s01e08-smireni-cz.mkv",
@@ -1092357,7 +1092351,18 @@
         },
         "display_name": "Halo S01E08 Allegiance 4K CZ Dabing",
         "prepared_at": "2026-11-29T18:21:43.429152+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35044292:https://sdilej.cz/35044292/halo-s01e08-smireni-cz.mkv",
+        "at": "2026-11-29T18:21:52.574820+00:00",
+        "retry_after": "2026-11-30T00:21:52.574820+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T18:21:52.574860+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1092365,7 +1092370,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T18:21:43.429165+00:00",
+  "updated_at": "2026-11-29T18:21:52.574865+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1093571,8 +1093576,8 @@
     "293": {
       "recent_failures": [
         {
-          "identity": "293:1:6",
-          "at": "2026-11-29T18:16:50.199421+00:00"
+          "identity": "293:1:8",
+          "at": "2026-11-29T18:21:52.574820+00:00"
         }
       ]
     }
