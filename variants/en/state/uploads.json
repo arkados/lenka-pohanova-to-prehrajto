@@ -1886,12 +1886,6 @@
     },
     "555:3:1": {
       "episode_key": "vikingové: valhalla:s3:e1",
-      "claim": {
-        "worker_id": "4cab24127f5c408586d86aff3f6a2204-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T13:27:21.149111+00:00",
-        "lease_expires_at": "2026-11-29T19:27:21.149113+00:00"
-      },
       "source": {
         "source_id": "29283322",
         "source_url": "https://sdilej.cz/29283322/vikings.valhalla.s03e01.1080p.web.h264-ethel.mkv",
@@ -1921,22 +1915,29 @@
         "display_name": "Vikings: Valhalla S03E01 Seven Years Later 1080p",
         "prepared_at": "2026-11-29T13:27:24.259990+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31535809",
-        "size_bytes": 1827593694
-      },
-      "transfer_receipt": {
-        "target_video_id": "31535809",
-        "size_bytes": 1827593694,
-        "source_bytes_read": 1827593694,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31535809",
         "source_bytes_read": 1827593694,
         "elapsed_seconds": 123.343,
         "finished_at": "2026-11-29T13:29:38.642741+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31535809",
+          "size_bytes": 1827593694,
+          "source_bytes_read": 1827593694,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29283322",
+        "source_url": "https://sdilej.cz/29283322/vikings.valhalla.s03e01.1080p.web.h264-ethel.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31535809",
+        "display_name": "Vikings: Valhalla S03E01 Seven Years Later 1080p",
+        "uploaded_at": "2026-11-29T13:30:06.347042+00:00"
       }
     }
   },
@@ -1945,5 +1946,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T13:29:38.642760+00:00"
+  "updated_at": "2026-11-29T13:30:06.347060+00:00"
 }
