@@ -5412,28 +5412,22 @@
       },
       "attempts": [
         {
-          "at": "2026-11-29T02:10:07.079045+00:00",
-          "error": "SourceUnavailable"
-        },
-        {
           "at": "2026-11-29T08:20:42.209178+00:00",
           "error": "SourceUnavailable"
         },
         {
           "at": "2026-11-29T14:23:39.089023+00:00",
           "error": "SourceUnavailable"
+        },
+        {
+          "at": "2026-11-29T20:27:59.027887+00:00",
+          "error": "RetryError"
         }
       ],
       "source_repair_requested": {
         "base": "35252808:https://sdilej.cz/35252808/modra-planeta-ii-s01e02-hlubina.mp4",
         "at": "2026-11-29T14:23:39.088968+00:00",
         "retry_after": "2026-11-29T20:23:39.088968+00:00"
-      },
-      "claim": {
-        "worker_id": "3eba9cfd65c943bd9798001d79481b32-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T20:26:07.065605+00:00",
-        "lease_expires_at": "2026-11-30T02:26:07.065611+00:00"
       }
     },
     "10392:1:3": {
@@ -1093987,7 +1093981,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T20:27:53.087362+00:00",
+  "updated_at": "2026-11-29T20:27:59.027906+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
