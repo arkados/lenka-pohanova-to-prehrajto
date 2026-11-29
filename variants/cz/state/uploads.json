@@ -1087550,12 +1087550,6 @@
     },
     "305:1:2": {
       "episode_key": "wonder man:s1:e2",
-      "claim": {
-        "worker_id": "267768e4e9fd44e8a72671bfe76c3810-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T13:11:25.619667+00:00",
-        "lease_expires_at": "2026-11-29T19:11:25.619676+00:00"
-      },
       "source": {
         "source_id": "34024356",
         "source_url": "https://sdilej.cz/34024356/wonder-man-s01e02-cz-dabing.mkv",
@@ -1087579,7 +1087573,18 @@
         },
         "display_name": "Wonder Man S01E02 Self-Tape 4K CZ Dabing",
         "prepared_at": "2026-11-29T13:11:39.186031+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34024356:https://sdilej.cz/34024356/wonder-man-s01e02-cz-dabing.mkv",
+        "at": "2026-11-29T13:11:47.373150+00:00",
+        "retry_after": "2026-11-29T19:11:47.373150+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T13:11:47.373188+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1087587,7 +1087592,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T13:11:39.186052+00:00",
+  "updated_at": "2026-11-29T13:11:47.373193+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1088750,6 +1088755,14 @@
         {
           "identity": "366:1:5",
           "at": "2026-11-29T12:48:57.150694+00:00"
+        }
+      ]
+    },
+    "305": {
+      "recent_failures": [
+        {
+          "identity": "305:1:2",
+          "at": "2026-11-29T13:11:47.373150+00:00"
         }
       ]
     }
