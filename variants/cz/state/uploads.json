@@ -1084226,12 +1084226,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "1aef3793da86420ea138accb89f646e6-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T12:07:04.654002+00:00",
-        "lease_expires_at": "2026-11-29T18:07:04.654011+00:00"
-      },
       "source": {
         "source_id": "32448201",
         "source_url": "https://sdilej.cz/32448201/the.beast.in.me.s01e08.1080p.10bit.webrip.6ch.x265.hevc-psa.mkv",
@@ -1084256,22 +1084250,29 @@
         "display_name": "The Beast in Me S01E08 The Last Word 1080p CZ Dabing",
         "prepared_at": "2026-11-29T12:07:24.051798+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31534507",
-        "size_bytes": 912070395
-      },
-      "transfer_receipt": {
-        "target_video_id": "31534507",
-        "size_bytes": 912070395,
-        "source_bytes_read": 912070395,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31534507",
         "source_bytes_read": 912070395,
         "elapsed_seconds": 63.081,
         "finished_at": "2026-11-29T12:09:10.107745+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31534507",
+          "size_bytes": 912070395,
+          "source_bytes_read": 912070395,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32448201",
+        "source_url": "https://sdilej.cz/32448201/the.beast.in.me.s01e08.1080p.10bit.webrip.6ch.x265.hevc-psa.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31534507",
+        "display_name": "The Beast in Me S01E08 The Last Word 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T12:09:20.995807+00:00"
       }
     },
     "555:1:2": {
@@ -1084420,7 +1084421,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T12:09:10.107767+00:00",
+  "updated_at": "2026-11-29T12:09:20.995838+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
