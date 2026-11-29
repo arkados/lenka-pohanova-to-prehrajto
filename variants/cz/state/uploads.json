@@ -1094397,14 +1094397,12 @@
         {
           "at": "2026-11-29T20:34:00.368862+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-29T21:20:42.896234+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "5b51eb42b45441969384d83f9801963b-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T21:20:09.142945+00:00",
-        "lease_expires_at": "2026-11-30T03:20:09.142954+00:00"
-      },
       "source": {
         "source_id": "33166268",
         "source_url": "https://sdilej.cz/33166268/wayward-pines-s01e01-cz-dabing.mkv",
@@ -1094428,6 +1094426,11 @@
         },
         "display_name": "Wayward Pines S01E01 Where Paradise Is Home 720p CZ Dabing",
         "prepared_at": "2026-11-29T21:20:19.732668+00:00"
+      },
+      "source_repair_requested": {
+        "base": "33166268:https://sdilej.cz/33166268/wayward-pines-s01e01-cz-dabing.mkv",
+        "at": "2026-11-29T21:20:42.896194+00:00",
+        "retry_after": "2026-11-30T03:20:42.896194+00:00"
       }
     },
     "1390:1:9": {
@@ -1094590,7 +1094593,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T21:20:36.710186+00:00",
+  "updated_at": "2026-11-29T21:20:42.896240+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1095825,6 +1095828,14 @@
         }
       ],
       "retry_after": "2026-11-29T20:32:49.993277+00:00"
+    },
+    "1234": {
+      "recent_failures": [
+        {
+          "identity": "1234:1:1",
+          "at": "2026-11-29T21:20:42.896194+00:00"
+        }
+      ]
     }
   }
 }
