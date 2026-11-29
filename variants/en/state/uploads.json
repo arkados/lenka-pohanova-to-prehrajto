@@ -2204,12 +2204,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "11fe294f19f34ba7a0b61ccf056b1d48-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T18:05:24.331006+00:00",
-        "lease_expires_at": "2026-11-30T00:05:24.331009+00:00"
-      },
       "source": {
         "source_id": "29283385",
         "source_url": "https://sdilej.cz/29283385/vikings.valhalla.s03e07.1080p.web.h264-ethel.mkv",
@@ -2239,22 +2233,29 @@
         "display_name": "Vikings: Valhalla S03E07 Hardrada 1080p",
         "prepared_at": "2026-11-29T18:05:34.152746+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31542465",
-        "size_bytes": 2266428887
-      },
-      "transfer_receipt": {
-        "target_video_id": "31542465",
-        "size_bytes": 2266428887,
-        "source_bytes_read": 2266428887,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31542465",
         "source_bytes_read": 2266428887,
         "elapsed_seconds": 925.179,
         "finished_at": "2026-11-29T18:21:15.326185+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31542465",
+          "size_bytes": 2266428887,
+          "source_bytes_read": 2266428887,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29283385",
+        "source_url": "https://sdilej.cz/29283385/vikings.valhalla.s03e07.1080p.web.h264-ethel.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31542465",
+        "display_name": "Vikings: Valhalla S03E07 Hardrada 1080p",
+        "uploaded_at": "2026-11-29T18:21:22.127849+00:00"
       }
     },
     "555:3:8": {
@@ -2319,5 +2320,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T18:21:15.326204+00:00"
+  "updated_at": "2026-11-29T18:21:22.127868+00:00"
 }
