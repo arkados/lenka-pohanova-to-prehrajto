@@ -1093611,12 +1093611,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "8ec81f6bdf41425d85019c8b391c13e7-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T20:20:36.371384+00:00",
-        "lease_expires_at": "2026-11-30T02:20:36.371393+00:00"
-      },
       "source": {
         "source_id": "7354510",
         "source_url": "https://sdilej.cz/7354510/raymonda-ma-kazdy-rad-1x14.xvid.dvb-hykr.cz.avi",
@@ -1093641,22 +1093635,29 @@
         "display_name": "Everybody Loves Raymond S01E14 Who's Handsome? SD CZ Dabing",
         "prepared_at": "2026-11-29T20:20:50.438208+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31548855",
-        "size_bytes": 286005248
-      },
-      "transfer_receipt": {
-        "target_video_id": "31548855",
-        "size_bytes": 286005248,
-        "source_bytes_read": 286005248,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31548855",
         "source_bytes_read": 286005248,
         "elapsed_seconds": 25.167,
         "finished_at": "2026-11-29T20:21:53.884770+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31548855",
+          "size_bytes": 286005248,
+          "source_bytes_read": 286005248,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "7354510",
+        "source_url": "https://sdilej.cz/7354510/raymonda-ma-kazdy-rad-1x14.xvid.dvb-hykr.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31548855",
+        "display_name": "Everybody Loves Raymond S01E14 Who's Handsome? SD CZ Dabing",
+        "uploaded_at": "2026-11-29T20:22:03.212034+00:00"
       }
     },
     "1616:1:21": {
@@ -1093859,7 +1093860,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T20:21:53.884790+00:00",
+  "updated_at": "2026-11-29T20:22:03.212047+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
