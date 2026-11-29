@@ -1048029,12 +1048029,6 @@
     },
     "1177:1:1": {
       "episode_key": "batesův motel:s1:e1",
-      "claim": {
-        "worker_id": "3160182946a34335b2209e46a3368efa-worker-0",
-        "run_id": "46178500005",
-        "claimed_at": "2026-11-29T00:24:45.692351+00:00",
-        "lease_expires_at": "2026-11-29T06:24:45.692363+00:00"
-      },
       "source": {
         "source_id": "33977211",
         "source_url": "https://sdilej.cz/33977211/batesuv-motel-s01e01-cz-dabing-1080p-full-hd.mkv",
@@ -1048058,7 +1048052,18 @@
         },
         "display_name": "Bates Motel S01E01 First You Dream, Then You Die 1080p CZ Dabing",
         "prepared_at": "2026-11-29T00:25:20.790704+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33977211:https://sdilej.cz/33977211/batesuv-motel-s01e01-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-29T00:25:38.698906+00:00",
+        "retry_after": "2026-11-29T06:25:38.698906+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T00:25:38.698946+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1177:3:6": {
       "episode_key": "batesův motel:s3:e6",
@@ -1048075,7 +1048080,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T00:25:27.499871+00:00",
+  "updated_at": "2026-11-29T00:25:38.698969+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1049159,6 +1049164,14 @@
         }
       ],
       "retry_after": "2026-11-29T00:34:12.150607+00:00"
+    },
+    "1177": {
+      "recent_failures": [
+        {
+          "identity": "1177:1:1",
+          "at": "2026-11-29T00:25:38.698906+00:00"
+        }
+      ]
     }
   }
 }
