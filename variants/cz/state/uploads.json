@@ -1090590,12 +1090590,6 @@
     },
     "364:1:4": {
       "episode_key": "the playlist:s1:e4",
-      "claim": {
-        "worker_id": "5441d113f62b4e85911b3bf86df955f4-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T16:30:10.210511+00:00",
-        "lease_expires_at": "2026-11-29T22:30:10.210526+00:00"
-      },
       "source": {
         "source_id": "23808850",
         "source_url": "https://sdilej.cz/23808850/the-playlist-s01e04-cz-dabing.mp4",
@@ -1090620,22 +1090614,29 @@
         "display_name": "The Playlist S01E04 The Coder 1080p CZ Dabing",
         "prepared_at": "2026-11-29T16:30:18.056368+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31539509",
-        "size_bytes": 1215485266
-      },
-      "transfer_receipt": {
-        "target_video_id": "31539509",
-        "size_bytes": 1215485266,
-        "source_bytes_read": 1215485266,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31539509",
         "source_bytes_read": 1215485266,
         "elapsed_seconds": 388.506,
         "finished_at": "2026-11-29T16:37:12.894320+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31539509",
+          "size_bytes": 1215485266,
+          "source_bytes_read": 1215485266,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "23808850",
+        "source_url": "https://sdilej.cz/23808850/the-playlist-s01e04-cz-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31539509",
+        "display_name": "The Playlist S01E04 The Coder 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T16:37:28.543283+00:00"
       }
     },
     "364:1:5": {
@@ -1090718,7 +1090719,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T16:37:19.618362+00:00",
+  "updated_at": "2026-11-29T16:37:28.543299+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
