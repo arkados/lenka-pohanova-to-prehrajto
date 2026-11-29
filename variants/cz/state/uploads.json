@@ -1050081,12 +1050081,6 @@
     },
     "42:7:8": {
       "episode_key": "dračí princ:s7:e8",
-      "claim": {
-        "worker_id": "2d735ea29bbe4f42987eca12b43f8a38-worker-0",
-        "run_id": "46207285230",
-        "claimed_at": "2026-11-29T01:06:26.746911+00:00",
-        "lease_expires_at": "2026-11-29T07:06:26.746920+00:00"
-      },
       "source": {
         "source_id": "35405856",
         "source_url": "https://sdilej.cz/35405856/draci-princ-s07e08-cz.mkv",
@@ -1050110,7 +1050104,18 @@
         },
         "display_name": "The Dragon Prince S07E08 Dying Light 1080p CZ Dabing",
         "prepared_at": "2026-11-29T01:06:38.791664+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35405856:https://sdilej.cz/35405856/draci-princ-s07e08-cz.mkv",
+        "at": "2026-11-29T01:07:01.173015+00:00",
+        "retry_after": "2026-11-29T07:07:01.173015+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T01:07:01.173067+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1050118,7 +1050123,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T01:06:54.432681+00:00",
+  "updated_at": "2026-11-29T01:07:01.173072+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1051189,16 +1051194,8 @@
     "42": {
       "recent_failures": [
         {
-          "identity": "42:7:5",
-          "at": "2026-11-29T00:23:14.904824+00:00"
-        },
-        {
-          "identity": "42:7:6",
-          "at": "2026-11-29T00:24:01.243787+00:00"
-        },
-        {
-          "identity": "42:7:7",
-          "at": "2026-11-29T00:24:12.150607+00:00"
+          "identity": "42:7:8",
+          "at": "2026-11-29T01:07:01.173015+00:00"
         }
       ],
       "retry_after": "2026-11-29T00:34:12.150607+00:00"
