@@ -1050123,12 +1050123,6 @@
     },
     "42:7:9": {
       "episode_key": "dračí princ:s7:e9",
-      "claim": {
-        "worker_id": "fdc2426a35c04340a5eb7fda1a5a5519-worker-0",
-        "run_id": "46207285230",
-        "claimed_at": "2026-11-29T01:07:16.032919+00:00",
-        "lease_expires_at": "2026-11-29T07:07:16.032927+00:00"
-      },
       "source": {
         "source_id": "35405860",
         "source_url": "https://sdilej.cz/35405860/draci-princ-s07e09-cz.mkv",
@@ -1050152,7 +1050146,18 @@
         },
         "display_name": "The Dragon Prince S07E09 Nova 1080p CZ Dabing",
         "prepared_at": "2026-11-29T01:07:42.134743+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35405860:https://sdilej.cz/35405860/draci-princ-s07e09-cz.mkv",
+        "at": "2026-11-29T01:08:01.338665+00:00",
+        "retry_after": "2026-11-29T07:08:01.338665+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T01:08:01.338705+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "5436:1:4": {
       "episode_key": "hurikán katrina: rekviem o čtyřech dějstvích:s1:e4",
@@ -1050197,7 +1050202,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T01:07:48.966795+00:00",
+  "updated_at": "2026-11-29T01:08:01.338710+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1051270,6 +1051275,10 @@
         {
           "identity": "42:7:8",
           "at": "2026-11-29T01:07:01.173015+00:00"
+        },
+        {
+          "identity": "42:7:9",
+          "at": "2026-11-29T01:08:01.338665+00:00"
         }
       ],
       "retry_after": "2026-11-29T00:34:12.150607+00:00"
