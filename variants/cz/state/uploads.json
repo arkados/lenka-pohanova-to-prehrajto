@@ -1095239,12 +1095239,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "47cec5752b6749eaa3dc1193d38c8845-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T22:05:01.266937+00:00",
-        "lease_expires_at": "2026-11-30T04:05:01.266944+00:00"
-      },
       "source": {
         "source_id": "35147522",
         "source_url": "https://sdilej.cz/35147522/home-improvement-s01e07-cz-dabing-bedobi.avi",
@@ -1095269,22 +1095263,29 @@
         "display_name": "Home Improvement S01E07 Nothing More than Feelings SD CZ Dabing",
         "prepared_at": "2026-11-29T22:05:08.310680+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31551239",
-        "size_bytes": 386839698
-      },
-      "transfer_receipt": {
-        "target_video_id": "31551239",
-        "size_bytes": 386839698,
-        "source_bytes_read": 386839698,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31551239",
         "source_bytes_read": 386839698,
         "elapsed_seconds": 22.33,
         "finished_at": "2026-11-29T22:06:12.824514+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31551239",
+          "size_bytes": 386839698,
+          "source_bytes_read": 386839698,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35147522",
+        "source_url": "https://sdilej.cz/35147522/home-improvement-s01e07-cz-dabing-bedobi.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31551239",
+        "display_name": "Home Improvement S01E07 Nothing More than Feelings SD CZ Dabing",
+        "uploaded_at": "2026-11-29T22:06:26.442240+00:00"
       }
     },
     "1687:1:8": {
@@ -1095350,7 +1095351,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T22:06:20.106152+00:00",
+  "updated_at": "2026-11-29T22:06:26.442256+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
