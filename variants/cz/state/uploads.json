@@ -1082019,12 +1082019,6 @@
     },
     "3458:1:1": {
       "episode_key": "hardacreovi:s1:e1",
-      "claim": {
-        "worker_id": "00098328f18d491e9f6c694d98da420d-worker-0",
-        "run_id": "46240687154",
-        "claimed_at": "2026-11-29T10:57:27.727904+00:00",
-        "lease_expires_at": "2026-11-29T16:57:27.727921+00:00"
-      },
       "source": {
         "source_id": "33663805",
         "source_url": "https://sdilej.cz/33663805/hardacreovi-s01e01-cz-dabing.mp4",
@@ -1082065,7 +1082059,13 @@
         "elapsed_seconds": 74.201,
         "finished_at": "2026-11-29T10:59:57.918702+00:00",
         "environment": "github_actions"
-      }
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T11:01:32.116249+00:00",
+          "error": "RetryError"
+        }
+      ]
     },
     "3458:1:2": {
       "episode_key": "hardacreovi:s1:e2",
@@ -1082082,7 +1082082,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T11:01:25.127660+00:00",
+  "updated_at": "2026-11-29T11:01:32.116271+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
