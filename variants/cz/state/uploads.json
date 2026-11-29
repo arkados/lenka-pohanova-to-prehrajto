@@ -1095181,12 +1095181,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "e734edf601e44a4c99251d8d05baf9c5-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T22:03:27.280242+00:00",
-        "lease_expires_at": "2026-11-30T04:03:27.280248+00:00"
-      },
       "source": {
         "source_id": "33613456",
         "source_url": "https://sdilej.cz/33613456/mestecko-pines-s01e10-10-2015-cz-dab-1080p-cyklus.mkv",
@@ -1095212,22 +1095206,29 @@
         "display_name": "Wayward Pines S01E10 Cycle 1080p CZ Dabing",
         "prepared_at": "2026-11-29T22:04:13.803391+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31551208",
-        "size_bytes": 749243948
-      },
-      "transfer_receipt": {
-        "target_video_id": "31551208",
-        "size_bytes": 749243948,
-        "source_bytes_read": 749243948,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31551208",
         "source_bytes_read": 749243948,
         "elapsed_seconds": 53.018,
         "finished_at": "2026-11-29T22:05:51.146591+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31551208",
+          "size_bytes": 749243948,
+          "source_bytes_read": 749243948,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33613456",
+        "source_url": "https://sdilej.cz/33613456/mestecko-pines-s01e10-10-2015-cz-dab-1080p-cyklus.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31551208",
+        "display_name": "Wayward Pines S01E10 Cycle 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T22:06:00.130616+00:00"
       }
     },
     "1687:1:7": {
@@ -1095306,7 +1095307,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T22:05:51.146612+00:00",
+  "updated_at": "2026-11-29T22:06:00.130632+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
