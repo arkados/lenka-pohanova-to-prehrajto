@@ -1091031,12 +1091031,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "66dbd6486f1e43599b4ecb816518bfb5-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T17:12:32.531759+00:00",
-        "lease_expires_at": "2026-11-29T23:12:32.531768+00:00"
-      },
       "source": {
         "source_id": "25817846",
         "source_url": "https://sdilej.cz/25817846/kriminalka-vegas-csi.vegas.s01e04.1080p.webrip.x265-rarbg-cz-audio-.mkv",
@@ -1091061,22 +1091055,29 @@
         "display_name": "CSI: Vegas S01E04 Long Pig 1080p CZ Dabing",
         "prepared_at": "2026-11-29T17:12:47.998979+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31540486",
-        "size_bytes": 706435009
-      },
-      "transfer_receipt": {
-        "target_video_id": "31540486",
-        "size_bytes": 706435009,
-        "source_bytes_read": 706435009,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31540486",
         "source_bytes_read": 706435009,
         "elapsed_seconds": 112.406,
         "finished_at": "2026-11-29T17:15:09.399498+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31540486",
+          "size_bytes": 706435009,
+          "source_bytes_read": 706435009,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25817846",
+        "source_url": "https://sdilej.cz/25817846/kriminalka-vegas-csi.vegas.s01e04.1080p.webrip.x265-rarbg-cz-audio-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31540486",
+        "display_name": "CSI: Vegas S01E04 Long Pig 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T17:15:21.119443+00:00"
       }
     },
     "4719:1:1": {
@@ -1091531,7 +1091532,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T17:15:09.399520+00:00",
+  "updated_at": "2026-11-29T17:15:21.119459+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
