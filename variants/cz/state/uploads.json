@@ -1047864,12 +1047864,6 @@
     },
     "42:7:5": {
       "episode_key": "dračí princ:s7:e5",
-      "claim": {
-        "worker_id": "6a1174d5911f42bead7bf61b7168e763-worker-0",
-        "run_id": "46178500005",
-        "claimed_at": "2026-11-29T00:22:41.891437+00:00",
-        "lease_expires_at": "2026-11-29T06:22:41.891454+00:00"
-      },
       "source": {
         "source_id": "35405848",
         "source_url": "https://sdilej.cz/35405848/draci-princ-s07e05-cz.mkv",
@@ -1047893,7 +1047887,18 @@
         },
         "display_name": "The Dragon Prince S07E05 Sticky Fingers 1080p CZ Dabing",
         "prepared_at": "2026-11-29T00:22:59.560829+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35405848:https://sdilej.cz/35405848/draci-princ-s07e05-cz.mkv",
+        "at": "2026-11-29T00:23:14.904824+00:00",
+        "retry_after": "2026-11-29T06:23:14.904824+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T00:23:14.904862+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1047901,7 +1047906,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T00:23:08.497787+00:00",
+  "updated_at": "2026-11-29T00:23:14.904868+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1048966,6 +1048971,14 @@
         {
           "identity": "117:1:4",
           "at": "2026-11-28T18:30:15.178504+00:00"
+        }
+      ]
+    },
+    "42": {
+      "recent_failures": [
+        {
+          "identity": "42:7:5",
+          "at": "2026-11-29T00:23:14.904824+00:00"
         }
       ]
     }
