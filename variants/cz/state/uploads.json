@@ -1091131,12 +1091131,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "0ec8c06cfa3c4588bc19c91211871031-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T17:11:44.800982+00:00",
-        "lease_expires_at": "2026-11-29T23:11:44.800991+00:00"
-      },
       "source": {
         "source_id": "30645568",
         "source_url": "https://sdilej.cz/30645568/kriminalka-vegas-s01e03-2021.mp4",
@@ -1091161,22 +1091155,29 @@
         "display_name": "CSI: Vegas S01E03 Under the Skin 720p CZ Dabing",
         "prepared_at": "2026-11-29T17:12:13.461313+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31540474",
-        "size_bytes": 902913820
-      },
-      "transfer_receipt": {
-        "target_video_id": "31540474",
-        "size_bytes": 902913820,
-        "source_bytes_read": 902913820,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31540474",
         "source_bytes_read": 902913820,
         "elapsed_seconds": 250.338,
         "finished_at": "2026-11-29T17:16:57.148870+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31540474",
+          "size_bytes": 902913820,
+          "source_bytes_read": 902913820,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30645568",
+        "source_url": "https://sdilej.cz/30645568/kriminalka-vegas-s01e03-2021.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31540474",
+        "display_name": "CSI: Vegas S01E03 Under the Skin 720p CZ Dabing",
+        "uploaded_at": "2026-11-29T17:17:13.684359+00:00"
       }
     },
     "4719:1:5": {
@@ -1091592,7 +1091593,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T17:17:04.801928+00:00",
+  "updated_at": "2026-11-29T17:17:13.684375+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
