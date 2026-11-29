@@ -1942,12 +1942,6 @@
     },
     "555:3:2": {
       "episode_key": "vikingové: valhalla:s3:e2",
-      "claim": {
-        "worker_id": "9b108ca76942436e98268a882df2091d-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T13:30:30.349807+00:00",
-        "lease_expires_at": "2026-11-29T19:30:30.349808+00:00"
-      },
       "source": {
         "source_id": "29283585",
         "source_url": "https://sdilej.cz/29283585/vikings.valhalla.s03e02-cztit-v-obraze-1080p.mkv",
@@ -1993,7 +1987,13 @@
         "elapsed_seconds": 133.646,
         "finished_at": "2026-11-29T13:33:29.291739+00:00",
         "environment": "github_actions"
-      }
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T13:35:15.148244+00:00",
+          "error": "RetryError"
+        }
+      ]
     }
   },
   "binding": {
@@ -2001,5 +2001,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T13:33:29.291760+00:00"
+  "updated_at": "2026-11-29T13:35:15.148269+00:00"
 }
