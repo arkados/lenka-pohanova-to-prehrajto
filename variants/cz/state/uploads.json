@@ -1093408,12 +1093408,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "0a60cf5909424aeeafd59db194734c2c-worker-0",
-        "run_id": "46291697736",
-        "claimed_at": "2026-11-29T20:18:58.131608+00:00",
-        "lease_expires_at": "2026-11-30T02:18:58.131617+00:00"
-      },
       "source": {
         "source_id": "7354503",
         "source_url": "https://sdilej.cz/7354503/raymonda-ma-kazdy-rad-1x12.xvid.dvb-hykr.cz.avi",
@@ -1093438,22 +1093432,29 @@
         "display_name": "Everybody Loves Raymond S01E12 The Ball SD CZ Dabing",
         "prepared_at": "2026-11-29T20:19:12.945504+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31548810",
-        "size_bytes": 287039488
-      },
-      "transfer_receipt": {
-        "target_video_id": "31548810",
-        "size_bytes": 287039488,
-        "source_bytes_read": 287039488,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31548810",
         "source_bytes_read": 287039488,
         "elapsed_seconds": 20.531,
         "finished_at": "2026-11-29T20:20:08.342137+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31548810",
+          "size_bytes": 287039488,
+          "source_bytes_read": 287039488,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "7354503",
+        "source_url": "https://sdilej.cz/7354503/raymonda-ma-kazdy-rad-1x12.xvid.dvb-hykr.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31548810",
+        "display_name": "Everybody Loves Raymond S01E12 The Ball SD CZ Dabing",
+        "uploaded_at": "2026-11-29T20:20:22.859478+00:00"
       }
     },
     "1616:1:19": {
@@ -1093745,7 +1093746,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T20:20:14.666810+00:00",
+  "updated_at": "2026-11-29T20:20:22.859493+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
