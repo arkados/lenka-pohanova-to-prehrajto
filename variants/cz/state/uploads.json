@@ -1092475,12 +1092475,6 @@
     },
     "143:1:1": {
       "episode_key": "zámek a klíč:s1:e1",
-      "claim": {
-        "worker_id": "e4aee60df8c14b1fab7fca28297368fd-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T18:29:43.443354+00:00",
-        "lease_expires_at": "2026-11-30T00:29:43.443365+00:00"
-      },
       "source": {
         "source_id": "34929297",
         "source_url": "https://sdilej.cz/34929297/zamek-a-klic-s01e01-cz-dabing-2160p-uhd.mkv",
@@ -1092504,7 +1092498,18 @@
         },
         "display_name": "Locke & Key S01E01 Welcome to Matheson 4K CZ Dabing",
         "prepared_at": "2026-11-29T18:29:58.689441+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34929297:https://sdilej.cz/34929297/zamek-a-klic-s01e01-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-11-29T18:30:07.728159+00:00",
+        "retry_after": "2026-11-30T00:30:07.728159+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-29T18:30:07.728190+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1092512,7 +1092517,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T18:29:58.689457+00:00",
+  "updated_at": "2026-11-29T18:30:07.728196+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1093720,6 +1093725,14 @@
         {
           "identity": "293:1:8",
           "at": "2026-11-29T18:21:52.574820+00:00"
+        }
+      ]
+    },
+    "143": {
+      "recent_failures": [
+        {
+          "identity": "143:1:1",
+          "at": "2026-11-29T18:30:07.728159+00:00"
         }
       ]
     }
