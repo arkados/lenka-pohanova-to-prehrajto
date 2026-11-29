@@ -1081865,12 +1081865,6 @@
     },
     "2325:8:5": {
       "episode_key": "policajtka barbie:s8:e5",
-      "claim": {
-        "worker_id": "250529dfb1f84ac1ae17ad248f9e2c02-worker-0",
-        "run_id": "46240687154",
-        "claimed_at": "2026-11-29T10:54:40.185101+00:00",
-        "lease_expires_at": "2026-11-29T16:54:40.185116+00:00"
-      },
       "source": {
         "source_id": "34714903",
         "source_url": "https://sdilej.cz/34714903/policajtka.barbie.08x05.dvb-c.cz.avi",
@@ -1081895,22 +1081889,29 @@
         "display_name": "Candice Renoir S08E05 Tout vient à point à qui sait attendre SD CZ Dabing",
         "prepared_at": "2026-11-29T10:54:59.259423+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31533041",
-        "size_bytes": 844286438
-      },
-      "transfer_receipt": {
-        "target_video_id": "31533041",
-        "size_bytes": 844286438,
-        "source_bytes_read": 844286438,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31533041",
         "source_bytes_read": 844286438,
         "elapsed_seconds": 52.595,
         "finished_at": "2026-11-29T10:56:26.422940+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31533041",
+          "size_bytes": 844286438,
+          "source_bytes_read": 844286438,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34714903",
+        "source_url": "https://sdilej.cz/34714903/policajtka.barbie.08x05.dvb-c.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31533041",
+        "display_name": "Candice Renoir S08E05 Tout vient à point à qui sait attendre SD CZ Dabing",
+        "uploaded_at": "2026-11-29T10:56:48.195008+00:00"
       }
     }
   },
@@ -1081919,7 +1081920,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T10:56:40.732272+00:00",
+  "updated_at": "2026-11-29T10:56:48.195029+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
