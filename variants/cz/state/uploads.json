@@ -1091416,12 +1091416,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "0361fc7dfce646c998d9abbf68cf277d-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T17:21:03.626341+00:00",
-        "lease_expires_at": "2026-11-29T23:21:03.626355+00:00"
-      },
       "source": {
         "source_id": "33222350",
         "source_url": "https://sdilej.cz/33222350/csi-vegas-s01e10-1080p-cz.mkv",
@@ -1091446,22 +1091440,29 @@
         "display_name": "CSI: Vegas S01E10 Signed, Sealed, Delivered 1080p CZ Dabing",
         "prepared_at": "2026-11-29T17:21:11.498017+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31540686",
-        "size_bytes": 527128842
-      },
-      "transfer_receipt": {
-        "target_video_id": "31540686",
-        "size_bytes": 527128842,
-        "source_bytes_read": 527128842,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31540686",
         "source_bytes_read": 527128842,
         "elapsed_seconds": 87.986,
         "finished_at": "2026-11-29T17:23:10.659056+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31540686",
+          "size_bytes": 527128842,
+          "source_bytes_read": 527128842,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33222350",
+        "source_url": "https://sdilej.cz/33222350/csi-vegas-s01e10-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31540686",
+        "display_name": "CSI: Vegas S01E10 Signed, Sealed, Delivered 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T17:23:22.665400+00:00"
       }
     },
     "4719:1:9": {
@@ -1091870,7 +1091871,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T17:23:10.659073+00:00",
+  "updated_at": "2026-11-29T17:23:22.665416+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
