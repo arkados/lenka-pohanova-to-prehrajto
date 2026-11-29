@@ -1092420,12 +1092420,6 @@
     },
     "293:1:9": {
       "episode_key": "halo:s1:e9",
-      "claim": {
-        "worker_id": "459bb9090bcb402f875173e98a042784-worker-0",
-        "run_id": "46281557603",
-        "claimed_at": "2026-11-29T18:22:05.474752+00:00",
-        "lease_expires_at": "2026-11-30T00:22:05.474761+00:00"
-      },
       "source": {
         "source_id": "31981202",
         "source_url": "https://sdilej.cz/31981202/halo-s01e09-cz-dab-.mp4",
@@ -1092450,22 +1092444,29 @@
         "display_name": "Halo S01E09 Transcendence 1080p CZ Dabing",
         "prepared_at": "2026-11-29T18:22:13.247468+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31544177",
-        "size_bytes": 761322335
-      },
-      "transfer_receipt": {
-        "target_video_id": "31544177",
-        "size_bytes": 761322335,
-        "source_bytes_read": 761322335,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31544177",
         "source_bytes_read": 761322335,
         "elapsed_seconds": 369.128,
         "finished_at": "2026-11-29T18:28:53.767993+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31544177",
+          "size_bytes": 761322335,
+          "source_bytes_read": 761322335,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31981202",
+        "source_url": "https://sdilej.cz/31981202/halo-s01e09-cz-dab-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31544177",
+        "display_name": "Halo S01E09 Transcendence 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T18:29:17.783665+00:00"
       }
     }
   },
@@ -1092474,7 +1092475,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T18:29:10.944682+00:00",
+  "updated_at": "2026-11-29T18:29:17.783680+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
