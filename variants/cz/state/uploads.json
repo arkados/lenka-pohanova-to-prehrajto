@@ -1084067,12 +1084067,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "1d01bcc3ee744a9e970a9e38aaca960f-worker-0",
-        "run_id": "46244039597",
-        "claimed_at": "2026-11-29T12:19:01.766414+00:00",
-        "lease_expires_at": "2026-11-29T18:19:01.766425+00:00"
-      },
       "source": {
         "source_id": "32386452",
         "source_url": "https://sdilej.cz/32386452/to-monstrum-ve-mne-s01e02-1080p-cz-dabing.mkv",
@@ -1084097,22 +1084091,29 @@
         "display_name": "The Beast in Me S01E02 Just Don't Want to Be Lonely 1080p CZ Dabing",
         "prepared_at": "2026-11-29T12:19:28.730061+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31534692",
-        "size_bytes": 1043542368
-      },
-      "transfer_receipt": {
-        "target_video_id": "31534692",
-        "size_bytes": 1043542368,
-        "source_bytes_read": 1043542368,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31534692",
         "source_bytes_read": 1043542368,
         "elapsed_seconds": 56.495,
         "finished_at": "2026-11-29T12:21:10.029889+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31534692",
+          "size_bytes": 1043542368,
+          "source_bytes_read": 1043542368,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32386452",
+        "source_url": "https://sdilej.cz/32386452/to-monstrum-ve-mne-s01e02-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31534692",
+        "display_name": "The Beast in Me S01E02 Just Don't Want to Be Lonely 1080p CZ Dabing",
+        "uploaded_at": "2026-11-29T12:21:19.199362+00:00"
       }
     },
     "729:1:1": {
@@ -1085157,7 +1085158,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-29T12:21:10.029923+00:00",
+  "updated_at": "2026-11-29T12:21:19.199383+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
