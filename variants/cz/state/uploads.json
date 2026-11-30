@@ -1149269,12 +1149269,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "dd9bd8c16df24220a81bfb940983d14c-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T22:02:36.674987+00:00",
-        "lease_expires_at": "2026-12-01T04:02:36.675009+00:00"
-      },
       "source": {
         "source_id": "32907842",
         "source_url": "https://sdilej.cz/32907842/chalupari-s01e08-reziser.mkv",
@@ -1149299,22 +1149293,29 @@
         "display_name": "Chalupáři S01E08 Režisér 1080p CZ Dabing",
         "prepared_at": "2026-11-30T22:04:29.366500+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31582502",
-        "size_bytes": 753289333
-      },
-      "transfer_receipt": {
-        "target_video_id": "31582502",
-        "size_bytes": 753289333,
-        "source_bytes_read": 753289333,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31582502",
         "source_bytes_read": 753289333,
         "elapsed_seconds": 113.896,
         "finished_at": "2026-11-30T22:07:19.943668+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31582502",
+          "size_bytes": 753289333,
+          "source_bytes_read": 753289333,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32907842",
+        "source_url": "https://sdilej.cz/32907842/chalupari-s01e08-reziser.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31582502",
+        "display_name": "Chalupáři S01E08 Režisér 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T22:07:49.186830+00:00"
       }
     },
     "214:1:10": {
@@ -1149430,7 +1149431,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T22:07:41.300405+00:00",
+  "updated_at": "2026-11-30T22:07:49.186849+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
