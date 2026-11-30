@@ -1139469,12 +1139469,6 @@
     },
     "306:1:1": {
       "episode_key": "nábřeží:s1:e1",
-      "claim": {
-        "worker_id": "424f067247d549d588a31f13b2b32ca5-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T14:27:10.176954+00:00",
-        "lease_expires_at": "2026-11-30T20:27:10.176967+00:00"
-      },
       "source": {
         "source_id": "31325093",
         "source_url": "https://sdilej.cz/31325093/nabrezi-the-waterfront-s01e01-2025-1080p-cz-dab.mkv",
@@ -1139498,7 +1139492,18 @@
         },
         "display_name": "The Waterfront S01E01 Almost Okay 1080p CZ Dabing",
         "prepared_at": "2026-11-30T14:27:41.247110+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31325093:https://sdilej.cz/31325093/nabrezi-the-waterfront-s01e01-2025-1080p-cz-dab.mkv",
+        "at": "2026-11-30T14:27:50.761991+00:00",
+        "retry_after": "2026-11-30T20:27:50.761991+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T14:27:50.762026+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "596:1:1": {
       "episode_key": "siréna:s1:e1",
@@ -1139515,7 +1139520,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T14:27:41.247129+00:00",
+  "updated_at": "2026-11-30T14:27:50.762031+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1140930,6 +1140935,14 @@
         {
           "identity": "1256:1:1",
           "at": "2026-11-30T13:43:08.135182+00:00"
+        }
+      ]
+    },
+    "306": {
+      "recent_failures": [
+        {
+          "identity": "306:1:1",
+          "at": "2026-11-30T14:27:50.761991+00:00"
         }
       ]
     }
