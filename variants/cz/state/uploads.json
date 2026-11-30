@@ -1150910,12 +1150910,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "fb2bcd2f3dac4446bbe4937b3e337093-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T23:13:38.738303+00:00",
-        "lease_expires_at": "2026-12-01T05:13:38.738315+00:00"
-      },
       "source": {
         "source_id": "26597318",
         "source_url": "https://sdilej.cz/26597318/kapitan-fall-captain-fall-s01e07-cz-dabing-1080p.mkv",
@@ -1150940,22 +1150934,29 @@
         "display_name": "Captain Fall S01E07 Cultural Exchange 1080p CZ Dabing",
         "prepared_at": "2026-11-30T23:13:55.200599+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31583485",
-        "size_bytes": 1019114434
-      },
-      "transfer_receipt": {
-        "target_video_id": "31583485",
-        "size_bytes": 1019114434,
-        "source_bytes_read": 1019114434,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31583485",
         "source_bytes_read": 1019114434,
         "elapsed_seconds": 56.402,
         "finished_at": "2026-11-30T23:15:38.826980+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31583485",
+          "size_bytes": 1019114434,
+          "source_bytes_read": 1019114434,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26597318",
+        "source_url": "https://sdilej.cz/26597318/kapitan-fall-captain-fall-s01e07-cz-dabing-1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31583485",
+        "display_name": "Captain Fall S01E07 Cultural Exchange 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T23:15:57.174214+00:00"
       }
     },
     "6072:1:8": {
@@ -1151496,7 +1151497,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T23:15:46.391738+00:00",
+  "updated_at": "2026-11-30T23:15:57.174232+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
