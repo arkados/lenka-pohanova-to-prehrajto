@@ -1137590,12 +1137590,6 @@
     },
     "1256:1:1": {
       "episode_key": "lovec démonů:s1:e1",
-      "claim": {
-        "worker_id": "7351b5a17e7d4b0d8feaeebfe4d0f710-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T13:42:39.093161+00:00",
-        "lease_expires_at": "2026-11-30T19:42:39.093181+00:00"
-      },
       "source": {
         "source_id": "32466240",
         "source_url": "https://sdilej.cz/32466240/the-bondsman-s01e01-cz-dabing.mkv",
@@ -1137619,7 +1137613,18 @@
         },
         "display_name": "The Bondsman S01E01 Pot O'Gold 1080p CZ Dabing",
         "prepared_at": "2026-11-30T13:42:48.062827+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32466240:https://sdilej.cz/32466240/the-bondsman-s01e01-cz-dabing.mkv",
+        "at": "2026-11-30T13:43:08.135182+00:00",
+        "retry_after": "2026-11-30T19:43:08.135182+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T13:43:08.135226+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1137627,7 +1137632,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T13:42:59.800141+00:00",
+  "updated_at": "2026-11-30T13:43:08.135232+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1139034,6 +1139039,14 @@
         {
           "identity": "130:1:1",
           "at": "2026-11-30T12:49:56.839307+00:00"
+        }
+      ]
+    },
+    "1256": {
+      "recent_failures": [
+        {
+          "identity": "1256:1:1",
+          "at": "2026-11-30T13:43:08.135182+00:00"
         }
       ]
     }
