@@ -1117178,12 +1117178,6 @@
     },
     "639:1:5": {
       "episode_key": "vetřelec: země:s1:e5",
-      "claim": {
-        "worker_id": "2da318690b594e05bc63a8e7f8f28175-worker-0",
-        "run_id": "46365214983",
-        "claimed_at": "2026-11-30T06:56:04.411887+00:00",
-        "lease_expires_at": "2026-11-30T12:56:04.411902+00:00"
-      },
       "source": {
         "source_id": "34568363",
         "source_url": "https://sdilej.cz/34568363/vetrelec-zeme-s01e05-cz-dabing-2160p-uhd.mkv",
@@ -1117207,7 +1117201,18 @@
         },
         "display_name": "Alien: Earth S01E05 In Space, No One… 4K CZ Dabing",
         "prepared_at": "2026-11-30T06:56:12.003809+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34568363:https://sdilej.cz/34568363/vetrelec-zeme-s01e05-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-11-30T06:56:26.941505+00:00",
+        "retry_after": "2026-11-30T12:56:26.941505+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T06:56:26.941543+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1117215,7 +1117220,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T06:56:19.127799+00:00",
+  "updated_at": "2026-11-30T06:56:26.941548+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1118519,6 +1118524,10 @@
         {
           "identity": "639:1:1",
           "at": "2026-11-30T06:53:00.194728+00:00"
+        },
+        {
+          "identity": "639:1:5",
+          "at": "2026-11-30T06:56:26.941505+00:00"
         }
       ]
     }
