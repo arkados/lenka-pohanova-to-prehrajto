@@ -1128060,12 +1128060,6 @@
     },
     "146:1:1": {
       "episode_key": "the copenhagen test:s1:e1",
-      "claim": {
-        "worker_id": "b3289d69e8a3406ea30a51b0c2467aea-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T10:14:03.273376+00:00",
-        "lease_expires_at": "2026-11-30T16:14:03.273399+00:00"
-      },
       "source": {
         "source_id": "34400494",
         "source_url": "https://sdilej.cz/34400494/the-copenhagen-test-s01e01-skotsky-mec.mkv",
@@ -1128090,22 +1128084,29 @@
         "display_name": "The Copenhagen Test S01E01 Copenhagen 4K CZ Dabing",
         "prepared_at": "2026-11-30T10:14:24.598903+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31569637",
-        "size_bytes": 2692470935
-      },
-      "transfer_receipt": {
-        "target_video_id": "31569637",
-        "size_bytes": 2692470935,
-        "source_bytes_read": 2692470935,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31569637",
         "source_bytes_read": 2692470935,
         "elapsed_seconds": 172.733,
         "finished_at": "2026-11-30T10:18:03.507750+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31569637",
+          "size_bytes": 2692470935,
+          "source_bytes_read": 2692470935,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34400494",
+        "source_url": "https://sdilej.cz/34400494/the-copenhagen-test-s01e01-skotsky-mec.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31569637",
+        "display_name": "The Copenhagen Test S01E01 Copenhagen 4K CZ Dabing",
+        "uploaded_at": "2026-11-30T10:18:13.738083+00:00"
       }
     },
     "1315:1:1": {
@@ -1128239,7 +1128240,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T10:18:03.507772+00:00",
+  "updated_at": "2026-11-30T10:18:13.738102+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
