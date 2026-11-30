@@ -1140415,12 +1140415,6 @@
     },
     "304:1:1": {
       "episode_key": "30 stříbrných:s1:e1",
-      "claim": {
-        "worker_id": "1999b468b81e4bf5a6c8b23ca74f91b1-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T15:04:49.067939+00:00",
-        "lease_expires_at": "2026-11-30T21:04:49.067960+00:00"
-      },
       "source": {
         "source_id": "32469931",
         "source_url": "https://sdilej.cz/32469931/30-stribrnych-s01e01-cz-dabing.mkv",
@@ -1140444,7 +1140438,18 @@
         },
         "display_name": "30 monedas S01E01 Telarañas 1080p CZ Dabing",
         "prepared_at": "2026-11-30T15:05:13.376005+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32469931:https://sdilej.cz/32469931/30-stribrnych-s01e01-cz-dabing.mkv",
+        "at": "2026-11-30T15:05:42.637828+00:00",
+        "retry_after": "2026-11-30T21:05:42.637828+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T15:05:42.637870+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "8002:1:1": {
       "episode_key": "hříchy naší matky:s1:e1",
@@ -1140518,7 +1140523,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T15:05:34.938571+00:00",
+  "updated_at": "2026-11-30T15:05:42.637876+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1141941,6 +1141946,14 @@
         {
           "identity": "306:1:1",
           "at": "2026-11-30T14:27:50.761991+00:00"
+        }
+      ]
+    },
+    "304": {
+      "recent_failures": [
+        {
+          "identity": "304:1:1",
+          "at": "2026-11-30T15:05:42.637828+00:00"
         }
       ]
     }
