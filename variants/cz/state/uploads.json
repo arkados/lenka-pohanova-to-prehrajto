@@ -1145981,12 +1145981,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "652a07aad5f947988f872face04cc1b7-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T19:07:52.940477+00:00",
-        "lease_expires_at": "2026-12-01T01:07:52.940482+00:00"
-      },
       "source": {
         "source_id": "29124350",
         "source_url": "https://sdilej.cz/29124350/star.trek.discovery.s01e08.1080p.bluray.hevc.czdab.mkv",
@@ -1146011,22 +1146005,29 @@
         "display_name": "Star Trek: Discovery S01E08 Si Vis Pacem, Para Bellum 1080p CZ Dabing",
         "prepared_at": "2026-11-30T19:08:00.315520+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31578902",
-        "size_bytes": 526169064
-      },
-      "transfer_receipt": {
-        "target_video_id": "31578902",
-        "size_bytes": 526169064,
-        "source_bytes_read": 526169064,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31578902",
         "source_bytes_read": 526169064,
         "elapsed_seconds": 37.962,
         "finished_at": "2026-11-30T19:09:03.374797+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31578902",
+          "size_bytes": 526169064,
+          "source_bytes_read": 526169064,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29124350",
+        "source_url": "https://sdilej.cz/29124350/star.trek.discovery.s01e08.1080p.bluray.hevc.czdab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31578902",
+        "display_name": "Star Trek: Discovery S01E08 Si Vis Pacem, Para Bellum 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T19:09:18.724190+00:00"
       }
     },
     "63:1:9": {
@@ -1146071,7 +1146072,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T19:09:10.458776+00:00",
+  "updated_at": "2026-11-30T19:09:18.724207+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
