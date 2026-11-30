@@ -1148135,14 +1148135,12 @@
         {
           "at": "2026-11-30T20:47:43.962479+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T21:05:49.120657+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "0e69a171077a4085824a02b38a250ac8-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:04:04.219698+00:00",
-        "lease_expires_at": "2026-12-01T03:04:04.219715+00:00"
-      },
       "source": {
         "source_id": "33971335",
         "source_url": "https://sdilej.cz/33971335/jedna-chyba-za-druhou-s01e02-cz-dabing-1080p-full-hd.mkv",
@@ -1148166,6 +1148164,11 @@
         },
         "display_name": "Big Mistakes S01E02 I Will Do ANYTHING to Survive 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:05:24.684846+00:00"
+      },
+      "source_repair_requested": {
+        "base": "33971335:https://sdilej.cz/33971335/jedna-chyba-za-druhou-s01e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T21:05:49.120607+00:00",
+        "retry_after": "2026-12-01T03:05:49.120607+00:00"
       }
     },
     "3353:1:4": {
@@ -1148273,7 +1148276,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:05:40.958299+00:00",
+  "updated_at": "2026-11-30T21:05:49.120662+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1149728,6 +1149731,10 @@
         {
           "identity": "3353:1:3",
           "at": "2026-11-30T21:05:32.105376+00:00"
+        },
+        {
+          "identity": "3353:1:2",
+          "at": "2026-11-30T21:05:49.120607+00:00"
         }
       ]
     }
