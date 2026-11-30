@@ -1148409,12 +1148409,6 @@
     },
     "214:1:1": {
       "episode_key": "chalupáři:s1:e1",
-      "claim": {
-        "worker_id": "387f77fe63554fefb8af85def3e91039-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:07:33.283781+00:00",
-        "lease_expires_at": "2026-12-01T03:07:33.283793+00:00"
-      },
       "source": {
         "source_id": "32907800",
         "source_url": "https://sdilej.cz/32907800/chalupari-s01e01-chudak-dedecek.mkv",
@@ -1148439,22 +1148433,29 @@
         "display_name": "Chalupáři S01E01 Chudák dědeček 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:07:45.141197+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31581208",
-        "size_bytes": 901884752
-      },
-      "transfer_receipt": {
-        "target_video_id": "31581208",
-        "size_bytes": 901884752,
-        "source_bytes_read": 901884752,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31581208",
         "source_bytes_read": 901884752,
         "elapsed_seconds": 73.319,
         "finished_at": "2026-11-30T21:10:02.911314+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31581208",
+          "size_bytes": 901884752,
+          "source_bytes_read": 901884752,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32907800",
+        "source_url": "https://sdilej.cz/32907800/chalupari-s01e01-chudak-dedecek.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31581208",
+        "display_name": "Chalupáři S01E01 Chudák dědeček 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T21:10:23.753316+00:00"
       }
     }
   },
@@ -1148463,7 +1148464,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:10:10.307913+00:00",
+  "updated_at": "2026-11-30T21:10:23.753333+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
