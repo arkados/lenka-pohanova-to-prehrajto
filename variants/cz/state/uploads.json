@@ -1129990,12 +1129990,6 @@
     },
     "147:1:8": {
       "episode_key": "manifest:s1:e8",
-      "claim": {
-        "worker_id": "2e4f6dc2eb8e4febb146e11ec6344ae5-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T10:56:38.341842+00:00",
-        "lease_expires_at": "2026-11-30T16:56:38.341862+00:00"
-      },
       "source": {
         "source_id": "33926702",
         "source_url": "https://sdilej.cz/33926702/manifest-s01e08-cz-dabing-1080p-full-hd.mkv",
@@ -1130019,7 +1130013,18 @@
         },
         "display_name": "Manifest S01E08 Point of No Return 1080p CZ Dabing",
         "prepared_at": "2026-11-30T10:56:53.433098+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33926702:https://sdilej.cz/33926702/manifest-s01e08-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T10:57:08.608351+00:00",
+        "retry_after": "2026-11-30T16:57:08.608351+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T10:57:08.608398+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1130027,7 +1130032,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T10:57:01.318299+00:00",
+  "updated_at": "2026-11-30T10:57:08.608404+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1131381,6 +1131386,14 @@
         {
           "identity": "4170:1:4",
           "at": "2026-11-30T10:46:00.893340+00:00"
+        }
+      ]
+    },
+    "147": {
+      "recent_failures": [
+        {
+          "identity": "147:1:8",
+          "at": "2026-11-30T10:57:08.608351+00:00"
         }
       ]
     }
