@@ -1125414,12 +1125414,6 @@
     },
     "10448:1:1": {
       "episode_key": "hrdost:s1:e1",
-      "claim": {
-        "worker_id": "4b486af6b86c4357a89fe9d43db6948f-worker-0",
-        "run_id": "46365214983",
-        "claimed_at": "2026-11-30T09:22:43.817940+00:00",
-        "lease_expires_at": "2026-11-30T15:22:43.817954+00:00"
-      },
       "source": {
         "source_id": "34506935",
         "source_url": "https://sdilej.cz/34506935/proud-s01e01-cz-dabing-2160p-uhd.mkv",
@@ -1125443,7 +1125437,18 @@
         },
         "display_name": "Proud S01E01 4K CZ Dabing",
         "prepared_at": "2026-11-30T09:22:52.117087+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34506935:https://sdilej.cz/34506935/proud-s01e01-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-11-30T09:23:00.193032+00:00",
+        "retry_after": "2026-11-30T15:23:00.193032+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T09:23:00.193067+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1125451,7 +1125456,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T09:22:52.117104+00:00",
+  "updated_at": "2026-11-30T09:23:00.193072+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1126760,6 +1126765,14 @@
         {
           "identity": "1342:1:1",
           "at": "2026-11-30T08:24:39.714743+00:00"
+        }
+      ]
+    },
+    "10448": {
+      "recent_failures": [
+        {
+          "identity": "10448:1:1",
+          "at": "2026-11-30T09:23:00.193032+00:00"
         }
       ]
     }
