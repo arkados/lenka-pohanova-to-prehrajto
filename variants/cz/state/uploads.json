@@ -1148385,14 +1148385,12 @@
         {
           "at": "2026-11-30T20:35:58.983407+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T22:26:01.594955+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "281b9663425a472e9e1079e082051340-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T22:25:28.657165+00:00",
-        "lease_expires_at": "2026-12-01T04:25:28.657175+00:00"
-      },
       "source": {
         "source_id": "34987578",
         "source_url": "https://sdilej.cz/34987578/na-veky-veku-s01e01-cz-dabing.mkv",
@@ -1148416,6 +1148414,11 @@
         },
         "display_name": "World Without End S01E01 Knight 1080p CZ Dabing",
         "prepared_at": "2026-11-30T22:25:45.514467+00:00"
+      },
+      "source_repair_requested": {
+        "base": "34987578:https://sdilej.cz/34987578/na-veky-veku-s01e01-cz-dabing.mkv",
+        "at": "2026-11-30T22:26:01.594903+00:00",
+        "retry_after": "2026-12-01T04:26:01.594903+00:00"
       }
     },
     "9098:1:1": {
@@ -1150031,7 +1150034,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T22:25:52.970985+00:00",
+  "updated_at": "2026-11-30T22:26:01.594963+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1151491,6 +1151494,14 @@
         {
           "identity": "2466:1:5",
           "at": "2026-11-30T21:23:04.177479+00:00"
+        }
+      ]
+    },
+    "2686": {
+      "recent_failures": [
+        {
+          "identity": "2686:1:1",
+          "at": "2026-11-30T22:26:01.594903+00:00"
         }
       ]
     }
