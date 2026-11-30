@@ -1128927,12 +1128927,6 @@
     },
     "5146:1:1": {
       "episode_key": "bob miluje abisholu:s1:e1",
-      "claim": {
-        "worker_id": "c323af29e4d24c69b316ec5d2354aad7-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T10:34:22.692384+00:00",
-        "lease_expires_at": "2026-11-30T16:34:22.692405+00:00"
-      },
       "source": {
         "source_id": "30407540",
         "source_url": "https://sdilej.cz/30407540/bob-miluje-abisholu-s01e01-01x01-cz-dabing.mkv",
@@ -1128957,22 +1128951,29 @@
         "display_name": "Bob Hearts Abishola S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-11-30T10:34:38.469935+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31569981",
-        "size_bytes": 424158690
-      },
-      "transfer_receipt": {
-        "target_video_id": "31569981",
-        "size_bytes": 424158690,
-        "source_bytes_read": 424158690,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31569981",
         "source_bytes_read": 424158690,
         "elapsed_seconds": 37.027,
         "finished_at": "2026-11-30T10:36:03.329347+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31569981",
+          "size_bytes": 424158690,
+          "source_bytes_read": 424158690,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30407540",
+        "source_url": "https://sdilej.cz/30407540/bob-miluje-abisholu-s01e01-01x01-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31569981",
+        "display_name": "Bob Hearts Abishola S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T10:36:27.395914+00:00"
       }
     },
     "5146:1:2": {
@@ -1129017,7 +1129018,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T10:36:20.296987+00:00",
+  "updated_at": "2026-11-30T10:36:27.395936+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
