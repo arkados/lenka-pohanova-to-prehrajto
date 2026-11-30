@@ -1146848,12 +1146848,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "b4efc78a0c664c11914635db0f5c3535-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T20:09:13.915998+00:00",
-        "lease_expires_at": "2026-12-01T02:09:13.916004+00:00"
-      },
       "source": {
         "source_id": "30151463",
         "source_url": "https://sdilej.cz/30151463/nadherna-americka-mesta-s01e03-den-v-san-francisku-2018-hd-dokument-cz-dab.mkv",
@@ -1146878,22 +1146872,29 @@
         "display_name": "Aerial Cities S01E03 Seattle 24 1080p CZ Dabing",
         "prepared_at": "2026-11-30T20:09:35.470948+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31580019",
-        "size_bytes": 947919760
-      },
-      "transfer_receipt": {
-        "target_video_id": "31580019",
-        "size_bytes": 947919760,
-        "source_bytes_read": 947919760,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31580019",
         "source_bytes_read": 947919760,
         "elapsed_seconds": 127.054,
         "finished_at": "2026-11-30T20:12:11.603036+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31580019",
+          "size_bytes": 947919760,
+          "source_bytes_read": 947919760,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30151463",
+        "source_url": "https://sdilej.cz/30151463/nadherna-americka-mesta-s01e03-den-v-san-francisku-2018-hd-dokument-cz-dab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31580019",
+        "display_name": "Aerial Cities S01E03 Seattle 24 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T20:12:39.352291+00:00"
       }
     },
     "7353:1:2": {
@@ -1147208,7 +1147209,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T20:12:32.445463+00:00",
+  "updated_at": "2026-11-30T20:12:39.352307+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
