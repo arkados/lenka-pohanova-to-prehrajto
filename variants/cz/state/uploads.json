@@ -1104300,12 +1104300,6 @@
     },
     "525:1:1": {
       "episode_key": "spiknutí proti americe:s1:e1",
-      "claim": {
-        "worker_id": "e9875444df284ac6b77801b7f786f2fb-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T02:00:14.417250+00:00",
-        "lease_expires_at": "2026-11-30T08:00:14.417260+00:00"
-      },
       "source": {
         "source_id": "13997625",
         "source_url": "https://sdilej.cz/13997625/spiknuti.proti.americe.01x01.1080i.h265.hdtv.cz.mkv",
@@ -1104330,22 +1104324,29 @@
         "display_name": "The Plot Against America S01E01 Part 1 1080p CZ Dabing",
         "prepared_at": "2026-11-30T02:00:30.621430+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31557930",
-        "size_bytes": 670086150
-      },
-      "transfer_receipt": {
-        "target_video_id": "31557930",
-        "size_bytes": 670086150,
-        "source_bytes_read": 670086150,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31557930",
         "source_bytes_read": 670086150,
         "elapsed_seconds": 61.315,
         "finished_at": "2026-11-30T02:01:58.707264+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31557930",
+          "size_bytes": 670086150,
+          "source_bytes_read": 670086150,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13997625",
+        "source_url": "https://sdilej.cz/13997625/spiknuti.proti.americe.01x01.1080i.h265.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31557930",
+        "display_name": "The Plot Against America S01E01 Part 1 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T02:02:11.997007+00:00"
       }
     }
   },
@@ -1104354,7 +1104355,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T02:01:58.707282+00:00",
+  "updated_at": "2026-11-30T02:02:11.997024+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
