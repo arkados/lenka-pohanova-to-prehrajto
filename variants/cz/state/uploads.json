@@ -1141964,12 +1141964,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "519524e72d8b461db6b65e08f3cd6751-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T16:23:57.711757+00:00",
-        "lease_expires_at": "2026-11-30T22:23:57.711769+00:00"
-      },
       "source": {
         "source_id": "34453470",
         "source_url": "https://sdilej.cz/34453470/nepouzitelni-s01e03-filadelfska-zizniva-prisera-cz-2026.mkv",
@@ -1141994,22 +1141988,29 @@
         "display_name": "Not Suitable for Work S01E03 The Philadelphia Thirst Monster 1080p CZ Dabing",
         "prepared_at": "2026-11-30T16:24:05.934026+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31576081",
-        "size_bytes": 1113917175
-      },
-      "transfer_receipt": {
-        "target_video_id": "31576081",
-        "size_bytes": 1113917175,
-        "source_bytes_read": 1113917175,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31576081",
         "source_bytes_read": 1113917175,
         "elapsed_seconds": 132.008,
         "finished_at": "2026-11-30T16:27:00.666117+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31576081",
+          "size_bytes": 1113917175,
+          "source_bytes_read": 1113917175,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34453470",
+        "source_url": "https://sdilej.cz/34453470/nepouzitelni-s01e03-filadelfska-zizniva-prisera-cz-2026.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31576081",
+        "display_name": "Not Suitable for Work S01E03 The Philadelphia Thirst Monster 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T16:27:12.942418+00:00"
       }
     },
     "10436:1:4": {
@@ -1142251,7 +1142252,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T16:27:00.666138+00:00",
+  "updated_at": "2026-11-30T16:27:12.942437+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
