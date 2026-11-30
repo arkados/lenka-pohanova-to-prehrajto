@@ -1104991,12 +1104991,6 @@
     },
     "2525:1:1": {
       "episode_key": "černý sníh:s1:e1",
-      "claim": {
-        "worker_id": "8a4ebcf283794d538659330071842e84-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T02:19:42.171458+00:00",
-        "lease_expires_at": "2026-11-30T08:19:42.171474+00:00"
-      },
       "source": {
         "source_id": "30028030",
         "source_url": "https://sdilej.cz/30028030/black-snow-s01e01-1080p-cz-dabing.mkv",
@@ -1105021,22 +1105015,29 @@
         "display_name": "Black Snow S01E01 Unfinished Business 1080p CZ Dabing",
         "prepared_at": "2026-11-30T02:19:51.663289+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31558423",
-        "size_bytes": 1087730692
-      },
-      "transfer_receipt": {
-        "target_video_id": "31558423",
-        "size_bytes": 1087730692,
-        "source_bytes_read": 1087730692,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31558423",
         "source_bytes_read": 1087730692,
         "elapsed_seconds": 133.502,
         "finished_at": "2026-11-30T02:23:01.542372+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31558423",
+          "size_bytes": 1087730692,
+          "source_bytes_read": 1087730692,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30028030",
+        "source_url": "https://sdilej.cz/30028030/black-snow-s01e01-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31558423",
+        "display_name": "Black Snow S01E01 Unfinished Business 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T02:23:18.361649+00:00"
       }
     },
     "2525:1:2": {
@@ -1105133,7 +1105134,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T02:23:11.608334+00:00",
+  "updated_at": "2026-11-30T02:23:18.361666+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
