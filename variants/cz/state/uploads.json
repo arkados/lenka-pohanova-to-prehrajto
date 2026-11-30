@@ -1145552,12 +1145552,6 @@
     },
     "63:1:1": {
       "episode_key": "star trek: discovery:s1:e1",
-      "claim": {
-        "worker_id": "85aab03fe84f47b397ab33ade1ea18f6-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T18:27:54.693603+00:00",
-        "lease_expires_at": "2026-12-01T00:27:54.693609+00:00"
-      },
       "source": {
         "source_id": "29124322",
         "source_url": "https://sdilej.cz/29124322/star.trek.discovery.s01e01.1080p.bluray.hevc.czdab.mkv",
@@ -1145582,22 +1145576,29 @@
         "display_name": "Star Trek: Discovery S01E01 The Vulcan Hello 1080p CZ Dabing",
         "prepared_at": "2026-11-30T18:28:09.598689+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31578312",
-        "size_bytes": 561807834
-      },
-      "transfer_receipt": {
-        "target_video_id": "31578312",
-        "size_bytes": 561807834,
-        "source_bytes_read": 561807834,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31578312",
         "source_bytes_read": 561807834,
         "elapsed_seconds": 49.343,
         "finished_at": "2026-11-30T18:29:34.129129+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31578312",
+          "size_bytes": 561807834,
+          "source_bytes_read": 561807834,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29124322",
+        "source_url": "https://sdilej.cz/29124322/star.trek.discovery.s01e01.1080p.bluray.hevc.czdab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31578312",
+        "display_name": "Star Trek: Discovery S01E01 The Vulcan Hello 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T18:29:44.038135+00:00"
       }
     }
   },
@@ -1145606,7 +1145607,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T18:29:34.129150+00:00",
+  "updated_at": "2026-11-30T18:29:44.038154+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
