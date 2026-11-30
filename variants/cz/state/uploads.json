@@ -1135763,12 +1135763,6 @@
     },
     "130:1:1": {
       "episode_key": "the walking dead: dead city:s1:e1",
-      "claim": {
-        "worker_id": "3546ad1b8b9b489498ac76ea57be61e6-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T12:49:13.938667+00:00",
-        "lease_expires_at": "2026-11-30T18:49:13.938684+00:00"
-      },
       "source": {
         "source_id": "32584861",
         "source_url": "https://sdilej.cz/32584861/the-walking-dead-dead-city-s01e01-cz-dabing.mkv",
@@ -1135792,7 +1135786,18 @@
         },
         "display_name": "The Walking Dead: Dead City S01E01 Old Acquaintances 1080p CZ Dabing",
         "prepared_at": "2026-11-30T12:49:41.043038+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32584861:https://sdilej.cz/32584861/the-walking-dead-dead-city-s01e01-cz-dabing.mkv",
+        "at": "2026-11-30T12:49:56.839307+00:00",
+        "retry_after": "2026-11-30T18:49:56.839307+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T12:49:56.839343+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "130:1:5": {
       "episode_key": "the walking dead: dead city:s1:e5",
@@ -1135833,7 +1135838,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T12:49:49.514642+00:00",
+  "updated_at": "2026-11-30T12:49:56.839347+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1137236,6 +1137241,14 @@
         {
           "identity": "2029:1:2",
           "at": "2026-11-30T12:27:23.692833+00:00"
+        }
+      ]
+    },
+    "130": {
+      "recent_failures": [
+        {
+          "identity": "130:1:1",
+          "at": "2026-11-30T12:49:56.839307+00:00"
         }
       ]
     }
