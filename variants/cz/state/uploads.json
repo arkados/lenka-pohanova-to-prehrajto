@@ -1116974,12 +1116974,6 @@
     },
     "639:1:1": {
       "episode_key": "vetřelec: země:s1:e1",
-      "claim": {
-        "worker_id": "bd133fd1fc8746b89b74490eb836a259-worker-0",
-        "run_id": "46365214983",
-        "claimed_at": "2026-11-30T06:52:44.400168+00:00",
-        "lease_expires_at": "2026-11-30T12:52:44.400176+00:00"
-      },
       "source": {
         "source_id": "34568241",
         "source_url": "https://sdilej.cz/34568241/vetrelec-zeme-s01e01-cz-dabing-2160p-uhd.mkv",
@@ -1117003,7 +1116997,18 @@
         },
         "display_name": "Alien: Earth S01E01 Neverland 4K CZ Dabing",
         "prepared_at": "2026-11-30T06:52:51.961760+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34568241:https://sdilej.cz/34568241/vetrelec-zeme-s01e01-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-11-30T06:53:00.194728+00:00",
+        "retry_after": "2026-11-30T12:53:00.194728+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T06:53:00.194760+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1117011,7 +1117016,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T06:52:51.961777+00:00",
+  "updated_at": "2026-11-30T06:53:00.194764+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1118309,6 +1118314,14 @@
         }
       ],
       "retry_after": "2026-11-30T05:43:17.010930+00:00"
+    },
+    "639": {
+      "recent_failures": [
+        {
+          "identity": "639:1:1",
+          "at": "2026-11-30T06:53:00.194728+00:00"
+        }
+      ]
     }
   }
 }
