@@ -5458,15 +5458,15 @@
       },
       "attempts": [
         {
-          "at": "2026-11-30T07:21:51.793596+00:00",
-          "error": "SourceUnavailable"
-        },
-        {
           "at": "2026-11-30T13:26:32.678945+00:00",
           "error": "SourceUnavailable"
         },
         {
           "at": "2026-11-30T19:28:53.157347+00:00",
+          "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T19:48:29.353233+00:00",
           "error": "RetryError"
         }
       ],
@@ -5474,12 +5474,6 @@
         "base": "35252813:https://sdilej.cz/35252813/modra-planeta-ii-s01e03-koralove-utesy.mp4",
         "at": "2026-11-30T13:26:32.678894+00:00",
         "retry_after": "2026-11-30T19:26:32.678894+00:00"
-      },
-      "claim": {
-        "worker_id": "019a7f3ed05940e29459eec018f353e8-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T19:46:29.307318+00:00",
-        "lease_expires_at": "2026-12-01T01:46:29.307322+00:00"
       }
     },
     "10392:1:5": {
@@ -1146905,7 +1146899,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T19:48:22.989069+00:00",
+  "updated_at": "2026-11-30T19:48:29.353250+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
