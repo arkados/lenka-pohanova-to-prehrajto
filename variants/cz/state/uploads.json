@@ -1148747,12 +1148747,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "a7a05800a06c418db0182ed5ab0c39ff-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:22:06.765777+00:00",
-        "lease_expires_at": "2026-12-01T03:22:06.765803+00:00"
-      },
       "source": {
         "source_id": "31276448",
         "source_url": "https://sdilej.cz/31276448/odstiny-svedomi-s01e04-ana-matices-2025-1080p-cz-dab.mkv",
@@ -1148777,22 +1148771,29 @@
         "display_name": "Shades S01E04 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:22:24.434890+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31581549",
-        "size_bytes": 799095500
-      },
-      "transfer_receipt": {
-        "target_video_id": "31581549",
-        "size_bytes": 799095500,
-        "source_bytes_read": 799095500,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31581549",
         "source_bytes_read": 799095500,
         "elapsed_seconds": 48.57,
         "finished_at": "2026-11-30T21:24:08.108153+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31581549",
+          "size_bytes": 799095500,
+          "source_bytes_read": 799095500,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31276448",
+        "source_url": "https://sdilej.cz/31276448/odstiny-svedomi-s01e04-ana-matices-2025-1080p-cz-dab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31581549",
+        "display_name": "Shades S01E04 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T21:24:32.692671+00:00"
       }
     },
     "2466:1:6": {
@@ -1148983,7 +1148984,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:24:23.540100+00:00",
+  "updated_at": "2026-11-30T21:24:32.692691+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
