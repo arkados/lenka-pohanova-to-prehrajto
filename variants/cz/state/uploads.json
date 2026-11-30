@@ -1134469,12 +1134469,6 @@
     },
     "651:1:1": {
       "episode_key": "star wars: bludná banda:s1:e1",
-      "claim": {
-        "worker_id": "70ee2f81fdac4b33b0caa03579269d7c-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T12:17:43.171734+00:00",
-        "lease_expires_at": "2026-11-30T18:17:43.171751+00:00"
-      },
       "source": {
         "source_id": "34934144",
         "source_url": "https://sdilej.cz/34934144/star-wars-bludna-banda-s01e01-cz-dabing-2160p-uhd.mkv",
@@ -1134498,7 +1134492,18 @@
         },
         "display_name": "Star Wars: Skeleton Crew S01E01 This Could Be a Real Adventure 4K CZ Dabing",
         "prepared_at": "2026-11-30T12:18:27.536487+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34934144:https://sdilej.cz/34934144/star-wars-bludna-banda-s01e01-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-11-30T12:18:42.888218+00:00",
+        "retry_after": "2026-11-30T18:18:42.888218+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T12:18:42.888258+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "800:1:1": {
       "episode_key": "medvědín:s1:e1",
@@ -1134543,7 +1134548,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T12:18:35.314461+00:00",
+  "updated_at": "2026-11-30T12:18:42.888262+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1135932,6 +1135937,14 @@
         }
       ],
       "retry_after": "2026-11-30T11:58:38.756335+00:00"
+    },
+    "651": {
+      "recent_failures": [
+        {
+          "identity": "651:1:1",
+          "at": "2026-11-30T12:18:42.888218+00:00"
+        }
+      ]
     }
   }
 }
