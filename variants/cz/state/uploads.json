@@ -1149442,12 +1149442,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "9cb0bf90f5c34d9ba9725222974f2887-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T22:15:48.050257+00:00",
-        "lease_expires_at": "2026-12-01T04:15:48.050272+00:00"
-      },
       "source": {
         "source_id": "34786944",
         "source_url": "https://sdilej.cz/34786944/chalupari-s01e07-1975-fhd-romeo-z-autobusu-s-.mp4",
@@ -1149472,22 +1149466,29 @@
         "display_name": "Chalupáři S01E07 Romeo z autobusu 1080p CZ Dabing",
         "prepared_at": "2026-11-30T22:16:05.294728+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31582659",
-        "size_bytes": 944582866
-      },
-      "transfer_receipt": {
-        "target_video_id": "31582659",
-        "size_bytes": 944582866,
-        "source_bytes_read": 944582866,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31582659",
         "source_bytes_read": 944582866,
         "elapsed_seconds": 148.986,
         "finished_at": "2026-11-30T22:19:15.222668+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31582659",
+          "size_bytes": 944582866,
+          "source_bytes_read": 944582866,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34786944",
+        "source_url": "https://sdilej.cz/34786944/chalupari-s01e07-1975-fhd-romeo-z-autobusu-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31582659",
+        "display_name": "Chalupáři S01E07 Romeo z autobusu 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T22:19:35.754302+00:00"
       }
     },
     "214:1:5": {
@@ -1149832,7 +1149833,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T22:19:27.872657+00:00",
+  "updated_at": "2026-11-30T22:19:35.754317+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
