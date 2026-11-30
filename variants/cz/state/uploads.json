@@ -1126026,12 +1126026,6 @@
     },
     "2192:1:6": {
       "episode_key": "smaragdové město:s1:e6",
-      "claim": {
-        "worker_id": "c33f1041a8044840858699e9964d4abf-worker-0",
-        "run_id": "46365214983",
-        "claimed_at": "2026-11-30T09:36:09.495189+00:00",
-        "lease_expires_at": "2026-11-30T15:36:09.495198+00:00"
-      },
       "source": {
         "source_id": "32024233",
         "source_url": "https://sdilej.cz/32024233/smaragdove-mesto-s01e06-cz-dabing.mkv",
@@ -1126055,7 +1126049,18 @@
         },
         "display_name": "Emerald City S01E06 Beautiful Wickedness 1080p CZ Dabing",
         "prepared_at": "2026-11-30T09:36:17.639804+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32024233:https://sdilej.cz/32024233/smaragdove-mesto-s01e06-cz-dabing.mkv",
+        "at": "2026-11-30T09:36:32.274038+00:00",
+        "retry_after": "2026-11-30T15:36:32.274038+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T09:36:32.274081+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1126063,7 +1126068,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T09:36:24.121829+00:00",
+  "updated_at": "2026-11-30T09:36:32.274085+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1127386,16 +1127391,8 @@
     "2192": {
       "recent_failures": [
         {
-          "identity": "2192:1:3",
-          "at": "2026-11-30T09:25:02.495924+00:00"
-        },
-        {
-          "identity": "2192:1:4",
-          "at": "2026-11-30T09:25:09.417304+00:00"
-        },
-        {
-          "identity": "2192:1:5",
-          "at": "2026-11-30T09:25:25.239524+00:00"
+          "identity": "2192:1:6",
+          "at": "2026-11-30T09:36:32.274038+00:00"
         }
       ],
       "retry_after": "2026-11-30T09:35:25.239524+00:00"
