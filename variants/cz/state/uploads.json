@@ -1148547,14 +1148547,12 @@
         {
           "at": "2026-11-30T20:54:28.508669+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T21:21:56.351631+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "17cf807428534d68b37453da9a4610a1-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:21:03.147536+00:00",
-        "lease_expires_at": "2026-12-01T03:21:03.147550+00:00"
-      },
       "source": {
         "source_id": "33971723",
         "source_url": "https://sdilej.cz/33971723/jedna-chyba-za-druhou-s01e08-cz-dabing-1080p-full-hd.mkv",
@@ -1148578,6 +1148576,11 @@
         },
         "display_name": "Big Mistakes S01E08 Rock, Paper, Scissors 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:21:40.284492+00:00"
+      },
+      "source_repair_requested": {
+        "base": "33971723:https://sdilej.cz/33971723/jedna-chyba-za-druhou-s01e08-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T21:21:56.351557+00:00",
+        "retry_after": "2026-12-01T03:21:56.351557+00:00"
       }
     },
     "2466:1:2": {
@@ -1148829,7 +1148832,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:21:48.362010+00:00",
+  "updated_at": "2026-11-30T21:21:56.351639+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1150280,9 +1150283,13 @@
         {
           "identity": "3353:1:7",
           "at": "2026-11-30T21:21:48.361960+00:00"
+        },
+        {
+          "identity": "3353:1:8",
+          "at": "2026-11-30T21:21:56.351557+00:00"
         }
       ],
-      "retry_after": "2026-11-30T21:16:43.026663+00:00"
+      "retry_after": "2026-11-30T21:31:56.351557+00:00"
     }
   }
 }
