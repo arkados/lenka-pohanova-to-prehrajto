@@ -1134955,12 +1134955,6 @@
     },
     "1183:1:2": {
       "episode_key": "šerifská hvězda:s1:e2",
-      "claim": {
-        "worker_id": "efdfd07c45424d6c817cb71e35eb901f-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T12:29:46.329979+00:00",
-        "lease_expires_at": "2026-11-30T18:29:46.329996+00:00"
-      },
       "source": {
         "source_id": "16553389",
         "source_url": "https://sdilej.cz/16553389/serifska.hvezda.01x02.1080i.hevc.hdtv.cz.mkv",
@@ -1134985,22 +1134979,29 @@
         "display_name": "Tin Star S01E02 The Kid 1080p CZ Dabing",
         "prepared_at": "2026-11-30T12:29:55.425530+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31572343",
-        "size_bytes": 595287560
-      },
-      "transfer_receipt": {
-        "target_video_id": "31572343",
-        "size_bytes": 595287560,
-        "source_bytes_read": 595287560,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31572343",
         "source_bytes_read": 595287560,
         "elapsed_seconds": 43.51,
         "finished_at": "2026-11-30T12:31:13.530815+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31572343",
+          "size_bytes": 595287560,
+          "source_bytes_read": 595287560,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "16553389",
+        "source_url": "https://sdilej.cz/16553389/serifska.hvezda.01x02.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31572343",
+        "display_name": "Tin Star S01E02 The Kid 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T12:31:28.035637+00:00"
       }
     }
   },
@@ -1135009,7 +1135010,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T12:31:20.832875+00:00",
+  "updated_at": "2026-11-30T12:31:28.035655+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
