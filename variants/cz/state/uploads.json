@@ -1098998,12 +1098998,6 @@
     },
     "684:1:5": {
       "episode_key": "šéfka hry:s1:e5",
-      "claim": {
-        "worker_id": "751bce6a7a034ae7bf385460b7c76af0-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T00:03:12.872328+00:00",
-        "lease_expires_at": "2026-11-30T06:03:12.872346+00:00"
-      },
       "source": {
         "source_id": "32473839",
         "source_url": "https://sdilej.cz/32473839/running-point-s01e05-cz-dabing.mkv",
@@ -1099027,7 +1099021,18 @@
         },
         "display_name": "Running Point S01E05 Beshert 1080p CZ Dabing",
         "prepared_at": "2026-11-30T00:03:20.930581+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32473839:https://sdilej.cz/32473839/running-point-s01e05-cz-dabing.mkv",
+        "at": "2026-11-30T00:03:29.503528+00:00",
+        "retry_after": "2026-11-30T06:03:29.503528+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T00:03:29.503579+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1099035,7 +1099040,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T00:03:20.930602+00:00",
+  "updated_at": "2026-11-30T00:03:29.503587+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1100291,16 +1100296,8 @@
     "684": {
       "recent_failures": [
         {
-          "identity": "684:1:1",
-          "at": "2026-11-29T23:49:34.997944+00:00"
-        },
-        {
-          "identity": "684:1:3",
-          "at": "2026-11-29T23:49:52.993539+00:00"
-        },
-        {
-          "identity": "684:1:4",
-          "at": "2026-11-29T23:50:28.586052+00:00"
+          "identity": "684:1:5",
+          "at": "2026-11-30T00:03:29.503528+00:00"
         }
       ],
       "retry_after": "2026-11-30T00:00:28.586052+00:00"
