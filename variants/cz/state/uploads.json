@@ -1100296,12 +1100296,6 @@
     },
     "152:1:1": {
       "episode_key": "brickleberry:s1:e1",
-      "claim": {
-        "worker_id": "42862cd129b44f309c496a1d9b3b11bf-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T00:30:35.332486+00:00",
-        "lease_expires_at": "2026-11-30T06:30:35.332499+00:00"
-      },
       "source": {
         "source_id": "13478457",
         "source_url": "https://sdilej.cz/13478457/brickleberry-01x01-vitejte-v-brickleberry-welcome-to-brickleberry-.mkv",
@@ -1100326,22 +1100320,29 @@
         "display_name": "Brickleberry S01E01 Welcome to Brickleberry 1080p CZ Dabing",
         "prepared_at": "2026-11-30T00:30:50.761513+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31555685",
-        "size_bytes": 199881226
-      },
-      "transfer_receipt": {
-        "target_video_id": "31555685",
-        "size_bytes": 199881226,
-        "source_bytes_read": 199881226,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31555685",
         "source_bytes_read": 199881226,
         "elapsed_seconds": 17.182,
         "finished_at": "2026-11-30T00:31:43.517426+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31555685",
+          "size_bytes": 199881226,
+          "source_bytes_read": 199881226,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13478457",
+        "source_url": "https://sdilej.cz/13478457/brickleberry-01x01-vitejte-v-brickleberry-welcome-to-brickleberry-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31555685",
+        "display_name": "Brickleberry S01E01 Welcome to Brickleberry 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T00:31:54.999600+00:00"
       }
     }
   },
@@ -1100350,7 +1100351,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T00:31:43.517447+00:00",
+  "updated_at": "2026-11-30T00:31:54.999616+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
