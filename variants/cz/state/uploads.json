@@ -1113486,12 +1113486,6 @@
     },
     "1514:1:6": {
       "episode_key": "barbaři:s1:e6",
-      "claim": {
-        "worker_id": "9cdf498453904d3e986cf92ee2ff1b82-worker-0",
-        "run_id": "46327406956",
-        "claimed_at": "2026-11-30T05:32:39.801981+00:00",
-        "lease_expires_at": "2026-11-30T11:32:39.802009+00:00"
-      },
       "source": {
         "source_id": "33250381",
         "source_url": "https://sdilej.cz/33250381/barbari-s01e06-cz-dabing.mkv",
@@ -1113515,7 +1113509,18 @@
         },
         "display_name": "Barbarians S01E06 1080p CZ Dabing",
         "prepared_at": "2026-11-30T05:33:08.124194+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33250381:https://sdilej.cz/33250381/barbari-s01e06-cz-dabing.mkv",
+        "at": "2026-11-30T05:33:17.010930+00:00",
+        "retry_after": "2026-11-30T11:33:17.010930+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T05:33:17.011032+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1113523,7 +1113528,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T05:33:08.124213+00:00",
+  "updated_at": "2026-11-30T05:33:17.011040+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1114800,19 +1114805,19 @@
     "1514": {
       "recent_failures": [
         {
-          "identity": "1514:1:2",
-          "at": "2026-11-30T05:31:55.399058+00:00"
-        },
-        {
           "identity": "1514:1:5",
           "at": "2026-11-30T05:32:53.411988+00:00"
         },
         {
           "identity": "1514:1:4",
           "at": "2026-11-30T05:33:00.782709+00:00"
+        },
+        {
+          "identity": "1514:1:6",
+          "at": "2026-11-30T05:33:17.010930+00:00"
         }
       ],
-      "retry_after": "2026-11-30T05:43:00.782709+00:00"
+      "retry_after": "2026-11-30T05:43:17.010930+00:00"
     }
   }
 }
