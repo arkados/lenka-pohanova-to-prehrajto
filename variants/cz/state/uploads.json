@@ -1130080,12 +1130080,6 @@
     },
     "147:1:10": {
       "episode_key": "manifest:s1:e10",
-      "claim": {
-        "worker_id": "39370850f787460ab4cbdd3466658800-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T10:57:26.733976+00:00",
-        "lease_expires_at": "2026-11-30T16:57:26.734015+00:00"
-      },
       "source": {
         "source_id": "30039525",
         "source_url": "https://sdilej.cz/30039525/manifest-s01e10-1080p-cz.mkv",
@@ -1130110,22 +1130104,29 @@
         "display_name": "Manifest S01E10 Crosswinds 1080p CZ Dabing",
         "prepared_at": "2026-11-30T10:57:51.781051+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31570369",
-        "size_bytes": 835478227
-      },
-      "transfer_receipt": {
-        "target_video_id": "31570369",
-        "size_bytes": 835478227,
-        "source_bytes_read": 835478227,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31570369",
         "source_bytes_read": 835478227,
         "elapsed_seconds": 55.246,
         "finished_at": "2026-11-30T10:59:33.849119+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31570369",
+          "size_bytes": 835478227,
+          "source_bytes_read": 835478227,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30039525",
+        "source_url": "https://sdilej.cz/30039525/manifest-s01e10-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31570369",
+        "display_name": "Manifest S01E10 Crosswinds 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T10:59:43.963012+00:00"
       }
     },
     "147:1:11": {
@@ -1130208,7 +1130209,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T10:59:33.849140+00:00",
+  "updated_at": "2026-11-30T10:59:43.963032+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
