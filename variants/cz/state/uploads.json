@@ -1105970,12 +1105970,6 @@
     },
     "1726:1:11": {
       "episode_key": "mrtvá zóna:s1:e11",
-      "claim": {
-        "worker_id": "a28e3abb1fd14841a03dd56c5c385478-worker-0",
-        "run_id": "46327406956",
-        "claimed_at": "2026-11-30T02:53:51.847091+00:00",
-        "lease_expires_at": "2026-11-30T08:53:51.847110+00:00"
-      },
       "source": {
         "source_id": "33771440",
         "source_url": "https://sdilej.cz/33771440/mrtva-zona-s01e11-cz-dabing.avi",
@@ -1105999,7 +1105993,18 @@
         },
         "display_name": "The Dead Zone S01E11 Dinner with Dana SD CZ Dabing",
         "prepared_at": "2026-11-30T02:54:00.403954+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33771440:https://sdilej.cz/33771440/mrtva-zona-s01e11-cz-dabing.avi",
+        "at": "2026-11-30T02:54:09.171896+00:00",
+        "retry_after": "2026-11-30T08:54:09.171896+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T02:54:09.171948+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1106007,7 +1106012,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T02:54:00.403975+00:00",
+  "updated_at": "2026-11-30T02:54:09.171954+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1107278,6 +1107283,10 @@
         {
           "identity": "1726:1:1",
           "at": "2026-11-30T02:52:05.902635+00:00"
+        },
+        {
+          "identity": "1726:1:11",
+          "at": "2026-11-30T02:54:09.171896+00:00"
         }
       ]
     }
