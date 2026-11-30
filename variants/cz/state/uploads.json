@@ -1100145,12 +1100145,6 @@
     },
     "684:2:2": {
       "episode_key": "šéfka hry:s2:e2",
-      "claim": {
-        "worker_id": "ba168141bbc041429d0e48b1266f7ddd-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T00:28:56.936909+00:00",
-        "lease_expires_at": "2026-11-30T06:28:56.936935+00:00"
-      },
       "source": {
         "source_id": "34083277",
         "source_url": "https://sdilej.cz/34083277/running-point-s02e02-cz-dabing-1080p-full-hd.mkv",
@@ -1100174,7 +1100168,18 @@
         },
         "display_name": "Running Point S02E02 The Poacher 1080p CZ Dabing",
         "prepared_at": "2026-11-30T00:29:13.422760+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34083277:https://sdilej.cz/34083277/running-point-s02e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T00:29:22.202754+00:00",
+        "retry_after": "2026-11-30T06:29:22.202754+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T00:29:22.202846+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1100182,7 +1100187,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T00:29:13.422778+00:00",
+  "updated_at": "2026-11-30T00:29:22.202852+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1101440,6 +1101445,10 @@
         {
           "identity": "684:2:1",
           "at": "2026-11-30T00:29:04.444873+00:00"
+        },
+        {
+          "identity": "684:2:2",
+          "at": "2026-11-30T00:29:22.202754+00:00"
         }
       ],
       "retry_after": "2026-11-30T00:27:46.588490+00:00"
