@@ -1148249,14 +1148249,12 @@
         {
           "at": "2026-11-30T20:51:01.051048+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T21:17:41.184923+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "166577dbe42b4700a78f4387f770d6b6-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:17:21.457055+00:00",
-        "lease_expires_at": "2026-12-01T03:17:21.457084+00:00"
-      },
       "source": {
         "source_id": "33971452",
         "source_url": "https://sdilej.cz/33971452/jedna-chyba-za-druhou-s01e04-cz-dabing-1080p-full-hd.mkv",
@@ -1148280,6 +1148278,11 @@
         },
         "display_name": "Big Mistakes S01E04 Weakness Always Exposes Itself 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:17:30.772626+00:00"
+      },
+      "source_repair_requested": {
+        "base": "33971452:https://sdilej.cz/33971452/jedna-chyba-za-druhou-s01e04-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T21:17:41.184867+00:00",
+        "retry_after": "2026-12-01T03:17:41.184867+00:00"
       }
     },
     "3353:1:5": {
@@ -1148658,7 +1148661,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:17:30.772646+00:00",
+  "updated_at": "2026-11-30T21:17:41.184929+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1150103,16 +1150106,8 @@
     "3353": {
       "recent_failures": [
         {
-          "identity": "3353:1:3",
-          "at": "2026-11-30T21:05:32.105376+00:00"
-        },
-        {
-          "identity": "3353:1:2",
-          "at": "2026-11-30T21:05:49.120607+00:00"
-        },
-        {
-          "identity": "3353:1:5",
-          "at": "2026-11-30T21:06:43.026663+00:00"
+          "identity": "3353:1:4",
+          "at": "2026-11-30T21:17:41.184867+00:00"
         }
       ],
       "retry_after": "2026-11-30T21:16:43.026663+00:00"
