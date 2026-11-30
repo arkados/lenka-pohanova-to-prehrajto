@@ -1141907,12 +1141907,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "d31f9ac7232b44a1bb36b4297d1788d5-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T16:19:47.304879+00:00",
-        "lease_expires_at": "2026-11-30T22:19:47.304896+00:00"
-      },
       "source": {
         "source_id": "34451191",
         "source_url": "https://sdilej.cz/34451191/nepouzitelni-s01e02-zly-nepo-syn-krale-cz-2026.mkv",
@@ -1141937,22 +1141931,29 @@
         "display_name": "Not Suitable for Work S01E02 Evil Nepo Son of the King 1080p CZ Dabing",
         "prepared_at": "2026-11-30T16:19:56.645528+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31576013",
-        "size_bytes": 1312591680
-      },
-      "transfer_receipt": {
-        "target_video_id": "31576013",
-        "size_bytes": 1312591680,
-        "source_bytes_read": 1312591680,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31576013",
         "source_bytes_read": 1312591680,
         "elapsed_seconds": 316.941,
         "finished_at": "2026-11-30T16:25:43.098719+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31576013",
+          "size_bytes": 1312591680,
+          "source_bytes_read": 1312591680,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34451191",
+        "source_url": "https://sdilej.cz/34451191/nepouzitelni-s01e02-zly-nepo-syn-krale-cz-2026.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31576013",
+        "display_name": "Not Suitable for Work S01E02 Evil Nepo Son of the King 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T16:26:01.805902+00:00"
       }
     },
     "10436:1:3": {
@@ -1142200,7 +1142201,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T16:25:51.455532+00:00",
+  "updated_at": "2026-11-30T16:26:01.805924+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
