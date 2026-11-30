@@ -1146202,12 +1146202,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "9f6a526900bf4504afb1f62566a3db10-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T19:11:10.312479+00:00",
-        "lease_expires_at": "2026-12-01T01:11:10.312486+00:00"
-      },
       "source": {
         "source_id": "13703553",
         "source_url": "https://sdilej.cz/13703553/star.trek.discovery.s01e12.prehnane.ambice.cz.1080p.web.x264-cz-dabing.mkv",
@@ -1146232,22 +1146226,29 @@
         "display_name": "Star Trek: Discovery S01E12 Vaulting Ambition 1080p CZ Dabing",
         "prepared_at": "2026-11-30T19:11:18.963933+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31578950",
-        "size_bytes": 352976896
-      },
-      "transfer_receipt": {
-        "target_video_id": "31578950",
-        "size_bytes": 352976896,
-        "source_bytes_read": 352976896,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31578950",
         "source_bytes_read": 352976896,
         "elapsed_seconds": 50.215,
         "finished_at": "2026-11-30T19:12:43.856913+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31578950",
+          "size_bytes": 352976896,
+          "source_bytes_read": 352976896,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13703553",
+        "source_url": "https://sdilej.cz/13703553/star.trek.discovery.s01e12.prehnane.ambice.cz.1080p.web.x264-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31578950",
+        "display_name": "Star Trek: Discovery S01E12 Vaulting Ambition 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T19:13:07.799531+00:00"
       }
     },
     "63:1:13": {
@@ -1146326,7 +1146327,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T19:12:57.263773+00:00",
+  "updated_at": "2026-11-30T19:13:07.799547+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
