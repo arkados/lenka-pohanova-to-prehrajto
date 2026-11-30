@@ -1100910,12 +1100910,6 @@
     },
     "684:2:7": {
       "episode_key": "šéfka hry:s2:e7",
-      "claim": {
-        "worker_id": "cf03533fddb34406b4ca23ec60831288-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T00:42:14.009589+00:00",
-        "lease_expires_at": "2026-11-30T06:42:14.009610+00:00"
-      },
       "source": {
         "source_id": "34083296",
         "source_url": "https://sdilej.cz/34083296/running-point-s02e07-cz-dabing-1080p-full-hd.mkv",
@@ -1100939,7 +1100933,18 @@
         },
         "display_name": "Running Point S02E07 We Are Broke 1080p CZ Dabing",
         "prepared_at": "2026-11-30T00:42:50.794847+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34083296:https://sdilej.cz/34083296/running-point-s02e07-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T00:43:08.824693+00:00",
+        "retry_after": "2026-11-30T06:43:08.824693+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T00:43:08.824767+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "684:2:8": {
       "episode_key": "šéfka hry:s2:e8",
@@ -1100985,7 +1100990,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T00:43:01.748362+00:00",
+  "updated_at": "2026-11-30T00:43:08.824773+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1102241,19 +1102246,19 @@
     "684": {
       "recent_failures": [
         {
-          "identity": "684:2:5",
-          "at": "2026-11-30T00:41:32.905225+00:00"
-        },
-        {
           "identity": "684:2:6",
           "at": "2026-11-30T00:42:29.075218+00:00"
         },
         {
           "identity": "684:2:8",
           "at": "2026-11-30T00:43:01.746870+00:00"
+        },
+        {
+          "identity": "684:2:7",
+          "at": "2026-11-30T00:43:08.824693+00:00"
         }
       ],
-      "retry_after": "2026-11-30T00:53:01.746870+00:00"
+      "retry_after": "2026-11-30T00:53:08.824693+00:00"
     }
   }
 }
