@@ -1144510,12 +1144510,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "8678b7fe50084bb4868a0215fa28e23c-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T18:09:47.200428+00:00",
-        "lease_expires_at": "2026-12-01T00:09:47.200431+00:00"
-      },
       "source": {
         "source_id": "21096519",
         "source_url": "https://sdilej.cz/21096519/temple.s01e01.1080p.hevc-cz-dabing.mkv",
@@ -1144540,22 +1144534,29 @@
         "display_name": "Temple S01E01 1080p CZ Dabing",
         "prepared_at": "2026-11-30T18:10:45.400945+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31578061",
-        "size_bytes": 515162186
-      },
-      "transfer_receipt": {
-        "target_video_id": "31578061",
-        "size_bytes": 515162186,
-        "source_bytes_read": 515162186,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31578061",
         "source_bytes_read": 515162186,
         "elapsed_seconds": 45.498,
         "finished_at": "2026-11-30T18:12:30.192923+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31578061",
+          "size_bytes": 515162186,
+          "source_bytes_read": 515162186,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "21096519",
+        "source_url": "https://sdilej.cz/21096519/temple.s01e01.1080p.hevc-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31578061",
+        "display_name": "Temple S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T18:12:40.989688+00:00"
       }
     },
     "3175:1:1": {
@@ -1144809,7 +1144810,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T18:12:30.192944+00:00",
+  "updated_at": "2026-11-30T18:12:40.989708+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
