@@ -1138398,12 +1138398,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "b4e170784fe24c85bc4d776c8b119800-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T14:18:39.712016+00:00",
-        "lease_expires_at": "2026-11-30T20:18:39.712032+00:00"
-      },
       "source": {
         "source_id": "22346363",
         "source_url": "https://sdilej.cz/22346363/melissa-a-joey-s01e08-czdab.avi",
@@ -1138428,22 +1138422,29 @@
         "display_name": "Melissa & Joey S01E08 Dancing With the Stars of Toledo SD CZ Dabing",
         "prepared_at": "2026-11-30T14:18:48.629701+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31574407",
-        "size_bytes": 234419740
-      },
-      "transfer_receipt": {
-        "target_video_id": "31574407",
-        "size_bytes": 234419740,
-        "source_bytes_read": 234419740,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31574407",
         "source_bytes_read": 234419740,
         "elapsed_seconds": 17.052,
         "finished_at": "2026-11-30T14:19:55.995010+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31574407",
+          "size_bytes": 234419740,
+          "source_bytes_read": 234419740,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22346363",
+        "source_url": "https://sdilej.cz/22346363/melissa-a-joey-s01e08-czdab.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31574407",
+        "display_name": "Melissa & Joey S01E08 Dancing With the Stars of Toledo SD CZ Dabing",
+        "uploaded_at": "2026-11-30T14:20:15.219519+00:00"
       }
     },
     "1111:1:9": {
@@ -1139137,7 +1139138,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T14:20:06.248703+00:00",
+  "updated_at": "2026-11-30T14:20:15.219540+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
