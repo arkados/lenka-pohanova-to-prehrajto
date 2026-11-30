@@ -1129494,12 +1129494,6 @@
     },
     "4170:1:3": {
       "episode_key": "čistá hra:s1:e3",
-      "claim": {
-        "worker_id": "f4c480974c4b4f53ae9189c6f94a4f66-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T10:44:28.379834+00:00",
-        "lease_expires_at": "2026-11-30T16:44:28.379856+00:00"
-      },
       "source": {
         "source_id": "32815414",
         "source_url": "https://sdilej.cz/32815414/cista-hra-s01e03-cz-dabing.mkv",
@@ -1129523,7 +1129517,18 @@
         },
         "display_name": "Playing Nice S01E03 1080p CZ Dabing",
         "prepared_at": "2026-11-30T10:44:37.621001+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32815414:https://sdilej.cz/32815414/cista-hra-s01e03-cz-dabing.mkv",
+        "at": "2026-11-30T10:45:05.420344+00:00",
+        "retry_after": "2026-11-30T16:45:05.420344+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T10:45:05.420385+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1129531,7 +1129536,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T10:44:57.658127+00:00",
+  "updated_at": "2026-11-30T10:45:05.420391+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1130873,6 +1130878,14 @@
         {
           "identity": "2991:1:6",
           "at": "2026-11-30T10:44:10.361387+00:00"
+        }
+      ]
+    },
+    "4170": {
+      "recent_failures": [
+        {
+          "identity": "4170:1:3",
+          "at": "2026-11-30T10:45:05.420344+00:00"
         }
       ]
     }
