@@ -1141651,12 +1141651,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "01733e64e63d452ea893331bbcb91f86-worker-0",
-        "run_id": "46428126984",
-        "claimed_at": "2026-11-30T16:05:51.150314+00:00",
-        "lease_expires_at": "2026-11-30T22:05:51.150330+00:00"
-      },
       "source": {
         "source_id": "33869921",
         "source_url": "https://sdilej.cz/33869921/gomorra-le-origini-s01e03-2026-1080p-cz-krimi-drama.mkv",
@@ -1141681,22 +1141675,29 @@
         "display_name": "Gomorra - Le Origini S01E03 Ep.03 1080p CZ Dabing",
         "prepared_at": "2026-11-30T16:06:08.280707+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31575839",
-        "size_bytes": 2926818806
-      },
-      "transfer_receipt": {
-        "target_video_id": "31575839",
-        "size_bytes": 2926818806,
-        "source_bytes_read": 2926818806,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31575839",
         "source_bytes_read": 2926818806,
         "elapsed_seconds": 255.384,
         "finished_at": "2026-11-30T16:11:30.177112+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31575839",
+          "size_bytes": 2926818806,
+          "source_bytes_read": 2926818806,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33869921",
+        "source_url": "https://sdilej.cz/33869921/gomorra-le-origini-s01e03-2026-1080p-cz-krimi-drama.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31575839",
+        "display_name": "Gomorra - Le Origini S01E03 Ep.03 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T16:11:42.318793+00:00"
       }
     },
     "338:1:6": {
@@ -1141841,7 +1141842,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T16:11:30.177133+00:00",
+  "updated_at": "2026-11-30T16:11:42.318813+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
