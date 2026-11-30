@@ -1100107,12 +1100107,6 @@
     },
     "684:2:1": {
       "episode_key": "šéfka hry:s2:e1",
-      "claim": {
-        "worker_id": "0da30927394149bd82a1f3fcfa49a034-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T00:28:29.388140+00:00",
-        "lease_expires_at": "2026-11-30T06:28:29.388159+00:00"
-      },
       "source": {
         "source_id": "34083274",
         "source_url": "https://sdilej.cz/34083274/running-point-s02e01-cz-dabing-1080p-full-hd.mkv",
@@ -1100136,7 +1100130,18 @@
         },
         "display_name": "Running Point S02E01 New Coach Who Dis 1080p CZ Dabing",
         "prepared_at": "2026-11-30T00:28:45.400649+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34083274:https://sdilej.cz/34083274/running-point-s02e01-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T00:29:04.444873+00:00",
+        "retry_after": "2026-11-30T06:29:04.444873+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T00:29:04.444942+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "684:2:2": {
       "episode_key": "šéfka hry:s2:e2",
@@ -1100153,7 +1100158,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T00:28:56.936950+00:00",
+  "updated_at": "2026-11-30T00:29:04.444952+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1101409,16 +1101414,8 @@
     "684": {
       "recent_failures": [
         {
-          "identity": "684:1:8",
-          "at": "2026-11-30T00:16:31.349554+00:00"
-        },
-        {
-          "identity": "684:1:9",
-          "at": "2026-11-30T00:17:03.096931+00:00"
-        },
-        {
-          "identity": "684:1:10",
-          "at": "2026-11-30T00:17:46.588490+00:00"
+          "identity": "684:2:1",
+          "at": "2026-11-30T00:29:04.444873+00:00"
         }
       ],
       "retry_after": "2026-11-30T00:27:46.588490+00:00"
