@@ -1145412,12 +1145412,6 @@
     },
     "4045:1:1": {
       "episode_key": "doktorka doogie kamealoha:s1:e1",
-      "claim": {
-        "worker_id": "c829eb544a11462d93b58f278640fb22-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T18:25:46.327983+00:00",
-        "lease_expires_at": "2026-12-01T00:25:46.327990+00:00"
-      },
       "source": {
         "source_id": "32560910",
         "source_url": "https://sdilej.cz/32560910/doktorka-doogie-kamealoha-s01e01-cz-dabing.mp4",
@@ -1145441,7 +1145435,18 @@
         },
         "display_name": "Doogie Kamealoha, M.D. S01E01 Aloha – The Hello One 1080p CZ Dabing",
         "prepared_at": "2026-11-30T18:26:06.973355+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32560910:https://sdilej.cz/32560910/doktorka-doogie-kamealoha-s01e01-cz-dabing.mp4",
+        "at": "2026-11-30T18:26:14.991663+00:00",
+        "retry_after": "2026-12-01T00:26:14.991663+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T18:26:14.991697+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1145449,7 +1145454,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T18:26:06.973368+00:00",
+  "updated_at": "2026-11-30T18:26:14.991700+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1146864,6 +1146869,14 @@
         {
           "identity": "304:1:1",
           "at": "2026-11-30T15:05:42.637828+00:00"
+        }
+      ]
+    },
+    "4045": {
+      "recent_failures": [
+        {
+          "identity": "4045:1:1",
+          "at": "2026-11-30T18:26:14.991663+00:00"
         }
       ]
     }
