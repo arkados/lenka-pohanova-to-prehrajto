@@ -1148186,14 +1148186,12 @@
         {
           "at": "2026-11-30T20:50:53.117283+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T21:06:43.026765+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "fdbd2eef31894ed4b2380cf4de5d3338-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:06:00.457171+00:00",
-        "lease_expires_at": "2026-12-01T03:06:00.457189+00:00"
-      },
       "source": {
         "source_id": "33971472",
         "source_url": "https://sdilej.cz/33971472/jedna-chyba-za-druhou-s01e05-cz-dabing-1080p-full-hd.mkv",
@@ -1148217,6 +1148215,11 @@
         },
         "display_name": "Big Mistakes S01E05 James 4:17 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:06:22.525443+00:00"
+      },
+      "source_repair_requested": {
+        "base": "33971472:https://sdilej.cz/33971472/jedna-chyba-za-druhou-s01e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T21:06:43.026663+00:00",
+        "retry_after": "2026-12-01T03:06:43.026663+00:00"
       }
     },
     "3353:1:6": {
@@ -1148339,7 +1148342,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:06:32.197805+00:00",
+  "updated_at": "2026-11-30T21:06:43.026775+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1149798,8 +1149801,13 @@
         {
           "identity": "3353:1:2",
           "at": "2026-11-30T21:05:49.120607+00:00"
+        },
+        {
+          "identity": "3353:1:5",
+          "at": "2026-11-30T21:06:43.026663+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-11-30T21:16:43.026663+00:00"
     }
   }
 }
