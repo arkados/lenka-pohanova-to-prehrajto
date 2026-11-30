@@ -1145932,12 +1145932,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "62105a939c0642ddb2ce85ac724ecf0c-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T19:06:42.101202+00:00",
-        "lease_expires_at": "2026-12-01T01:06:42.101207+00:00"
-      },
       "source": {
         "source_id": "29297439",
         "source_url": "https://sdilej.cz/29297439/star-trek-discovery-s01e07-casova-smycka-scifi-cz-dabing-angel-.mkv",
@@ -1145962,22 +1145956,29 @@
         "display_name": "Star Trek: Discovery S01E07 Magic to Make the Sanest Man Go Mad 1080p CZ Dabing",
         "prepared_at": "2026-11-30T19:06:49.488375+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31578885",
-        "size_bytes": 654567977
-      },
-      "transfer_receipt": {
-        "target_video_id": "31578885",
-        "size_bytes": 654567977,
-        "source_bytes_read": 654567977,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31578885",
         "source_bytes_read": 654567977,
         "elapsed_seconds": 124.348,
         "finished_at": "2026-11-30T19:09:32.876608+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31578885",
+          "size_bytes": 654567977,
+          "source_bytes_read": 654567977,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29297439",
+        "source_url": "https://sdilej.cz/29297439/star-trek-discovery-s01e07-casova-smycka-scifi-cz-dabing-angel-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31578885",
+        "display_name": "Star Trek: Discovery S01E07 Magic to Make the Sanest Man Go Mad 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T19:09:49.564794+00:00"
       }
     },
     "63:1:8": {
@@ -1146085,7 +1146086,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T19:09:42.574957+00:00",
+  "updated_at": "2026-11-30T19:09:49.564811+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
