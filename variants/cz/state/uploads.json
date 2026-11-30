@@ -1130041,12 +1130041,6 @@
     },
     "147:1:9": {
       "episode_key": "manifest:s1:e9",
-      "claim": {
-        "worker_id": "49752447826a46059b623cb6e6919b6f-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T10:57:19.445042+00:00",
-        "lease_expires_at": "2026-11-30T16:57:19.445060+00:00"
-      },
       "source": {
         "source_id": "33926722",
         "source_url": "https://sdilej.cz/33926722/manifest-s01e09-cz-dabing-1080p-full-hd.mkv",
@@ -1130070,7 +1130064,18 @@
         },
         "display_name": "Manifest S01E09 Dead Reckoning 1080p CZ Dabing",
         "prepared_at": "2026-11-30T10:57:35.326946+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33926722:https://sdilej.cz/33926722/manifest-s01e09-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T10:57:59.378685+00:00",
+        "retry_after": "2026-11-30T16:57:59.378685+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T10:57:59.378727+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "147:1:10": {
       "episode_key": "manifest:s1:e10",
@@ -1130111,7 +1130116,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T10:57:51.781072+00:00",
+  "updated_at": "2026-11-30T10:57:59.378732+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1131473,6 +1131478,10 @@
         {
           "identity": "147:1:8",
           "at": "2026-11-30T10:57:08.608351+00:00"
+        },
+        {
+          "identity": "147:1:9",
+          "at": "2026-11-30T10:57:59.378685+00:00"
         }
       ]
     }
