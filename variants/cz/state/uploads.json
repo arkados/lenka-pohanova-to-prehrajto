@@ -1108536,12 +1108536,6 @@
     },
     "780:1:4": {
       "episode_key": "černá holubice:s1:e4",
-      "claim": {
-        "worker_id": "71b7182a843d4e58a3c918f3e020b36f-worker-0",
-        "run_id": "46327406956",
-        "claimed_at": "2026-11-30T03:56:44.583740+00:00",
-        "lease_expires_at": "2026-11-30T09:56:44.583758+00:00"
-      },
       "source": {
         "source_id": "35442452",
         "source_url": "https://sdilej.cz/35442452/cerna-holubice-s01e04-cz-dabing.mkv",
@@ -1108565,7 +1108559,18 @@
         },
         "display_name": "Black Doves S01E04 Go Bang Time 1080p CZ Dabing",
         "prepared_at": "2026-11-30T03:57:00.950483+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35442452:https://sdilej.cz/35442452/cerna-holubice-s01e04-cz-dabing.mkv",
+        "at": "2026-11-30T03:57:15.792498+00:00",
+        "retry_after": "2026-11-30T09:57:15.792498+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T03:57:15.792539+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1108573,7 +1108578,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T03:57:08.674955+00:00",
+  "updated_at": "2026-11-30T03:57:15.792545+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1109840,6 +1109845,14 @@
         {
           "identity": "1726:1:11",
           "at": "2026-11-30T02:54:09.171896+00:00"
+        }
+      ]
+    },
+    "780": {
+      "recent_failures": [
+        {
+          "identity": "780:1:4",
+          "at": "2026-11-30T03:57:15.792498+00:00"
         }
       ]
     }
