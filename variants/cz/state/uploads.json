@@ -1132708,12 +1132708,6 @@
     },
     "586:1:4": {
       "episode_key": "percy jackson a olympané:s1:e4",
-      "claim": {
-        "worker_id": "c4aa65aa8f2b4df2ae2837fb6ac9090e-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T11:47:33.550116+00:00",
-        "lease_expires_at": "2026-11-30T17:47:33.550135+00:00"
-      },
       "source": {
         "source_id": "34978649",
         "source_url": "https://sdilej.cz/34978649/percy-jackson-a-olympane-s01e04-cz-dabing.mkv",
@@ -1132737,7 +1132731,18 @@
         },
         "display_name": "Percy Jackson and the Olympians S01E04 I Plunge to My Death 4K CZ Dabing",
         "prepared_at": "2026-11-30T11:47:49.919616+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34978649:https://sdilej.cz/34978649/percy-jackson-a-olympane-s01e04-cz-dabing.mkv",
+        "at": "2026-11-30T11:48:13.043625+00:00",
+        "retry_after": "2026-11-30T17:48:13.043625+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T11:48:13.043939+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "586:1:5": {
       "episode_key": "percy jackson a olympané:s1:e5",
@@ -1132754,7 +1132759,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T11:48:05.188816+00:00",
+  "updated_at": "2026-11-30T11:48:13.043953+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1134126,19 +1134131,19 @@
     "586": {
       "recent_failures": [
         {
-          "identity": "586:1:1",
-          "at": "2026-11-30T11:46:59.678873+00:00"
-        },
-        {
           "identity": "586:1:2",
           "at": "2026-11-30T11:47:26.476980+00:00"
         },
         {
           "identity": "586:1:3",
           "at": "2026-11-30T11:47:57.402643+00:00"
+        },
+        {
+          "identity": "586:1:4",
+          "at": "2026-11-30T11:48:13.043625+00:00"
         }
       ],
-      "retry_after": "2026-11-30T11:57:57.402643+00:00"
+      "retry_after": "2026-11-30T11:58:13.043625+00:00"
     }
   }
 }
