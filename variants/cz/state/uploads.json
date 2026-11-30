@@ -1148615,12 +1148615,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "a353469df22a4cbe9fb42d8de2de0548-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T22:27:37.190750+00:00",
-        "lease_expires_at": "2026-12-01T04:27:37.190765+00:00"
-      },
       "source": {
         "source_id": "30133575",
         "source_url": "https://sdilej.cz/30133575/coroner-s01e02-cz.mkv",
@@ -1148645,22 +1148639,29 @@
         "display_name": "Coroner S01E02 Bunny 1080p CZ Dabing",
         "prepared_at": "2026-11-30T22:27:57.074581+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31582842",
-        "size_bytes": 1001049192
-      },
-      "transfer_receipt": {
-        "target_video_id": "31582842",
-        "size_bytes": 1001049192,
-        "source_bytes_read": 1001049192,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31582842",
         "source_bytes_read": 1001049192,
         "elapsed_seconds": 117.379,
         "finished_at": "2026-11-30T22:30:43.204236+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31582842",
+          "size_bytes": 1001049192,
+          "source_bytes_read": 1001049192,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30133575",
+        "source_url": "https://sdilej.cz/30133575/coroner-s01e02-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31582842",
+        "display_name": "Coroner S01E02 Bunny 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T22:30:52.825614+00:00"
       }
     },
     "3353:1:1": {
@@ -1150234,7 +1150235,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T22:30:43.204261+00:00",
+  "updated_at": "2026-11-30T22:30:52.825632+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
