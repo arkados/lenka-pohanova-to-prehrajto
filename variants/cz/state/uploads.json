@@ -1100412,12 +1100412,6 @@
     },
     "152:1:4": {
       "episode_key": "brickleberry:s1:e4",
-      "claim": {
-        "worker_id": "2e84400b4d6b4530860903f563744321-worker-0",
-        "run_id": "46321655867",
-        "claimed_at": "2026-11-30T00:33:09.351840+00:00",
-        "lease_expires_at": "2026-11-30T06:33:09.351849+00:00"
-      },
       "source": {
         "source_id": "13478467",
         "source_url": "https://sdilej.cz/13478467/brickleberry-01x04-veverlik-squabbits-.mkv",
@@ -1100442,22 +1100436,29 @@
         "display_name": "Brickleberry S01E04 Squabbits 1080p CZ Dabing",
         "prepared_at": "2026-11-30T00:33:17.594613+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31555775",
-        "size_bytes": 227225372
-      },
-      "transfer_receipt": {
-        "target_video_id": "31555775",
-        "size_bytes": 227225372,
-        "source_bytes_read": 227225372,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31555775",
         "source_bytes_read": 227225372,
         "elapsed_seconds": 16.952,
         "finished_at": "2026-11-30T00:34:02.053602+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31555775",
+          "size_bytes": 227225372,
+          "source_bytes_read": 227225372,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13478467",
+        "source_url": "https://sdilej.cz/13478467/brickleberry-01x04-veverlik-squabbits-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31555775",
+        "display_name": "Brickleberry S01E04 Squabbits 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T00:34:20.644986+00:00"
       }
     }
   },
@@ -1100466,7 +1100467,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T00:34:09.088351+00:00",
+  "updated_at": "2026-11-30T00:34:20.645005+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
