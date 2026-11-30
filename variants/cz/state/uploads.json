@@ -1148505,14 +1148505,12 @@
         {
           "at": "2026-11-30T20:54:20.917540+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T21:21:48.362005+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "9787b513d5024f8598062d1d67e986b7-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-11-30T21:20:55.196359+00:00",
-        "lease_expires_at": "2026-12-01T03:20:55.196369+00:00"
-      },
       "source": {
         "source_id": "33971620",
         "source_url": "https://sdilej.cz/33971620/jedna-chyba-za-druhou-s01e07-cz-dabing-1080p-full-hd.mkv",
@@ -1148536,6 +1148534,11 @@
         },
         "display_name": "Big Mistakes S01E07 I've Really Enjoyed My Time with You 1080p CZ Dabing",
         "prepared_at": "2026-11-30T21:21:20.122597+00:00"
+      },
+      "source_repair_requested": {
+        "base": "33971620:https://sdilej.cz/33971620/jedna-chyba-za-druhou-s01e07-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T21:21:48.361960+00:00",
+        "retry_after": "2026-12-01T03:21:48.361960+00:00"
       }
     },
     "3353:1:8": {
@@ -1148826,7 +1148829,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T21:21:40.284516+00:00",
+  "updated_at": "2026-11-30T21:21:48.362010+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1150273,6 +1150276,10 @@
         {
           "identity": "3353:1:4",
           "at": "2026-11-30T21:17:41.184867+00:00"
+        },
+        {
+          "identity": "3353:1:7",
+          "at": "2026-11-30T21:21:48.361960+00:00"
         }
       ],
       "retry_after": "2026-11-30T21:16:43.026663+00:00"
