@@ -1145822,14 +1145822,12 @@
         {
           "at": "2026-11-30T18:43:41.200850+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-11-30T19:06:12.874588+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "80636fcb7e854f709390928daa2cac68-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T19:05:37.581031+00:00",
-        "lease_expires_at": "2026-12-01T01:05:37.581035+00:00"
-      },
       "source": {
         "source_id": "31931067",
         "source_url": "https://sdilej.cz/31931067/star-trek-discovery-s01e05-cz-dabing-1080p-full-hd.mkv",
@@ -1145853,6 +1145851,11 @@
         },
         "display_name": "Star Trek: Discovery S01E05 Choose Your Pain 1080p CZ Dabing",
         "prepared_at": "2026-11-30T19:05:52.712126+00:00"
+      },
+      "source_repair_requested": {
+        "base": "31931067:https://sdilej.cz/31931067/star-trek-discovery-s01e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T19:06:12.874556+00:00",
+        "retry_after": "2026-12-01T01:06:12.874556+00:00"
       }
     },
     "63:1:6": {
@@ -1145924,7 +1145927,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T19:06:06.303977+00:00",
+  "updated_at": "2026-11-30T19:06:12.874592+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1147339,6 +1147342,14 @@
         {
           "identity": "4045:1:1",
           "at": "2026-11-30T18:26:14.991663+00:00"
+        }
+      ]
+    },
+    "63": {
+      "recent_failures": [
+        {
+          "identity": "63:1:5",
+          "at": "2026-11-30T19:06:12.874556+00:00"
         }
       ]
     }
