@@ -1134797,12 +1134797,6 @@
     },
     "2029:1:2": {
       "episode_key": "já, jack wright:s1:e2",
-      "claim": {
-        "worker_id": "24e44221de4c44dca022aa4e00a9bd4f-worker-0",
-        "run_id": "46380636377",
-        "claimed_at": "2026-11-30T12:26:46.078424+00:00",
-        "lease_expires_at": "2026-11-30T18:26:46.078441+00:00"
-      },
       "source": {
         "source_id": "32199313",
         "source_url": "https://sdilej.cz/32199313/ja-jack-wright-s01e02-cz-dabing-1080p-full-hd.mkv",
@@ -1134826,7 +1134820,18 @@
         },
         "display_name": "I, Jack Wright S01E02 Fight Like Hell 1080p CZ Dabing",
         "prepared_at": "2026-11-30T12:27:10.038588+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32199313:https://sdilej.cz/32199313/ja-jack-wright-s01e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-11-30T12:27:23.692833+00:00",
+        "retry_after": "2026-11-30T18:27:23.692833+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-11-30T12:27:23.692872+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1134834,7 +1134839,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T12:27:10.038610+00:00",
+  "updated_at": "2026-11-30T12:27:23.692877+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1136229,6 +1136234,14 @@
         {
           "identity": "651:1:1",
           "at": "2026-11-30T12:18:42.888218+00:00"
+        }
+      ]
+    },
+    "2029": {
+      "recent_failures": [
+        {
+          "identity": "2029:1:2",
+          "at": "2026-11-30T12:27:23.692833+00:00"
         }
       ]
     }
