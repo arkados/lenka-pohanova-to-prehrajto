@@ -1145776,12 +1145776,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "d2568f45e8064fc9bcb53be1f46f6dd1-worker-0",
-        "run_id": "46470224021",
-        "claimed_at": "2026-11-30T19:05:31.343859+00:00",
-        "lease_expires_at": "2026-12-01T01:05:31.343863+00:00"
-      },
       "source": {
         "source_id": "29297337",
         "source_url": "https://sdilej.cz/29297337/star-trek-discovery-s01e04-bytost-nebo-zbran-scifi-cz-dabing-angel-.mkv",
@@ -1145806,22 +1145800,29 @@
         "display_name": "Star Trek: Discovery S01E04 The Butcher's Knife Cares Not for the Lamb's Cry 1080p CZ Dabing",
         "prepared_at": "2026-11-30T19:05:45.916851+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31578870",
-        "size_bytes": 687752929
-      },
-      "transfer_receipt": {
-        "target_video_id": "31578870",
-        "size_bytes": 687752929,
-        "source_bytes_read": 687752929,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31578870",
         "source_bytes_read": 687752929,
         "elapsed_seconds": 63.564,
         "finished_at": "2026-11-30T19:07:32.669834+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31578870",
+          "size_bytes": 687752929,
+          "source_bytes_read": 687752929,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29297337",
+        "source_url": "https://sdilej.cz/29297337/star-trek-discovery-s01e04-bytost-nebo-zbran-scifi-cz-dabing-angel-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31578870",
+        "display_name": "Star Trek: Discovery S01E04 The Butcher's Knife Cares Not for the Lamb's Cry 1080p CZ Dabing",
+        "uploaded_at": "2026-11-30T19:07:41.660498+00:00"
       }
     },
     "63:1:5": {
@@ -1146003,7 +1146004,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-11-30T19:07:32.669854+00:00",
+  "updated_at": "2026-11-30T19:07:41.660515+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
