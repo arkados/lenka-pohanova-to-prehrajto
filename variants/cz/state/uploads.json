@@ -1199807,12 +1199807,6 @@
     },
     "67:1:1": {
       "episode_key": "mech-x4:s1:e1",
-      "claim": {
-        "worker_id": "ea47c21ce386447985ff3a62b027218f-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T19:22:04.266572+00:00",
-        "lease_expires_at": "2026-12-02T01:22:04.266586+00:00"
-      },
       "source": {
         "source_id": "35354737",
         "source_url": "https://sdilej.cz/35354737/mech-x4-s01e01.mkv",
@@ -1199853,7 +1199847,13 @@
         "elapsed_seconds": 79.405,
         "finished_at": "2026-12-01T19:24:42.478907+00:00",
         "environment": "github_actions"
-      }
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T19:26:16.317963+00:00",
+          "error": "RetryError"
+        }
+      ]
     }
   },
   "binding": {
@@ -1199861,7 +1199861,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T19:25:47.057231+00:00",
+  "updated_at": "2026-12-01T19:26:16.317979+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
