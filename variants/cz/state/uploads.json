@@ -1195083,12 +1195083,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "2e44fd3d5a534a35884f9e56fc260803-worker-0",
-        "run_id": "46639868618",
-        "claimed_at": "2026-12-01T16:14:04.051313+00:00",
-        "lease_expires_at": "2026-12-01T22:14:04.051327+00:00"
-      },
       "source": {
         "source_id": "33308608",
         "source_url": "https://sdilej.cz/33308608/alphas-vyjimecni-s02e04-czdab.mp4",
@@ -1195113,22 +1195107,29 @@
         "display_name": "Alphas S02E04 When Push Comes to Shove SD CZ Dabing",
         "prepared_at": "2026-12-01T16:14:21.193868+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31604933",
-        "size_bytes": 366263001
-      },
-      "transfer_receipt": {
-        "target_video_id": "31604933",
-        "size_bytes": 366263001,
-        "source_bytes_read": 366263001,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31604933",
         "source_bytes_read": 366263001,
         "elapsed_seconds": 25.757,
         "finished_at": "2026-12-01T16:15:44.356255+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31604933",
+          "size_bytes": 366263001,
+          "source_bytes_read": 366263001,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33308608",
+        "source_url": "https://sdilej.cz/33308608/alphas-vyjimecni-s02e04-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31604933",
+        "display_name": "Alphas S02E04 When Push Comes to Shove SD CZ Dabing",
+        "uploaded_at": "2026-12-01T16:16:02.193653+00:00"
       }
     },
     "1465:2:3": {
@@ -1195464,7 +1195465,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T16:15:54.647593+00:00",
+  "updated_at": "2026-12-01T16:16:02.193669+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
