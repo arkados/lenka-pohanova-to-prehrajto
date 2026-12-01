@@ -1201573,12 +1201573,6 @@
     },
     "3682:1:1": {
       "episode_key": "vyvrhelové:s1:e1",
-      "claim": {
-        "worker_id": "b22d83f6400042f7ba87e6fb46067069-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T21:25:04.547029+00:00",
-        "lease_expires_at": "2026-12-02T03:25:04.547040+00:00"
-      },
       "source": {
         "source_id": "31286733",
         "source_url": "https://sdilej.cz/31286733/vyvrhelove-malditos-s01e01-2025-cz-dabing.mp4",
@@ -1201603,22 +1201597,29 @@
         "display_name": "Malditos S01E01 L'Eau 1080p CZ Dabing",
         "prepared_at": "2026-12-01T21:25:25.639543+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31613199",
-        "size_bytes": 1059340779
-      },
-      "transfer_receipt": {
-        "target_video_id": "31613199",
-        "size_bytes": 1059340779,
-        "source_bytes_read": 1059340779,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31613199",
         "source_bytes_read": 1059340779,
         "elapsed_seconds": 122.232,
         "finished_at": "2026-12-01T21:28:27.402943+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31613199",
+          "size_bytes": 1059340779,
+          "source_bytes_read": 1059340779,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31286733",
+        "source_url": "https://sdilej.cz/31286733/vyvrhelove-malditos-s01e01-2025-cz-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31613199",
+        "display_name": "Malditos S01E01 L'Eau 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T21:28:56.703349+00:00"
       }
     },
     "3682:1:2": {
@@ -1201715,7 +1201716,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T21:28:47.329482+00:00",
+  "updated_at": "2026-12-01T21:28:56.703366+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
