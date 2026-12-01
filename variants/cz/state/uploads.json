@@ -1201137,12 +1201137,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "9c00913b504f4fd9b16f34a3c5508e11-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T21:21:50.753463+00:00",
-        "lease_expires_at": "2026-12-02T03:21:50.753475+00:00"
-      },
       "source": {
         "source_id": "33445117",
         "source_url": "https://sdilej.cz/33445117/fear-the-walking-dead-s01e01-1080p-cz.mkv",
@@ -1201167,22 +1201161,29 @@
         "display_name": "Fear the Walking Dead S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-01T21:22:15.465212+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31613101",
-        "size_bytes": 578319098
-      },
-      "transfer_receipt": {
-        "target_video_id": "31613101",
-        "size_bytes": 578319098,
-        "source_bytes_read": 578319098,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31613101",
         "source_bytes_read": 578319098,
         "elapsed_seconds": 82.654,
         "finished_at": "2026-12-01T21:24:44.548721+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31613101",
+          "size_bytes": 578319098,
+          "source_bytes_read": 578319098,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33445117",
+        "source_url": "https://sdilej.cz/33445117/fear-the-walking-dead-s01e01-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31613101",
+        "display_name": "Fear the Walking Dead S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T21:24:54.957326+00:00"
       }
     },
     "562:1:24": {
@@ -1201562,7 +1201563,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T21:24:44.548756+00:00",
+  "updated_at": "2026-12-01T21:24:54.957343+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
