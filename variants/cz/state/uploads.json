@@ -1178933,12 +1178933,6 @@
     },
     "3725:1:7": {
       "episode_key": "zhoubná moc:s1:e7",
-      "claim": {
-        "worker_id": "e8bafea492b14869b45fdb4bc0ed75b2-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T08:25:45.656712+00:00",
-        "lease_expires_at": "2026-12-01T14:25:45.656719+00:00"
-      },
       "source": {
         "source_id": "33173445",
         "source_url": "https://sdilej.cz/33173445/zhoubna-moc-s01e07-cz-dabing.mkv",
@@ -1178962,7 +1178956,18 @@
         },
         "display_name": "Układ S01E07 Powiązanie najgorsze z możliwych 720p CZ Dabing",
         "prepared_at": "2026-12-01T08:26:20.485692+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33173445:https://sdilej.cz/33173445/zhoubna-moc-s01e07-cz-dabing.mkv",
+        "at": "2026-12-01T08:26:37.651273+00:00",
+        "retry_after": "2026-12-01T14:26:37.651273+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T08:26:37.651341+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "3725:1:8": {
       "episode_key": "zhoubná moc:s1:e8",
@@ -1179003,7 +1179008,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T08:26:28.058644+00:00",
+  "updated_at": "2026-12-01T08:26:37.651349+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1180537,9 +1180542,13 @@
         {
           "identity": "3725:1:6",
           "at": "2026-12-01T08:26:13.192383+00:00"
+        },
+        {
+          "identity": "3725:1:7",
+          "at": "2026-12-01T08:26:37.651273+00:00"
         }
       ],
-      "retry_after": "2026-12-01T08:23:45.081663+00:00"
+      "retry_after": "2026-12-01T08:36:37.651273+00:00"
     }
   }
 }
