@@ -1178971,12 +1178971,6 @@
     },
     "3725:1:8": {
       "episode_key": "zhoubná moc:s1:e8",
-      "claim": {
-        "worker_id": "d8b9fdcabbe24e3385c44c174b3faa85-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T08:25:52.907066+00:00",
-        "lease_expires_at": "2026-12-01T14:25:52.907099+00:00"
-      },
       "source": {
         "source_id": "33173469",
         "source_url": "https://sdilej.cz/33173469/zhoubna-moc-s01e08-cz-dabing.mkv",
@@ -1179000,7 +1178994,18 @@
         },
         "display_name": "Układ S01E08 Prawda wychodzi na jaw i boli… 720p CZ Dabing",
         "prepared_at": "2026-12-01T08:26:28.058625+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33173469:https://sdilej.cz/33173469/zhoubna-moc-s01e08-cz-dabing.mkv",
+        "at": "2026-12-01T08:26:47.048346+00:00",
+        "retry_after": "2026-12-01T14:26:47.048346+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T08:26:47.048413+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1179008,7 +1179013,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T08:26:37.651349+00:00",
+  "updated_at": "2026-12-01T08:26:47.048419+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1180536,19 +1180541,19 @@
     "3725": {
       "recent_failures": [
         {
-          "identity": "3725:1:5",
-          "at": "2026-12-01T08:24:59.521192+00:00"
-        },
-        {
           "identity": "3725:1:6",
           "at": "2026-12-01T08:26:13.192383+00:00"
         },
         {
           "identity": "3725:1:7",
           "at": "2026-12-01T08:26:37.651273+00:00"
+        },
+        {
+          "identity": "3725:1:8",
+          "at": "2026-12-01T08:26:47.048346+00:00"
         }
       ],
-      "retry_after": "2026-12-01T08:36:37.651273+00:00"
+      "retry_after": "2026-12-01T08:36:47.048346+00:00"
     }
   }
 }
