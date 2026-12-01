@@ -1174501,12 +1174501,6 @@
     },
     "289:1:1": {
       "episode_key": "revír:s1:e1",
-      "claim": {
-        "worker_id": "a7800d9fbd574ba5ad1635582d6af675-worker-0",
-        "run_id": "46571394886",
-        "claimed_at": "2026-12-01T06:53:02.021672+00:00",
-        "lease_expires_at": "2026-12-01T12:53:02.021688+00:00"
-      },
       "source": {
         "source_id": "26458529",
         "source_url": "https://sdilej.cz/26458529/revir-s01e01-serial-1080p.mp4",
@@ -1174531,22 +1174525,29 @@
         "display_name": "Revír S01E01 Rvačka 1080p CZ Dabing",
         "prepared_at": "2026-12-01T06:53:32.915276+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31590163",
-        "size_bytes": 786245184
-      },
-      "transfer_receipt": {
-        "target_video_id": "31590163",
-        "size_bytes": 786245184,
-        "source_bytes_read": 786245184,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31590163",
         "source_bytes_read": 786245184,
         "elapsed_seconds": 40.428,
         "finished_at": "2026-12-01T06:54:53.190835+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31590163",
+          "size_bytes": 786245184,
+          "source_bytes_read": 786245184,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26458529",
+        "source_url": "https://sdilej.cz/26458529/revir-s01e01-serial-1080p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31590163",
+        "display_name": "Revír S01E01 Rvačka 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T06:55:07.086469+00:00"
       }
     }
   },
@@ -1174555,7 +1174556,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T06:55:01.200372+00:00",
+  "updated_at": "2026-12-01T06:55:07.086488+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
