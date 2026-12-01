@@ -1190209,12 +1190209,6 @@
     },
     "300:1:3": {
       "episode_key": "56 dní:s1:e3",
-      "claim": {
-        "worker_id": "d9e115cb5f6043ea932cd40f8efb9ab2-worker-0",
-        "run_id": "46631026881",
-        "claimed_at": "2026-12-01T13:51:59.083610+00:00",
-        "lease_expires_at": "2026-12-01T19:51:59.083623+00:00"
-      },
       "source": {
         "source_id": "33297315",
         "source_url": "https://sdilej.cz/33297315/56-days-s01e03-czen-dabing.mp4",
@@ -1190239,22 +1190233,29 @@
         "display_name": "56 Days S01E03 Chapter 3 1080p CZ Dabing",
         "prepared_at": "2026-12-01T13:52:09.217857+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31601276",
-        "size_bytes": 467230571
-      },
-      "transfer_receipt": {
-        "target_video_id": "31601276",
-        "size_bytes": 467230571,
-        "source_bytes_read": 467230571,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31601276",
         "source_bytes_read": 467230571,
         "elapsed_seconds": 30.459,
         "finished_at": "2026-12-01T13:53:35.269414+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31601276",
+          "size_bytes": 467230571,
+          "source_bytes_read": 467230571,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33297315",
+        "source_url": "https://sdilej.cz/33297315/56-days-s01e03-czen-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31601276",
+        "display_name": "56 Days S01E03 Chapter 3 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T13:53:51.351987+00:00"
       }
     },
     "300:1:4": {
@@ -1190333,7 +1190334,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T13:53:43.272231+00:00",
+  "updated_at": "2026-12-01T13:53:51.352009+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
