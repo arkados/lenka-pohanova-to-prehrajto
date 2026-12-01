@@ -1202003,12 +1202003,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "80b4ecd2960e4e0283601765fae7f073-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-01T22:09:07.764511+00:00",
-        "lease_expires_at": "2026-12-02T04:09:07.764524+00:00"
-      },
       "source": {
         "source_id": "31286875",
         "source_url": "https://sdilej.cz/31286875/vyvrhelove-malditos-s01e07-2025-cz-dabing.mkv",
@@ -1202033,22 +1202027,29 @@
         "display_name": "Malditos S01E07 Le Clan 1080p CZ Dabing",
         "prepared_at": "2026-12-01T22:09:16.810443+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31614322",
-        "size_bytes": 1438635467
-      },
-      "transfer_receipt": {
-        "target_video_id": "31614322",
-        "size_bytes": 1438635467,
-        "source_bytes_read": 1438635467,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31614322",
         "source_bytes_read": 1438635467,
         "elapsed_seconds": 206.985,
         "finished_at": "2026-12-01T22:13:21.097651+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31614322",
+          "size_bytes": 1438635467,
+          "source_bytes_read": 1438635467,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31286875",
+        "source_url": "https://sdilej.cz/31286875/vyvrhelove-malditos-s01e07-2025-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31614322",
+        "display_name": "Malditos S01E07 Le Clan 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T22:13:32.439617+00:00"
       }
     },
     "691:1:2": {
@@ -1202175,7 +1202176,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T22:13:21.097670+00:00",
+  "updated_at": "2026-12-01T22:13:32.439637+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
