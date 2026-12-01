@@ -1161829,12 +1161829,6 @@
     },
     "114:1:1": {
       "episode_key": "osada:s1:e1",
-      "claim": {
-        "worker_id": "e3caf743672d4dd99b57c952b15dab6b-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T02:59:57.581353+00:00",
-        "lease_expires_at": "2026-12-01T08:59:57.581367+00:00"
-      },
       "source": {
         "source_id": "31769991",
         "source_url": "https://sdilej.cz/31769991/osada-2021-s01e01-cz-1080p.mkv",
@@ -1161859,22 +1161853,29 @@
         "display_name": "Osada S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-01T03:00:24.861708+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31586817",
-        "size_bytes": 1064639548
-      },
-      "transfer_receipt": {
-        "target_video_id": "31586817",
-        "size_bytes": 1064639548,
-        "source_bytes_read": 1064639548,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31586817",
         "source_bytes_read": 1064639548,
         "elapsed_seconds": 46.793,
         "finished_at": "2026-12-01T03:01:51.988624+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31586817",
+          "size_bytes": 1064639548,
+          "source_bytes_read": 1064639548,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31769991",
+        "source_url": "https://sdilej.cz/31769991/osada-2021-s01e01-cz-1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31586817",
+        "display_name": "Osada S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T03:02:03.444683+00:00"
       }
     },
     "114:1:2": {
@@ -1161920,7 +1161921,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T03:01:51.988639+00:00",
+  "updated_at": "2026-12-01T03:02:03.444698+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
