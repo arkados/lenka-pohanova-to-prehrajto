@@ -1156009,12 +1156009,6 @@
     },
     "3913:1:1": {
       "episode_key": "kohouti:s1:e1",
-      "claim": {
-        "worker_id": "fc5b314d5504499c9fc1b36a04647a60-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T00:55:16.528791+00:00",
-        "lease_expires_at": "2026-12-01T06:55:16.528800+00:00"
-      },
       "source": {
         "source_id": "33807411",
         "source_url": "https://sdilej.cz/33807411/kohouti-s01e01-001-2025-fhd-nova-era-novy-muz-s-.mp4",
@@ -1156039,22 +1156033,29 @@
         "display_name": "Roosters S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-01T00:55:36.571871+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31584969",
-        "size_bytes": 674349688
-      },
-      "transfer_receipt": {
-        "target_video_id": "31584969",
-        "size_bytes": 674349688,
-        "source_bytes_read": 674349688,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31584969",
         "source_bytes_read": 674349688,
         "elapsed_seconds": 57.461,
         "finished_at": "2026-12-01T00:57:19.350751+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31584969",
+          "size_bytes": 674349688,
+          "source_bytes_read": 674349688,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33807411",
+        "source_url": "https://sdilej.cz/33807411/kohouti-s01e01-001-2025-fhd-nova-era-novy-muz-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31584969",
+        "display_name": "Roosters S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T00:57:29.996340+00:00"
       }
     },
     "3913:1:2": {
@@ -1156100,7 +1156101,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T00:57:19.350772+00:00",
+  "updated_at": "2026-12-01T00:57:29.996359+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
