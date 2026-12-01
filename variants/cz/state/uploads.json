@@ -1195311,12 +1195311,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "d2bdf9666c4d47898845651017d9ec69-worker-0",
-        "run_id": "46639868618",
-        "claimed_at": "2026-12-01T16:16:36.389099+00:00",
-        "lease_expires_at": "2026-12-01T22:16:36.389116+00:00"
-      },
       "source": {
         "source_id": "33308615",
         "source_url": "https://sdilej.cz/33308615/alphas-vyjimecni-s02e07-czdab.mp4",
@@ -1195341,22 +1195335,29 @@
         "display_name": "Alphas S02E07 Gods and Monsters SD CZ Dabing",
         "prepared_at": "2026-12-01T16:17:01.724874+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31605000",
-        "size_bytes": 365818304
-      },
-      "transfer_receipt": {
-        "target_video_id": "31605000",
-        "size_bytes": 365818304,
-        "source_bytes_read": 365818304,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31605000",
         "source_bytes_read": 365818304,
         "elapsed_seconds": 21.452,
         "finished_at": "2026-12-01T16:18:06.052152+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31605000",
+          "size_bytes": 365818304,
+          "source_bytes_read": 365818304,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33308615",
+        "source_url": "https://sdilej.cz/33308615/alphas-vyjimecni-s02e07-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31605000",
+        "display_name": "Alphas S02E07 Gods and Monsters SD CZ Dabing",
+        "uploaded_at": "2026-12-01T16:18:33.224449+00:00"
       }
     },
     "1465:2:8": {
@@ -1195587,7 +1195588,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T16:18:22.211258+00:00",
+  "updated_at": "2026-12-01T16:18:33.224467+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
