@@ -1164400,12 +1164400,6 @@
     },
     "1802:1:2": {
       "episode_key": "dawsonův svět:s1:e2",
-      "claim": {
-        "worker_id": "09b1fbd6a5d74c958584cfcdda873c21-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T03:47:25.794999+00:00",
-        "lease_expires_at": "2026-12-01T09:47:25.795028+00:00"
-      },
       "source": {
         "source_id": "31622834",
         "source_url": "https://sdilej.cz/31622834/dawsonuv-svet-s01e02-fhd-1080p-cz-en.mkv",
@@ -1164430,22 +1164424,29 @@
         "display_name": "Dawson's Creek S01E02 Dance 1080p CZ Dabing",
         "prepared_at": "2026-12-01T03:47:33.295386+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31587551",
-        "size_bytes": 1945036758
-      },
-      "transfer_receipt": {
-        "target_video_id": "31587551",
-        "size_bytes": 1945036758,
-        "source_bytes_read": 1945036758,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31587551",
         "source_bytes_read": 1945036758,
         "elapsed_seconds": 100.878,
         "finished_at": "2026-12-01T03:49:39.208360+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31587551",
+          "size_bytes": 1945036758,
+          "source_bytes_read": 1945036758,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31622834",
+        "source_url": "https://sdilej.cz/31622834/dawsonuv-svet-s01e02-fhd-1080p-cz-en.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31587551",
+        "display_name": "Dawson's Creek S01E02 Dance 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T03:49:49.788549+00:00"
       }
     }
   },
@@ -1164454,7 +1164455,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T03:49:39.208379+00:00",
+  "updated_at": "2026-12-01T03:49:49.788566+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
