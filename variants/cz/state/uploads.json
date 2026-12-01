@@ -1166426,12 +1166426,6 @@
     },
     "1407:1:2": {
       "episode_key": "od soumraku do úsvitu:s1:e2",
-      "claim": {
-        "worker_id": "b5a3af4114954bc6a4361c7638913992-worker-0",
-        "run_id": "46571394886",
-        "claimed_at": "2026-12-01T04:26:08.699855+00:00",
-        "lease_expires_at": "2026-12-01T10:26:08.699859+00:00"
-      },
       "source": {
         "source_id": "34887487",
         "source_url": "https://sdilej.cz/34887487/od-soumraku-do-usvitu-s01e02-cz-dabing.mkv",
@@ -1166455,7 +1166449,18 @@
         },
         "display_name": "From Dusk Till Dawn: The Series S01E02 Blood Runs Thick 1080p CZ Dabing",
         "prepared_at": "2026-12-01T04:26:22.069019+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34887487:https://sdilej.cz/34887487/od-soumraku-do-usvitu-s01e02-cz-dabing.mkv",
+        "at": "2026-12-01T04:26:33.709398+00:00",
+        "retry_after": "2026-12-01T10:26:33.709398+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T04:26:33.709433+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1407:1:3": {
       "episode_key": "od soumraku do úsvitu:s1:e3",
@@ -1166472,7 +1166477,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T04:26:27.727178+00:00",
+  "updated_at": "2026-12-01T04:26:33.709438+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1167957,6 +1167962,14 @@
         {
           "identity": "563:1:21",
           "at": "2026-12-01T03:43:29.157639+00:00"
+        }
+      ]
+    },
+    "1407": {
+      "recent_failures": [
+        {
+          "identity": "1407:1:2",
+          "at": "2026-12-01T04:26:33.709398+00:00"
         }
       ]
     }
