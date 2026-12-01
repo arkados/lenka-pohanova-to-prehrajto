@@ -1202245,12 +1202245,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "1bbd4343ef9c444b85b7ab31636de975-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-01T22:19:45.422382+00:00",
-        "lease_expires_at": "2026-12-02T04:19:45.422392+00:00"
-      },
       "source": {
         "source_id": "28305193",
         "source_url": "https://sdilej.cz/28305193/hot-wheels-zavod-s01e08-cz-dab-1080p-10kbs.mkv",
@@ -1202275,22 +1202269,29 @@
         "display_name": "Hot Wheels Let's Race S01E08 Pedal to the Meddle / Follow the Lead Car 1080p CZ Dabing",
         "prepared_at": "2026-12-01T22:19:53.084313+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31614713",
-        "size_bytes": 1045341982
-      },
-      "transfer_receipt": {
-        "target_video_id": "31614713",
-        "size_bytes": 1045341982,
-        "source_bytes_read": 1045341982,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31614713",
         "source_bytes_read": 1045341982,
         "elapsed_seconds": 72.04,
         "finished_at": "2026-12-01T22:21:44.272479+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31614713",
+          "size_bytes": 1045341982,
+          "source_bytes_read": 1045341982,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28305193",
+        "source_url": "https://sdilej.cz/28305193/hot-wheels-zavod-s01e08-cz-dab-1080p-10kbs.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31614713",
+        "display_name": "Hot Wheels Let's Race S01E08 Pedal to the Meddle / Follow the Lead Car 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T22:21:52.675617+00:00"
       }
     },
     "691:1:6": {
@@ -1202559,7 +1202560,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T22:21:44.272499+00:00",
+  "updated_at": "2026-12-01T22:21:52.675636+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
