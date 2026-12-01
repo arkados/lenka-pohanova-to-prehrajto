@@ -1170129,12 +1170129,6 @@
     },
     "10054:1:1": {
       "episode_key": "malá mořská víla:s1:e1",
-      "claim": {
-        "worker_id": "a8bed32c9e5f4ed09eec3fa613eaec93-worker-0",
-        "run_id": "46571394886",
-        "claimed_at": "2026-12-01T05:34:54.338092+00:00",
-        "lease_expires_at": "2026-12-01T11:34:54.338099+00:00"
-      },
       "source": {
         "source_id": "28032914",
         "source_url": "https://sdilej.cz/28032914/mala-morska-vila-s01e01-skvely-sebastian.mkv",
@@ -1170159,22 +1170153,29 @@
         "display_name": "The Little Mermaid S01E01 Whale of a Tale 1080p CZ Dabing",
         "prepared_at": "2026-12-01T05:35:20.534430+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31589048",
-        "size_bytes": 1525778259
-      },
-      "transfer_receipt": {
-        "target_video_id": "31589048",
-        "size_bytes": 1525778259,
-        "source_bytes_read": 1525778259,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31589048",
         "source_bytes_read": 1525778259,
         "elapsed_seconds": 87.915,
         "finished_at": "2026-12-01T05:37:23.454086+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31589048",
+          "size_bytes": 1525778259,
+          "source_bytes_read": 1525778259,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28032914",
+        "source_url": "https://sdilej.cz/28032914/mala-morska-vila-s01e01-skvely-sebastian.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31589048",
+        "display_name": "The Little Mermaid S01E01 Whale of a Tale 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T05:37:37.165816+00:00"
       }
     },
     "10054:1:2": {
@@ -1170257,7 +1170258,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T05:37:29.605641+00:00",
+  "updated_at": "2026-12-01T05:37:37.165834+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
