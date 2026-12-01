@@ -1178895,12 +1178895,6 @@
     },
     "3725:1:6": {
       "episode_key": "zhoubná moc:s1:e6",
-      "claim": {
-        "worker_id": "d565fafcf65345e98aa10518589c268f-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T08:25:35.210558+00:00",
-        "lease_expires_at": "2026-12-01T14:25:35.210566+00:00"
-      },
       "source": {
         "source_id": "33173421",
         "source_url": "https://sdilej.cz/33173421/zhoubna-moc-s01e06-cz-dabing.mkv",
@@ -1178924,7 +1178918,18 @@
         },
         "display_name": "Układ S01E06 Pomoc z najmniej spodziewanej strony 720p CZ Dabing",
         "prepared_at": "2026-12-01T08:26:03.309125+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33173421:https://sdilej.cz/33173421/zhoubna-moc-s01e06-cz-dabing.mkv",
+        "at": "2026-12-01T08:26:13.192383+00:00",
+        "retry_after": "2026-12-01T14:26:13.192383+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T08:26:13.192420+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "3725:1:7": {
       "episode_key": "zhoubná moc:s1:e7",
@@ -1178950,7 +1178955,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T08:26:03.309142+00:00",
+  "updated_at": "2026-12-01T08:26:13.192425+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1180480,6 +1180485,10 @@
         {
           "identity": "3725:1:5",
           "at": "2026-12-01T08:24:59.521192+00:00"
+        },
+        {
+          "identity": "3725:1:6",
+          "at": "2026-12-01T08:26:13.192383+00:00"
         }
       ],
       "retry_after": "2026-12-01T08:23:45.081663+00:00"
