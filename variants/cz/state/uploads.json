@@ -1194920,12 +1194920,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "abc81f1f9df44f068f82567b1ec4dcd7-worker-0",
-        "run_id": "46639868618",
-        "claimed_at": "2026-12-01T16:05:33.978889+00:00",
-        "lease_expires_at": "2026-12-01T22:05:33.978901+00:00"
-      },
       "source": {
         "source_id": "33308604",
         "source_url": "https://sdilej.cz/33308604/alphas-vyjimecni-s02e01-czdab.mp4",
@@ -1194950,22 +1194944,29 @@
         "display_name": "Alphas S02E01 Wake-up Call SD CZ Dabing",
         "prepared_at": "2026-12-01T16:05:50.574177+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31604717",
-        "size_bytes": 366454731
-      },
-      "transfer_receipt": {
-        "target_video_id": "31604717",
-        "size_bytes": 366454731,
-        "source_bytes_read": 366454731,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31604717",
         "source_bytes_read": 366454731,
         "elapsed_seconds": 50.364,
         "finished_at": "2026-12-01T16:07:39.035262+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31604717",
+          "size_bytes": 366454731,
+          "source_bytes_read": 366454731,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33308604",
+        "source_url": "https://sdilej.cz/33308604/alphas-vyjimecni-s02e01-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31604717",
+        "display_name": "Alphas S02E01 Wake-up Call SD CZ Dabing",
+        "uploaded_at": "2026-12-01T16:08:06.331978+00:00"
       }
     },
     "1465:2:2": {
@@ -1195037,7 +1195038,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T16:07:58.148525+00:00",
+  "updated_at": "2026-12-01T16:08:06.331993+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
