@@ -1178855,12 +1178855,6 @@
     },
     "3725:1:5": {
       "episode_key": "zhoubná moc:s1:e5",
-      "claim": {
-        "worker_id": "a303388255d74bba8a0866686729e453-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T08:24:23.962411+00:00",
-        "lease_expires_at": "2026-12-01T14:24:23.962436+00:00"
-      },
       "source": {
         "source_id": "33173406",
         "source_url": "https://sdilej.cz/33173406/zhoubna-moc-s01e05-cz-dabing.mkv",
@@ -1178884,7 +1178878,18 @@
         },
         "display_name": "Układ S01E05 Co zrobić, gdy wszyscy wokół są przeciw? 720p CZ Dabing",
         "prepared_at": "2026-12-01T08:24:33.611404+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33173406:https://sdilej.cz/33173406/zhoubna-moc-s01e05-cz-dabing.mkv",
+        "at": "2026-12-01T08:24:59.521192+00:00",
+        "retry_after": "2026-12-01T14:24:59.521192+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T08:24:59.521242+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1178892,7 +1178897,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T08:24:51.842288+00:00",
+  "updated_at": "2026-12-01T08:24:59.521247+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1180420,16 +1180425,8 @@
     "3725": {
       "recent_failures": [
         {
-          "identity": "3725:1:2",
-          "at": "2026-12-01T08:12:50.381036+00:00"
-        },
-        {
-          "identity": "3725:1:3",
-          "at": "2026-12-01T08:13:36.758057+00:00"
-        },
-        {
-          "identity": "3725:1:4",
-          "at": "2026-12-01T08:13:45.081663+00:00"
+          "identity": "3725:1:5",
+          "at": "2026-12-01T08:24:59.521192+00:00"
         }
       ],
       "retry_after": "2026-12-01T08:23:45.081663+00:00"
