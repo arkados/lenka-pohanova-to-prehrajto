@@ -1190743,12 +1190743,6 @@
     },
     "2520:1:1": {
       "episode_key": "jdoucí na smrt:s1:e1",
-      "claim": {
-        "worker_id": "43955db5b74c4404920abf9306690469-worker-0",
-        "run_id": "46631026881",
-        "claimed_at": "2026-12-01T14:03:10.409057+00:00",
-        "lease_expires_at": "2026-12-01T20:03:10.409068+00:00"
-      },
       "source": {
         "source_id": "35334537",
         "source_url": "https://sdilej.cz/35334537/jdouci-na-smrt-s01e01-cz.mkv",
@@ -1190772,7 +1190766,18 @@
         },
         "display_name": "Those About to Die S01E01 Rise or Die 1080p CZ Dabing",
         "prepared_at": "2026-12-01T14:03:20.570246+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35334537:https://sdilej.cz/35334537/jdouci-na-smrt-s01e01-cz.mkv",
+        "at": "2026-12-01T14:03:31.358765+00:00",
+        "retry_after": "2026-12-01T20:03:31.358765+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T14:03:31.358800+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1190780,7 +1190785,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T14:03:20.570263+00:00",
+  "updated_at": "2026-12-01T14:03:31.358806+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1192356,6 +1192361,14 @@
         }
       ],
       "retry_after": "2026-12-01T13:03:39.054712+00:00"
+    },
+    "2520": {
+      "recent_failures": [
+        {
+          "identity": "2520:1:1",
+          "at": "2026-12-01T14:03:31.358765+00:00"
+        }
+      ]
     }
   }
 }
