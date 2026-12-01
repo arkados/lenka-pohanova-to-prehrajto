@@ -1195197,12 +1195197,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "129ceb971af542b2933f2bd42f677f16-worker-0",
-        "run_id": "46639868618",
-        "claimed_at": "2026-12-01T16:15:34.459252+00:00",
-        "lease_expires_at": "2026-12-01T22:15:34.459268+00:00"
-      },
       "source": {
         "source_id": "33308612",
         "source_url": "https://sdilej.cz/33308612/alphas-vyjimecni-s02e05-czdab.mp4",
@@ -1195227,22 +1195221,29 @@
         "display_name": "Alphas S02E05 Gaslight SD CZ Dabing",
         "prepared_at": "2026-12-01T16:15:54.647573+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31604965",
-        "size_bytes": 357685627
-      },
-      "transfer_receipt": {
-        "target_video_id": "31604965",
-        "size_bytes": 357685627,
-        "source_bytes_read": 357685627,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31604965",
         "source_bytes_read": 357685627,
         "elapsed_seconds": 20.231,
         "finished_at": "2026-12-01T16:17:28.787715+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31604965",
+          "size_bytes": 357685627,
+          "source_bytes_read": 357685627,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33308612",
+        "source_url": "https://sdilej.cz/33308612/alphas-vyjimecni-s02e05-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31604965",
+        "display_name": "Alphas S02E05 Gaslight SD CZ Dabing",
+        "uploaded_at": "2026-12-01T16:17:46.290454+00:00"
       }
     },
     "1465:2:6": {
@@ -1195550,7 +1195551,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T16:17:36.139344+00:00",
+  "updated_at": "2026-12-01T16:17:46.290470+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
