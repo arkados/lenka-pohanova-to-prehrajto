@@ -1202498,12 +1202498,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "eab829cb1a924ee8926c1e5166dbfbca-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-01T22:20:30.977346+00:00",
-        "lease_expires_at": "2026-12-02T04:20:30.977350+00:00"
-      },
       "source": {
         "source_id": "28259247",
         "source_url": "https://sdilej.cz/28259247/hot-wheels-zavod-s01e09-oci-na-vyhre-fotoproblem.mkv",
@@ -1202528,22 +1202522,29 @@
         "display_name": "Hot Wheels Let's Race S01E09 Eyes on the Prize / Photo Finish 1080p CZ Dabing",
         "prepared_at": "2026-12-01T22:20:45.838017+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31614737",
-        "size_bytes": 929530648
-      },
-      "transfer_receipt": {
-        "target_video_id": "31614737",
-        "size_bytes": 929530648,
-        "source_bytes_read": 929530648,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31614737",
         "source_bytes_read": 929530648,
         "elapsed_seconds": 45.426,
         "finished_at": "2026-12-01T22:22:02.019106+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31614737",
+          "size_bytes": 929530648,
+          "source_bytes_read": 929530648,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28259247",
+        "source_url": "https://sdilej.cz/28259247/hot-wheels-zavod-s01e09-oci-na-vyhre-fotoproblem.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31614737",
+        "display_name": "Hot Wheels Let's Race S01E09 Eyes on the Prize / Photo Finish 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T22:22:24.167941+00:00"
       }
     },
     "204:1:1": {
@@ -1202603,7 +1202604,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T22:22:16.701548+00:00",
+  "updated_at": "2026-12-01T22:22:24.167958+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
