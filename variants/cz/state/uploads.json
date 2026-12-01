@@ -1160910,12 +1160910,6 @@
     },
     "107:1:1": {
       "episode_key": "sanitka:s1:e1",
-      "claim": {
-        "worker_id": "a80c2c4c70d241c488c883d39d023e12-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T02:44:58.944600+00:00",
-        "lease_expires_at": "2026-12-01T08:44:58.944610+00:00"
-      },
       "source": {
         "source_id": "33875296",
         "source_url": "https://sdilej.cz/33875296/sanitka-s01e01-01-1984-hd-dil-1-sd-.mp4",
@@ -1160940,22 +1160934,29 @@
         "display_name": "Sanitka S01E01 720p CZ Dabing",
         "prepared_at": "2026-12-01T02:45:27.577930+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31586573",
-        "size_bytes": 762120913
-      },
-      "transfer_receipt": {
-        "target_video_id": "31586573",
-        "size_bytes": 762120913,
-        "source_bytes_read": 762120913,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31586573",
         "source_bytes_read": 762120913,
         "elapsed_seconds": 44.654,
         "finished_at": "2026-12-01T02:46:49.326337+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31586573",
+          "size_bytes": 762120913,
+          "source_bytes_read": 762120913,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33875296",
+        "source_url": "https://sdilej.cz/33875296/sanitka-s01e01-01-1984-hd-dil-1-sd-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31586573",
+        "display_name": "Sanitka S01E01 720p CZ Dabing",
+        "uploaded_at": "2026-12-01T02:47:04.259650+00:00"
       }
     },
     "107:1:2": {
@@ -1161034,7 +1161035,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T02:46:56.238259+00:00",
+  "updated_at": "2026-12-01T02:47:04.259666+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
