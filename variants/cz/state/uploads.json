@@ -1183927,12 +1183927,6 @@
     },
     "2481:1:1": {
       "episode_key": "monstra: příběh lylea a erika menendezových:s1:e1",
-      "claim": {
-        "worker_id": "421560c1d65f4fcaa1715a588b448288-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T10:41:54.248844+00:00",
-        "lease_expires_at": "2026-12-01T16:41:54.248854+00:00"
-      },
       "source": {
         "source_id": "32513315",
         "source_url": "https://sdilej.cz/32513315/monstra-pribeh-lylea-a-erika-menendezovych-s01e01-cz-dabing-1080p.mkv",
@@ -1183956,7 +1183950,18 @@
         },
         "display_name": "Monsters: The Lyle and Erik Menendez Story S01E01 Blame It on the Rain 1080p CZ Dabing",
         "prepared_at": "2026-12-01T10:42:10.955181+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32513315:https://sdilej.cz/32513315/monstra-pribeh-lylea-a-erika-menendezovych-s01e01-cz-dabing-1080p.mkv",
+        "at": "2026-12-01T10:42:25.401969+00:00",
+        "retry_after": "2026-12-01T16:42:25.401969+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T10:42:25.402003+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1183964,7 +1183969,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T10:42:18.542790+00:00",
+  "updated_at": "2026-12-01T10:42:25.402008+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1185516,6 +1185521,14 @@
         {
           "identity": "806:1:1",
           "at": "2026-12-01T10:26:52.599638+00:00"
+        }
+      ]
+    },
+    "2481": {
+      "recent_failures": [
+        {
+          "identity": "2481:1:1",
+          "at": "2026-12-01T10:42:25.401969+00:00"
         }
       ]
     }
