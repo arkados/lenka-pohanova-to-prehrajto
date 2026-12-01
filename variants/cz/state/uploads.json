@@ -1155420,12 +1155420,6 @@
     },
     "3475:1:6": {
       "episode_key": "odhalení:s1:e6",
-      "claim": {
-        "worker_id": "b47f2fca3b464ab8af74185908aa2348-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T00:45:12.657498+00:00",
-        "lease_expires_at": "2026-12-01T06:45:12.657510+00:00"
-      },
       "source": {
         "source_id": "11760074",
         "source_url": "https://sdilej.cz/11760074/odhaleni.01x06.hdtv.cz.avi",
@@ -1155450,22 +1155444,29 @@
         "display_name": "Unmasked S01E06 SD CZ Dabing",
         "prepared_at": "2026-12-01T00:45:20.400453+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31584819",
-        "size_bytes": 510757488
-      },
-      "transfer_receipt": {
-        "target_video_id": "31584819",
-        "size_bytes": 510757488,
-        "source_bytes_read": 510757488,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31584819",
         "source_bytes_read": 510757488,
         "elapsed_seconds": 21.697,
         "finished_at": "2026-12-01T00:46:07.109155+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31584819",
+          "size_bytes": 510757488,
+          "source_bytes_read": 510757488,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11760074",
+        "source_url": "https://sdilej.cz/11760074/odhaleni.01x06.hdtv.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31584819",
+        "display_name": "Unmasked S01E06 SD CZ Dabing",
+        "uploaded_at": "2026-12-01T00:46:16.191168+00:00"
       }
     }
   },
@@ -1155474,7 +1155475,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T00:46:07.109174+00:00",
+  "updated_at": "2026-12-01T00:46:16.191186+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
