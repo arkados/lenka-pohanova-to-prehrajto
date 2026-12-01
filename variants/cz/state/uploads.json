@@ -1184003,12 +1184003,6 @@
     },
     "2481:1:7": {
       "episode_key": "monstra: příběh lylea a erika menendezových:s1:e7",
-      "claim": {
-        "worker_id": "e2e567abeb904d3484a007baf3e527eb-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T10:42:42.647874+00:00",
-        "lease_expires_at": "2026-12-01T16:42:42.647883+00:00"
-      },
       "source": {
         "source_id": "32513366",
         "source_url": "https://sdilej.cz/32513366/monstra-pribeh-lylea-a-erika-menendezovych-s01e07-cz-dabing-1080p.mkv",
@@ -1184032,7 +1184026,18 @@
         },
         "display_name": "Monsters: The Lyle and Erik Menendez Story S01E07 Showtime 1080p CZ Dabing",
         "prepared_at": "2026-12-01T10:42:57.750455+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32513366:https://sdilej.cz/32513366/monstra-pribeh-lylea-a-erika-menendezovych-s01e07-cz-dabing-1080p.mkv",
+        "at": "2026-12-01T10:43:11.921569+00:00",
+        "retry_after": "2026-12-01T16:43:11.921569+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T10:43:11.921629+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1184040,7 +1184045,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T10:43:04.658865+00:00",
+  "updated_at": "2026-12-01T10:43:11.921638+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1185604,8 +1185609,13 @@
         {
           "identity": "2481:1:6",
           "at": "2026-12-01T10:43:04.658822+00:00"
+        },
+        {
+          "identity": "2481:1:7",
+          "at": "2026-12-01T10:43:11.921569+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-01T10:53:11.921569+00:00"
     }
   }
 }
