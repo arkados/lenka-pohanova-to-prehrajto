@@ -1200134,12 +1200134,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "a25785ab0eb4406d902d6b1acbc5835a-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T20:19:33.719854+00:00",
-        "lease_expires_at": "2026-12-02T02:19:33.719863+00:00"
-      },
       "source": {
         "source_id": "32370175",
         "source_url": "https://sdilej.cz/32370175/zakazana-historie-s01e05-salamounuv-poklad-720p.mp4",
@@ -1200164,22 +1200158,29 @@
         "display_name": "Forbidden History S01E05 The Treasure of Solomon 720p CZ Dabing",
         "prepared_at": "2026-12-01T20:20:03.744238+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31611514",
-        "size_bytes": 434176771
-      },
-      "transfer_receipt": {
-        "target_video_id": "31611514",
-        "size_bytes": 434176771,
-        "source_bytes_read": 434176771,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31611514",
         "source_bytes_read": 434176771,
         "elapsed_seconds": 33.235,
         "finished_at": "2026-12-01T20:21:17.317481+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31611514",
+          "size_bytes": 434176771,
+          "source_bytes_read": 434176771,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32370175",
+        "source_url": "https://sdilej.cz/32370175/zakazana-historie-s01e05-salamounuv-poklad-720p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31611514",
+        "display_name": "Forbidden History S01E05 The Treasure of Solomon 720p CZ Dabing",
+        "uploaded_at": "2026-12-01T20:21:33.885448+00:00"
       }
     },
     "4567:1:6": {
@@ -1200568,7 +1200569,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T20:21:26.404882+00:00",
+  "updated_at": "2026-12-01T20:21:33.885462+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
