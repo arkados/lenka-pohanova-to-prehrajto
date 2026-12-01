@@ -1155397,12 +1155397,6 @@
     },
     "3475:1:4": {
       "episode_key": "odhalení:s1:e4",
-      "claim": {
-        "worker_id": "d48176ff0e284bbea53f693db83a68d2-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T00:43:55.233603+00:00",
-        "lease_expires_at": "2026-12-01T06:43:55.233612+00:00"
-      },
       "source": {
         "source_id": "11696684",
         "source_url": "https://sdilej.cz/11696684/odhaleni.01x04.1080i.hdtv.cz.mkv",
@@ -1155427,22 +1155421,29 @@
         "display_name": "Unmasked S01E04 1080p CZ Dabing",
         "prepared_at": "2026-12-01T00:44:10.717107+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31584805",
-        "size_bytes": 3334199609
-      },
-      "transfer_receipt": {
-        "target_video_id": "31584805",
-        "size_bytes": 3334199609,
-        "source_bytes_read": 3334199609,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31584805",
         "source_bytes_read": 3334199609,
         "elapsed_seconds": 352.165,
         "finished_at": "2026-12-01T00:50:28.089125+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31584805",
+          "size_bytes": 3334199609,
+          "source_bytes_read": 3334199609,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11696684",
+        "source_url": "https://sdilej.cz/11696684/odhaleni.01x04.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31584805",
+        "display_name": "Unmasked S01E04 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T00:50:49.941501+00:00"
       }
     },
     "3475:1:6": {
@@ -1155692,7 +1155693,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T00:50:43.080443+00:00",
+  "updated_at": "2026-12-01T00:50:49.941515+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
