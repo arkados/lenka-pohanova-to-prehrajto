@@ -1178314,12 +1178314,6 @@
     },
     "3725:1:2": {
       "episode_key": "zhoubná moc:s1:e2",
-      "claim": {
-        "worker_id": "478ed374df5f45e294dd32052c93f966-worker-0",
-        "run_id": "46597683954",
-        "claimed_at": "2026-12-01T08:12:17.237573+00:00",
-        "lease_expires_at": "2026-12-01T14:12:17.237582+00:00"
-      },
       "source": {
         "source_id": "33173345",
         "source_url": "https://sdilej.cz/33173345/zhoubna-moc-s01e02-cz-dabing.mkv",
@@ -1178343,7 +1178337,18 @@
         },
         "display_name": "Układ S01E02 Biznesmen, kloszard i mroczna tajemnica 720p CZ Dabing",
         "prepared_at": "2026-12-01T08:12:32.880408+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33173345:https://sdilej.cz/33173345/zhoubna-moc-s01e02-cz-dabing.mkv",
+        "at": "2026-12-01T08:12:50.381036+00:00",
+        "retry_after": "2026-12-01T14:12:50.381036+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T08:12:50.381094+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1178351,7 +1178356,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T08:12:40.297558+00:00",
+  "updated_at": "2026-12-01T08:12:50.381103+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1179881,6 +1179886,10 @@
         {
           "identity": "3725:1:1",
           "at": "2026-12-01T08:12:40.297520+00:00"
+        },
+        {
+          "identity": "3725:1:2",
+          "at": "2026-12-01T08:12:50.381036+00:00"
         }
       ]
     }
