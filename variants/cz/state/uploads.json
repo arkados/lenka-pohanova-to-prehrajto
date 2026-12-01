@@ -1198898,12 +1198898,6 @@
     },
     "5461:1:4": {
       "episode_key": "ovečky boží:s1:e4",
-      "claim": {
-        "worker_id": "3cb6b91d66f2455682753e2dc48cde70-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T18:16:19.393536+00:00",
-        "lease_expires_at": "2026-12-02T00:16:19.393547+00:00"
-      },
       "source": {
         "source_id": "33752303",
         "source_url": "https://sdilej.cz/33752303/ovecky-bozi-s01e04-04-2019-cz-dab-1080p-zmrtvychvstani.mp4",
@@ -1198929,22 +1198923,29 @@
         "display_name": "Lambs of God S01E04 Resurrection 1080p CZ Dabing",
         "prepared_at": "2026-12-01T18:16:28.092250+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31608537",
-        "size_bytes": 1926299432
-      },
-      "transfer_receipt": {
-        "target_video_id": "31608537",
-        "size_bytes": 1926299432,
-        "source_bytes_read": 1926299432,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31608537",
         "source_bytes_read": 1926299432,
         "elapsed_seconds": 145.947,
         "finished_at": "2026-12-01T18:19:36.809809+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31608537",
+          "size_bytes": 1926299432,
+          "source_bytes_read": 1926299432,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33752303",
+        "source_url": "https://sdilej.cz/33752303/ovecky-bozi-s01e04-04-2019-cz-dab-1080p-zmrtvychvstani.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31608537",
+        "display_name": "Lambs of God S01E04 Resurrection 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T18:19:54.980126+00:00"
       }
     }
   },
@@ -1198953,7 +1198954,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T18:19:46.920218+00:00",
+  "updated_at": "2026-12-01T18:19:54.980144+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
