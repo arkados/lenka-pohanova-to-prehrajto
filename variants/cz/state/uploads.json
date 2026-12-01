@@ -1200081,12 +1200081,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "0ff7531229f04203b1d22720ebd41932-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T20:06:53.424611+00:00",
-        "lease_expires_at": "2026-12-02T02:06:53.424630+00:00"
-      },
       "source": {
         "source_id": "33924856",
         "source_url": "https://sdilej.cz/33924856/2.socky.s01e02..1080p..cz..a-rozchodova-scena.mkv",
@@ -1200111,22 +1200105,29 @@
         "display_name": "2 Broke Girls S01E02 And the Break-up Scene 1080p CZ Dabing",
         "prepared_at": "2026-12-01T20:07:33.911133+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31611209",
-        "size_bytes": 400375359
-      },
-      "transfer_receipt": {
-        "target_video_id": "31611209",
-        "size_bytes": 400375359,
-        "source_bytes_read": 400375359,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31611209",
         "source_bytes_read": 400375359,
         "elapsed_seconds": 32.986,
         "finished_at": "2026-12-01T20:08:49.091577+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31611209",
+          "size_bytes": 400375359,
+          "source_bytes_read": 400375359,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33924856",
+        "source_url": "https://sdilej.cz/33924856/2.socky.s01e02..1080p..cz..a-rozchodova-scena.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31611209",
+        "display_name": "2 Broke Girls S01E02 And the Break-up Scene 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T20:09:06.233279+00:00"
       }
     }
   },
@@ -1200135,7 +1200136,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T20:08:57.251630+00:00",
+  "updated_at": "2026-12-01T20:09:06.233295+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
