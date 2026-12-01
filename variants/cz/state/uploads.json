@@ -1196987,12 +1196987,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "3f26ce5abafd4c2e8dfa327705cc66e3-worker-0",
-        "run_id": "46639868618",
-        "claimed_at": "2026-12-01T17:20:42.216957+00:00",
-        "lease_expires_at": "2026-12-01T23:20:42.216970+00:00"
-      },
       "source": {
         "source_id": "32379795",
         "source_url": "https://sdilej.cz/32379795/dva-a-pul-chlapa-2004-s01e16-czdab-1080p-to-byly-sliny-alane.mkv",
@@ -1197017,22 +1197011,29 @@
         "display_name": "Two and a Half Men S01E16 That Was Saliva, Alan 1080p CZ Dabing",
         "prepared_at": "2026-12-01T17:21:00.106288+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31606934",
-        "size_bytes": 338354798
-      },
-      "transfer_receipt": {
-        "target_video_id": "31606934",
-        "size_bytes": 338354798,
-        "source_bytes_read": 338354798,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31606934",
         "source_bytes_read": 338354798,
         "elapsed_seconds": 26.023,
         "finished_at": "2026-12-01T17:22:13.526230+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31606934",
+          "size_bytes": 338354798,
+          "source_bytes_read": 338354798,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32379795",
+        "source_url": "https://sdilej.cz/32379795/dva-a-pul-chlapa-2004-s01e16-czdab-1080p-to-byly-sliny-alane.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31606934",
+        "display_name": "Two and a Half Men S01E16 That Was Saliva, Alan 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T17:22:31.869605+00:00"
       }
     },
     "5461:1:2": {
@@ -1197398,7 +1197399,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T17:22:22.438826+00:00",
+  "updated_at": "2026-12-01T17:22:31.869622+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
