@@ -1171314,12 +1171314,6 @@
     },
     "9815:1:5": {
       "episode_key": "croodsovi - rodinný strom:s1:e5",
-      "claim": {
-        "worker_id": "2cb3073bef774db392a9ea837205e5a2-worker-0",
-        "run_id": "46571394886",
-        "claimed_at": "2026-12-01T05:55:32.733707+00:00",
-        "lease_expires_at": "2026-12-01T11:55:32.733712+00:00"
-      },
       "source": {
         "source_id": "32659479",
         "source_url": "https://sdilej.cz/32659479/croodsovi-rodinny-strom-s01e05-cz-dabing.mkv",
@@ -1171343,7 +1171337,18 @@
         },
         "display_name": "The Croods: Family Tree S01E05 Parental Stridence SD CZ Dabing",
         "prepared_at": "2026-12-01T05:55:45.935207+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32659479:https://sdilej.cz/32659479/croodsovi-rodinny-strom-s01e05-cz-dabing.mkv",
+        "at": "2026-12-01T05:55:58.290008+00:00",
+        "retry_after": "2026-12-01T11:55:58.290008+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T05:55:58.290064+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1171351,7 +1171356,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T05:55:52.572073+00:00",
+  "updated_at": "2026-12-01T05:55:58.290069+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1172850,19 +1172855,19 @@
     "9815": {
       "recent_failures": [
         {
-          "identity": "9815:1:2",
-          "at": "2026-12-01T05:54:58.037285+00:00"
-        },
-        {
           "identity": "9815:1:3",
           "at": "2026-12-01T05:55:25.941283+00:00"
         },
         {
           "identity": "9815:1:4",
           "at": "2026-12-01T05:55:52.572000+00:00"
+        },
+        {
+          "identity": "9815:1:5",
+          "at": "2026-12-01T05:55:58.290008+00:00"
         }
       ],
-      "retry_after": "2026-12-01T06:05:52.572000+00:00"
+      "retry_after": "2026-12-01T06:05:58.290008+00:00"
     }
   }
 }
