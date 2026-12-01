@@ -1200893,12 +1200893,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "23e5909ca6264fbca4ead3be795de28f-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T21:14:37.147600+00:00",
-        "lease_expires_at": "2026-12-02T03:14:37.147607+00:00"
-      },
       "source": {
         "source_id": "33925184",
         "source_url": "https://sdilej.cz/33925184/2.socky.s01e18..1080p..cz..a-zastoje-na-jednu-noc.mkv",
@@ -1200923,22 +1200917,29 @@
         "display_name": "2 Broke Girls S01E18 And the One-Night Stands 1080p CZ Dabing",
         "prepared_at": "2026-12-01T21:14:57.447857+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31612957",
-        "size_bytes": 359839014
-      },
-      "transfer_receipt": {
-        "target_video_id": "31612957",
-        "size_bytes": 359839014,
-        "source_bytes_read": 359839014,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31612957",
         "source_bytes_read": 359839014,
         "elapsed_seconds": 43.088,
         "finished_at": "2026-12-01T21:16:34.425837+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31612957",
+          "size_bytes": 359839014,
+          "source_bytes_read": 359839014,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33925184",
+        "source_url": "https://sdilej.cz/33925184/2.socky.s01e18..1080p..cz..a-zastoje-na-jednu-noc.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31612957",
+        "display_name": "2 Broke Girls S01E18 And the One-Night Stands 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T21:16:56.003550+00:00"
       }
     },
     "562:1:16": {
@@ -1201315,7 +1201316,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T21:16:45.859676+00:00",
+  "updated_at": "2026-12-01T21:16:56.003563+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
