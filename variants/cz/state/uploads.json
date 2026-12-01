@@ -1198444,12 +1198444,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "4be2390cbc8546e18d0477518589dea2-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T19:06:44.605963+00:00",
-        "lease_expires_at": "2026-12-02T01:06:44.605975+00:00"
-      },
       "source": {
         "source_id": "28778878",
         "source_url": "https://sdilej.cz/28778878/kamenak.s01e06.mkv",
@@ -1198474,22 +1198468,29 @@
         "display_name": "Kameňák S01E06 Zápas 1080p CZ Dabing",
         "prepared_at": "2026-12-01T19:07:27.019320+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31609712",
-        "size_bytes": 2094272139
-      },
-      "transfer_receipt": {
-        "target_video_id": "31609712",
-        "size_bytes": 2094272139,
-        "source_bytes_read": 2094272139,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31609712",
         "source_bytes_read": 2094272139,
         "elapsed_seconds": 200.999,
         "finished_at": "2026-12-01T19:11:48.785710+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31609712",
+          "size_bytes": 2094272139,
+          "source_bytes_read": 2094272139,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28778878",
+        "source_url": "https://sdilej.cz/28778878/kamenak.s01e06.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31609712",
+        "display_name": "Kameňák S01E06 Zápas 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T19:12:19.183437+00:00"
       }
     },
     "319:1:5": {
@@ -1199516,7 +1199517,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T19:12:10.195011+00:00",
+  "updated_at": "2026-12-01T19:12:19.183455+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
