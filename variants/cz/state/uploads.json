@@ -1196919,12 +1196919,6 @@
     },
     "3823:1:2": {
       "episode_key": "hrubá kůže:s1:e2",
-      "claim": {
-        "worker_id": "bc471e1999c1407c9c0e2fc7aa988793-worker-0",
-        "run_id": "46639868618",
-        "claimed_at": "2026-12-01T17:06:58.399822+00:00",
-        "lease_expires_at": "2026-12-01T23:06:58.399838+00:00"
-      },
       "source": {
         "source_id": "13960017",
         "source_url": "https://sdilej.cz/13960017/hruba.kuze.01x02.1080i.h265.hdtv.cz.mkv",
@@ -1196949,22 +1196943,29 @@
         "display_name": "Barkskins S01E02 The Turtle King 1080p CZ Dabing",
         "prepared_at": "2026-12-01T17:07:16.840827+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31606481",
-        "size_bytes": 567244003
-      },
-      "transfer_receipt": {
-        "target_video_id": "31606481",
-        "size_bytes": 567244003,
-        "source_bytes_read": 567244003,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31606481",
         "source_bytes_read": 567244003,
         "elapsed_seconds": 35.938,
         "finished_at": "2026-12-01T17:08:31.806759+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31606481",
+          "size_bytes": 567244003,
+          "source_bytes_read": 567244003,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13960017",
+        "source_url": "https://sdilej.cz/13960017/hruba.kuze.01x02.1080i.h265.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31606481",
+        "display_name": "Barkskins S01E02 The Turtle King 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T17:08:42.464043+00:00"
       }
     }
   },
@@ -1196973,7 +1196974,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T17:08:31.806780+00:00",
+  "updated_at": "2026-12-01T17:08:42.464062+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
