@@ -1160691,12 +1160691,6 @@
     },
     "8134:1:3": {
       "episode_key": "titanik: příběhy z hlubin:s1:e3",
-      "claim": {
-        "worker_id": "00030b0f0ba349ee9a7653df7da1e64f-worker-0",
-        "run_id": "46528021148",
-        "claimed_at": "2026-12-01T02:38:17.091654+00:00",
-        "lease_expires_at": "2026-12-01T08:38:17.091667+00:00"
-      },
       "source": {
         "source_id": "31650093",
         "source_url": "https://sdilej.cz/31650093/titanik-pribehy-z-hlubin-s01e03-2018-dokumentarni-czdab.mp4",
@@ -1160721,22 +1160715,29 @@
         "display_name": "Titanic: Stories from the Deep S01E03 Mystery and Anger 1080p CZ Dabing",
         "prepared_at": "2026-12-01T02:38:41.754277+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31586484",
-        "size_bytes": 1104850629
-      },
-      "transfer_receipt": {
-        "target_video_id": "31586484",
-        "size_bytes": 1104850629,
-        "source_bytes_read": 1104850629,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31586484",
         "source_bytes_read": 1104850629,
         "elapsed_seconds": 161.118,
         "finished_at": "2026-12-01T02:42:00.461263+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31586484",
+          "size_bytes": 1104850629,
+          "source_bytes_read": 1104850629,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31650093",
+        "source_url": "https://sdilej.cz/31650093/titanik-pribehy-z-hlubin-s01e03-2018-dokumentarni-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31586484",
+        "display_name": "Titanic: Stories from the Deep S01E03 Mystery and Anger 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T02:42:10.393035+00:00"
       }
     }
   },
@@ -1160745,7 +1160746,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T02:42:00.461287+00:00",
+  "updated_at": "2026-12-01T02:42:10.393049+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
