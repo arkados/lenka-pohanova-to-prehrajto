@@ -1200790,12 +1200790,12 @@
     },
     "1120:1:2": {
       "episode_key": "živí mrtví: počátek konce:s1:e2",
-      "claim": {
-        "worker_id": "f1f0918e7f494094931983a6de59a22c-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T20:43:47.834733+00:00",
-        "lease_expires_at": "2026-12-02T02:43:47.834758+00:00"
-      }
+      "attempts": [
+        {
+          "at": "2026-12-01T20:45:44.961060+00:00",
+          "error": "RetryError"
+        }
+      ]
     }
   },
   "binding": {
@@ -1200803,7 +1200803,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T20:45:37.446630+00:00",
+  "updated_at": "2026-12-01T20:45:44.961079+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
