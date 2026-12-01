@@ -1187998,12 +1187998,6 @@
     },
     "770:1:4": {
       "episode_key": "hagen: v údolí nibelungů:s1:e4",
-      "claim": {
-        "worker_id": "bb1e1afc05444c69b02955d1cbc4f8d6-worker-0",
-        "run_id": "46631026881",
-        "claimed_at": "2026-12-01T12:51:49.568925+00:00",
-        "lease_expires_at": "2026-12-01T18:51:49.568933+00:00"
-      },
       "source": {
         "source_id": "32815638",
         "source_url": "https://sdilej.cz/32815638/hagen-v-udoli-nibelungu-s01e04-cz-dabing-1080p.mkv",
@@ -1188027,7 +1188021,18 @@
         },
         "display_name": "Die Nibelungen - Kampf der Königreiche S01E04 1080p CZ Dabing",
         "prepared_at": "2026-12-01T12:52:00.127779+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32815638:https://sdilej.cz/32815638/hagen-v-udoli-nibelungu-s01e04-cz-dabing-1080p.mkv",
+        "at": "2026-12-01T12:52:10.274843+00:00",
+        "retry_after": "2026-12-01T18:52:10.274843+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T12:52:10.274876+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1188035,7 +1188040,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T12:52:00.127797+00:00",
+  "updated_at": "2026-12-01T12:52:10.274882+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1189590,6 +1189595,14 @@
         }
       ],
       "retry_after": "2026-12-01T10:53:11.921569+00:00"
+    },
+    "770": {
+      "recent_failures": [
+        {
+          "identity": "770:1:4",
+          "at": "2026-12-01T12:52:10.274843+00:00"
+        }
+      ]
     }
   }
 }
