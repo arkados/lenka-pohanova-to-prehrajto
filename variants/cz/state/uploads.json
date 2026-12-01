@@ -1154109,12 +1154109,6 @@
     },
     "8851:1:1": {
       "episode_key": "útok na londýn: hon na atentátníky ze 7. července:s1:e1",
-      "claim": {
-        "worker_id": "181808797aae4a0abcc8abafacdb2c70-worker-0",
-        "run_id": "46509382321",
-        "claimed_at": "2026-12-01T00:12:03.745465+00:00",
-        "lease_expires_at": "2026-12-01T06:12:03.745474+00:00"
-      },
       "source": {
         "source_id": "32778695",
         "source_url": "https://sdilej.cz/32778695/utok-na-londyn-hon-na-atentatniky-ze-7.-cervence-s01e01-cz-dabing.mkv",
@@ -1154138,7 +1154132,18 @@
         },
         "display_name": "Attack on London: Hunting the 7/7 Bombers S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-01T00:12:34.373537+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32778695:https://sdilej.cz/32778695/utok-na-londyn-hon-na-atentatniky-ze-7.-cervence-s01e01-cz-dabing.mkv",
+        "at": "2026-12-01T00:12:50.320436+00:00",
+        "retry_after": "2026-12-01T06:12:50.320436+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-01T00:12:50.320477+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1154146,7 +1154151,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T00:12:42.096093+00:00",
+  "updated_at": "2026-12-01T00:12:50.320483+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1155618,6 +1155623,14 @@
         {
           "identity": "2686:1:1",
           "at": "2026-11-30T22:26:01.594903+00:00"
+        }
+      ]
+    },
+    "8851": {
+      "recent_failures": [
+        {
+          "identity": "8851:1:1",
+          "at": "2026-12-01T00:12:50.320436+00:00"
         }
       ]
     }
