@@ -1171659,12 +1171659,6 @@
     },
     "2187:1:3": {
       "episode_key": "mamon:s1:e3",
-      "claim": {
-        "worker_id": "9a243b2563fe4ef9a49ce10d8532cdcf-worker-0",
-        "run_id": "46571394886",
-        "claimed_at": "2026-12-01T06:01:40.332824+00:00",
-        "lease_expires_at": "2026-12-01T12:01:40.332828+00:00"
-      },
       "source": {
         "source_id": "17191487",
         "source_url": "https://sdilej.cz/17191487/mamon-2015-s01e03-ohen-cz-dabing.mkv",
@@ -1171689,22 +1171683,29 @@
         "display_name": "Mammon S01E03 Nedstigningen 1080p CZ Dabing",
         "prepared_at": "2026-12-01T06:02:06.706163+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31589399",
-        "size_bytes": 932670252
-      },
-      "transfer_receipt": {
-        "target_video_id": "31589399",
-        "size_bytes": 932670252,
-        "source_bytes_read": 932670252,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31589399",
         "source_bytes_read": 932670252,
         "elapsed_seconds": 53.671,
         "finished_at": "2026-12-01T06:03:38.645254+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31589399",
+          "size_bytes": 932670252,
+          "source_bytes_read": 932670252,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "17191487",
+        "source_url": "https://sdilej.cz/17191487/mamon-2015-s01e03-ohen-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31589399",
+        "display_name": "Mammon S01E03 Nedstigningen 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T06:03:56.973978+00:00"
       }
     },
     "2187:1:4": {
@@ -1171796,7 +1171797,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T06:03:50.643690+00:00",
+  "updated_at": "2026-12-01T06:03:56.973993+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
