@@ -1199951,12 +1199951,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "bd964c25fadd414dae7403a3a57f951a-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T20:19:02.877067+00:00",
-        "lease_expires_at": "2026-12-02T02:19:02.877076+00:00"
-      },
       "source": {
         "source_id": "32370172",
         "source_url": "https://sdilej.cz/32370172/zakazana-historie-s01e04-zahada-obru-720p.mp4",
@@ -1199981,22 +1199975,29 @@
         "display_name": "Forbidden History S01E04 The Mystery of the Giants 720p CZ Dabing",
         "prepared_at": "2026-12-01T20:19:19.337703+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31611499",
-        "size_bytes": 450408440
-      },
-      "transfer_receipt": {
-        "target_video_id": "31611499",
-        "size_bytes": 450408440,
-        "source_bytes_read": 450408440,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31611499",
         "source_bytes_read": 450408440,
         "elapsed_seconds": 37.87,
         "finished_at": "2026-12-01T20:20:49.044172+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31611499",
+          "size_bytes": 450408440,
+          "source_bytes_read": 450408440,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32370172",
+        "source_url": "https://sdilej.cz/32370172/zakazana-historie-s01e04-zahada-obru-720p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31611499",
+        "display_name": "Forbidden History S01E04 The Mystery of the Giants 720p CZ Dabing",
+        "uploaded_at": "2026-12-01T20:20:59.449295+00:00"
       }
     },
     "4567:1:3": {
@@ -1200524,7 +1200525,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T20:20:49.044191+00:00",
+  "updated_at": "2026-12-01T20:20:59.449308+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
