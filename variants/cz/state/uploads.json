@@ -1201021,12 +1201021,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "bba95c8285cd409993f23dc87dea0063-worker-0",
-        "run_id": "46709155469",
-        "claimed_at": "2026-12-01T21:16:03.378484+00:00",
-        "lease_expires_at": "2026-12-02T03:16:03.378492+00:00"
-      },
       "source": {
         "source_id": "33925185",
         "source_url": "https://sdilej.cz/33925185/2.socky.s01e19..1080p..cz..a-jarni.mkv",
@@ -1201051,22 +1201045,29 @@
         "display_name": "2 Broke Girls S01E19 And the Spring Break 1080p CZ Dabing",
         "prepared_at": "2026-12-01T21:16:16.514592+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31612992",
-        "size_bytes": 412360825
-      },
-      "transfer_receipt": {
-        "target_video_id": "31612992",
-        "size_bytes": 412360825,
-        "source_bytes_read": 412360825,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31612992",
         "source_bytes_read": 412360825,
         "elapsed_seconds": 35.978,
         "finished_at": "2026-12-01T21:18:05.442441+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31612992",
+          "size_bytes": 412360825,
+          "source_bytes_read": 412360825,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33925185",
+        "source_url": "https://sdilej.cz/33925185/2.socky.s01e19..1080p..cz..a-jarni.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31612992",
+        "display_name": "2 Broke Girls S01E19 And the Spring Break 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T21:18:22.427014+00:00"
       }
     },
     "562:1:20": {
@@ -1201336,7 +1201337,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T21:18:13.789373+00:00",
+  "updated_at": "2026-12-01T21:18:22.427028+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
