@@ -1171608,12 +1171608,6 @@
     },
     "2187:1:2": {
       "episode_key": "mamon:s1:e2",
-      "claim": {
-        "worker_id": "79c4235985ed4a4c820d1d3d668a7724-worker-0",
-        "run_id": "46571394886",
-        "claimed_at": "2026-12-01T06:01:18.896084+00:00",
-        "lease_expires_at": "2026-12-01T12:01:18.896087+00:00"
-      },
       "source": {
         "source_id": "17226296",
         "source_url": "https://sdilej.cz/17226296/mamon-2015-s01e02-abraham-cz-dabing.mkv",
@@ -1171638,22 +1171632,29 @@
         "display_name": "Mammon S01E02 Oppvåkningen 1080p CZ Dabing",
         "prepared_at": "2026-12-01T06:01:32.966396+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31589391",
-        "size_bytes": 889465332
-      },
-      "transfer_receipt": {
-        "target_video_id": "31589391",
-        "size_bytes": 889465332,
-        "source_bytes_read": 889465332,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31589391",
         "source_bytes_read": 889465332,
         "elapsed_seconds": 57.832,
         "finished_at": "2026-12-01T06:03:04.537491+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31589391",
+          "size_bytes": 889465332,
+          "source_bytes_read": 889465332,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "17226296",
+        "source_url": "https://sdilej.cz/17226296/mamon-2015-s01e02-abraham-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31589391",
+        "display_name": "Mammon S01E02 Oppvåkningen 1080p CZ Dabing",
+        "uploaded_at": "2026-12-01T06:03:14.229279+00:00"
       }
     },
     "2187:1:3": {
@@ -1171736,7 +1171737,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-01T06:03:04.537618+00:00",
+  "updated_at": "2026-12-01T06:03:14.229294+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
