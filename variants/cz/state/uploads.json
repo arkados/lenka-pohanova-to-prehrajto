@@ -1220623,12 +1220623,6 @@
     },
     "2181:1:4": {
       "episode_key": "magnum p.i:s1:e4",
-      "claim": {
-        "worker_id": "42bf4a3a9f194adb8809a8b0a57d33fd-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T05:28:28.648550+00:00",
-        "lease_expires_at": "2026-12-02T11:28:28.648565+00:00"
-      },
       "source": {
         "source_id": "32859828",
         "source_url": "https://sdilej.cz/32859828/magnum-p.i.-s01e04-sest-obrazu-jeden-ram.mp4",
@@ -1220653,22 +1220647,29 @@
         "display_name": "Magnum P.I. S01E04 Six Paintings, One Frame 1080p CZ Dabing",
         "prepared_at": "2026-12-02T05:28:46.241143+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31630380",
-        "size_bytes": 2468705244
-      },
-      "transfer_receipt": {
-        "target_video_id": "31630380",
-        "size_bytes": 2468705244,
-        "source_bytes_read": 2468705244,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31630380",
         "source_bytes_read": 2468705244,
         "elapsed_seconds": 210.263,
         "finished_at": "2026-12-02T05:33:12.038786+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31630380",
+          "size_bytes": 2468705244,
+          "source_bytes_read": 2468705244,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32859828",
+        "source_url": "https://sdilej.cz/32859828/magnum-p.i.-s01e04-sest-obrazu-jeden-ram.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31630380",
+        "display_name": "Magnum P.I. S01E04 Six Paintings, One Frame 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T05:33:21.988251+00:00"
       }
     },
     "2181:1:6": {
@@ -1220714,7 +1220715,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T05:33:12.038805+00:00",
+  "updated_at": "2026-12-02T05:33:21.988266+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
