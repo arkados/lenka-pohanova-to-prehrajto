@@ -1222338,12 +1222338,6 @@
     },
     "3445:1:2": {
       "episode_key": "zpátky z chladu:s1:e2",
-      "claim": {
-        "worker_id": "67411247261543d6906e4cc7fdd0eb27-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T06:14:38.636757+00:00",
-        "lease_expires_at": "2026-12-02T12:14:38.636770+00:00"
-      },
       "source": {
         "source_id": "25033483",
         "source_url": "https://sdilej.cz/25033483/zpatky-z-chladu-s01e02-nevesta.mkv",
@@ -1222368,22 +1222362,29 @@
         "display_name": "In From the Cold S01E02 The Bride 1080p CZ Dabing",
         "prepared_at": "2026-12-02T06:14:56.208869+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31631626",
-        "size_bytes": 1185858663
-      },
-      "transfer_receipt": {
-        "target_video_id": "31631626",
-        "size_bytes": 1185858663,
-        "source_bytes_read": 1185858663,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31631626",
         "source_bytes_read": 1185858663,
         "elapsed_seconds": 64.173,
         "finished_at": "2026-12-02T06:16:41.217175+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31631626",
+          "size_bytes": 1185858663,
+          "source_bytes_read": 1185858663,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25033483",
+        "source_url": "https://sdilej.cz/25033483/zpatky-z-chladu-s01e02-nevesta.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31631626",
+        "display_name": "In From the Cold S01E02 The Bride 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T06:16:55.986062+00:00"
       }
     }
   },
@@ -1222392,7 +1222393,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T06:16:41.217193+00:00",
+  "updated_at": "2026-12-02T06:16:55.986078+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
