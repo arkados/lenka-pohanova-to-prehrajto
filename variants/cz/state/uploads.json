@@ -1237645,12 +1237645,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "fb79b88b844a4efb9e3b8ea8238108bf-worker-0",
-        "run_id": "46946852799",
-        "claimed_at": "2026-12-02T21:13:33.969785+00:00",
-        "lease_expires_at": "2026-12-03T03:13:33.969801+00:00"
-      },
       "source": {
         "source_id": "22750561",
         "source_url": "https://sdilej.cz/22750561/dabel-v-ohiu-s01e06-cz-1080p.mkv",
@@ -1237675,22 +1237669,29 @@
         "display_name": "Devil in Ohio S01E06 My Love and I 1080p CZ Dabing",
         "prepared_at": "2026-12-02T21:13:56.863409+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31660393",
-        "size_bytes": 1515571584
-      },
-      "transfer_receipt": {
-        "target_video_id": "31660393",
-        "size_bytes": 1515571584,
-        "source_bytes_read": 1515571584,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31660393",
         "source_bytes_read": 1515571584,
         "elapsed_seconds": 255.123,
         "finished_at": "2026-12-02T21:18:55.930404+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31660393",
+          "size_bytes": 1515571584,
+          "source_bytes_read": 1515571584,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22750561",
+        "source_url": "https://sdilej.cz/22750561/dabel-v-ohiu-s01e06-cz-1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31660393",
+        "display_name": "Devil in Ohio S01E06 My Love and I 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T21:19:28.543722+00:00"
       }
     },
     "329:1:1": {
@@ -1238074,7 +1238075,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T21:19:20.273117+00:00",
+  "updated_at": "2026-12-02T21:19:28.543741+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
