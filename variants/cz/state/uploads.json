@@ -1234919,12 +1234919,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "c929e935ad4e4c94aff8c13231507782-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T16:57:58.940684+00:00",
-        "lease_expires_at": "2026-12-02T22:57:58.940691+00:00"
-      },
       "source": {
         "source_id": "32953203",
         "source_url": "https://sdilej.cz/32953203/zeme-hrichu-s01e03-003-2026-fhd-bratri-s-.mp4",
@@ -1234949,22 +1234943,29 @@
         "display_name": "Synden S01E03 Bröder 1080p CZ Dabing",
         "prepared_at": "2026-12-02T16:59:39.116492+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31652537",
-        "size_bytes": 850036514
-      },
-      "transfer_receipt": {
-        "target_video_id": "31652537",
-        "size_bytes": 850036514,
-        "source_bytes_read": 850036514,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31652537",
         "source_bytes_read": 850036514,
         "elapsed_seconds": 247.343,
         "finished_at": "2026-12-02T17:04:15.021517+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31652537",
+          "size_bytes": 850036514,
+          "source_bytes_read": 850036514,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32953203",
+        "source_url": "https://sdilej.cz/32953203/zeme-hrichu-s01e03-003-2026-fhd-bratri-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31652537",
+        "display_name": "Synden S01E03 Bröder 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T17:04:31.728577+00:00"
       }
     },
     "395:1:5": {
@@ -1235054,7 +1235055,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T17:04:15.021554+00:00",
+  "updated_at": "2026-12-02T17:04:31.728595+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
