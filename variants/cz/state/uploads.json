@@ -1210638,12 +1210638,6 @@
     },
     "715:1:1": {
       "episode_key": "cashero: síla peněz:s1:e1",
-      "claim": {
-        "worker_id": "b3c96f312f9045c1a147748f96269880-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T02:11:52.210025+00:00",
-        "lease_expires_at": "2026-12-02T08:11:52.210033+00:00"
-      },
       "source": {
         "source_id": "35024516",
         "source_url": "https://sdilej.cz/35024516/cashero-sila-penez-s01e01-cz-dabing.mkv",
@@ -1210667,7 +1210661,18 @@
         },
         "display_name": "KaeSyeoLo S01E01 1Hwa 1080p CZ Dabing",
         "prepared_at": "2026-12-02T02:12:18.019228+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35024516:https://sdilej.cz/35024516/cashero-sila-penez-s01e01-cz-dabing.mkv",
+        "at": "2026-12-02T02:12:40.429730+00:00",
+        "retry_after": "2026-12-02T08:12:40.429730+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T02:12:40.429766+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2349:1:1": {
       "episode_key": "jake a tlusťoch:s1:e1",
@@ -1210717,7 +1210722,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T02:12:33.207982+00:00",
+  "updated_at": "2026-12-02T02:12:40.429771+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1212312,6 +1212317,14 @@
         {
           "identity": "621:1:1",
           "at": "2026-12-02T00:29:47.107246+00:00"
+        }
+      ]
+    },
+    "715": {
+      "recent_failures": [
+        {
+          "identity": "715:1:1",
+          "at": "2026-12-02T02:12:40.429730+00:00"
         }
       ]
     }
