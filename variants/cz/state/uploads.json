@@ -1236628,12 +1236628,6 @@
     },
     "2543:1:9": {
       "episode_key": "kravaťáci la:s1:e9",
-      "claim": {
-        "worker_id": "c960af7125634b7ca315c166e4c60811-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T18:13:17.495674+00:00",
-        "lease_expires_at": "2026-12-03T00:13:17.495685+00:00"
-      },
       "source": {
         "source_id": "33160622",
         "source_url": "https://sdilej.cz/33160622/kravataci-la-s01e09-cz-dabing.mkv",
@@ -1236657,7 +1236651,18 @@
         },
         "display_name": "Suits LA S01E09 Bat Signal 1080p CZ Dabing",
         "prepared_at": "2026-12-02T18:13:51.566261+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33160622:https://sdilej.cz/33160622/kravataci-la-s01e09-cz-dabing.mkv",
+        "at": "2026-12-02T18:14:08.117449+00:00",
+        "retry_after": "2026-12-03T00:14:08.117449+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T18:14:08.127377+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1236665,7 +1236670,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T18:13:59.723330+00:00",
+  "updated_at": "2026-12-02T18:14:08.127389+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1238366,19 +1238371,19 @@
     "2543": {
       "recent_failures": [
         {
-          "identity": "2543:1:4",
-          "at": "2026-12-02T18:12:47.875374+00:00"
-        },
-        {
           "identity": "2543:1:5",
           "at": "2026-12-02T18:12:57.342348+00:00"
         },
         {
           "identity": "2543:1:7",
           "at": "2026-12-02T18:13:59.723260+00:00"
+        },
+        {
+          "identity": "2543:1:9",
+          "at": "2026-12-02T18:14:08.117449+00:00"
         }
       ],
-      "retry_after": "2026-12-02T18:23:59.723260+00:00"
+      "retry_after": "2026-12-02T18:24:08.117449+00:00"
     }
   }
 }
