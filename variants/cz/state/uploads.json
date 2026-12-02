@@ -1237697,12 +1237697,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "4a02255302e6406ba009b6dd121e93cd-worker-0",
-        "run_id": "46946852799",
-        "claimed_at": "2026-12-02T21:06:01.300926+00:00",
-        "lease_expires_at": "2026-12-03T03:06:01.300954+00:00"
-      },
       "source": {
         "source_id": "26952073",
         "source_url": "https://sdilej.cz/26952073/dabel-v-ohiu-s01e07-moci-krve-cz-dab-2022.mkv",
@@ -1237727,22 +1237721,29 @@
         "display_name": "Devil in Ohio S01E07 By Blood 1080p CZ Dabing",
         "prepared_at": "2026-12-02T21:06:09.946216+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31660032",
-        "size_bytes": 735376138
-      },
-      "transfer_receipt": {
-        "target_video_id": "31660032",
-        "size_bytes": 735376138,
-        "source_bytes_read": 735376138,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31660032",
         "source_bytes_read": 735376138,
         "elapsed_seconds": 71.325,
         "finished_at": "2026-12-02T21:07:57.429761+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31660032",
+          "size_bytes": 735376138,
+          "source_bytes_read": 735376138,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26952073",
+        "source_url": "https://sdilej.cz/26952073/dabel-v-ohiu-s01e07-moci-krve-cz-dab-2022.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31660032",
+        "display_name": "Devil in Ohio S01E07 By Blood 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T21:08:08.828777+00:00"
       }
     },
     "3960:1:8": {
@@ -1237794,7 +1237795,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T21:07:57.429779+00:00",
+  "updated_at": "2026-12-02T21:08:08.828800+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
