@@ -1226104,12 +1226104,6 @@
     },
     "1000:1:1": {
       "episode_key": "odvrácení:s1:e1",
-      "claim": {
-        "worker_id": "f19f4331ab48414295b4373d49d3aab9-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T07:49:16.126757+00:00",
-        "lease_expires_at": "2026-12-02T13:49:16.126767+00:00"
-      },
       "source": {
         "source_id": "34716262",
         "source_url": "https://sdilej.cz/34716262/odvraceni-s01e01-2026-1080p-ac3-cz.mkv",
@@ -1226134,22 +1226128,29 @@
         "display_name": "Unchosen S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-02T07:49:25.126912+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31634442",
-        "size_bytes": 1061852936
-      },
-      "transfer_receipt": {
-        "target_video_id": "31634442",
-        "size_bytes": 1061852936,
-        "source_bytes_read": 1061852936,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31634442",
         "source_bytes_read": 1061852936,
         "elapsed_seconds": 207.676,
         "finished_at": "2026-12-02T07:53:36.975334+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31634442",
+          "size_bytes": 1061852936,
+          "source_bytes_read": 1061852936,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34716262",
+        "source_url": "https://sdilej.cz/34716262/odvraceni-s01e01-2026-1080p-ac3-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31634442",
+        "display_name": "Unchosen S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T07:53:47.516129+00:00"
       }
     },
     "1000:1:2": {
@@ -1226283,7 +1226284,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T07:53:36.975354+00:00",
+  "updated_at": "2026-12-02T07:53:47.516144+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
