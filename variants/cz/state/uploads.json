@@ -1236904,12 +1236904,6 @@
     },
     "2543:1:12": {
       "episode_key": "kravaťáci la:s1:e12",
-      "claim": {
-        "worker_id": "038bcf69210640869804aa245a3f10f7-worker-0",
-        "run_id": "46946852799",
-        "claimed_at": "2026-12-02T19:09:31.128235+00:00",
-        "lease_expires_at": "2026-12-03T01:09:31.128249+00:00"
-      },
       "source": {
         "source_id": "33160718",
         "source_url": "https://sdilej.cz/33160718/kravataci-la-s01e12-cz-dabing.mkv",
@@ -1236933,7 +1236927,18 @@
         },
         "display_name": "Suits LA S01E12 Angry Sylvester 1080p CZ Dabing",
         "prepared_at": "2026-12-02T19:09:53.065433+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33160718:https://sdilej.cz/33160718/kravataci-la-s01e12-cz-dabing.mkv",
+        "at": "2026-12-02T19:10:01.971100+00:00",
+        "retry_after": "2026-12-03T01:10:01.971100+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T19:10:01.971156+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1236941,7 +1236946,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T19:09:53.065456+00:00",
+  "updated_at": "2026-12-02T19:10:01.971160+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1238640,6 +1238645,10 @@
         {
           "identity": "2543:1:11",
           "at": "2026-12-02T19:08:13.328631+00:00"
+        },
+        {
+          "identity": "2543:1:12",
+          "at": "2026-12-02T19:10:01.971100+00:00"
         }
       ],
       "retry_after": "2026-12-02T18:24:08.117449+00:00"
