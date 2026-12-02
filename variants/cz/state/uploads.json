@@ -1210077,12 +1210077,6 @@
     },
     "312:1:2": {
       "episode_key": "hausen:s1:e2",
-      "claim": {
-        "worker_id": "b6821375e88d4c3e906d46b4db7851c3-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T01:53:37.757470+00:00",
-        "lease_expires_at": "2026-12-02T07:53:37.757479+00:00"
-      },
       "source": {
         "source_id": "22801415",
         "source_url": "https://sdilej.cz/22801415/hausen-s01e02-hd-5.1-cz-dabing.mkv",
@@ -1210107,22 +1210101,29 @@
         "display_name": "Hausen S01E02 Hausregeln 1080p CZ Dabing",
         "prepared_at": "2026-12-02T01:54:19.755619+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31624210",
-        "size_bytes": 3764824077
-      },
-      "transfer_receipt": {
-        "target_video_id": "31624210",
-        "size_bytes": 3764824077,
-        "source_bytes_read": 3764824077,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31624210",
         "source_bytes_read": 3764824077,
         "elapsed_seconds": 369.88,
         "finished_at": "2026-12-02T02:01:10.839640+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31624210",
+          "size_bytes": 3764824077,
+          "source_bytes_read": 3764824077,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22801415",
+        "source_url": "https://sdilej.cz/22801415/hausen-s01e02-hd-5.1-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31624210",
+        "display_name": "Hausen S01E02 Hausregeln 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T02:01:28.304346+00:00"
       }
     },
     "312:1:3": {
@@ -1210252,7 +1210253,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T02:01:19.513715+00:00",
+  "updated_at": "2026-12-02T02:01:28.304364+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
