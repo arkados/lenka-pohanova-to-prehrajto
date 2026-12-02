@@ -1205471,12 +1205471,6 @@
     },
     "706:1:3": {
       "episode_key": "láska s chutí krve:s1:e3",
-      "claim": {
-        "worker_id": "f6a9c7968d72482da44165a8ac73d2fd-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:10:33.621917+00:00",
-        "lease_expires_at": "2026-12-02T06:10:33.621921+00:00"
-      },
       "source": {
         "source_id": "32999606",
         "source_url": "https://sdilej.cz/32999606/laska-s-chuti-krve-s01e03-cz-dabing-1080p-full-hd.mkv",
@@ -1205500,7 +1205494,18 @@
         },
         "display_name": "Love Sucks S01E03 Jäger und Gejagte 1080p CZ Dabing",
         "prepared_at": "2026-12-02T00:11:01.510486+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32999606:https://sdilej.cz/32999606/laska-s-chuti-krve-s01e03-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-02T00:11:21.581560+00:00",
+        "retry_after": "2026-12-02T06:11:21.581560+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T00:11:21.581632+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "706:1:4": {
       "episode_key": "láska s chutí krve:s1:e4",
@@ -1205577,7 +1205582,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:11:14.698124+00:00",
+  "updated_at": "2026-12-02T00:11:21.581638+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1207159,8 +1207164,13 @@
         {
           "identity": "706:1:1",
           "at": "2026-12-02T00:10:21.640316+00:00"
+        },
+        {
+          "identity": "706:1:3",
+          "at": "2026-12-02T00:11:21.581560+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-02T00:21:21.581560+00:00"
     }
   }
 }
