@@ -1236361,12 +1236361,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "feb6131021ff42e1b4a528e653c6b04e-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T18:08:10.844982+00:00",
-        "lease_expires_at": "2026-12-03T00:08:10.844990+00:00"
-      },
       "source": {
         "source_id": "12773389",
         "source_url": "https://sdilej.cz/12773389/v.wars.s01e01..webrip.cz.dabing.5.1.mkv",
@@ -1236391,22 +1236385,29 @@
         "display_name": "V Wars S01E01 Down with the Sickness 1080p CZ Dabing",
         "prepared_at": "2026-12-02T18:08:52.773324+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31653886",
-        "size_bytes": 3231426662
-      },
-      "transfer_receipt": {
-        "target_video_id": "31653886",
-        "size_bytes": 3231426662,
-        "source_bytes_read": 3231426662,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31653886",
         "source_bytes_read": 3231426662,
         "elapsed_seconds": 228.321,
         "finished_at": "2026-12-02T18:13:25.403436+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31653886",
+          "size_bytes": 3231426662,
+          "source_bytes_read": 3231426662,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12773389",
+        "source_url": "https://sdilej.cz/12773389/v.wars.s01e01..webrip.cz.dabing.5.1.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31653886",
+        "display_name": "V Wars S01E01 Down with the Sickness 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T18:13:42.901357+00:00"
       }
     },
     "2543:1:1": {
@@ -1236635,7 +1236636,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T18:13:34.367776+00:00",
+  "updated_at": "2026-12-02T18:13:42.901372+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
