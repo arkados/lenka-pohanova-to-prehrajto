@@ -1217639,12 +1217639,6 @@
     },
     "2730:1:1": {
       "episode_key": "kurýr:s1:e1",
-      "claim": {
-        "worker_id": "303f13de5ecf49ddae3b4b145644a767-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T04:25:08.122168+00:00",
-        "lease_expires_at": "2026-12-02T10:25:08.122176+00:00"
-      },
       "source": {
         "source_id": "29748090",
         "source_url": "https://sdilej.cz/29748090/kuryr-s01e01.mp4",
@@ -1217669,22 +1217663,29 @@
         "display_name": "Transporter: The Series S01E01 Trojan Horsepower 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:25:30.375126+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31628451",
-        "size_bytes": 1147525267
-      },
-      "transfer_receipt": {
-        "target_video_id": "31628451",
-        "size_bytes": 1147525267,
-        "source_bytes_read": 1147525267,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31628451",
         "source_bytes_read": 1147525267,
         "elapsed_seconds": 158.934,
         "finished_at": "2026-12-02T04:28:48.352807+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31628451",
+          "size_bytes": 1147525267,
+          "source_bytes_read": 1147525267,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29748090",
+        "source_url": "https://sdilej.cz/29748090/kuryr-s01e01.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31628451",
+        "display_name": "Transporter: The Series S01E01 Trojan Horsepower 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T04:28:57.209185+00:00"
       }
     },
     "2284:2:1": {
@@ -1217818,7 +1217819,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T04:28:48.352827+00:00",
+  "updated_at": "2026-12-02T04:28:57.209201+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
