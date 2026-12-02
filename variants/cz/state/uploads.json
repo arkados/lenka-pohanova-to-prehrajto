@@ -1236590,12 +1236590,6 @@
     },
     "2543:1:7": {
       "episode_key": "kravaťáci la:s1:e7",
-      "claim": {
-        "worker_id": "4959307de6ec46d7a64b589e375198a2-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T18:13:08.768783+00:00",
-        "lease_expires_at": "2026-12-03T00:13:08.768796+00:00"
-      },
       "source": {
         "source_id": "33160557",
         "source_url": "https://sdilej.cz/33160557/kravataci-la-s01e07-cz-dabing.mkv",
@@ -1236619,7 +1236613,18 @@
         },
         "display_name": "Suits LA S01E07 Good Times 1080p CZ Dabing",
         "prepared_at": "2026-12-02T18:13:34.367763+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33160557:https://sdilej.cz/33160557/kravataci-la-s01e07-cz-dabing.mkv",
+        "at": "2026-12-02T18:13:59.723260+00:00",
+        "retry_after": "2026-12-03T00:13:59.723260+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T18:13:59.723325+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2543:1:9": {
       "episode_key": "kravaťáci la:s1:e9",
@@ -1236660,7 +1236665,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T18:13:51.566275+00:00",
+  "updated_at": "2026-12-02T18:13:59.723330+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1238367,8 +1238372,13 @@
         {
           "identity": "2543:1:5",
           "at": "2026-12-02T18:12:57.342348+00:00"
+        },
+        {
+          "identity": "2543:1:7",
+          "at": "2026-12-02T18:13:59.723260+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-02T18:23:59.723260+00:00"
     }
   }
 }
