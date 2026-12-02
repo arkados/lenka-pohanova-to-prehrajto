@@ -1231597,12 +1231597,6 @@
     },
     "389:1:5": {
       "episode_key": "santo:s1:e5",
-      "claim": {
-        "worker_id": "b176cf59943740d4ac04f9d88ec52b0d-worker-0",
-        "run_id": "46865162789",
-        "claimed_at": "2026-12-02T12:56:14.972183+00:00",
-        "lease_expires_at": "2026-12-02T18:56:14.972191+00:00"
-      },
       "source": {
         "source_id": "22909899",
         "source_url": "https://sdilej.cz/22909899/santo-s01e05-cz-1080p.mkv",
@@ -1231627,22 +1231621,29 @@
         "display_name": "Santo S01E05 Culpa 1080p CZ Dabing",
         "prepared_at": "2026-12-02T12:56:23.414998+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31643994",
-        "size_bytes": 2216654252
-      },
-      "transfer_receipt": {
-        "target_video_id": "31643994",
-        "size_bytes": 2216654252,
-        "source_bytes_read": 2216654252,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31643994",
         "source_bytes_read": 2216654252,
         "elapsed_seconds": 609.161,
         "finished_at": "2026-12-02T13:07:00.174231+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31643994",
+          "size_bytes": 2216654252,
+          "source_bytes_read": 2216654252,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22909899",
+        "source_url": "https://sdilej.cz/22909899/santo-s01e05-cz-1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31643994",
+        "display_name": "Santo S01E05 Culpa 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T13:07:09.603109+00:00"
       }
     },
     "389:1:6": {
@@ -1231827,7 +1231828,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T13:07:00.174249+00:00",
+  "updated_at": "2026-12-02T13:07:09.603149+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
