@@ -1221946,12 +1221946,6 @@
     },
     "4270:1:4": {
       "episode_key": "syndrom vraha:s1:e4",
-      "claim": {
-        "worker_id": "afcee9fbcadf432d8ec6863ec916d163-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T06:04:12.786955+00:00",
-        "lease_expires_at": "2026-12-02T12:04:12.786969+00:00"
-      },
       "source": {
         "source_id": "28176818",
         "source_url": "https://sdilej.cz/28176818/syndrom-vraha-s01e04-cz-dabing-720p.mp4",
@@ -1221976,22 +1221970,29 @@
         "display_name": "The Killing Kind S01E04 720p CZ Dabing",
         "prepared_at": "2026-12-02T06:04:30.518296+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31631356",
-        "size_bytes": 451456449
-      },
-      "transfer_receipt": {
-        "target_video_id": "31631356",
-        "size_bytes": 451456449,
-        "source_bytes_read": 451456449,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31631356",
         "source_bytes_read": 451456449,
         "elapsed_seconds": 24.488,
         "finished_at": "2026-12-02T06:05:36.335151+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31631356",
+          "size_bytes": 451456449,
+          "source_bytes_read": 451456449,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28176818",
+        "source_url": "https://sdilej.cz/28176818/syndrom-vraha-s01e04-cz-dabing-720p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31631356",
+        "display_name": "The Killing Kind S01E04 720p CZ Dabing",
+        "uploaded_at": "2026-12-02T06:05:57.069090+00:00"
       }
     }
   },
@@ -1222000,7 +1222001,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T06:05:45.914007+00:00",
+  "updated_at": "2026-12-02T06:05:57.069108+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
