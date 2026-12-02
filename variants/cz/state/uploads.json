@@ -1220702,12 +1220702,6 @@
     },
     "2181:1:6": {
       "episode_key": "magnum p.i:s1:e6",
-      "claim": {
-        "worker_id": "1baf33a8d6df4e339753a6a6cd0ed2b1-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T05:30:31.505338+00:00",
-        "lease_expires_at": "2026-12-02T11:30:31.505350+00:00"
-      },
       "source": {
         "source_id": "32861510",
         "source_url": "https://sdilej.cz/32861510/magnum-p.i.-s01e06-smrt-je-jen-docasna.mp4",
@@ -1220732,22 +1220726,29 @@
         "display_name": "Magnum P.I. S01E06 Death is Only Temporary 1080p CZ Dabing",
         "prepared_at": "2026-12-02T05:30:48.827691+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31630435",
-        "size_bytes": 2579752807
-      },
-      "transfer_receipt": {
-        "target_video_id": "31630435",
-        "size_bytes": 2579752807,
-        "source_bytes_read": 2579752807,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31630435",
         "source_bytes_read": 2579752807,
         "elapsed_seconds": 202.865,
         "finished_at": "2026-12-02T05:34:52.114628+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31630435",
+          "size_bytes": 2579752807,
+          "source_bytes_read": 2579752807,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32861510",
+        "source_url": "https://sdilej.cz/32861510/magnum-p.i.-s01e06-smrt-je-jen-docasna.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31630435",
+        "display_name": "Magnum P.I. S01E06 Death is Only Temporary 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T05:35:09.318651+00:00"
       }
     }
   },
@@ -1220756,7 +1220757,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T05:34:59.869329+00:00",
+  "updated_at": "2026-12-02T05:35:09.318667+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
