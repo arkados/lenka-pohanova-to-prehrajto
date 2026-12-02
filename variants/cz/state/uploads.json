@@ -1222054,12 +1222054,6 @@
     },
     "4270:1:6": {
       "episode_key": "syndrom vraha:s1:e6",
-      "claim": {
-        "worker_id": "43325de91e4e4a21844efba086611e57-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T06:06:25.961669+00:00",
-        "lease_expires_at": "2026-12-02T12:06:25.961688+00:00"
-      },
       "source": {
         "source_id": "28176827",
         "source_url": "https://sdilej.cz/28176827/syndrom-vraha-s01e06-cz-dabing-720p.mp4",
@@ -1222084,22 +1222078,29 @@
         "display_name": "The Killing Kind S01E06 720p CZ Dabing",
         "prepared_at": "2026-12-02T06:06:55.133378+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31631418",
-        "size_bytes": 436207525
-      },
-      "transfer_receipt": {
-        "target_video_id": "31631418",
-        "size_bytes": 436207525,
-        "source_bytes_read": 436207525,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31631418",
         "source_bytes_read": 436207525,
         "elapsed_seconds": 33.824,
         "finished_at": "2026-12-02T06:08:18.832880+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31631418",
+          "size_bytes": 436207525,
+          "source_bytes_read": 436207525,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28176827",
+        "source_url": "https://sdilej.cz/28176827/syndrom-vraha-s01e06-cz-dabing-720p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31631418",
+        "display_name": "The Killing Kind S01E06 720p CZ Dabing",
+        "uploaded_at": "2026-12-02T06:08:44.140362+00:00"
       }
     },
     "737:1:1": {
@@ -1222145,7 +1222146,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T06:08:35.316282+00:00",
+  "updated_at": "2026-12-02T06:08:44.140383+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
