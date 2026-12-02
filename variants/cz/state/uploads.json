@@ -1238893,12 +1238893,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "ccb82a05e4424d02a10135add3b26a6b-worker-0",
-        "run_id": "46946852799",
-        "claimed_at": "2026-12-02T22:10:30.810100+00:00",
-        "lease_expires_at": "2026-12-03T04:10:30.810114+00:00"
-      },
       "source": {
         "source_id": "30060552",
         "source_url": "https://sdilej.cz/30060552/vlastne-se-nic-nestalo-s01e02-volny-pad-.mkv",
@@ -1238923,22 +1238917,29 @@
         "display_name": "Vlastně se nic nestalo S01E02 Volný pád 1080p CZ Dabing",
         "prepared_at": "2026-12-02T22:11:06.135175+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31662295",
-        "size_bytes": 452293753
-      },
-      "transfer_receipt": {
-        "target_video_id": "31662295",
-        "size_bytes": 452293753,
-        "source_bytes_read": 452293753,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31662295",
         "source_bytes_read": 452293753,
         "elapsed_seconds": 57.424,
         "finished_at": "2026-12-02T22:13:02.543697+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31662295",
+          "size_bytes": 452293753,
+          "source_bytes_read": 452293753,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30060552",
+        "source_url": "https://sdilej.cz/30060552/vlastne-se-nic-nestalo-s01e02-volny-pad-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31662295",
+        "display_name": "Vlastně se nic nestalo S01E02 Volný pád 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T22:13:19.199037+00:00"
       }
     },
     "350:1:3": {
@@ -1239225,7 +1239226,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T22:13:09.877665+00:00",
+  "updated_at": "2026-12-02T22:13:19.199057+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
