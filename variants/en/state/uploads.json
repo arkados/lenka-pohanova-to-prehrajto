@@ -2608,12 +2608,6 @@
     },
     "612:1:9": {
       "episode_key": "hunyadi – vzestup havrana:s1:e9",
-      "claim": {
-        "worker_id": "7834e7b096f842d3b81a49a8ba69fc28-worker-0",
-        "run_id": "46865162789",
-        "claimed_at": "2026-12-02T12:34:35.500056+00:00",
-        "lease_expires_at": "2026-12-02T18:34:35.500060+00:00"
-      },
       "source": {
         "source_id": "31421809",
         "source_url": "https://sdilej.cz/31421809/rise-of-the-raven-hunyadi-s01e09-cztit-1080p.mkv",
@@ -2643,22 +2637,29 @@
         "display_name": "Hunyadi S01E09 A világ bajbajutottainak menedéke 1080p",
         "prepared_at": "2026-12-02T12:34:38.280616+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31643270",
-        "size_bytes": 1278349753
-      },
-      "transfer_receipt": {
-        "target_video_id": "31643270",
-        "size_bytes": 1278349753,
-        "source_bytes_read": 1278349753,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31643270",
         "source_bytes_read": 1278349753,
         "elapsed_seconds": 388.267,
         "finished_at": "2026-12-02T12:41:15.125748+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31643270",
+          "size_bytes": 1278349753,
+          "source_bytes_read": 1278349753,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "31421809",
+        "source_url": "https://sdilej.cz/31421809/rise-of-the-raven-hunyadi-s01e09-cztit-1080p.mkv",
+        "audio_language": "hu"
+      },
+      "upload": {
+        "target_video_id": "31643270",
+        "display_name": "Hunyadi S01E09 A világ bajbajutottainak menedéke 1080p",
+        "uploaded_at": "2026-12-02T12:41:19.596316+00:00"
       }
     }
   },
@@ -2667,5 +2668,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T12:41:15.125763+00:00"
+  "updated_at": "2026-12-02T12:41:19.596331+00:00"
 }
