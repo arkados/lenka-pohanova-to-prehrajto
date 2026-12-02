@@ -1219461,12 +1219461,6 @@
     },
     "759:1:1": {
       "episode_key": "opuštění:s1:e1",
-      "claim": {
-        "worker_id": "7bc4a19cba884f698cd31a54a367e0f8-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T04:58:42.793941+00:00",
-        "lease_expires_at": "2026-12-02T10:58:42.793950+00:00"
-      },
       "source": {
         "source_id": "32815174",
         "source_url": "https://sdilej.cz/32815174/the-abandons-s01e01-czen-dabing.mp4",
@@ -1219491,22 +1219485,29 @@
         "display_name": "The Abandons S01E01 Orphans 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:58:50.778022+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31629587",
-        "size_bytes": 701404987
-      },
-      "transfer_receipt": {
-        "target_video_id": "31629587",
-        "size_bytes": 701404987,
-        "source_bytes_read": 701404987,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31629587",
         "source_bytes_read": 701404987,
         "elapsed_seconds": 52.689,
         "finished_at": "2026-12-02T05:00:36.703654+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31629587",
+          "size_bytes": 701404987,
+          "source_bytes_read": 701404987,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32815174",
+        "source_url": "https://sdilej.cz/32815174/the-abandons-s01e01-czen-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31629587",
+        "display_name": "The Abandons S01E01 Orphans 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T05:00:48.917043+00:00"
       }
     }
   },
@@ -1219515,7 +1219516,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T05:00:36.703674+00:00",
+  "updated_at": "2026-12-02T05:00:48.917060+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
