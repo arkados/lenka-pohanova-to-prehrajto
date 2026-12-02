@@ -1236954,12 +1236954,6 @@
     },
     "2543:1:13": {
       "episode_key": "kravaťáci la:s1:e13",
-      "claim": {
-        "worker_id": "037e53bf9a6646ae916c979c06742324-worker-0",
-        "run_id": "46946852799",
-        "claimed_at": "2026-12-02T19:10:15.057638+00:00",
-        "lease_expires_at": "2026-12-03T01:10:15.057650+00:00"
-      },
       "source": {
         "source_id": "33160765",
         "source_url": "https://sdilej.cz/33160765/kravataci-la-s01e13-cz-dabing.mkv",
@@ -1236983,7 +1236977,18 @@
         },
         "display_name": "Suits LA S01E13 Freedom 1080p CZ Dabing",
         "prepared_at": "2026-12-02T19:10:31.031692+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33160765:https://sdilej.cz/33160765/kravataci-la-s01e13-cz-dabing.mkv",
+        "at": "2026-12-02T19:10:54.621378+00:00",
+        "retry_after": "2026-12-03T01:10:54.621378+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T19:10:54.621437+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1236991,7 +1236996,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T19:10:38.356608+00:00",
+  "updated_at": "2026-12-02T19:10:54.621441+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1238694,9 +1238699,13 @@
         {
           "identity": "2543:1:12",
           "at": "2026-12-02T19:10:01.971100+00:00"
+        },
+        {
+          "identity": "2543:1:13",
+          "at": "2026-12-02T19:10:54.621378+00:00"
         }
       ],
-      "retry_after": "2026-12-02T18:24:08.117449+00:00"
+      "retry_after": "2026-12-02T19:20:54.621378+00:00"
     }
   }
 }
