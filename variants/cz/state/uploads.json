@@ -1227108,12 +1227108,6 @@
     },
     "90:1:1": {
       "episode_key": "lovci duchů: winchestrovi:s1:e1",
-      "claim": {
-        "worker_id": "1ffc3aca02534ce0b2801cc522d858c3-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T08:25:32.622295+00:00",
-        "lease_expires_at": "2026-12-02T14:25:32.622308+00:00"
-      },
       "source": {
         "source_id": "32953294",
         "source_url": "https://sdilej.cz/32953294/the-winchesters-s01e01-cz-dabing.mkv",
@@ -1227137,7 +1227131,18 @@
         },
         "display_name": "The Winchesters S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-02T08:25:51.469717+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32953294:https://sdilej.cz/32953294/the-winchesters-s01e01-cz-dabing.mkv",
+        "at": "2026-12-02T08:26:09.178017+00:00",
+        "retry_after": "2026-12-02T14:26:09.178017+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T08:26:09.178052+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1227145,7 +1227150,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T08:26:01.330635+00:00",
+  "updated_at": "2026-12-02T08:26:09.178057+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1228833,6 +1228838,14 @@
         }
       ],
       "retry_after": "2026-12-02T08:34:51.600362+00:00"
+    },
+    "90": {
+      "recent_failures": [
+        {
+          "identity": "90:1:1",
+          "at": "2026-12-02T08:26:09.178017+00:00"
+        }
+      ]
     }
   }
 }
