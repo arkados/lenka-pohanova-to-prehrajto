@@ -1236538,12 +1236538,6 @@
     },
     "2543:1:5": {
       "episode_key": "kravaťáci la:s1:e5",
-      "claim": {
-        "worker_id": "59e7012713c14889bc7794a2c34d2483-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T18:12:20.544227+00:00",
-        "lease_expires_at": "2026-12-03T00:12:20.544239+00:00"
-      },
       "source": {
         "source_id": "33160495",
         "source_url": "https://sdilej.cz/33160495/kravataci-la-s01e05-cz-dabing.mkv",
@@ -1236567,7 +1236561,18 @@
         },
         "display_name": "Suits LA S01E05 You're on Your Own 1080p CZ Dabing",
         "prepared_at": "2026-12-02T18:12:39.428168+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33160495:https://sdilej.cz/33160495/kravataci-la-s01e05-cz-dabing.mkv",
+        "at": "2026-12-02T18:12:57.342348+00:00",
+        "retry_after": "2026-12-03T00:12:57.342348+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T18:12:57.342386+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1236575,7 +1236580,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T18:12:47.875418+00:00",
+  "updated_at": "2026-12-02T18:12:57.342391+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1238278,6 +1238283,10 @@
         {
           "identity": "2543:1:4",
           "at": "2026-12-02T18:12:47.875374+00:00"
+        },
+        {
+          "identity": "2543:1:5",
+          "at": "2026-12-02T18:12:57.342348+00:00"
         }
       ]
     }
