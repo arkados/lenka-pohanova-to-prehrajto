@@ -1227812,12 +1227812,6 @@
     },
     "90:1:9": {
       "episode_key": "lovci duchů: winchestrovi:s1:e9",
-      "claim": {
-        "worker_id": "c0cdd3c1368046b6b6d898660f00a5e6-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T08:50:13.184596+00:00",
-        "lease_expires_at": "2026-12-02T14:50:13.184614+00:00"
-      },
       "source": {
         "source_id": "32953442",
         "source_url": "https://sdilej.cz/32953442/the-winchesters-s01e09-cz-dabing.mkv",
@@ -1227841,7 +1227835,18 @@
         },
         "display_name": "The Winchesters S01E09 Cast Your Fate to the Wind 1080p CZ Dabing",
         "prepared_at": "2026-12-02T08:50:31.256494+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32953442:https://sdilej.cz/32953442/the-winchesters-s01e09-cz-dabing.mkv",
+        "at": "2026-12-02T08:50:53.981529+00:00",
+        "retry_after": "2026-12-02T14:50:53.981529+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T08:50:53.981600+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1227849,7 +1227854,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T08:50:39.413811+00:00",
+  "updated_at": "2026-12-02T08:50:53.981609+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1229539,9 +1229544,13 @@
         {
           "identity": "90:1:8",
           "at": "2026-12-02T08:50:39.413768+00:00"
+        },
+        {
+          "identity": "90:1:9",
+          "at": "2026-12-02T08:50:53.981529+00:00"
         }
       ],
-      "retry_after": "2026-12-02T08:48:52.397390+00:00"
+      "retry_after": "2026-12-02T09:00:53.981529+00:00"
     }
   }
 }
