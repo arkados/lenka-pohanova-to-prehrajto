@@ -1217372,12 +1217372,6 @@
     },
     "168:1:11": {
       "episode_key": "pod kupolí:s1:e11",
-      "claim": {
-        "worker_id": "ef616c1319234be4ba6f1251b760da19-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T04:21:42.200607+00:00",
-        "lease_expires_at": "2026-12-02T10:21:42.200616+00:00"
-      },
       "source": {
         "source_id": "35264234",
         "source_url": "https://sdilej.cz/35264234/pod-kupoli-s01e11-cz-dabing.mkv",
@@ -1217401,7 +1217395,18 @@
         },
         "display_name": "Under the Dome S01E11 Speak of the Devil 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:21:58.678028+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35264234:https://sdilej.cz/35264234/pod-kupoli-s01e11-cz-dabing.mkv",
+        "at": "2026-12-02T04:22:14.026813+00:00",
+        "retry_after": "2026-12-02T10:22:14.026813+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T04:22:14.027505+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "168:1:12": {
       "episode_key": "pod kupolí:s1:e12",
@@ -1217418,7 +1217423,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T04:22:06.870968+00:00",
+  "updated_at": "2026-12-02T04:22:14.027515+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1219033,9 +1219038,13 @@
         {
           "identity": "168:1:10",
           "at": "2026-12-02T04:21:50.682972+00:00"
+        },
+        {
+          "identity": "168:1:11",
+          "at": "2026-12-02T04:22:14.026813+00:00"
         }
       ],
-      "retry_after": "2026-12-02T04:17:38.795442+00:00"
+      "retry_after": "2026-12-02T04:32:14.026813+00:00"
     }
   }
 }
