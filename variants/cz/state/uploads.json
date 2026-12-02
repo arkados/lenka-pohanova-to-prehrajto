@@ -1235190,12 +1235190,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "e69675170f354ef5a6c2f8ae3bc20609-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T17:09:56.846429+00:00",
-        "lease_expires_at": "2026-12-02T23:09:56.846437+00:00"
-      },
       "source": {
         "source_id": "31561873",
         "source_url": "https://sdilej.cz/31561873/mickeyho-klubik-s01e03-goofyho-ptacatko-x264.mp4",
@@ -1235220,22 +1235214,29 @@
         "display_name": "Mickey Mouse Clubhouse S01E03 Goofy's Bird 720p CZ Dabing",
         "prepared_at": "2026-12-02T17:10:20.962255+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31652841",
-        "size_bytes": 312114024
-      },
-      "transfer_receipt": {
-        "target_video_id": "31652841",
-        "size_bytes": 312114024,
-        "source_bytes_read": 312114024,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31652841",
         "source_bytes_read": 312114024,
         "elapsed_seconds": 88.705,
         "finished_at": "2026-12-02T17:12:25.211388+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31652841",
+          "size_bytes": 312114024,
+          "source_bytes_read": 312114024,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31561873",
+        "source_url": "https://sdilej.cz/31561873/mickeyho-klubik-s01e03-goofyho-ptacatko-x264.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31652841",
+        "display_name": "Mickey Mouse Clubhouse S01E03 Goofy's Bird 720p CZ Dabing",
+        "uploaded_at": "2026-12-02T17:12:50.579999+00:00"
       }
     },
     "9826:1:2": {
@@ -1235362,7 +1235363,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T17:12:32.843776+00:00",
+  "updated_at": "2026-12-02T17:12:50.580016+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
