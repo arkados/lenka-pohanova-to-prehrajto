@@ -1227735,12 +1227735,6 @@
     },
     "90:1:7": {
       "episode_key": "lovci duchů: winchestrovi:s1:e7",
-      "claim": {
-        "worker_id": "37ca0a85bf9544fdb4ce63e9f198abd3-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T08:49:13.790881+00:00",
-        "lease_expires_at": "2026-12-02T14:49:13.790894+00:00"
-      },
       "source": {
         "source_id": "32953406",
         "source_url": "https://sdilej.cz/32953406/the-winchesters-s01e07-cz-dabing.mkv",
@@ -1227764,7 +1227758,18 @@
         },
         "display_name": "The Winchesters S01E07 Reflections 1080p CZ Dabing",
         "prepared_at": "2026-12-02T08:49:23.586463+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32953406:https://sdilej.cz/32953406/the-winchesters-s01e07-cz-dabing.mkv",
+        "at": "2026-12-02T08:49:42.322780+00:00",
+        "retry_after": "2026-12-02T14:49:42.322780+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T08:49:42.322833+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1227772,7 +1227777,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T08:49:32.609690+00:00",
+  "updated_at": "2026-12-02T08:49:42.322839+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1229456,16 +1229461,8 @@
     "90": {
       "recent_failures": [
         {
-          "identity": "90:1:4",
-          "at": "2026-12-02T08:37:45.964348+00:00"
-        },
-        {
-          "identity": "90:1:5",
-          "at": "2026-12-02T08:38:18.136037+00:00"
-        },
-        {
-          "identity": "90:1:6",
-          "at": "2026-12-02T08:38:52.397390+00:00"
+          "identity": "90:1:7",
+          "at": "2026-12-02T08:49:42.322780+00:00"
         }
       ],
       "retry_after": "2026-12-02T08:48:52.397390+00:00"
