@@ -1216301,12 +1216301,6 @@
     },
     "168:1:1": {
       "episode_key": "pod kupolí:s1:e1",
-      "claim": {
-        "worker_id": "2a671072ac4f455298610db24af8f0bd-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T04:05:20.783401+00:00",
-        "lease_expires_at": "2026-12-02T10:05:20.783415+00:00"
-      },
       "source": {
         "source_id": "35264108",
         "source_url": "https://sdilej.cz/35264108/pod-kupoli-s01e01-cz-dabing.mkv",
@@ -1216330,7 +1216324,18 @@
         },
         "display_name": "Under the Dome S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:05:43.189448+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35264108:https://sdilej.cz/35264108/pod-kupoli-s01e01-cz-dabing.mkv",
+        "at": "2026-12-02T04:05:56.963009+00:00",
+        "retry_after": "2026-12-02T10:05:56.963009+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T04:05:56.963047+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1216338,7 +1216343,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T04:05:49.968165+00:00",
+  "updated_at": "2026-12-02T04:05:56.963053+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1217941,6 +1217946,14 @@
         {
           "identity": "715:1:1",
           "at": "2026-12-02T02:12:40.429730+00:00"
+        }
+      ]
+    },
+    "168": {
+      "recent_failures": [
+        {
+          "identity": "168:1:1",
+          "at": "2026-12-02T04:05:56.963009+00:00"
         }
       ]
     }
