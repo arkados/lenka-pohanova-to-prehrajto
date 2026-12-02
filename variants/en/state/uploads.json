@@ -2552,12 +2552,6 @@
     },
     "555:3:6": {
       "episode_key": "vikingové: valhalla:s3:e6",
-      "claim": {
-        "worker_id": "a8d159996fb446898c9b91673d72cc5a-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T10:11:40.368820+00:00",
-        "lease_expires_at": "2026-12-02T16:11:40.368823+00:00"
-      },
       "source": {
         "source_id": "29283549",
         "source_url": "https://sdilej.cz/29283549/vikings.valhalla.s03e06-cztit-v-obraze-1080p.mkv",
@@ -2587,22 +2581,29 @@
         "display_name": "Vikings: Valhalla S03E06 Return to Kattegat 1080p",
         "prepared_at": "2026-12-02T10:11:43.128778+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31639161",
-        "size_bytes": 1830895522
-      },
-      "transfer_receipt": {
-        "target_video_id": "31639161",
-        "size_bytes": 1830895522,
-        "source_bytes_read": 1830895522,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31639161",
         "source_bytes_read": 1830895522,
         "elapsed_seconds": 875.2,
         "finished_at": "2026-12-02T10:26:28.655466+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31639161",
+          "size_bytes": 1830895522,
+          "source_bytes_read": 1830895522,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29283549",
+        "source_url": "https://sdilej.cz/29283549/vikings.valhalla.s03e06-cztit-v-obraze-1080p.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31639161",
+        "display_name": "Vikings: Valhalla S03E06 Return to Kattegat 1080p",
+        "uploaded_at": "2026-12-02T10:26:35.381975+00:00"
       }
     }
   },
@@ -2611,5 +2612,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T10:26:28.655485+00:00"
+  "updated_at": "2026-12-02T10:26:35.381995+00:00"
 }
