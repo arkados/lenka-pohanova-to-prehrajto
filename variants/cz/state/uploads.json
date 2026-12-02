@@ -1217410,12 +1217410,6 @@
     },
     "168:1:12": {
       "episode_key": "pod kupolí:s1:e12",
-      "claim": {
-        "worker_id": "3506777fff8b4839abddc1c97cc94463-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T04:22:06.870953+00:00",
-        "lease_expires_at": "2026-12-02T10:22:06.870961+00:00"
-      },
       "source": {
         "source_id": "35264244",
         "source_url": "https://sdilej.cz/35264244/pod-kupoli-s01e12-cz-dabing.mkv",
@@ -1217439,7 +1217433,18 @@
         },
         "display_name": "Under the Dome S01E12 Exigent Circumstances 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:22:29.189280+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35264244:https://sdilej.cz/35264244/pod-kupoli-s01e12-cz-dabing.mkv",
+        "at": "2026-12-02T04:22:44.190593+00:00",
+        "retry_after": "2026-12-02T10:22:44.190593+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T04:22:44.190664+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "168:1:13": {
       "episode_key": "pod kupolí:s1:e13",
@@ -1217480,7 +1217485,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T04:22:37.534849+00:00",
+  "updated_at": "2026-12-02T04:22:44.190670+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1219089,19 +1219094,19 @@
     "168": {
       "recent_failures": [
         {
-          "identity": "168:1:9",
-          "at": "2026-12-02T04:21:01.819853+00:00"
-        },
-        {
           "identity": "168:1:10",
           "at": "2026-12-02T04:21:50.682972+00:00"
         },
         {
           "identity": "168:1:11",
           "at": "2026-12-02T04:22:14.026813+00:00"
+        },
+        {
+          "identity": "168:1:12",
+          "at": "2026-12-02T04:22:44.190593+00:00"
         }
       ],
-      "retry_after": "2026-12-02T04:32:14.026813+00:00"
+      "retry_after": "2026-12-02T04:32:44.190593+00:00"
     }
   }
 }
