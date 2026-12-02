@@ -1206426,12 +1206426,6 @@
     },
     "3769:1:9": {
       "episode_key": "fejky:s1:e9",
-      "claim": {
-        "worker_id": "fe017c02667e4d01986a5ce3237e58f3-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:27:35.094645+00:00",
-        "lease_expires_at": "2026-12-02T06:27:35.094654+00:00"
-      },
       "source": {
         "source_id": "22743853",
         "source_url": "https://sdilej.cz/22743853/fejky-s01e09-vytesany-do-kamene-nebo-tak-nejak-.mkv",
@@ -1206456,22 +1206450,29 @@
         "display_name": "Fakes S01E09 Forged in Stone (or something) 1080p CZ Dabing",
         "prepared_at": "2026-12-02T00:27:42.115476+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31621588",
-        "size_bytes": 448388888
-      },
-      "transfer_receipt": {
-        "target_video_id": "31621588",
-        "size_bytes": 448388888,
-        "source_bytes_read": 448388888,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31621588",
         "source_bytes_read": 448388888,
         "elapsed_seconds": 25.55,
         "finished_at": "2026-12-02T00:28:43.817833+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31621588",
+          "size_bytes": 448388888,
+          "source_bytes_read": 448388888,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22743853",
+        "source_url": "https://sdilej.cz/22743853/fejky-s01e09-vytesany-do-kamene-nebo-tak-nejak-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31621588",
+        "display_name": "Fakes S01E09 Forged in Stone (or something) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T00:28:54.076296+00:00"
       }
     }
   },
@@ -1206480,7 +1206481,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:28:43.817850+00:00",
+  "updated_at": "2026-12-02T00:28:54.076310+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
