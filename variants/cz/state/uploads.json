@@ -1227528,12 +1227528,6 @@
     },
     "90:1:4": {
       "episode_key": "lovci duchů: winchestrovi:s1:e4",
-      "claim": {
-        "worker_id": "37b5f169704d4dfbb8602b3db85ccdef-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T08:37:23.313930+00:00",
-        "lease_expires_at": "2026-12-02T14:37:23.313945+00:00"
-      },
       "source": {
         "source_id": "32953344",
         "source_url": "https://sdilej.cz/32953344/the-winchesters-s01e04-cz-dabing.mkv",
@@ -1227557,7 +1227551,18 @@
         },
         "display_name": "The Winchesters S01E04 Masters of War 1080p CZ Dabing",
         "prepared_at": "2026-12-02T08:37:32.059079+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32953344:https://sdilej.cz/32953344/the-winchesters-s01e04-cz-dabing.mkv",
+        "at": "2026-12-02T08:37:45.964348+00:00",
+        "retry_after": "2026-12-02T14:37:45.964348+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T08:37:45.964396+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1227565,7 +1227570,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T08:37:32.059097+00:00",
+  "updated_at": "2026-12-02T08:37:45.964402+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1229249,16 +1229254,8 @@
     "90": {
       "recent_failures": [
         {
-          "identity": "90:1:1",
-          "at": "2026-12-02T08:26:09.178017+00:00"
-        },
-        {
-          "identity": "90:1:2",
-          "at": "2026-12-02T08:26:44.458086+00:00"
-        },
-        {
-          "identity": "90:1:3",
-          "at": "2026-12-02T08:27:18.144488+00:00"
+          "identity": "90:1:4",
+          "at": "2026-12-02T08:37:45.964348+00:00"
         }
       ],
       "retry_after": "2026-12-02T08:37:18.144488+00:00"
