@@ -1228338,12 +1228338,6 @@
     },
     "90:1:11": {
       "episode_key": "lovci duchů: winchestrovi:s1:e11",
-      "claim": {
-        "worker_id": "37ee24175c314d6db4ff4a4f1e9dd73e-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T09:30:07.410678+00:00",
-        "lease_expires_at": "2026-12-02T15:30:07.410694+00:00"
-      },
       "source": {
         "source_id": "32953471",
         "source_url": "https://sdilej.cz/32953471/the-winchesters-s01e11-cz-dabing.mkv",
@@ -1228367,7 +1228361,18 @@
         },
         "display_name": "The Winchesters S01E11 You've Got a Friend 1080p CZ Dabing",
         "prepared_at": "2026-12-02T09:30:38.984335+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32953471:https://sdilej.cz/32953471/the-winchesters-s01e11-cz-dabing.mkv",
+        "at": "2026-12-02T09:30:56.047887+00:00",
+        "retry_after": "2026-12-02T15:30:56.047887+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T09:30:56.047942+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1228375,7 +1228380,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T09:30:47.764490+00:00",
+  "updated_at": "2026-12-02T09:30:56.047947+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1230047,8 +1230052,8 @@
     "90": {
       "recent_failures": [
         {
-          "identity": "90:1:10",
-          "at": "2026-12-02T09:13:35.849139+00:00"
+          "identity": "90:1:11",
+          "at": "2026-12-02T09:30:56.047887+00:00"
         }
       ],
       "retry_after": "2026-12-02T09:00:53.981529+00:00"
