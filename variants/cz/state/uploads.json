@@ -1205428,12 +1205428,6 @@
     },
     "706:1:2": {
       "episode_key": "láska s chutí krve:s1:e2",
-      "claim": {
-        "worker_id": "a5db2845f02148c5b22609ae95f606b1-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:09:39.796563+00:00",
-        "lease_expires_at": "2026-12-02T06:09:39.796566+00:00"
-      },
       "source": {
         "source_id": "32999587",
         "source_url": "https://sdilej.cz/32999587/laska-s-chuti-krve-s01e02-cz-dabing-1080p-full-hd.mkv",
@@ -1205457,7 +1205451,18 @@
         },
         "display_name": "Love Sucks S01E02 Asche zu Asche 1080p CZ Dabing",
         "prepared_at": "2026-12-02T00:09:55.392378+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32999587:https://sdilej.cz/32999587/laska-s-chuti-krve-s01e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-02T00:10:14.711642+00:00",
+        "retry_after": "2026-12-02T06:10:14.711642+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T00:10:14.711684+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1205465,7 +1205470,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:10:08.028765+00:00",
+  "updated_at": "2026-12-02T00:10:14.711689+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1207035,6 +1207040,14 @@
         {
           "identity": "2520:1:1",
           "at": "2026-12-01T14:03:31.358765+00:00"
+        }
+      ]
+    },
+    "706": {
+      "recent_failures": [
+        {
+          "identity": "706:1:2",
+          "at": "2026-12-02T00:10:14.711642+00:00"
         }
       ]
     }
