@@ -1221010,12 +1221010,6 @@
     },
     "2733:1:1": {
       "episode_key": "cold water:s1:e1",
-      "claim": {
-        "worker_id": "9f04090bd34f4f46917139b7964fbc70-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T05:42:32.177825+00:00",
-        "lease_expires_at": "2026-12-02T11:42:32.177840+00:00"
-      },
       "source": {
         "source_id": "33939358",
         "source_url": "https://sdilej.cz/33939358/coldwater-s01e01-incident.mkv",
@@ -1221040,22 +1221034,29 @@
         "display_name": "Coldwater S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-02T05:42:42.623980+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31630729",
-        "size_bytes": 1121858867
-      },
-      "transfer_receipt": {
-        "target_video_id": "31630729",
-        "size_bytes": 1121858867,
-        "source_bytes_read": 1121858867,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31630729",
         "source_bytes_read": 1121858867,
         "elapsed_seconds": 80.982,
         "finished_at": "2026-12-02T05:44:41.167645+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31630729",
+          "size_bytes": 1121858867,
+          "source_bytes_read": 1121858867,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33939358",
+        "source_url": "https://sdilej.cz/33939358/coldwater-s01e01-incident.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31630729",
+        "display_name": "Coldwater S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T05:45:01.118676+00:00"
       }
     },
     "986:1:1": {
@@ -1221114,7 +1221115,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T05:44:51.125268+00:00",
+  "updated_at": "2026-12-02T05:45:01.118693+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
