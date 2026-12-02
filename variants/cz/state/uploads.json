@@ -1206336,12 +1206336,6 @@
     },
     "3769:1:6": {
       "episode_key": "fejky:s1:e6",
-      "claim": {
-        "worker_id": "5c61193f2c004edc8b9ff0df70db5bf4-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:26:48.978644+00:00",
-        "lease_expires_at": "2026-12-02T06:26:48.978655+00:00"
-      },
       "source": {
         "source_id": "32300990",
         "source_url": "https://sdilej.cz/32300990/fejky-s01e06-cz-dabing-1080p.mp4",
@@ -1206365,7 +1206359,18 @@
         },
         "display_name": "Fakes S01E06 A Cup of Ambition 1080p CZ Dabing",
         "prepared_at": "2026-12-02T00:26:55.953156+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32300990:https://sdilej.cz/32300990/fejky-s01e06-cz-dabing-1080p.mp4",
+        "at": "2026-12-02T00:27:12.847796+00:00",
+        "retry_after": "2026-12-02T06:27:12.847796+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T00:27:12.847840+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1206373,7 +1206378,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:27:05.704668+00:00",
+  "updated_at": "2026-12-02T00:27:12.847844+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1207958,6 +1207963,14 @@
         }
       ],
       "retry_after": "2026-12-02T00:21:34.993817+00:00"
+    },
+    "3769": {
+      "recent_failures": [
+        {
+          "identity": "3769:1:6",
+          "at": "2026-12-02T00:27:12.847796+00:00"
+        }
+      ]
     }
   }
 }
