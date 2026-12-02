@@ -1216428,12 +1216428,6 @@
     },
     "168:1:4": {
       "episode_key": "pod kupolí:s1:e4",
-      "claim": {
-        "worker_id": "0a9f0573ce844106b0e684615b91df08-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T04:07:07.073327+00:00",
-        "lease_expires_at": "2026-12-02T10:07:07.073339+00:00"
-      },
       "source": {
         "source_id": "35264150",
         "source_url": "https://sdilej.cz/35264150/pod-kupoli-s01e04-cz-dabing.mkv",
@@ -1216457,7 +1216451,18 @@
         },
         "display_name": "Under the Dome S01E04 Outbreak 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:07:22.550727+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35264150:https://sdilej.cz/35264150/pod-kupoli-s01e04-cz-dabing.mkv",
+        "at": "2026-12-02T04:07:38.795442+00:00",
+        "retry_after": "2026-12-02T10:07:38.795442+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T04:07:38.795503+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "168:1:5": {
       "episode_key": "pod kupolí:s1:e5",
@@ -1216474,7 +1216479,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T04:07:29.971322+00:00",
+  "updated_at": "2026-12-02T04:07:38.795508+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1218089,8 +1218094,13 @@
         {
           "identity": "168:1:2",
           "at": "2026-12-02T04:06:31.550940+00:00"
+        },
+        {
+          "identity": "168:1:4",
+          "at": "2026-12-02T04:07:38.795442+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-02T04:17:38.795442+00:00"
     }
   }
 }
