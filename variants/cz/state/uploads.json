@@ -1206631,12 +1206631,6 @@
     },
     "5968:1:1": {
       "episode_key": "klec:s1:e1",
-      "claim": {
-        "worker_id": "2015b7285bd840bbaef871882be315c5-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:30:51.380905+00:00",
-        "lease_expires_at": "2026-12-02T06:30:51.380909+00:00"
-      },
       "source": {
         "source_id": "30028320",
         "source_url": "https://sdilej.cz/30028320/klec-s01e01-1080p-cz-dabing.mkv",
@@ -1206661,22 +1206655,29 @@
         "display_name": "The Cage S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-02T00:31:03.881192+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31621675",
-        "size_bytes": 889790960
-      },
-      "transfer_receipt": {
-        "target_video_id": "31621675",
-        "size_bytes": 889790960,
-        "source_bytes_read": 889790960,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31621675",
         "source_bytes_read": 889790960,
         "elapsed_seconds": 254.513,
         "finished_at": "2026-12-02T00:35:52.998572+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31621675",
+          "size_bytes": 889790960,
+          "source_bytes_read": 889790960,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30028320",
+        "source_url": "https://sdilej.cz/30028320/klec-s01e01-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31621675",
+        "display_name": "The Cage S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T00:36:11.787419+00:00"
       }
     },
     "9731:1:1": {
@@ -1206759,7 +1206760,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:36:03.155064+00:00",
+  "updated_at": "2026-12-02T00:36:11.787440+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
