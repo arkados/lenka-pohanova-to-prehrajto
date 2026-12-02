@@ -343338,15 +343338,15 @@
       },
       "attempts": [
         {
-          "at": "2026-12-02T06:22:51.887471+00:00",
-          "error": "SourceUnavailable"
-        },
-        {
           "at": "2026-12-02T12:25:06.969063+00:00",
           "error": "SourceUnavailable"
         },
         {
           "at": "2026-12-02T18:29:13.659880+00:00",
+          "error": "RetryError"
+        },
+        {
+          "at": "2026-12-02T18:52:47.076126+00:00",
           "error": "RetryError"
         }
       ],
@@ -343354,12 +343354,6 @@
         "base": "33547941:https://sdilej.cz/33547941/phineas.a.ferb.1x14.a.prijizdi.betty.720p.cz.batmaster.mkv",
         "at": "2026-12-02T12:25:06.969019+00:00",
         "retry_after": "2026-12-02T18:25:06.969019+00:00"
-      },
-      "claim": {
-        "worker_id": "8025f1f0544747b0a19dc7edbc22bf8d-worker-0",
-        "run_id": "46915387228",
-        "claimed_at": "2026-12-02T18:50:49.724774+00:00",
-        "lease_expires_at": "2026-12-03T00:50:49.724790+00:00"
       }
     },
     "1410:1:16": {
@@ -1236887,7 +1236881,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T18:52:38.759813+00:00",
+  "updated_at": "2026-12-02T18:52:47.076147+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
