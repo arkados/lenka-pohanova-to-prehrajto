@@ -1206514,12 +1206514,6 @@
     },
     "621:1:1": {
       "episode_key": "spartakus: ashurův dům:s1:e1",
-      "claim": {
-        "worker_id": "48c59a58ef704893afd4a38a5ba67991-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:29:16.916988+00:00",
-        "lease_expires_at": "2026-12-02T06:29:16.916993+00:00"
-      },
       "source": {
         "source_id": "35471206",
         "source_url": "https://sdilej.cz/35471206/spartakus-ashuruv-dum-s01e01-cz.mkv",
@@ -1206543,7 +1206537,18 @@
         },
         "display_name": "Spartacus: House of Ashur S01E01 Dominus 4K CZ Dabing",
         "prepared_at": "2026-12-02T00:29:32.928555+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35471206:https://sdilej.cz/35471206/spartakus-ashuruv-dum-s01e01-cz.mkv",
+        "at": "2026-12-02T00:29:47.107246+00:00",
+        "retry_after": "2026-12-02T06:29:47.107246+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T00:29:47.107281+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1206551,7 +1206556,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:29:39.075447+00:00",
+  "updated_at": "2026-12-02T00:29:47.107285+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1208142,6 +1208147,14 @@
         {
           "identity": "3769:1:6",
           "at": "2026-12-02T00:27:12.847796+00:00"
+        }
+      ]
+    },
+    "621": {
+      "recent_failures": [
+        {
+          "identity": "621:1:1",
+          "at": "2026-12-02T00:29:47.107246+00:00"
         }
       ]
     }
