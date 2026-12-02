@@ -1210281,12 +1210281,6 @@
     },
     "312:1:6": {
       "episode_key": "hausen:s1:e6",
-      "claim": {
-        "worker_id": "3ab9a9c811d24e82a634ea18ed5c7c9c-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T02:01:47.205829+00:00",
-        "lease_expires_at": "2026-12-02T08:01:47.205839+00:00"
-      },
       "source": {
         "source_id": "24893843",
         "source_url": "https://sdilej.cz/24893843/hausen-s01e06-dil-6.mkv",
@@ -1210311,22 +1210305,29 @@
         "display_name": "Hausen S01E06 Blinde Flecken 720p CZ Dabing",
         "prepared_at": "2026-12-02T02:02:02.697344+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31624390",
-        "size_bytes": 1555603165
-      },
-      "transfer_receipt": {
-        "target_video_id": "31624390",
-        "size_bytes": 1555603165,
-        "source_bytes_read": 1555603165,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31624390",
         "source_bytes_read": 1555603165,
         "elapsed_seconds": 165.81,
         "finished_at": "2026-12-02T02:05:19.713194+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31624390",
+          "size_bytes": 1555603165,
+          "source_bytes_read": 1555603165,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "24893843",
+        "source_url": "https://sdilej.cz/24893843/hausen-s01e06-dil-6.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31624390",
+        "display_name": "Hausen S01E06 Blinde Flecken 720p CZ Dabing",
+        "uploaded_at": "2026-12-02T02:05:42.275885+00:00"
       }
     },
     "312:1:8": {
@@ -1210405,7 +1210406,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T02:05:34.463501+00:00",
+  "updated_at": "2026-12-02T02:05:42.275901+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
