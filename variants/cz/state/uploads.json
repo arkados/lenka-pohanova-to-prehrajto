@@ -1207155,12 +1207155,6 @@
     },
     "837:1:1": {
       "episode_key": "krok za krokem:s1:e1",
-      "claim": {
-        "worker_id": "cc8d0c1386ee434c9263f0da53687a36-worker-0",
-        "run_id": "46751851820",
-        "claimed_at": "2026-12-02T00:51:30.302774+00:00",
-        "lease_expires_at": "2026-12-02T06:51:30.302779+00:00"
-      },
       "source": {
         "source_id": "33686500",
         "source_url": "https://sdilej.cz/33686500/krok-za-krokem-s01e01-001-1991-fhd-seznamovani-s-.mp4",
@@ -1207185,22 +1207179,29 @@
         "display_name": "Step by Step S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-02T00:51:38.163455+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31622222",
-        "size_bytes": 457779229
-      },
-      "transfer_receipt": {
-        "target_video_id": "31622222",
-        "size_bytes": 457779229,
-        "source_bytes_read": 457779229,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31622222",
         "source_bytes_read": 457779229,
         "elapsed_seconds": 28.099,
         "finished_at": "2026-12-02T00:52:30.928459+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31622222",
+          "size_bytes": 457779229,
+          "source_bytes_read": 457779229,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33686500",
+        "source_url": "https://sdilej.cz/33686500/krok-za-krokem-s01e01-001-1991-fhd-seznamovani-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31622222",
+        "display_name": "Step by Step S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T00:52:47.602387+00:00"
       }
     }
   },
@@ -1207209,7 +1207210,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T00:52:39.167869+00:00",
+  "updated_at": "2026-12-02T00:52:47.602407+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
