@@ -1227032,12 +1227032,6 @@
     },
     "2014:1:9": {
       "episode_key": "mistr popravčí:s1:e9",
-      "claim": {
-        "worker_id": "59d2b075ab304537a9690b4e3fe7d46f-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T08:23:51.024045+00:00",
-        "lease_expires_at": "2026-12-02T14:23:51.024058+00:00"
-      },
       "source": {
         "source_id": "34922611",
         "source_url": "https://sdilej.cz/34922611/mistr-popravci-s01e09-cz-dabing-1080p-full-hd.mkv",
@@ -1227061,7 +1227055,18 @@
         },
         "display_name": "The Bastard Executioner S01E09 The Bernadette Maneuver / Cynllwyn Bernadette 1080p CZ Dabing",
         "prepared_at": "2026-12-02T08:24:30.678916+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34922611:https://sdilej.cz/34922611/mistr-popravci-s01e09-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-02T08:24:51.600362+00:00",
+        "retry_after": "2026-12-02T14:24:51.600362+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T08:24:51.600840+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1227069,7 +1227074,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T08:24:42.779324+00:00",
+  "updated_at": "2026-12-02T08:24:51.600852+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1228750,8 +1228755,13 @@
         {
           "identity": "2014:1:8",
           "at": "2026-12-02T08:24:22.787756+00:00"
+        },
+        {
+          "identity": "2014:1:9",
+          "at": "2026-12-02T08:24:51.600362+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-02T08:34:51.600362+00:00"
     }
   }
 }
