@@ -1230179,12 +1230179,6 @@
     },
     "326:1:1": {
       "episode_key": "star wars: dobrodružství mladých jediů:s1:e1",
-      "claim": {
-        "worker_id": "f5ee02649e3844cca9cdfbeb10e29af6-worker-0",
-        "run_id": "46865162789",
-        "claimed_at": "2026-12-02T11:53:14.827676+00:00",
-        "lease_expires_at": "2026-12-02T17:53:14.827685+00:00"
-      },
       "source": {
         "source_id": "35063106",
         "source_url": "https://sdilej.cz/35063106/star-wars-dobrodruzstvi-mladych-jediu-s01e01-cz.mkv",
@@ -1230208,7 +1230202,18 @@
         },
         "display_name": "Star Wars: Young Jedi Adventures S01E01 The Young Jedi / Yoda's Mission 1080p CZ Dabing",
         "prepared_at": "2026-12-02T11:53:49.512889+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35063106:https://sdilej.cz/35063106/star-wars-dobrodruzstvi-mladych-jediu-s01e01-cz.mkv",
+        "at": "2026-12-02T11:54:20.406103+00:00",
+        "retry_after": "2026-12-02T17:54:20.406103+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T11:54:20.406160+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "820:1:3": {
       "episode_key": "sedm ciferníků agathy christie:s1:e3",
@@ -1230252,7 +1230257,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T11:54:10.310295+00:00",
+  "updated_at": "2026-12-02T11:54:20.406167+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1231937,6 +1231942,14 @@
         }
       ],
       "retry_after": "2026-12-02T09:42:03.318631+00:00"
+    },
+    "326": {
+      "recent_failures": [
+        {
+          "identity": "326:1:1",
+          "at": "2026-12-02T11:54:20.406103+00:00"
+        }
+      ]
     }
   }
 }
