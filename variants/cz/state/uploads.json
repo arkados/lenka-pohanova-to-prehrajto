@@ -1222417,12 +1222417,6 @@
     },
     "3445:1:3": {
       "episode_key": "zpátky z chladu:s1:e3",
-      "claim": {
-        "worker_id": "032439ea01844e5886720e3897c82036-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T06:17:24.042656+00:00",
-        "lease_expires_at": "2026-12-02T12:17:24.042666+00:00"
-      },
       "source": {
         "source_id": "25033491",
         "source_url": "https://sdilej.cz/25033491/zpatky-z-chladu-s01e03-vdova.mkv",
@@ -1222447,22 +1222441,29 @@
         "display_name": "In From the Cold S01E03 The Widow 1080p CZ Dabing",
         "prepared_at": "2026-12-02T06:17:49.597181+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31631708",
-        "size_bytes": 1223995146
-      },
-      "transfer_receipt": {
-        "target_video_id": "31631708",
-        "size_bytes": 1223995146,
-        "source_bytes_read": 1223995146,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31631708",
         "source_bytes_read": 1223995146,
         "elapsed_seconds": 104.103,
         "finished_at": "2026-12-02T06:20:06.595801+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31631708",
+          "size_bytes": 1223995146,
+          "source_bytes_read": 1223995146,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25033491",
+        "source_url": "https://sdilej.cz/25033491/zpatky-z-chladu-s01e03-vdova.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31631708",
+        "display_name": "In From the Cold S01E03 The Widow 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T06:20:17.153464+00:00"
       }
     },
     "3445:1:4": {
@@ -1222545,7 +1222546,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T06:20:06.595820+00:00",
+  "updated_at": "2026-12-02T06:20:17.153481+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
