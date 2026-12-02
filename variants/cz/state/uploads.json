@@ -1240950,14 +1240950,12 @@
         {
           "at": "2026-12-02T22:58:43.196821+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-12-02T23:25:45.417196+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "49bca92c53f94f7c89e8fc34e6850221-worker-0",
-        "run_id": "46986567192",
-        "claimed_at": "2026-12-02T23:25:08.098022+00:00",
-        "lease_expires_at": "2026-12-03T05:25:08.098031+00:00"
-      },
       "source": {
         "source_id": "32659689",
         "source_url": "https://sdilej.cz/32659689/jak-jsem-poznala-tveho-otce-s01e08-dokonaly-zaber-cz-dabing.mkv",
@@ -1240981,6 +1240979,11 @@
         },
         "display_name": "How I Met Your Father S01E08 The Perfect Shot 1080p CZ Dabing",
         "prepared_at": "2026-12-02T23:25:26.526586+00:00"
+      },
+      "source_repair_requested": {
+        "base": "32659689:https://sdilej.cz/32659689/jak-jsem-poznala-tveho-otce-s01e08-dokonaly-zaber-cz-dabing.mkv",
+        "at": "2026-12-02T23:25:45.417122+00:00",
+        "retry_after": "2026-12-03T05:25:45.417122+00:00"
       }
     },
     "578:1:9": {
@@ -1241255,7 +1241258,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T23:25:35.860882+00:00",
+  "updated_at": "2026-12-02T23:25:45.417207+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1242975,9 +1242978,13 @@
         {
           "identity": "578:1:7",
           "at": "2026-12-02T23:25:35.860817+00:00"
+        },
+        {
+          "identity": "578:1:8",
+          "at": "2026-12-02T23:25:45.417122+00:00"
         }
       ],
-      "retry_after": "2026-12-02T23:22:38.814532+00:00"
+      "retry_after": "2026-12-02T23:35:45.417122+00:00"
     }
   }
 }
