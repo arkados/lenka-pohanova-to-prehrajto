@@ -1227491,12 +1227491,6 @@
     },
     "3199:1:2": {
       "episode_key": "temný pasažér:s1:e2",
-      "claim": {
-        "worker_id": "3759dca0d9bf4621a01dfc472ec50971-worker-0",
-        "run_id": "46840474276",
-        "claimed_at": "2026-12-02T08:34:56.797323+00:00",
-        "lease_expires_at": "2026-12-02T14:34:56.797337+00:00"
-      },
       "source": {
         "source_id": "33203163",
         "source_url": "https://sdilej.cz/33203163/temny-pasazer-s01e02.mkv",
@@ -1227521,22 +1227515,29 @@
         "display_name": "Passenger S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-02T08:35:06.363693+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31636121",
-        "size_bytes": 2908278571
-      },
-      "transfer_receipt": {
-        "target_video_id": "31636121",
-        "size_bytes": 2908278571,
-        "source_bytes_read": 2908278571,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31636121",
         "source_bytes_read": 2908278571,
         "elapsed_seconds": 720.061,
         "finished_at": "2026-12-02T08:47:38.435273+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31636121",
+          "size_bytes": 2908278571,
+          "source_bytes_read": 2908278571,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33203163",
+        "source_url": "https://sdilej.cz/33203163/temny-pasazer-s01e02.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31636121",
+        "display_name": "Passenger S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T08:47:50.787059+00:00"
       }
     },
     "90:1:4": {
@@ -1227696,7 +1227697,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T08:47:38.435294+00:00",
+  "updated_at": "2026-12-02T08:47:50.787077+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
