@@ -1222524,12 +1222524,6 @@
     },
     "3445:1:7": {
       "episode_key": "zpátky z chladu:s1:e7",
-      "claim": {
-        "worker_id": "24cd2f5333cf4ff9aef3327b53c971bb-worker-0",
-        "run_id": "46812671634",
-        "claimed_at": "2026-12-02T06:18:22.512760+00:00",
-        "lease_expires_at": "2026-12-02T12:18:22.512780+00:00"
-      },
       "source": {
         "source_id": "25033538",
         "source_url": "https://sdilej.cz/25033538/zpatky-z-chladu-s01e07-gideon.mkv",
@@ -1222554,22 +1222548,29 @@
         "display_name": "In From the Cold S01E07 Gideon 1080p CZ Dabing",
         "prepared_at": "2026-12-02T06:18:43.259875+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31631738",
-        "size_bytes": 1270710687
-      },
-      "transfer_receipt": {
-        "target_video_id": "31631738",
-        "size_bytes": 1270710687,
-        "source_bytes_read": 1270710687,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31631738",
         "source_bytes_read": 1270710687,
         "elapsed_seconds": 74.946,
         "finished_at": "2026-12-02T06:20:46.140899+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31631738",
+          "size_bytes": 1270710687,
+          "source_bytes_read": 1270710687,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25033538",
+        "source_url": "https://sdilej.cz/25033538/zpatky-z-chladu-s01e07-gideon.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31631738",
+        "display_name": "In From the Cold S01E07 Gideon 1080p CZ Dabing",
+        "uploaded_at": "2026-12-02T06:21:02.118017+00:00"
       }
     }
   },
@@ -1222578,7 +1222579,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T06:20:54.974678+00:00",
+  "updated_at": "2026-12-02T06:21:02.118035+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
