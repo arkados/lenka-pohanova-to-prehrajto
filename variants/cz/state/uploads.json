@@ -1217282,12 +1217282,6 @@
     },
     "168:1:9": {
       "episode_key": "pod kupolí:s1:e9",
-      "claim": {
-        "worker_id": "e5e72a03836b49c8a0d6e9575024dd13-worker-0",
-        "run_id": "46786142596",
-        "claimed_at": "2026-12-02T04:20:24.372766+00:00",
-        "lease_expires_at": "2026-12-02T10:20:24.372776+00:00"
-      },
       "source": {
         "source_id": "35264210",
         "source_url": "https://sdilej.cz/35264210/pod-kupoli-s01e09-cz-dabing.mkv",
@@ -1217311,7 +1217305,18 @@
         },
         "display_name": "Under the Dome S01E09 The Fourth Hand 1080p CZ Dabing",
         "prepared_at": "2026-12-02T04:20:46.716424+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35264210:https://sdilej.cz/35264210/pod-kupoli-s01e09-cz-dabing.mkv",
+        "at": "2026-12-02T04:21:01.819853+00:00",
+        "retry_after": "2026-12-02T10:21:01.819853+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-02T04:21:01.819900+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1217319,7 +1217324,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-02T04:20:54.479284+00:00",
+  "updated_at": "2026-12-02T04:21:01.819905+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1218928,16 +1218933,8 @@
     "168": {
       "recent_failures": [
         {
-          "identity": "168:1:1",
-          "at": "2026-12-02T04:05:56.963009+00:00"
-        },
-        {
-          "identity": "168:1:2",
-          "at": "2026-12-02T04:06:31.550940+00:00"
-        },
-        {
-          "identity": "168:1:4",
-          "at": "2026-12-02T04:07:38.795442+00:00"
+          "identity": "168:1:9",
+          "at": "2026-12-02T04:21:01.819853+00:00"
         }
       ],
       "retry_after": "2026-12-02T04:17:38.795442+00:00"
