@@ -1246545,12 +1246545,6 @@
     },
     "106:2:3": {
       "episode_key": "generace v:s2:e3",
-      "claim": {
-        "worker_id": "07efc81169844642a0e0f6827d310fdf-worker-0",
-        "run_id": "47017304982",
-        "claimed_at": "2026-12-03T02:27:43.777661+00:00",
-        "lease_expires_at": "2026-12-03T08:27:43.777672+00:00"
-      },
       "source": {
         "source_id": "34709366",
         "source_url": "https://sdilej.cz/34709366/generace-v-gen-v-s02e03-cz-dabing-2160p-uhd.mkv",
@@ -1246574,7 +1246568,18 @@
         },
         "display_name": "Gen V S02E03 H Is for Human 4K CZ Dabing",
         "prepared_at": "2026-12-03T02:28:21.467586+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34709366:https://sdilej.cz/34709366/generace-v-gen-v-s02e03-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-03T02:28:30.442407+00:00",
+        "retry_after": "2026-12-03T08:28:30.442407+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T02:28:30.442443+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1246582,7 +1246587,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T02:28:21.467599+00:00",
+  "updated_at": "2026-12-03T02:28:30.442447+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1247693,6 +1247698,10 @@
         {
           "identity": "106:2:1",
           "at": "2026-12-03T02:28:14.433374+00:00"
+        },
+        {
+          "identity": "106:2:3",
+          "at": "2026-12-03T02:28:30.442407+00:00"
         }
       ]
     },
