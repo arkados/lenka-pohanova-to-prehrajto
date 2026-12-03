@@ -1257577,12 +1257577,6 @@
     },
     "10485:1:3": {
       "episode_key": "mí nešťastní mrtví:s1:e3",
-      "claim": {
-        "worker_id": "26e6de521c404253a09d1d50d28e4fc4-worker-0",
-        "run_id": "47044562317",
-        "claimed_at": "2026-12-03T08:33:18.112298+00:00",
-        "lease_expires_at": "2026-12-03T14:33:18.112320+00:00"
-      },
       "source": {
         "source_id": "35191801",
         "source_url": "https://sdilej.cz/35191801/mi-nestastni-mrtvi-s01e03-cz-en-ntf-2026.mkv",
@@ -1257607,22 +1257601,29 @@
         "display_name": "Mis muertos tristes S01E03 1080p CZ Dabing",
         "prepared_at": "2026-12-03T08:33:57.458599+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31675758",
-        "size_bytes": 1529458245
-      },
-      "transfer_receipt": {
-        "target_video_id": "31675758",
-        "size_bytes": 1529458245,
-        "source_bytes_read": 1529458245,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31675758",
         "source_bytes_read": 1529458245,
         "elapsed_seconds": 440.976,
         "finished_at": "2026-12-03T08:41:55.792302+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31675758",
+          "size_bytes": 1529458245,
+          "source_bytes_read": 1529458245,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35191801",
+        "source_url": "https://sdilej.cz/35191801/mi-nestastni-mrtvi-s01e03-cz-en-ntf-2026.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31675758",
+        "display_name": "Mis muertos tristes S01E03 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T08:42:06.365180+00:00"
       }
     }
   },
@@ -1257631,7 +1257632,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T08:41:55.792325+00:00",
+  "updated_at": "2026-12-03T08:42:06.365193+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
