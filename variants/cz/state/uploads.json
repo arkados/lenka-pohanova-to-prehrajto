@@ -1243787,12 +1243787,6 @@
     },
     "129:1:4": {
       "episode_key": "star trek: akademie hvězdné flotily:s1:e4",
-      "claim": {
-        "worker_id": "31224002703a48f89169744f568e0ad9-worker-0",
-        "run_id": "46986567192",
-        "claimed_at": "2026-12-03T00:51:26.628788+00:00",
-        "lease_expires_at": "2026-12-03T06:51:26.628806+00:00"
-      },
       "source": {
         "source_id": "34104275",
         "source_url": "https://sdilej.cz/34104275/star-trek-akademie-hvezdne-flotily-s01e04-cz-dabing-2160p-uhd.mkv",
@@ -1243816,7 +1243810,18 @@
         },
         "display_name": "Star Trek: Starfleet Academy S01E04 Vox in Excelso 4K CZ Dabing",
         "prepared_at": "2026-12-03T00:51:44.497648+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34104275:https://sdilej.cz/34104275/star-trek-akademie-hvezdne-flotily-s01e04-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-03T00:51:55.373971+00:00",
+        "retry_after": "2026-12-03T06:51:55.373971+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T00:51:55.374021+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1243824,7 +1243829,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T00:51:44.497681+00:00",
+  "updated_at": "2026-12-03T00:51:55.374027+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1245547,16 +1245552,8 @@
     "129": {
       "recent_failures": [
         {
-          "identity": "129:1:1",
-          "at": "2026-12-03T00:37:46.912502+00:00"
-        },
-        {
-          "identity": "129:1:2",
-          "at": "2026-12-03T00:38:21.230626+00:00"
-        },
-        {
-          "identity": "129:1:3",
-          "at": "2026-12-03T00:38:56.637883+00:00"
+          "identity": "129:1:4",
+          "at": "2026-12-03T00:51:55.373971+00:00"
         }
       ],
       "retry_after": "2026-12-03T00:48:56.637883+00:00"
