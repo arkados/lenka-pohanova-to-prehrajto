@@ -1265753,12 +1265753,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "020feccdc328486db33b24d92e6803f6-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T16:35:48.437818+00:00",
-        "lease_expires_at": "2026-12-03T22:35:48.437839+00:00"
-      },
       "source": {
         "source_id": "30836893",
         "source_url": "https://sdilej.cz/30836893/namorni-vysetrovaci-sluzba-s16e02-1-.mkv",
@@ -1265783,22 +1265777,29 @@
         "display_name": "NCIS S16E02 Love Thy Neighbor 1080p CZ Dabing",
         "prepared_at": "2026-12-03T16:36:13.559774+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31687369",
-        "size_bytes": 554264384
-      },
-      "transfer_receipt": {
-        "target_video_id": "31687369",
-        "size_bytes": 554264384,
-        "source_bytes_read": 554264384,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31687369",
         "source_bytes_read": 554264384,
         "elapsed_seconds": 120.371,
         "finished_at": "2026-12-03T16:39:22.729962+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31687369",
+          "size_bytes": 554264384,
+          "source_bytes_read": 554264384,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30836893",
+        "source_url": "https://sdilej.cz/30836893/namorni-vysetrovaci-sluzba-s16e02-1-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31687369",
+        "display_name": "NCIS S16E02 Love Thy Neighbor 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T16:39:44.109129+00:00"
       }
     },
     "1405:16:20": {
@@ -1265858,7 +1265859,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T16:39:31.947710+00:00",
+  "updated_at": "2026-12-03T16:39:44.109149+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
