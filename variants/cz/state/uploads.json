@@ -1258195,12 +1258195,6 @@
     },
     "10495:1:1": {
       "episode_key": "bouře století:s1:e1",
-      "claim": {
-        "worker_id": "580ddc313e764a778c7605d35f6d8a5c-worker-0",
-        "run_id": "47073987549",
-        "claimed_at": "2026-12-03T09:17:49.776949+00:00",
-        "lease_expires_at": "2026-12-03T15:17:49.776963+00:00"
-      },
       "source": {
         "source_id": "35295770",
         "source_url": "https://sdilej.cz/35295770/boure-stoleti-s01e01-en-cz-dabing-1080p.mkv",
@@ -1258224,7 +1258218,18 @@
         },
         "display_name": "Storm of the Century S01E01 Part 1 1080p CZ Dabing",
         "prepared_at": "2026-12-03T09:18:14.504365+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35295770:https://sdilej.cz/35295770/boure-stoleti-s01e01-en-cz-dabing-1080p.mkv",
+        "at": "2026-12-03T09:18:45.261878+00:00",
+        "retry_after": "2026-12-03T15:18:45.261878+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T09:18:45.261932+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1258232,7 +1258237,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T09:18:30.235692+00:00",
+  "updated_at": "2026-12-03T09:18:45.261937+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1259957,6 +1259962,14 @@
         }
       ],
       "retry_after": "2026-12-03T01:26:22.802122+00:00"
+    },
+    "10495": {
+      "recent_failures": [
+        {
+          "identity": "10495:1:1",
+          "at": "2026-12-03T09:18:45.261878+00:00"
+        }
+      ]
     }
   }
 }
