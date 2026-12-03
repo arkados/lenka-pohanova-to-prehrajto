@@ -1268317,12 +1268317,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "a43792644b514c3fb76ee069ff037103-worker-0",
-        "run_id": "47191166214",
-        "claimed_at": "2026-12-03T22:34:05.624807+00:00",
-        "lease_expires_at": "2026-12-04T04:34:05.624818+00:00"
-      },
       "source": {
         "source_id": "30991216",
         "source_url": "https://sdilej.cz/30991216/namorni-vysetrovaci-sluzba-s18e08.mkv",
@@ -1268347,22 +1268341,29 @@
         "display_name": "NCIS S18E08 True Believer 1080p CZ Dabing",
         "prepared_at": "2026-12-03T22:34:14.241766+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31696382",
-        "size_bytes": 608030155
-      },
-      "transfer_receipt": {
-        "target_video_id": "31696382",
-        "size_bytes": 608030155,
-        "source_bytes_read": 608030155,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31696382",
         "source_bytes_read": 608030155,
         "elapsed_seconds": 83.505,
         "finished_at": "2026-12-03T22:36:21.250951+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31696382",
+          "size_bytes": 608030155,
+          "source_bytes_read": 608030155,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30991216",
+        "source_url": "https://sdilej.cz/30991216/namorni-vysetrovaci-sluzba-s18e08.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31696382",
+        "display_name": "NCIS S18E08 True Believer 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T22:36:39.411038+00:00"
       }
     },
     "1405:18:9": {
@@ -1268471,7 +1268472,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T22:36:30.008651+00:00",
+  "updated_at": "2026-12-03T22:36:39.411054+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
