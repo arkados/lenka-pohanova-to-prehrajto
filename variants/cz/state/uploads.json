@@ -1267304,12 +1267304,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "c18ea0c89f0948b68aa61d7f2931dc4e-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T18:17:53.681671+00:00",
-        "lease_expires_at": "2026-12-04T00:17:53.681686+00:00"
-      },
       "source": {
         "source_id": "30837127",
         "source_url": "https://sdilej.cz/30837127/namorni-vysetrovaci-sluzba-s17e08.mkv",
@@ -1267334,22 +1267328,29 @@
         "display_name": "NCIS S17E08 Musical Chairs 1080p CZ Dabing",
         "prepared_at": "2026-12-03T18:18:14.002567+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31691207",
-        "size_bytes": 404084531
-      },
-      "transfer_receipt": {
-        "target_video_id": "31691207",
-        "size_bytes": 404084531,
-        "source_bytes_read": 404084531,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31691207",
         "source_bytes_read": 404084531,
         "elapsed_seconds": 55.903,
         "finished_at": "2026-12-03T18:20:02.065673+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31691207",
+          "size_bytes": 404084531,
+          "source_bytes_read": 404084531,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837127",
+        "source_url": "https://sdilej.cz/30837127/namorni-vysetrovaci-sluzba-s17e08.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31691207",
+        "display_name": "NCIS S17E08 Musical Chairs 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T18:20:28.574634+00:00"
       }
     },
     "1405:17:7": {
@@ -1267682,7 +1267683,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T18:20:20.443078+00:00",
+  "updated_at": "2026-12-03T18:20:28.574659+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
