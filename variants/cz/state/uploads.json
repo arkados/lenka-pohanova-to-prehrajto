@@ -1267247,12 +1267247,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "49d1a2bc1b6d47f69ee6e2b61d1f8fb2-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T18:11:08.765792+00:00",
-        "lease_expires_at": "2026-12-04T00:11:08.765811+00:00"
-      },
       "source": {
         "source_id": "30837105",
         "source_url": "https://sdilej.cz/30837105/namorni-vysetrovaci-sluzba-s17e05.mkv",
@@ -1267277,22 +1267271,29 @@
         "display_name": "NCIS S17E05 Wide Awake 1080p CZ Dabing",
         "prepared_at": "2026-12-03T18:11:27.049097+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31690928",
-        "size_bytes": 451939208
-      },
-      "transfer_receipt": {
-        "target_video_id": "31690928",
-        "size_bytes": 451939208,
-        "source_bytes_read": 451939208,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31690928",
         "source_bytes_read": 451939208,
         "elapsed_seconds": 221.151,
         "finished_at": "2026-12-03T18:16:02.305286+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31690928",
+          "size_bytes": 451939208,
+          "source_bytes_read": 451939208,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837105",
+        "source_url": "https://sdilej.cz/30837105/namorni-vysetrovaci-sluzba-s17e05.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31690928",
+        "display_name": "NCIS S17E05 Wide Awake 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T18:16:20.459684+00:00"
       }
     },
     "1405:17:8": {
@@ -1267538,7 +1267539,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T18:16:11.722312+00:00",
+  "updated_at": "2026-12-03T18:16:20.459705+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
