@@ -1244425,12 +1244425,6 @@
     },
     "129:1:9": {
       "episode_key": "star trek: akademie hvězdné flotily:s1:e9",
-      "claim": {
-        "worker_id": "d3b64690d815486a9a45ff74521e54f3-worker-0",
-        "run_id": "46986567192",
-        "claimed_at": "2026-12-03T01:14:50.178421+00:00",
-        "lease_expires_at": "2026-12-03T07:14:50.178430+00:00"
-      },
       "source": {
         "source_id": "34104527",
         "source_url": "https://sdilej.cz/34104527/star-trek-akademie-hvezdne-flotily-s01e09-cz-dabing-2160p-uhd.mkv",
@@ -1244454,7 +1244448,18 @@
         },
         "display_name": "Star Trek: Starfleet Academy S01E09 300th Night 4K CZ Dabing",
         "prepared_at": "2026-12-03T01:15:07.632585+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34104527:https://sdilej.cz/34104527/star-trek-akademie-hvezdne-flotily-s01e09-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-03T01:15:25.970127+00:00",
+        "retry_after": "2026-12-03T07:15:25.970127+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T01:15:25.970208+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1244462,7 +1244467,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T01:15:16.881616+00:00",
+  "updated_at": "2026-12-03T01:15:25.970214+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1246203,6 +1246208,10 @@
         {
           "identity": "129:1:8",
           "at": "2026-12-03T01:13:33.266774+00:00"
+        },
+        {
+          "identity": "129:1:9",
+          "at": "2026-12-03T01:15:25.970127+00:00"
         }
       ],
       "retry_after": "2026-12-03T01:04:10.943068+00:00"
