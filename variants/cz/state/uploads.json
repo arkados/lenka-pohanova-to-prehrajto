@@ -1265539,12 +1265539,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "f763c742a4fc4d118cdd90b7b7fc48a9-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T16:28:30.614855+00:00",
-        "lease_expires_at": "2026-12-03T22:28:30.614869+00:00"
-      },
       "source": {
         "source_id": "35475868",
         "source_url": "https://sdilej.cz/35475868/caryfuk-s02e07.mp4",
@@ -1265569,22 +1265563,29 @@
         "display_name": "Catweazle S02E07 The Enchanted King 1080p CZ Dabing",
         "prepared_at": "2026-12-03T16:29:02.580076+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31687091",
-        "size_bytes": 609224975
-      },
-      "transfer_receipt": {
-        "target_video_id": "31687091",
-        "size_bytes": 609224975,
-        "source_bytes_read": 609224975,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31687091",
         "source_bytes_read": 609224975,
         "elapsed_seconds": 64.136,
         "finished_at": "2026-12-03T16:31:07.728816+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31687091",
+          "size_bytes": 609224975,
+          "source_bytes_read": 609224975,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35475868",
+        "source_url": "https://sdilej.cz/35475868/caryfuk-s02e07.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31687091",
+        "display_name": "Catweazle S02E07 The Enchanted King 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T16:31:31.480993+00:00"
       }
     },
     "1399:2:8": {
@@ -1265704,7 +1265705,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T16:31:23.830154+00:00",
+  "updated_at": "2026-12-03T16:31:31.481011+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
