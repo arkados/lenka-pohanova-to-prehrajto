@@ -1246279,12 +1246279,6 @@
     },
     "106:1:5": {
       "episode_key": "generace v:s1:e5",
-      "claim": {
-        "worker_id": "bb77e2aef9fa4a7b97043150ae9ab1e8-worker-0",
-        "run_id": "47017304982",
-        "claimed_at": "2026-12-03T02:20:48.130381+00:00",
-        "lease_expires_at": "2026-12-03T08:20:48.130397+00:00"
-      },
       "source": {
         "source_id": "32562975",
         "source_url": "https://sdilej.cz/32562975/generace-v-s01e05-cz-dabing.mkv",
@@ -1246308,7 +1246302,18 @@
         },
         "display_name": "Gen V S01E05 Welcome to the Monster Club 4K CZ Dabing",
         "prepared_at": "2026-12-03T02:21:13.322911+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32562975:https://sdilej.cz/32562975/generace-v-s01e05-cz-dabing.mkv",
+        "at": "2026-12-03T02:21:33.751925+00:00",
+        "retry_after": "2026-12-03T08:21:33.751925+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T02:21:33.751964+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1246316,7 +1246321,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T02:21:25.991562+00:00",
+  "updated_at": "2026-12-03T02:21:33.751970+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1247421,8 +1247426,8 @@
     "106": {
       "recent_failures": [
         {
-          "identity": "106:1:3",
-          "at": "2026-11-29T06:26:55.218909+00:00"
+          "identity": "106:1:5",
+          "at": "2026-12-03T02:21:33.751925+00:00"
         }
       ]
     },
