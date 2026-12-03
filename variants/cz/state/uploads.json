@@ -1268120,12 +1268120,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "4f2201865f954d8a8d8a985052530fcb-worker-0",
-        "run_id": "47191166214",
-        "claimed_at": "2026-12-03T22:31:00.624211+00:00",
-        "lease_expires_at": "2026-12-04T04:31:00.624219+00:00"
-      },
       "source": {
         "source_id": "30837262",
         "source_url": "https://sdilej.cz/30837262/namorni-vysetrovaci-sluzba-s18e06.mkv",
@@ -1268150,22 +1268144,29 @@
         "display_name": "NCIS S18E06 1mm 1080p CZ Dabing",
         "prepared_at": "2026-12-03T22:31:09.582118+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31696297",
-        "size_bytes": 436827232
-      },
-      "transfer_receipt": {
-        "target_video_id": "31696297",
-        "size_bytes": 436827232,
-        "source_bytes_read": 436827232,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31696297",
         "source_bytes_read": 436827232,
         "elapsed_seconds": 210.409,
         "finished_at": "2026-12-03T22:35:24.651104+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31696297",
+          "size_bytes": 436827232,
+          "source_bytes_read": 436827232,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837262",
+        "source_url": "https://sdilej.cz/30837262/namorni-vysetrovaci-sluzba-s18e06.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31696297",
+        "display_name": "NCIS S18E06 1mm 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T22:35:44.949721+00:00"
       }
     },
     "1405:18:4": {
@@ -1268451,7 +1268452,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T22:35:33.175515+00:00",
+  "updated_at": "2026-12-03T22:35:44.949737+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
