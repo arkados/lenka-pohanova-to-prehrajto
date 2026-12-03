@@ -1254054,12 +1254054,6 @@
     },
     "10460:1:3": {
       "episode_key": "elitní jednotka:s1:e3",
-      "claim": {
-        "worker_id": "926e00da3aef4e34bafa894f53968a19-worker-0",
-        "run_id": "47017304982",
-        "claimed_at": "2026-12-03T05:38:57.002500+00:00",
-        "lease_expires_at": "2026-12-03T11:38:57.002510+00:00"
-      },
       "source": {
         "source_id": "34751325",
         "source_url": "https://sdilej.cz/34751325/elitni-jednotka-s01e03-2026-.mkv",
@@ -1254084,22 +1254078,29 @@
         "display_name": "GIGN S01E03 1080p CZ Dabing",
         "prepared_at": "2026-12-03T05:39:06.119385+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31672651",
-        "size_bytes": 726768578
-      },
-      "transfer_receipt": {
-        "target_video_id": "31672651",
-        "size_bytes": 726768578,
-        "source_bytes_read": 726768578,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31672651",
         "source_bytes_read": 726768578,
         "elapsed_seconds": 150.064,
         "finished_at": "2026-12-03T05:42:03.422630+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31672651",
+          "size_bytes": 726768578,
+          "source_bytes_read": 726768578,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34751325",
+        "source_url": "https://sdilej.cz/34751325/elitni-jednotka-s01e03-2026-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31672651",
+        "display_name": "GIGN S01E03 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T05:42:13.772451+00:00"
       }
     }
   },
@@ -1254108,7 +1254109,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T05:42:03.422647+00:00",
+  "updated_at": "2026-12-03T05:42:13.772469+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
