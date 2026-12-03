@@ -1246470,12 +1246470,6 @@
     },
     "106:2:1": {
       "episode_key": "generace v:s2:e1",
-      "claim": {
-        "worker_id": "0cf8959dcfd74914b1e1cc4ecb07e30e-worker-0",
-        "run_id": "47017304982",
-        "claimed_at": "2026-12-03T02:27:19.312228+00:00",
-        "lease_expires_at": "2026-12-03T08:27:19.312244+00:00"
-      },
       "source": {
         "source_id": "32563059",
         "source_url": "https://sdilej.cz/32563059/generace-v-s02e01-cz-dabing.mkv",
@@ -1246499,7 +1246493,18 @@
         },
         "display_name": "Gen V S02E01 New Year, New U 4K CZ Dabing",
         "prepared_at": "2026-12-03T02:27:59.350696+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32563059:https://sdilej.cz/32563059/generace-v-s02e01-cz-dabing.mkv",
+        "at": "2026-12-03T02:28:14.433374+00:00",
+        "retry_after": "2026-12-03T08:28:14.433374+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T02:28:14.433419+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "106:2:2": {
       "episode_key": "generace v:s2:e2",
@@ -1246553,7 +1246558,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T02:28:06.279817+00:00",
+  "updated_at": "2026-12-03T02:28:14.433424+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1247662,8 +1247667,8 @@
     "106": {
       "recent_failures": [
         {
-          "identity": "106:1:5",
-          "at": "2026-12-03T02:21:33.751925+00:00"
+          "identity": "106:2:1",
+          "at": "2026-12-03T02:28:14.433374+00:00"
         }
       ]
     },
