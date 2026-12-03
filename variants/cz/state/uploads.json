@@ -1255176,12 +1255176,6 @@
     },
     "10463:1:1": {
       "episode_key": "střepy:s1:e1",
-      "claim": {
-        "worker_id": "34ff5ca76725480892ad510266ddbdb4-worker-0",
-        "run_id": "47044562317",
-        "claimed_at": "2026-12-03T06:05:39.779618+00:00",
-        "lease_expires_at": "2026-12-03T12:05:39.779630+00:00"
-      },
       "source": {
         "source_id": "34835004",
         "source_url": "https://sdilej.cz/34835004/the-shards-s01e01-czen-dabing.mp4",
@@ -1255206,22 +1255200,29 @@
         "display_name": "The Shards S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-03T06:06:01.287709+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31673164",
-        "size_bytes": 1618812298
-      },
-      "transfer_receipt": {
-        "target_video_id": "31673164",
-        "size_bytes": 1618812298,
-        "source_bytes_read": 1618812298,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31673164",
         "source_bytes_read": 1618812298,
         "elapsed_seconds": 368.13,
         "finished_at": "2026-12-03T06:13:16.999665+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31673164",
+          "size_bytes": 1618812298,
+          "source_bytes_read": 1618812298,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34835004",
+        "source_url": "https://sdilej.cz/34835004/the-shards-s01e01-czen-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31673164",
+        "display_name": "The Shards S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T06:13:44.182043+00:00"
       }
     },
     "10463:1:2": {
@@ -1255318,7 +1255319,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T06:13:30.452206+00:00",
+  "updated_at": "2026-12-03T06:13:44.182063+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
