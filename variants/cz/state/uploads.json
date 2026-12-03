@@ -1039366,12 +1039366,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "69bce521f7d447c4bd6a1c9c1904ec67-worker-0",
-        "run_id": "47109394283",
-        "claimed_at": "2026-12-03T15:15:16.669737+00:00",
-        "lease_expires_at": "2026-12-03T21:15:16.669744+00:00"
-      },
       "source": {
         "source_id": "30837011",
         "source_url": "https://sdilej.cz/30837011/namorni-vysetrovaci-sluzba-s16e15-1-.mkv",
@@ -1039396,22 +1039390,29 @@
         "display_name": "NCIS S16E15 Crossing the Line 1080p CZ Dabing",
         "prepared_at": "2026-12-03T15:15:59.207400+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31686061",
-        "size_bytes": 444332695
-      },
-      "transfer_receipt": {
-        "target_video_id": "31686061",
-        "size_bytes": 444332695,
-        "source_bytes_read": 444332695,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31686061",
         "source_bytes_read": 444332695,
         "elapsed_seconds": 222.19,
         "finished_at": "2026-12-03T15:20:31.340212+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31686061",
+          "size_bytes": 444332695,
+          "source_bytes_read": 444332695,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837011",
+        "source_url": "https://sdilej.cz/30837011/namorni-vysetrovaci-sluzba-s16e15-1-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31686061",
+        "display_name": "NCIS S16E15 Crossing the Line 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T15:20:48.577637+00:00"
       }
     },
     "1405:16:16": {
@@ -1265388,7 +1265389,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T15:20:40.241038+00:00",
+  "updated_at": "2026-12-03T15:20:48.577653+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
