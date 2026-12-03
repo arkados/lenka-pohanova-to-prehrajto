@@ -1266128,12 +1266128,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "1aa90de5f06a47a8968a11f0c0f18de0-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T17:14:01.143994+00:00",
-        "lease_expires_at": "2026-12-03T23:14:01.144013+00:00"
-      },
       "source": {
         "source_id": "34603599",
         "source_url": "https://sdilej.cz/34603599/ncis-s16e04-cz.mp4",
@@ -1266158,22 +1266152,29 @@
         "display_name": "NCIS S16E04 Third Wheel 1080p CZ Dabing",
         "prepared_at": "2026-12-03T17:14:12.400526+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31688946",
-        "size_bytes": 831886079
-      },
-      "transfer_receipt": {
-        "target_video_id": "31688946",
-        "size_bytes": 831886079,
-        "source_bytes_read": 831886079,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31688946",
         "source_bytes_read": 831886079,
         "elapsed_seconds": 148.105,
         "finished_at": "2026-12-03T17:17:18.468697+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31688946",
+          "size_bytes": 831886079,
+          "source_bytes_read": 831886079,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34603599",
+        "source_url": "https://sdilej.cz/34603599/ncis-s16e04-cz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31688946",
+        "display_name": "NCIS S16E04 Third Wheel 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T17:17:43.998764+00:00"
       }
     },
     "1405:16:5": {
@@ -1266462,7 +1266463,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T17:17:35.136116+00:00",
+  "updated_at": "2026-12-03T17:17:43.998783+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
