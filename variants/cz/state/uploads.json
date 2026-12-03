@@ -1268606,12 +1268606,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "caa4f52cec454227b09cbf72d430d85d-worker-0",
-        "run_id": "47191166214",
-        "claimed_at": "2026-12-03T23:11:27.908115+00:00",
-        "lease_expires_at": "2026-12-04T05:11:27.908124+00:00"
-      },
       "source": {
         "source_id": "30837498",
         "source_url": "https://sdilej.cz/30837498/namorni-vysetrovaci-sluzba-s19e14.mkv",
@@ -1268636,22 +1268630,29 @@
         "display_name": "NCIS S19E14 First Steps 1080p CZ Dabing",
         "prepared_at": "2026-12-03T23:11:58.002982+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31697509",
-        "size_bytes": 420815929
-      },
-      "transfer_receipt": {
-        "target_video_id": "31697509",
-        "size_bytes": 420815929,
-        "source_bytes_read": 420815929,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31697509",
         "source_bytes_read": 420815929,
         "elapsed_seconds": 66.057,
         "finished_at": "2026-12-03T23:13:43.317161+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31697509",
+          "size_bytes": 420815929,
+          "source_bytes_read": 420815929,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837498",
+        "source_url": "https://sdilej.cz/30837498/namorni-vysetrovaci-sluzba-s19e14.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31697509",
+        "display_name": "NCIS S19E14 First Steps 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T23:14:06.783986+00:00"
       }
     },
     "1405:19:18": {
@@ -1268961,7 +1268962,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T23:13:58.263322+00:00",
+  "updated_at": "2026-12-03T23:14:06.784003+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
