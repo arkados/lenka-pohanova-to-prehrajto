@@ -1267982,12 +1267982,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "cbd628244ff848398ca4b3d1e781bec5-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T19:07:38.133245+00:00",
-        "lease_expires_at": "2026-12-04T01:07:38.133262+00:00"
-      },
       "source": {
         "source_id": "34639431",
         "source_url": "https://sdilej.cz/34639431/ncis-s18e03-cz.mp4",
@@ -1268012,22 +1268006,29 @@
         "display_name": "NCIS S18E03 Blood And Treasure 1080p CZ Dabing",
         "prepared_at": "2026-12-03T19:07:47.903508+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31693220",
-        "size_bytes": 830495724
-      },
-      "transfer_receipt": {
-        "target_video_id": "31693220",
-        "size_bytes": 830495724,
-        "source_bytes_read": 830495724,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31693220",
         "source_bytes_read": 830495724,
         "elapsed_seconds": 126.962,
         "finished_at": "2026-12-03T19:10:34.269940+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31693220",
+          "size_bytes": 830495724,
+          "source_bytes_read": 830495724,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34639431",
+        "source_url": "https://sdilej.cz/34639431/ncis-s18e03-cz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31693220",
+        "display_name": "NCIS S18E03 Blood And Treasure 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T19:10:53.386434+00:00"
       }
     },
     "1405:18:5": {
@@ -1268179,7 +1268180,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T19:10:44.093591+00:00",
+  "updated_at": "2026-12-03T19:10:53.386453+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
