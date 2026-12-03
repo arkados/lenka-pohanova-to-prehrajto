@@ -1268720,12 +1268720,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "dbad2f66f3b94fae86385a8cc90a0fb0-worker-0",
-        "run_id": "47191166214",
-        "claimed_at": "2026-12-03T23:14:41.083290+00:00",
-        "lease_expires_at": "2026-12-04T05:14:41.083301+00:00"
-      },
       "source": {
         "source_id": "30837551",
         "source_url": "https://sdilej.cz/30837551/namorni-vysetrovaci-sluzba-s19e19.mkv",
@@ -1268750,22 +1268744,29 @@
         "display_name": "NCIS S19E19 The Brat Pack 1080p CZ Dabing",
         "prepared_at": "2026-12-03T23:14:57.681787+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31697578",
-        "size_bytes": 446546031
-      },
-      "transfer_receipt": {
-        "target_video_id": "31697578",
-        "size_bytes": 446546031,
-        "source_bytes_read": 446546031,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31697578",
         "source_bytes_read": 446546031,
         "elapsed_seconds": 48.338,
         "finished_at": "2026-12-03T23:16:29.551494+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31697578",
+          "size_bytes": 446546031,
+          "source_bytes_read": 446546031,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837551",
+        "source_url": "https://sdilej.cz/30837551/namorni-vysetrovaci-sluzba-s19e19.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31697578",
+        "display_name": "NCIS S19E19 The Brat Pack 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T23:16:46.447354+00:00"
       }
     },
     "1405:19:16": {
@@ -1269079,7 +1269080,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T23:16:36.900157+00:00",
+  "updated_at": "2026-12-03T23:16:46.447372+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
