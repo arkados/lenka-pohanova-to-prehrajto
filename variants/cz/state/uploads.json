@@ -1267901,12 +1267901,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "65c53fe8ed5b4a9e83a075cd994277e1-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T19:06:22.211574+00:00",
-        "lease_expires_at": "2026-12-04T01:06:22.211598+00:00"
-      },
       "source": {
         "source_id": "30837234",
         "source_url": "https://sdilej.cz/30837234/namorni-vysetrovaci-sluzba-s18e02.mkv",
@@ -1267931,22 +1267925,29 @@
         "display_name": "NCIS S18E02 Everything Starts Somewhere 1080p CZ Dabing",
         "prepared_at": "2026-12-03T19:06:40.668494+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31693174",
-        "size_bytes": 631614989
-      },
-      "transfer_receipt": {
-        "target_video_id": "31693174",
-        "size_bytes": 631614989,
-        "source_bytes_read": 631614989,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31693174",
         "source_bytes_read": 631614989,
         "elapsed_seconds": 52.161,
         "finished_at": "2026-12-03T19:08:22.186680+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31693174",
+          "size_bytes": 631614989,
+          "source_bytes_read": 631614989,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837234",
+        "source_url": "https://sdilej.cz/30837234/namorni-vysetrovaci-sluzba-s18e02.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31693174",
+        "display_name": "NCIS S18E02 Everything Starts Somewhere 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T19:08:33.220511+00:00"
       }
     },
     "1405:18:3": {
@@ -1268111,7 +1268112,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T19:08:22.186700+00:00",
+  "updated_at": "2026-12-03T19:08:33.220530+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
