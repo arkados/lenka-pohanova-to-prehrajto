@@ -1262302,12 +1262302,6 @@
     },
     "1198:3:24": {
       "episode_key": "chirurgové:s3:e24",
-      "claim": {
-        "worker_id": "7eb45a7a209e4162aab2db409359e811-worker-0",
-        "run_id": "47073987549",
-        "claimed_at": "2026-12-03T12:44:37.569990+00:00",
-        "lease_expires_at": "2026-12-03T18:44:37.570004+00:00"
-      },
       "source": {
         "source_id": "34860472",
         "source_url": "https://sdilej.cz/34860472/chirurgove-cz-s03e24-gg-.mp4",
@@ -1262332,22 +1262326,29 @@
         "display_name": "Grey's Anatomy S03E24 Testing 1-2-3 1080p CZ Dabing",
         "prepared_at": "2026-12-03T12:44:53.280866+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31682395",
-        "size_bytes": 818341228
-      },
-      "transfer_receipt": {
-        "target_video_id": "31682395",
-        "size_bytes": 818341228,
-        "source_bytes_read": 818341228,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31682395",
         "source_bytes_read": 818341228,
         "elapsed_seconds": 192.1,
         "finished_at": "2026-12-03T12:48:45.415525+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31682395",
+          "size_bytes": 818341228,
+          "source_bytes_read": 818341228,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34860472",
+        "source_url": "https://sdilej.cz/34860472/chirurgove-cz-s03e24-gg-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31682395",
+        "display_name": "Grey's Anatomy S03E24 Testing 1-2-3 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T12:48:56.932843+00:00"
       }
     }
   },
@@ -1262356,7 +1262357,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T12:48:45.415548+00:00",
+  "updated_at": "2026-12-03T12:48:56.932864+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
