@@ -1243935,12 +1243935,6 @@
     },
     "129:1:7": {
       "episode_key": "star trek: akademie hvězdné flotily:s1:e7",
-      "claim": {
-        "worker_id": "b5c2b79820f74fb6b0f261a80befbf64-worker-0",
-        "run_id": "46986567192",
-        "claimed_at": "2026-12-03T00:53:33.833053+00:00",
-        "lease_expires_at": "2026-12-03T06:53:33.833063+00:00"
-      },
       "source": {
         "source_id": "34104395",
         "source_url": "https://sdilej.cz/34104395/star-trek-akademie-hvezdne-flotily-s01e07-cz-dabing-2160p-uhd.mkv",
@@ -1243964,7 +1243958,18 @@
         },
         "display_name": "Star Trek: Starfleet Academy S01E07 Ko'Zeine 4K CZ Dabing",
         "prepared_at": "2026-12-03T00:53:53.906726+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34104395:https://sdilej.cz/34104395/star-trek-akademie-hvezdne-flotily-s01e07-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-03T00:54:10.943068+00:00",
+        "retry_after": "2026-12-03T06:54:10.943068+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T00:54:10.943138+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1243972,7 +1243977,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T00:54:02.773118+00:00",
+  "updated_at": "2026-12-03T00:54:10.943145+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1245695,19 +1245700,19 @@
     "129": {
       "recent_failures": [
         {
-          "identity": "129:1:4",
-          "at": "2026-12-03T00:51:55.373971+00:00"
-        },
-        {
           "identity": "129:1:5",
           "at": "2026-12-03T00:52:57.735700+00:00"
         },
         {
           "identity": "129:1:6",
           "at": "2026-12-03T00:53:44.511423+00:00"
+        },
+        {
+          "identity": "129:1:7",
+          "at": "2026-12-03T00:54:10.943068+00:00"
         }
       ],
-      "retry_after": "2026-12-03T01:03:44.511423+00:00"
+      "retry_after": "2026-12-03T01:04:10.943068+00:00"
     }
   }
 }
