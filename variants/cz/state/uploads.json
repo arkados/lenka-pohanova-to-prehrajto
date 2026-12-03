@@ -1265328,12 +1265328,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "094b818b71704cb183b8152741baf302-worker-0",
-        "run_id": "47109394283",
-        "claimed_at": "2026-12-03T16:15:05.288605+00:00",
-        "lease_expires_at": "2026-12-03T22:15:05.288614+00:00"
-      },
       "source": {
         "source_id": "35475862",
         "source_url": "https://sdilej.cz/35475862/caryfuk-s02e05.mp4",
@@ -1265358,22 +1265352,29 @@
         "display_name": "Catweazle S02E05 The Black Wheels 1080p CZ Dabing",
         "prepared_at": "2026-12-03T16:15:31.691580+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31686696",
-        "size_bytes": 779803722
-      },
-      "transfer_receipt": {
-        "target_video_id": "31686696",
-        "size_bytes": 779803722,
-        "source_bytes_read": 779803722,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31686696",
         "source_bytes_read": 779803722,
         "elapsed_seconds": 55.645,
         "finished_at": "2026-12-03T16:17:29.920030+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31686696",
+          "size_bytes": 779803722,
+          "source_bytes_read": 779803722,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35475862",
+        "source_url": "https://sdilej.cz/35475862/caryfuk-s02e05.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31686696",
+        "display_name": "Catweazle S02E05 The Black Wheels 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T16:17:47.887354+00:00"
       }
     },
     "1399:2:6": {
@@ -1265560,7 +1265561,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T16:17:39.491942+00:00",
+  "updated_at": "2026-12-03T16:17:47.887368+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
