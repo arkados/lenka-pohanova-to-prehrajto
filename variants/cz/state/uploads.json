@@ -1267139,12 +1267139,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "57e84cac02db4919a3a7b1550de27d9c-worker-0",
-        "run_id": "47150169205",
-        "claimed_at": "2026-12-03T18:04:30.284156+00:00",
-        "lease_expires_at": "2026-12-04T00:04:30.284172+00:00"
-      },
       "source": {
         "source_id": "30837095",
         "source_url": "https://sdilej.cz/30837095/namorni-vysetrovaci-sluzba-s17e03.mkv",
@@ -1267169,22 +1267163,29 @@
         "display_name": "NCIS S17E03 Going Mobile 1080p CZ Dabing",
         "prepared_at": "2026-12-03T18:05:46.336873+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31690683",
-        "size_bytes": 512868541
-      },
-      "transfer_receipt": {
-        "target_video_id": "31690683",
-        "size_bytes": 512868541,
-        "source_bytes_read": 512868541,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31690683",
         "source_bytes_read": 512868541,
         "elapsed_seconds": 116.021,
         "finished_at": "2026-12-03T18:08:37.323800+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31690683",
+          "size_bytes": 512868541,
+          "source_bytes_read": 512868541,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837095",
+        "source_url": "https://sdilej.cz/30837095/namorni-vysetrovaci-sluzba-s17e03.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31690683",
+        "display_name": "NCIS S17E03 Going Mobile 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T18:08:58.546985+00:00"
       }
     },
     "1405:17:4": {
@@ -1267353,7 +1267354,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T18:08:49.088385+00:00",
+  "updated_at": "2026-12-03T18:08:58.547010+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
