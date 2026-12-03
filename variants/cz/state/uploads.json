@@ -1260197,12 +1260197,6 @@
     },
     "1198:12:8": {
       "episode_key": "chirurgové:s12:e8",
-      "claim": {
-        "worker_id": "a6f38049ef524fbb86ad59950450ebec-worker-0",
-        "run_id": "47073987549",
-        "claimed_at": "2026-12-03T11:17:14.275968+00:00",
-        "lease_expires_at": "2026-12-03T17:17:14.275972+00:00"
-      },
       "source": {
         "source_id": "27699220",
         "source_url": "https://sdilej.cz/27699220/chirurgove-s12e08-cz.mkv",
@@ -1260227,22 +1260221,29 @@
         "display_name": "Grey's Anatomy S12E08 Things We Lost in the Fire 1080p CZ Dabing",
         "prepared_at": "2026-12-03T11:17:30.676274+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31679814",
-        "size_bytes": 639071498
-      },
-      "transfer_receipt": {
-        "target_video_id": "31679814",
-        "size_bytes": 639071498,
-        "source_bytes_read": 639071498,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31679814",
         "source_bytes_read": 639071498,
         "elapsed_seconds": 187.599,
         "finished_at": "2026-12-03T11:21:29.589082+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31679814",
+          "size_bytes": 639071498,
+          "source_bytes_read": 639071498,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27699220",
+        "source_url": "https://sdilej.cz/27699220/chirurgove-s12e08-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31679814",
+        "display_name": "Grey's Anatomy S12E08 Things We Lost in the Fire 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T11:21:46.928544+00:00"
       }
     }
   },
@@ -1260251,7 +1260252,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T11:21:37.134099+00:00",
+  "updated_at": "2026-12-03T11:21:46.928558+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
