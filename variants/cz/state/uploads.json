@@ -1246620,12 +1246620,6 @@
     },
     "106:2:5": {
       "episode_key": "generace v:s2:e5",
-      "claim": {
-        "worker_id": "e6f9632d8903410fa89a609e80dfd631-worker-0",
-        "run_id": "47017304982",
-        "claimed_at": "2026-12-03T02:30:17.446384+00:00",
-        "lease_expires_at": "2026-12-03T08:30:17.446395+00:00"
-      },
       "source": {
         "source_id": "32563155",
         "source_url": "https://sdilej.cz/32563155/generace-v-s02e05-cz-dabing.mkv",
@@ -1246649,7 +1246643,18 @@
         },
         "display_name": "Gen V S02E05 The Kids Are Not All Right 4K CZ Dabing",
         "prepared_at": "2026-12-03T02:30:34.641745+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32563155:https://sdilej.cz/32563155/generace-v-s02e05-cz-dabing.mkv",
+        "at": "2026-12-03T02:30:43.892669+00:00",
+        "retry_after": "2026-12-03T08:30:43.892669+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-03T02:30:43.892730+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1246657,7 +1246662,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T02:30:34.641759+00:00",
+  "updated_at": "2026-12-03T02:30:43.892736+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1247772,8 +1247777,13 @@
         {
           "identity": "106:2:3",
           "at": "2026-12-03T02:28:30.442407+00:00"
+        },
+        {
+          "identity": "106:2:5",
+          "at": "2026-12-03T02:30:43.892669+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-03T02:40:43.892669+00:00"
     },
     "2325": {
       "recent_failures": [
