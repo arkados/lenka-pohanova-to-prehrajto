@@ -1268934,12 +1268934,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "2103dab0c0b6492797cada1f8974cb81-worker-0",
-        "run_id": "47191166214",
-        "claimed_at": "2026-12-03T23:15:59.252007+00:00",
-        "lease_expires_at": "2026-12-04T05:15:59.252018+00:00"
-      },
       "source": {
         "source_id": "30837407",
         "source_url": "https://sdilej.cz/30837407/namorni-vysetrovaci-sluzba-s19e05.mkv",
@@ -1268964,22 +1268958,29 @@
         "display_name": "NCIS S19E05 Face the Strange 1080p CZ Dabing",
         "prepared_at": "2026-12-03T23:16:08.316071+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31697605",
-        "size_bytes": 404287071
-      },
-      "transfer_receipt": {
-        "target_video_id": "31697605",
-        "size_bytes": 404287071,
-        "source_bytes_read": 404287071,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31697605",
         "source_bytes_read": 404287071,
         "elapsed_seconds": 39.311,
         "finished_at": "2026-12-03T23:17:34.404461+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31697605",
+          "size_bytes": 404287071,
+          "source_bytes_read": 404287071,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30837407",
+        "source_url": "https://sdilej.cz/30837407/namorni-vysetrovaci-sluzba-s19e05.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31697605",
+        "display_name": "NCIS S19E05 Face the Strange 1080p CZ Dabing",
+        "uploaded_at": "2026-12-03T23:17:57.285052+00:00"
       }
     },
     "1405:19:8": {
@@ -1269141,7 +1269142,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-03T23:17:49.188527+00:00",
+  "updated_at": "2026-12-03T23:17:57.285065+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
