@@ -1300110,12 +1300110,6 @@
     },
     "2923:2:3": {
       "episode_key": "bookmaker:s2:e3",
-      "claim": {
-        "worker_id": "2fb6f3b3ecf24f2db5be4df1175422fc-worker-0",
-        "run_id": "47298850964",
-        "claimed_at": "2026-12-04T13:44:36.827795+00:00",
-        "lease_expires_at": "2026-12-04T19:44:36.827804+00:00"
-      },
       "source": {
         "source_id": "31290010",
         "source_url": "https://sdilej.cz/31290010/bookmaker-s02e03-2025-1080p-cz-komedie.serial.mkv",
@@ -1300140,22 +1300134,29 @@
         "display_name": "Bookie S02E03 Boom, Done, Hello Jesus 1080p CZ Dabing",
         "prepared_at": "2026-12-04T13:44:46.738950+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31714436",
-        "size_bytes": 524786960
-      },
-      "transfer_receipt": {
-        "target_video_id": "31714436",
-        "size_bytes": 524786960,
-        "source_bytes_read": 524786960,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31714436",
         "source_bytes_read": 524786960,
         "elapsed_seconds": 32.356,
         "finished_at": "2026-12-04T13:46:15.580953+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31714436",
+          "size_bytes": 524786960,
+          "source_bytes_read": 524786960,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31290010",
+        "source_url": "https://sdilej.cz/31290010/bookmaker-s02e03-2025-1080p-cz-komedie.serial.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31714436",
+        "display_name": "Bookie S02E03 Boom, Done, Hello Jesus 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T13:46:34.246169+00:00"
       }
     },
     "2923:2:4": {
@@ -1300238,7 +1300239,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T13:46:23.754990+00:00",
+  "updated_at": "2026-12-04T13:46:34.246183+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
