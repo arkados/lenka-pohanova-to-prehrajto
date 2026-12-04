@@ -1303943,12 +1303943,6 @@
     },
     "357:2:3": {
       "episode_key": "docent:s2:e3",
-      "claim": {
-        "worker_id": "2b061b9d1234470f8cb3071e2d9cfebc-worker-0",
-        "run_id": "47348467751",
-        "claimed_at": "2026-12-04T16:07:45.496108+00:00",
-        "lease_expires_at": "2026-12-04T22:07:45.496119+00:00"
-      },
       "source": {
         "source_id": "34996097",
         "source_url": "https://sdilej.cz/34996097/docent-s02e03-zvlastni-opatreni-2024-1080p-h265-cz.mkv",
@@ -1303973,22 +1303967,29 @@
         "display_name": "Docent S02E03 Zvláštní opatření 1080p CZ Dabing",
         "prepared_at": "2026-12-04T16:07:55.366776+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31720688",
-        "size_bytes": 1186829217
-      },
-      "transfer_receipt": {
-        "target_video_id": "31720688",
-        "size_bytes": 1186829217,
-        "source_bytes_read": 1186829217,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31720688",
         "source_bytes_read": 1186829217,
         "elapsed_seconds": 100.38,
         "finished_at": "2026-12-04T16:10:29.180947+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31720688",
+          "size_bytes": 1186829217,
+          "source_bytes_read": 1186829217,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34996097",
+        "source_url": "https://sdilej.cz/34996097/docent-s02e03-zvlastni-opatreni-2024-1080p-h265-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31720688",
+        "display_name": "Docent S02E03 Zvláštní opatření 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T16:10:43.816895+00:00"
       }
     }
   },
@@ -1303997,7 +1303998,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T16:10:29.180974+00:00",
+  "updated_at": "2026-12-04T16:10:43.816916+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
