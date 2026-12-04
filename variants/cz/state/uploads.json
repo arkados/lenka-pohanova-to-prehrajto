@@ -1300161,12 +1300161,6 @@
     },
     "2923:2:4": {
       "episode_key": "bookmaker:s2:e4",
-      "claim": {
-        "worker_id": "0cdd67bc00f143f69594d0a947710218-worker-0",
-        "run_id": "47298850964",
-        "claimed_at": "2026-12-04T13:44:57.447441+00:00",
-        "lease_expires_at": "2026-12-04T19:44:57.447459+00:00"
-      },
       "source": {
         "source_id": "35253089",
         "source_url": "https://sdilej.cz/35253089/bookie-s02e04-make-it-look-like-an-accident.mkv",
@@ -1300191,22 +1300185,29 @@
         "display_name": "Bookie S02E04 Make It Look Like an Accident 1080p CZ Dabing",
         "prepared_at": "2026-12-04T13:45:30.255694+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31714447",
-        "size_bytes": 453501019
-      },
-      "transfer_receipt": {
-        "target_video_id": "31714447",
-        "size_bytes": 453501019,
-        "source_bytes_read": 453501019,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31714447",
         "source_bytes_read": 453501019,
         "elapsed_seconds": 46.456,
         "finished_at": "2026-12-04T13:47:17.336648+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31714447",
+          "size_bytes": 453501019,
+          "source_bytes_read": 453501019,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35253089",
+        "source_url": "https://sdilej.cz/35253089/bookie-s02e04-make-it-look-like-an-accident.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31714447",
+        "display_name": "Bookie S02E04 Make It Look Like an Accident 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T13:47:36.574379+00:00"
       }
     },
     "2923:2:5": {
@@ -1300301,7 +1300302,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T13:47:25.595273+00:00",
+  "updated_at": "2026-12-04T13:47:36.574397+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
