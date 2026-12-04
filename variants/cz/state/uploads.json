@@ -1304498,12 +1304498,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "6040f98b39a74ffaa9a564be58b70d30-worker-0",
-        "run_id": "47348467751",
-        "claimed_at": "2026-12-04T17:21:43.156971+00:00",
-        "lease_expires_at": "2026-12-04T23:21:43.156983+00:00"
-      },
       "source": {
         "source_id": "25925614",
         "source_url": "https://sdilej.cz/25925614/zivot-po-lidech-s01e01-zanechana-tela-edit-1.mkv",
@@ -1304528,22 +1304522,29 @@
         "display_name": "Life After People: The Series S01E01 The Bodies Left Behind 1080p CZ Dabing",
         "prepared_at": "2026-12-04T17:22:12.242561+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31722672",
-        "size_bytes": 806820712
-      },
-      "transfer_receipt": {
-        "target_video_id": "31722672",
-        "size_bytes": 806820712,
-        "source_bytes_read": 806820712,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31722672",
         "source_bytes_read": 806820712,
         "elapsed_seconds": 54.403,
         "finished_at": "2026-12-04T17:23:51.491485+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31722672",
+          "size_bytes": 806820712,
+          "source_bytes_read": 806820712,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25925614",
+        "source_url": "https://sdilej.cz/25925614/zivot-po-lidech-s01e01-zanechana-tela-edit-1.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31722672",
+        "display_name": "Life After People: The Series S01E01 The Bodies Left Behind 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T17:24:18.777785+00:00"
       }
     },
     "3644:2:4": {
@@ -1304885,7 +1304886,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T17:24:11.574853+00:00",
+  "updated_at": "2026-12-04T17:24:18.777804+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
