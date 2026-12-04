@@ -1281740,12 +1281740,6 @@
     },
     "1765:2:14": {
       "episode_key": "záchranáři l. a.:s2:e14",
-      "claim": {
-        "worker_id": "2c99d72c714d41e68070c104f4b12e6f-worker-0",
-        "run_id": "47258284016",
-        "claimed_at": "2026-12-04T05:31:32.165702+00:00",
-        "lease_expires_at": "2026-12-04T11:31:32.165710+00:00"
-      },
       "source": {
         "source_id": "35339620",
         "source_url": "https://sdilej.cz/35339620/9-1-1-s02e14-cz-dabing.mkv",
@@ -1281769,7 +1281763,18 @@
         },
         "display_name": "9-1-1 S02E14 Broken 720p CZ Dabing",
         "prepared_at": "2026-12-04T05:31:48.908699+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35339620:https://sdilej.cz/35339620/9-1-1-s02e14-cz-dabing.mkv",
+        "at": "2026-12-04T05:31:57.775958+00:00",
+        "retry_after": "2026-12-04T11:31:57.775958+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-04T05:31:57.775994+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1281777,7 +1281782,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T05:31:48.908714+00:00",
+  "updated_at": "2026-12-04T05:31:57.775998+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1282213,6 +1282218,10 @@
         {
           "identity": "1765:2:13",
           "at": "2026-12-04T05:31:39.932829+00:00"
+        },
+        {
+          "identity": "1765:2:14",
+          "at": "2026-12-04T05:31:57.775958+00:00"
         }
       ],
       "retry_after": "2026-12-04T05:29:54.593074+00:00"
