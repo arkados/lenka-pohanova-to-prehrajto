@@ -1290181,12 +1290181,6 @@
     },
     "2004:5:2": {
       "episode_key": "znovu 20:s5:e2",
-      "claim": {
-        "worker_id": "09c9dd9dcdd04a9698e165d1032779bd-worker-0",
-        "run_id": "47284556008",
-        "claimed_at": "2026-12-04T08:42:06.442119+00:00",
-        "lease_expires_at": "2026-12-04T14:42:06.442137+00:00"
-      },
       "source": {
         "source_id": "33920936",
         "source_url": "https://sdilej.cz/33920936/znovu-20-s05e02-cz-dabing-1080p-full-hd.mkv",
@@ -1290210,7 +1290204,18 @@
         },
         "display_name": "Younger S05E02 A Titanic Problem 1080p CZ Dabing",
         "prepared_at": "2026-12-04T08:42:46.453634+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33920936:https://sdilej.cz/33920936/znovu-20-s05e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-04T08:43:02.935008+00:00",
+        "retry_after": "2026-12-04T14:43:02.935008+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-04T08:43:02.935048+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1290218,7 +1290223,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T08:42:46.453650+00:00",
+  "updated_at": "2026-12-04T08:43:02.935053+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1290826,6 +1290831,10 @@
         {
           "identity": "2004:4:2",
           "at": "2026-12-04T08:42:38.609829+00:00"
+        },
+        {
+          "identity": "2004:5:2",
+          "at": "2026-12-04T08:43:02.935008+00:00"
         }
       ],
       "retry_after": "2026-11-21T22:19:34.977692+00:00"
