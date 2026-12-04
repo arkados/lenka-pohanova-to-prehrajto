@@ -1303906,12 +1303906,6 @@
     },
     "357:3:1": {
       "episode_key": "docent:s3:e1",
-      "claim": {
-        "worker_id": "65f24922c014412c9bcec49224becf1d-worker-0",
-        "run_id": "47348467751",
-        "claimed_at": "2026-12-04T16:07:29.473017+00:00",
-        "lease_expires_at": "2026-12-04T22:07:29.473028+00:00"
-      },
       "source": {
         "source_id": "35010855",
         "source_url": "https://sdilej.cz/35010855/docent-s03e01-unos-2026-hdtv-h264-.mp4",
@@ -1303936,22 +1303930,29 @@
         "display_name": "Docent S03E01 Únos 1080p CZ Dabing",
         "prepared_at": "2026-12-04T16:08:24.366610+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31720702",
-        "size_bytes": 1301009001
-      },
-      "transfer_receipt": {
-        "target_video_id": "31720702",
-        "size_bytes": 1301009001,
-        "source_bytes_read": 1301009001,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31720702",
         "source_bytes_read": 1301009001,
         "elapsed_seconds": 95.287,
         "finished_at": "2026-12-04T16:10:56.975323+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31720702",
+          "size_bytes": 1301009001,
+          "source_bytes_read": 1301009001,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35010855",
+        "source_url": "https://sdilej.cz/35010855/docent-s03e01-unos-2026-hdtv-h264-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31720702",
+        "display_name": "Docent S03E01 Únos 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T16:11:07.354262+00:00"
       }
     },
     "357:2:3": {
@@ -1304011,7 +1304012,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T16:10:56.975349+00:00",
+  "updated_at": "2026-12-04T16:11:07.354283+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
