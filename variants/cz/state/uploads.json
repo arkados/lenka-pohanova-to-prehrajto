@@ -1304325,12 +1304325,6 @@
     },
     "357:3:3": {
       "episode_key": "docent:s3:e3",
-      "claim": {
-        "worker_id": "86741463926343638cf621ef524a574b-worker-0",
-        "run_id": "47348467751",
-        "claimed_at": "2026-12-04T16:47:07.473421+00:00",
-        "lease_expires_at": "2026-12-04T22:47:07.473436+00:00"
-      },
       "source": {
         "source_id": "35096442",
         "source_url": "https://sdilej.cz/35096442/docent-s03e03-panika-2026-hdtv-h264-.mp4",
@@ -1304371,7 +1304365,13 @@
         "elapsed_seconds": 86.705,
         "finished_at": "2026-12-04T16:49:25.096877+00:00",
         "environment": "github_actions"
-      }
+      },
+      "attempts": [
+        {
+          "at": "2026-12-04T16:50:57.583066+00:00",
+          "error": "RetryError"
+        }
+      ]
     }
   },
   "binding": {
@@ -1304379,7 +1304379,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T16:49:58.375937+00:00",
+  "updated_at": "2026-12-04T16:50:57.583087+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
