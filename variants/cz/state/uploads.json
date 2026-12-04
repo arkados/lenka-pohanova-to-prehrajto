@@ -1282353,12 +1282353,6 @@
     },
     "1765:2:6": {
       "episode_key": "záchranáři l. a.:s2:e6",
-      "claim": {
-        "worker_id": "3e5d4790d12a441c884abf23d4db658b-worker-0",
-        "run_id": "47258284016",
-        "claimed_at": "2026-12-04T05:45:19.312621+00:00",
-        "lease_expires_at": "2026-12-04T11:45:19.312630+00:00"
-      },
       "source": {
         "source_id": "35339550",
         "source_url": "https://sdilej.cz/35339550/9-1-1-s02e06-cz-dabing.mkv",
@@ -1282382,7 +1282376,18 @@
         },
         "display_name": "9-1-1 S02E06 Dosed 720p CZ Dabing",
         "prepared_at": "2026-12-04T05:45:56.188277+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35339550:https://sdilej.cz/35339550/9-1-1-s02e06-cz-dabing.mkv",
+        "at": "2026-12-04T05:46:13.472923+00:00",
+        "retry_after": "2026-12-04T11:46:13.472923+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-04T05:46:13.472975+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1282390,7 +1282395,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T05:46:05.636479+00:00",
+  "updated_at": "2026-12-04T05:46:13.472979+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1282824,19 +1282829,19 @@
     "1765": {
       "recent_failures": [
         {
-          "identity": "1765:2:3",
-          "at": "2026-12-04T05:44:42.013969+00:00"
-        },
-        {
           "identity": "1765:2:4",
           "at": "2026-12-04T05:45:46.795892+00:00"
         },
         {
           "identity": "1765:2:5",
           "at": "2026-12-04T05:46:05.636408+00:00"
+        },
+        {
+          "identity": "1765:2:6",
+          "at": "2026-12-04T05:46:13.472923+00:00"
         }
       ],
-      "retry_after": "2026-12-04T05:56:05.636408+00:00"
+      "retry_after": "2026-12-04T05:56:13.472923+00:00"
     },
     "792": {
       "recent_failures": [
