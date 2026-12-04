@@ -1306988,12 +1306988,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "5779dc5fac6841ac8a7c0cdb8093169f-worker-0",
-        "run_id": "47387337320",
-        "claimed_at": "2026-12-04T19:14:59.907422+00:00",
-        "lease_expires_at": "2026-12-05T01:14:59.907432+00:00"
-      },
       "source": {
         "source_id": "34519725",
         "source_url": "https://sdilej.cz/34519725/jak-vycvicit-draky-s01e03-imperfect-harmony-cz-en-1080p-tvrip-.ts",
@@ -1307018,22 +1307012,29 @@
         "display_name": "DreamWorks Dragons S01E03 Animal House 1080p CZ Dabing",
         "prepared_at": "2026-12-04T19:15:18.514184+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31726052",
-        "size_bytes": 751828992
-      },
-      "transfer_receipt": {
-        "target_video_id": "31726052",
-        "size_bytes": 751828992,
-        "source_bytes_read": 751828992,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31726052",
         "source_bytes_read": 751828992,
         "elapsed_seconds": 61.555,
         "finished_at": "2026-12-04T19:17:02.613444+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31726052",
+          "size_bytes": 751828992,
+          "source_bytes_read": 751828992,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34519725",
+        "source_url": "https://sdilej.cz/34519725/jak-vycvicit-draky-s01e03-imperfect-harmony-cz-en-1080p-tvrip-.ts",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31726052",
+        "display_name": "DreamWorks Dragons S01E03 Animal House 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T19:17:34.580300+00:00"
       }
     },
     "3892:1:6": {
@@ -1307103,7 +1307104,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T19:17:19.964865+00:00",
+  "updated_at": "2026-12-04T19:17:34.580314+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
