@@ -1282849,12 +1282849,6 @@
     },
     "1765:2:7": {
       "episode_key": "záchranáři l. a.:s2:e7",
-      "claim": {
-        "worker_id": "6558e1393e1744e0860baa5660153734-worker-0",
-        "run_id": "47258284016",
-        "claimed_at": "2026-12-04T05:56:55.517065+00:00",
-        "lease_expires_at": "2026-12-04T11:56:55.517073+00:00"
-      },
       "source": {
         "source_id": "35339559",
         "source_url": "https://sdilej.cz/35339559/9-1-1-s02e07-cz-dabing.mkv",
@@ -1282878,7 +1282872,18 @@
         },
         "display_name": "9-1-1 S02E07 Haunted 720p CZ Dabing",
         "prepared_at": "2026-12-04T05:57:05.323912+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35339559:https://sdilej.cz/35339559/9-1-1-s02e07-cz-dabing.mkv",
+        "at": "2026-12-04T05:57:30.293803+00:00",
+        "retry_after": "2026-12-04T11:57:30.293803+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-04T05:57:30.293847+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1765:2:8": {
       "episode_key": "záchranáři l. a.:s2:e8",
@@ -1282895,7 +1282900,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T05:57:21.402922+00:00",
+  "updated_at": "2026-12-04T05:57:30.293852+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1283329,16 +1283334,8 @@
     "1765": {
       "recent_failures": [
         {
-          "identity": "1765:2:4",
-          "at": "2026-12-04T05:45:46.795892+00:00"
-        },
-        {
-          "identity": "1765:2:5",
-          "at": "2026-12-04T05:46:05.636408+00:00"
-        },
-        {
-          "identity": "1765:2:6",
-          "at": "2026-12-04T05:46:13.472923+00:00"
+          "identity": "1765:2:7",
+          "at": "2026-12-04T05:57:30.293803+00:00"
         }
       ],
       "retry_after": "2026-12-04T05:56:13.472923+00:00"
