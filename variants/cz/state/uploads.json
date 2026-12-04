@@ -1303866,12 +1303866,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "2e4e349fa0144637a0fd4ab7da4dd264-worker-0",
-        "run_id": "47348467751",
-        "claimed_at": "2026-12-04T16:07:38.042087+00:00",
-        "lease_expires_at": "2026-12-04T22:07:38.042097+00:00"
-      },
       "source": {
         "source_id": "34996066",
         "source_url": "https://sdilej.cz/34996066/docent-s02e01-sladka-odmena-2024-1080p-h265-cz.mkv",
@@ -1303896,22 +1303890,29 @@
         "display_name": "Docent S02E01 Sladká odměna 1080p CZ Dabing",
         "prepared_at": "2026-12-04T16:08:02.943615+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31720694",
-        "size_bytes": 1548503122
-      },
-      "transfer_receipt": {
-        "target_video_id": "31720694",
-        "size_bytes": 1548503122,
-        "source_bytes_read": 1548503122,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31720694",
         "source_bytes_read": 1548503122,
         "elapsed_seconds": 143.958,
         "finished_at": "2026-12-04T16:11:27.798464+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31720694",
+          "size_bytes": 1548503122,
+          "source_bytes_read": 1548503122,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34996066",
+        "source_url": "https://sdilej.cz/34996066/docent-s02e01-sladka-odmena-2024-1080p-h265-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31720694",
+        "display_name": "Docent S02E01 Sladká odměna 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T16:11:51.704347+00:00"
       }
     },
     "357:2:2": {
@@ -1304031,7 +1304032,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T16:11:40.420350+00:00",
+  "updated_at": "2026-12-04T16:11:51.704363+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
