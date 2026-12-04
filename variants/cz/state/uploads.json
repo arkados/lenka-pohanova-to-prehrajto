@@ -1304001,12 +1304001,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "fefa497e6e6e475288f5586524013381-worker-0",
-        "run_id": "47348467751",
-        "claimed_at": "2026-12-04T16:40:47.162082+00:00",
-        "lease_expires_at": "2026-12-04T22:40:47.162087+00:00"
-      },
       "source": {
         "source_id": "32168039",
         "source_url": "https://sdilej.cz/32168039/docent-s01e03-rozhodnuti-2023-1080p-x265-cz.mkv",
@@ -1304031,22 +1304025,29 @@
         "display_name": "Docent S01E03 Rozhodnutí 1080p CZ Dabing",
         "prepared_at": "2026-12-04T16:41:07.116684+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31721612",
-        "size_bytes": 460310559
-      },
-      "transfer_receipt": {
-        "target_video_id": "31721612",
-        "size_bytes": 460310559,
-        "source_bytes_read": 460310559,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31721612",
         "source_bytes_read": 460310559,
         "elapsed_seconds": 30.57,
         "finished_at": "2026-12-04T16:42:15.399089+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31721612",
+          "size_bytes": 460310559,
+          "source_bytes_read": 460310559,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32168039",
+        "source_url": "https://sdilej.cz/32168039/docent-s01e03-rozhodnuti-2023-1080p-x265-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31721612",
+        "display_name": "Docent S01E03 Rozhodnutí 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T16:42:43.371656+00:00"
       }
     },
     "357:2:1": {
@@ -1304223,7 +1304224,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T16:42:35.199629+00:00",
+  "updated_at": "2026-12-04T16:42:43.371678+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
