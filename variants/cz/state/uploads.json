@@ -1237635,15 +1237635,15 @@
       "episode_key": "kravaťáci la:s1:e11",
       "attempts": [
         {
-          "at": "2026-12-04T07:23:04.810781+00:00",
-          "error": "SourceUnavailable"
-        },
-        {
           "at": "2026-12-04T13:25:23.269983+00:00",
           "error": "SourceUnavailable"
         },
         {
           "at": "2026-12-04T19:32:34.471630+00:00",
+          "error": "RetryError"
+        },
+        {
+          "at": "2026-12-04T19:52:40.576107+00:00",
           "error": "RetryError"
         }
       ],
@@ -1237675,12 +1237675,6 @@
         "base": "33160696:https://sdilej.cz/33160696/kravataci-la-s01e11-cz-dabing.mkv",
         "at": "2026-12-04T13:25:23.269937+00:00",
         "retry_after": "2026-12-04T19:25:23.269937+00:00"
-      },
-      "claim": {
-        "worker_id": "f4cd60a94c0849508505fb7e34abe8a5-worker-0",
-        "run_id": "47387337320",
-        "claimed_at": "2026-12-04T19:50:39.117331+00:00",
-        "lease_expires_at": "2026-12-05T01:50:39.117344+00:00"
       }
     },
     "2543:1:12": {
@@ -1307122,7 +1307116,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T19:52:30.684146+00:00",
+  "updated_at": "2026-12-04T19:52:40.576124+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
