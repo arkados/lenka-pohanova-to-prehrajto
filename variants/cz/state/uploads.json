@@ -344135,15 +344135,15 @@
       },
       "attempts": [
         {
-          "at": "2026-12-04T07:20:50.490862+00:00",
-          "error": "SourceUnavailable"
-        },
-        {
           "at": "2026-12-04T13:21:47.238104+00:00",
           "error": "SourceUnavailable"
         },
         {
           "at": "2026-12-04T19:28:34.816378+00:00",
+          "error": "RetryError"
+        },
+        {
+          "at": "2026-12-04T19:49:06.467736+00:00",
           "error": "RetryError"
         }
       ],
@@ -344151,12 +344151,6 @@
         "base": "33547975:https://sdilej.cz/33547975/phineas.a.ferb.1x18.bahenni-.bahenni-.bahenni-.bahenni.svet.720p.cz.batmaster.mkv",
         "at": "2026-12-04T13:21:47.238024+00:00",
         "retry_after": "2026-12-04T19:21:47.238024+00:00"
-      },
-      "claim": {
-        "worker_id": "a4a9ebc8a0734c21b9e4be6f5242a24a-worker-0",
-        "run_id": "47387337320",
-        "claimed_at": "2026-12-04T19:47:06.120670+00:00",
-        "lease_expires_at": "2026-12-05T01:47:06.120686+00:00"
       }
     },
     "1410:1:31": {
@@ -1307122,7 +1307116,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T19:48:57.940188+00:00",
+  "updated_at": "2026-12-04T19:49:06.467757+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
