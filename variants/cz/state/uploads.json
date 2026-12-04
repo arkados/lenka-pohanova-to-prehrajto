@@ -1282277,12 +1282277,6 @@
     },
     "1765:2:4": {
       "episode_key": "záchranáři l. a.:s2:e4",
-      "claim": {
-        "worker_id": "9a00fe2cc294455ebf041c8c6b7e5b44-worker-0",
-        "run_id": "47258284016",
-        "claimed_at": "2026-12-04T05:44:59.940443+00:00",
-        "lease_expires_at": "2026-12-04T11:44:59.940453+00:00"
-      },
       "source": {
         "source_id": "35339536",
         "source_url": "https://sdilej.cz/35339536/9-1-1-s02e04-cz-dabing.mkv",
@@ -1282306,7 +1282300,18 @@
         },
         "display_name": "9-1-1 S02E04 Stuck 720p CZ Dabing",
         "prepared_at": "2026-12-04T05:45:29.310419+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35339536:https://sdilej.cz/35339536/9-1-1-s02e04-cz-dabing.mkv",
+        "at": "2026-12-04T05:45:46.795892+00:00",
+        "retry_after": "2026-12-04T11:45:46.795892+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-04T05:45:46.795931+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1765:2:5": {
       "episode_key": "záchranáři l. a.:s2:e5",
@@ -1282356,7 +1282361,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T05:45:38.747636+00:00",
+  "updated_at": "2026-12-04T05:45:46.795939+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1282792,6 +1282797,10 @@
         {
           "identity": "1765:2:3",
           "at": "2026-12-04T05:44:42.013969+00:00"
+        },
+        {
+          "identity": "1765:2:4",
+          "at": "2026-12-04T05:45:46.795892+00:00"
         }
       ],
       "retry_after": "2026-12-04T05:43:13.344077+00:00"
