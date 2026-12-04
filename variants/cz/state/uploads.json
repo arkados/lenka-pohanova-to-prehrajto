@@ -993609,28 +993609,29 @@
           "at": "2026-12-04T04:56:46.362856+00:00"
         }
       ],
-      "claim": {
-        "worker_id": "85475720d27543e59dda5a4a99c7148c-worker-0",
-        "run_id": "47258284016",
-        "claimed_at": "2026-12-04T04:56:54.857977+00:00",
-        "lease_expires_at": "2026-12-04T10:56:54.857989+00:00"
-      },
-      "prepared_target": {
-        "target_video_id": "31706780",
-        "size_bytes": 1504643439
-      },
-      "transfer_receipt": {
-        "target_video_id": "31706780",
-        "size_bytes": 1504643439,
-        "source_bytes_read": 1504643439,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31706780",
         "source_bytes_read": 1504643439,
         "elapsed_seconds": 121.785,
         "finished_at": "2026-12-04T04:59:58.963657+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31706780",
+          "size_bytes": 1504643439,
+          "source_bytes_read": 1504643439,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34671890",
+        "source_url": "https://sdilej.cz/34671890/x-men-97-s02e05-zbran-x-lzi-a-dvd.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31706780",
+        "display_name": "X-Men '97 S02E05 Weapon X, Lies, and DVDs 1080p CZ Dabing",
+        "uploaded_at": "2026-12-04T05:00:16.807002+00:00"
       }
     },
     "171:2:6": {
@@ -1280583,7 +1280584,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-04T05:00:06.545849+00:00",
+  "updated_at": "2026-12-04T05:00:16.807013+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
