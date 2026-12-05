@@ -1316097,12 +1316097,6 @@
     },
     "394:22:14": {
       "episode_key": "griffinovi:s22:e14",
-      "claim": {
-        "worker_id": "ad813712116d4b3686009ca70266aab7-worker-0",
-        "run_id": "47455097875",
-        "claimed_at": "2026-12-05T02:51:23.604699+00:00",
-        "lease_expires_at": "2026-12-05T08:51:23.604711+00:00"
-      },
       "source": {
         "source_id": "35324587",
         "source_url": "https://sdilej.cz/35324587/griffinovi-s22e14-tlusty-herec.mkv",
@@ -1316126,7 +1316120,17 @@
         },
         "display_name": "Family Guy S22E14 Fat Actor 1080p CZ Dabing",
         "prepared_at": "2026-12-05T02:51:43.343064+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35324587:https://sdilej.cz/35324587/griffinovi-s22e14-tlusty-herec.mkv",
+        "at": "2026-12-05T02:52:04.809363+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T02:52:04.809431+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1316134,7 +1316138,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T02:51:58.223375+00:00",
+  "updated_at": "2026-12-05T02:52:04.809437+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1317144,19 +1317148,19 @@
     "394": {
       "recent_failures": [
         {
-          "identity": "394:21:12",
-          "at": "2026-12-05T02:50:09.190317+00:00"
-        },
-        {
           "identity": "394:21:4",
           "at": "2026-12-05T02:51:16.269100+00:00"
         },
         {
           "identity": "394:22:13",
           "at": "2026-12-05T02:51:31.029004+00:00"
+        },
+        {
+          "identity": "394:22:14",
+          "at": "2026-12-05T02:52:04.809363+00:00"
         }
       ],
-      "retry_after": "2026-12-05T03:01:31.029004+00:00"
+      "retry_after": "2026-12-05T03:02:04.809363+00:00"
     },
     "617": {
       "recent_failures": [
