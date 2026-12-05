@@ -1334189,12 +1334189,6 @@
     },
     "9685:3:24": {
       "episode_key": "blue:s3:e24",
-      "claim": {
-        "worker_id": "2b294a3895704894b4fb8138aed4784c-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T20:51:05.533317+00:00",
-        "lease_expires_at": "2026-12-06T02:51:05.533326+00:00"
-      },
       "source": {
         "source_id": "30610740",
         "source_url": "https://sdilej.cz/30610740/bluey-s03e24-1080p-fhd-sk-cz.mkv",
@@ -1334219,22 +1334213,29 @@
         "display_name": "Bluey S03E24 Faceytalk 1080p CZ Dabing",
         "prepared_at": "2026-12-05T20:51:29.570284+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31763086",
-        "size_bytes": 200178541
-      },
-      "transfer_receipt": {
-        "target_video_id": "31763086",
-        "size_bytes": 200178541,
-        "source_bytes_read": 200178541,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31763086",
         "source_bytes_read": 200178541,
         "elapsed_seconds": 12.366,
         "finished_at": "2026-12-05T20:52:46.740061+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31763086",
+          "size_bytes": 200178541,
+          "source_bytes_read": 200178541,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30610740",
+        "source_url": "https://sdilej.cz/30610740/bluey-s03e24-1080p-fhd-sk-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31763086",
+        "display_name": "Bluey S03E24 Faceytalk 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T20:53:17.490602+00:00"
       }
     },
     "9685:3:25": {
@@ -1334309,7 +1334310,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T20:53:05.002086+00:00",
+  "updated_at": "2026-12-05T20:53:17.490628+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
