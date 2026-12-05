@@ -1325406,12 +1325406,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "048f4d748acd472b94d9a86afdc7428c-worker-0",
-        "run_id": "47494843339",
-        "claimed_at": "2026-12-05T11:05:16.020426+00:00",
-        "lease_expires_at": "2026-12-05T17:05:16.020439+00:00"
-      },
       "source": {
         "source_id": "33102594",
         "source_url": "https://sdilej.cz/33102594/avatar-legenda-o-aangovi-s02e12-cz-dabing.avi",
@@ -1325436,22 +1325430,29 @@
         "display_name": "Avatar: The Last Airbender S02E12 The Serpent's Pass 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:06:10.891394+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31748924",
-        "size_bytes": 243438936
-      },
-      "transfer_receipt": {
-        "target_video_id": "31748924",
-        "size_bytes": 243438936,
-        "source_bytes_read": 243438936,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31748924",
         "source_bytes_read": 243438936,
         "elapsed_seconds": 20.75,
         "finished_at": "2026-12-05T11:07:32.685306+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31748924",
+          "size_bytes": 243438936,
+          "source_bytes_read": 243438936,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33102594",
+        "source_url": "https://sdilej.cz/33102594/avatar-legenda-o-aangovi-s02e12-cz-dabing.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31748924",
+        "display_name": "Avatar: The Last Airbender S02E12 The Serpent's Pass 720p CZ Dabing",
+        "uploaded_at": "2026-12-05T11:07:55.410428+00:00"
       }
     },
     "748:2:11": {
@@ -1325553,7 +1325554,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:07:48.289595+00:00",
+  "updated_at": "2026-12-05T11:07:55.410448+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
