@@ -1339198,12 +1339198,6 @@
     },
     "1235:3:12": {
       "episode_key": "kancl:s3:e12",
-      "claim": {
-        "worker_id": "1e0e646428c740ce92196c65fd004df9-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:49:54.515783+00:00",
-        "lease_expires_at": "2026-12-06T05:49:54.515789+00:00"
-      },
       "source": {
         "source_id": "34886466",
         "source_url": "https://sdilej.cz/34886466/kancl-s03e12-cz-dabing.mkv",
@@ -1339227,7 +1339221,18 @@
         },
         "display_name": "The Office S03E12 Traveling Salesmen 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:50:02.024047+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886466:https://sdilej.cz/34886466/kancl-s03e12-cz-dabing.mkv",
+        "at": "2026-12-05T23:50:10.661689+00:00",
+        "retry_after": "2026-12-06T05:50:10.661689+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:50:10.661731+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339235,7 +1339240,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:50:02.024064+00:00",
+  "updated_at": "2026-12-05T23:50:10.661735+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341007,16 +1341012,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:3:8",
-          "at": "2026-12-05T23:32:22.650553+00:00"
-        },
-        {
-          "identity": "1235:3:9",
-          "at": "2026-12-05T23:32:54.387171+00:00"
-        },
-        {
-          "identity": "1235:3:11",
-          "at": "2026-12-05T23:33:26.710056+00:00"
+          "identity": "1235:3:12",
+          "at": "2026-12-05T23:50:10.661689+00:00"
         }
       ],
       "retry_after": "2026-12-05T23:43:26.710056+00:00"
