@@ -1338225,12 +1338225,6 @@
     },
     "1235:2:21": {
       "episode_key": "kancl:s2:e21",
-      "claim": {
-        "worker_id": "9760ecf37ca04e0ca13df57d24aeafed-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:01:27.264603+00:00",
-        "lease_expires_at": "2026-12-06T05:01:27.264614+00:00"
-      },
       "source": {
         "source_id": "34886423",
         "source_url": "https://sdilej.cz/34886423/kancl-s02e21-cz-dabing.mkv",
@@ -1338254,7 +1338248,18 @@
         },
         "display_name": "The Office S02E21 Conflict Resolution 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:01:37.446955+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886423:https://sdilej.cz/34886423/kancl-s02e21-cz-dabing.mkv",
+        "at": "2026-12-05T23:01:45.652278+00:00",
+        "retry_after": "2026-12-06T05:01:45.652278+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:01:45.652320+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1338262,7 +1338267,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:01:37.446974+00:00",
+  "updated_at": "2026-12-05T23:01:45.652325+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1340034,16 +1340039,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:2:18",
-          "at": "2026-12-05T22:39:31.049664+00:00"
-        },
-        {
-          "identity": "1235:2:19",
-          "at": "2026-12-05T22:40:01.756946+00:00"
-        },
-        {
-          "identity": "1235:2:20",
-          "at": "2026-12-05T22:40:32.589776+00:00"
+          "identity": "1235:2:21",
+          "at": "2026-12-05T23:01:45.652278+00:00"
         }
       ],
       "retry_after": "2026-12-05T22:50:32.589776+00:00"
