@@ -1339416,12 +1339416,6 @@
     },
     "2602:1:9": {
       "episode_key": "dobrá práce:s1:e9",
-      "claim": {
-        "worker_id": "cdf5d0ac39f745619855ad9ef8f39660-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:52:33.355659+00:00",
-        "lease_expires_at": "2026-12-06T05:52:33.355667+00:00"
-      },
       "source": {
         "source_id": "34045604",
         "source_url": "https://sdilej.cz/34045604/dobra-prace-s01e09-cz-dabing.mkv",
@@ -1339445,7 +1339439,18 @@
         },
         "display_name": "PogSsag SogAssSuDa S01E09 BaLamEun WaengWaengWaeng MaEumEun IngIngIng 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:52:53.577690+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34045604:https://sdilej.cz/34045604/dobra-prace-s01e09-cz-dabing.mkv",
+        "at": "2026-12-05T23:53:10.000347+00:00",
+        "retry_after": "2026-12-06T05:53:10.000347+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:53:10.000388+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339453,7 +1339458,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:53:01.973851+00:00",
+  "updated_at": "2026-12-05T23:53:10.000392+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341253,6 +1341258,10 @@
         {
           "identity": "2602:1:8",
           "at": "2026-12-05T23:52:25.419988+00:00"
+        },
+        {
+          "identity": "2602:1:9",
+          "at": "2026-12-05T23:53:10.000347+00:00"
         }
       ],
       "retry_after": "2026-12-05T22:31:59.324699+00:00"
