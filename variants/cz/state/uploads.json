@@ -1337560,12 +1337560,6 @@
     },
     "1235:2:15": {
       "episode_key": "kancl:s2:e15",
-      "claim": {
-        "worker_id": "a49f85b9aaf24ea8b43b25671d93c6ce-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:25:18.397671+00:00",
-        "lease_expires_at": "2026-12-06T04:25:18.397678+00:00"
-      },
       "source": {
         "source_id": "34886400",
         "source_url": "https://sdilej.cz/34886400/kancl-s02e15-cz-dabing.mkv",
@@ -1337589,7 +1337583,18 @@
         },
         "display_name": "The Office S02E15 Boys and Girls 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:25:34.647312+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886400:https://sdilej.cz/34886400/kancl-s02e15-cz-dabing.mkv",
+        "at": "2026-12-05T22:25:53.149187+00:00",
+        "retry_after": "2026-12-06T04:25:53.149187+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:25:53.149237+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1337597,7 +1337602,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:25:43.576597+00:00",
+  "updated_at": "2026-12-05T22:25:53.149244+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1339371,6 +1339376,10 @@
         {
           "identity": "1235:2:11",
           "at": "2026-12-05T22:22:27.200612+00:00"
+        },
+        {
+          "identity": "1235:2:15",
+          "at": "2026-12-05T22:25:53.149187+00:00"
         }
       ],
       "retry_after": "2026-12-05T22:21:43.295072+00:00"
