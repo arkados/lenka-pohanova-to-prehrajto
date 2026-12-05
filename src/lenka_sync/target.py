@@ -98,10 +98,7 @@ def existing_episode(session, name, known_id=None, *, variant=None, excluded_ids
     match = re.match(r"^(.*?\s+S\d+E\d+)\b", name, re.I)
     if not match:
         raise ValueError("Missing episode code")
-    response = session.get(
-        prehrajto.BASE_URL + "/profil/nahrana-videa", params={"searchPhrase": re.sub(r"\*+", " ", match[1])}, timeout=30
-    )
-    response.raise_for_status()
+    response = prehrajto.search_uploaded_videos(session, re.sub(r"\*+", " ", match[1]))
     if "uploadedVideoListing" not in response.text:
         raise TargetPending("Target listing unavailable; refusing new upload")
     variant = variant or name_variant(name)

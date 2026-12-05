@@ -59,9 +59,7 @@ def existing_episode(session, name, known_id=None):
                 if any(episode_key(h.get_text(' ', strip=True)) == episode_key(name)
                        for h in soup.select('h2')):
                     return str(known_id)
-    response = session.get(prehrajto.BASE_URL + '/profil/nahrana-videa',
-                           params={'searchPhrase': re.sub(r'\*+', ' ', match[1])}, timeout=30)
-    response.raise_for_status()
+    response = prehrajto.search_uploaded_videos(session, re.sub(r"\*+", " ", match[1]))
     if 'uploadedVideoListing' not in response.text:
         raise RuntimeError('Target listing unavailable; refusing new upload')
     matches = [r for r in listing_rows(response.text) if r['key'] == episode_key(name)]

@@ -19,6 +19,32 @@ def listing(video_id, name):
         </div></div>"""
 
 
+@pytest.mark.parametrize("lookup", ["preflight", "confirmation", "exact-name"])
+def test_account_wide_search_avoids_the_timing_out_default_folder(lookup):
+    import requests
+
+    from lenka_sync.media import prehrajto
+
+    name = "Show S01E01 Pilot 1080p CZ Dabing"
+
+    def get(url, *, params, timeout):
+        result = requests.Response()
+        result.url = url
+        expected_search = "Show S01E01" if lookup == "preflight" else name
+        assert params["searchPhrase"] == expected_search
+        result.status_code = 200 if params.get("selectedFolderId") == "-1" else 504
+        result._content = listing("11", name).encode()
+        return result
+
+    session = SimpleNamespace(get=get)
+    if lookup == "preflight":
+        assert existing_episode(session, name) == "11"
+    elif lookup == "confirmation":
+        assert prehrajto.uploaded_video_confirmed(session, "11", name)
+    else:
+        assert prehrajto.uploaded_video_id_by_name(session, name) == "11"
+
+
 def test_czech_episode_cannot_satisfy_english_lookup():
     session = SimpleNamespace(get=lambda *_, **__: response(listing("11", "Show S01E01 Pilot 1080p CZ Dabing")))
     assert existing_episode(session, "Show S01E01 Pilot 1080p") is None

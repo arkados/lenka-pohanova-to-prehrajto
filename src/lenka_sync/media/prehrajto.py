@@ -172,17 +172,24 @@ def rename_video(session: requests.Session, video_id: str, name: str) -> None:
     response.raise_for_status()
 
 
+def search_uploaded_videos(session: requests.Session, search_phrase: str) -> requests.Response:
+    # The implicit folder search can time out on large accounts. The site's
+    # explicit all-folders search also finds targets that were moved.
+    response = session.get(
+        BASE_URL + "/profil/nahrana-videa",
+        params={"searchPhrase": search_phrase, "selectedFolderId": "-1"},
+        timeout=30,
+    )
+    response.raise_for_status()
+    return response
+
+
 def uploaded_video_confirmed(
     session: requests.Session,
     video_id: str,
     display_name: str,
 ) -> bool:
-    response = session.get(
-        BASE_URL + "/profil/nahrana-videa",
-        params={"searchPhrase": display_name},
-        timeout=30,
-    )
-    response.raise_for_status()
+    response = search_uploaded_videos(session, display_name)
     return (
         f"videoId={video_id}" in response.text
         and display_name.casefold() in response.text.casefold()
@@ -191,12 +198,7 @@ def uploaded_video_confirmed(
 
 def uploaded_video_id_by_name(session: requests.Session, display_name: str) -> str | None:
     """Return an existing target ID only when its listing row has the exact name."""
-    response = session.get(
-        BASE_URL + "/profil/nahrana-videa",
-        params={"searchPhrase": display_name},
-        timeout=30,
-    )
-    response.raise_for_status()
+    response = search_uploaded_videos(session, display_name)
     wanted = display_name.casefold().strip()
     soup = BeautifulSoup(response.text, "html.parser")
     for element in soup.find_all(["h1", "h2", "h3", "input"]):
