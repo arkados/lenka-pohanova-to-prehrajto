@@ -1336545,12 +1336545,6 @@
     },
     "1235:2:4": {
       "episode_key": "kancl:s2:e4",
-      "claim": {
-        "worker_id": "26ab253c6ea34a45a7c7418cc2e4f412-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:05:16.451205+00:00",
-        "lease_expires_at": "2026-12-06T04:05:16.451216+00:00"
-      },
       "source": {
         "source_id": "33959512",
         "source_url": "https://sdilej.cz/33959512/kancl-s02e04-pozar.mkv",
@@ -1336575,22 +1336569,29 @@
         "display_name": "The Office S02E04 The Fire 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:05:33.275942+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31764791",
-        "size_bytes": 393624590
-      },
-      "transfer_receipt": {
-        "target_video_id": "31764791",
-        "size_bytes": 393624590,
-        "source_bytes_read": 393624590,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31764791",
         "source_bytes_read": 393624590,
         "elapsed_seconds": 23.351,
         "finished_at": "2026-12-05T22:06:27.054629+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31764791",
+          "size_bytes": 393624590,
+          "source_bytes_read": 393624590,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33959512",
+        "source_url": "https://sdilej.cz/33959512/kancl-s02e04-pozar.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31764791",
+        "display_name": "The Office S02E04 The Fire 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T22:06:35.695304+00:00"
       }
     }
   },
@@ -1336599,7 +1336600,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:06:27.054653+00:00",
+  "updated_at": "2026-12-05T22:06:35.695324+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
