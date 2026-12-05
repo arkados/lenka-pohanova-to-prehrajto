@@ -1334597,12 +1334597,6 @@
     },
     "9685:3:32": {
       "episode_key": "blue:s3:e32",
-      "claim": {
-        "worker_id": "ae4cd381d45a49a29a10cafe297518d5-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T20:58:36.675610+00:00",
-        "lease_expires_at": "2026-12-06T02:58:36.675618+00:00"
-      },
       "source": {
         "source_id": "28432729",
         "source_url": "https://sdilej.cz/28432729/blue-bluey-s03e32-hd-5.1-cz-dabing.mkv",
@@ -1334627,22 +1334621,29 @@
         "display_name": "Bluey S03E32 Tradies 1080p CZ Dabing",
         "prepared_at": "2026-12-05T20:58:52.099558+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31763232",
-        "size_bytes": 230100108
-      },
-      "transfer_receipt": {
-        "target_video_id": "31763232",
-        "size_bytes": 230100108,
-        "source_bytes_read": 230100108,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31763232",
         "source_bytes_read": 230100108,
         "elapsed_seconds": 19.831,
         "finished_at": "2026-12-05T20:59:55.711838+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31763232",
+          "size_bytes": 230100108,
+          "source_bytes_read": 230100108,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28432729",
+        "source_url": "https://sdilej.cz/28432729/blue-bluey-s03e32-hd-5.1-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31763232",
+        "display_name": "Bluey S03E32 Tradies 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T21:00:17.845933+00:00"
       }
     }
   },
@@ -1334651,7 +1334652,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T21:00:03.887605+00:00",
+  "updated_at": "2026-12-05T21:00:17.845963+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
