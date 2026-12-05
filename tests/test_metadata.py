@@ -62,3 +62,39 @@ def test_title_budget_prioritizes_unchecked_episodes_and_skips_unchanged_checkpo
     assert api.resolve(limit=1)["checked"] == 1
     assert api.data["episodes"]["2:1:2"]["original_title"] == "Second Episode"
     assert len(saves) == 1
+
+
+@pytest.mark.parametrize("returned_imdb", ["tt0417299", "tt9018736"])
+def test_series_identity_uses_verified_catalog_ids_for_remakes(tmp_path, monkeypatch, returned_imdb):
+    api = Metadata(tmp_path, api_key="test")
+    api.overrides["series_identities"] = {"748": {"tmdb_id": 246, "imdb_id": "tt0417299"}}
+
+    def get(endpoint, **params):
+        assert endpoint == "tv/246"
+        assert params["append_to_response"] == "external_ids"
+        return dict(id=246, name="Avatar: The Last Airbender", original_name="Avatar: The Last Airbender",
+                    original_language="en", external_ids={"imdb_id": returned_imdb})
+
+    monkeypatch.setattr(api, "get", get)
+    row = {"series_id": 748, "series_original_title": "Avatar: The Last Airbender"}
+    if returned_imdb == "tt0417299":
+        assert api.resolve_series(row)["tmdb_id"] == 246
+    else:
+        with pytest.raises(MetadataUnavailable, match="identity"):
+            api.resolve_series(row)
+
+
+def test_new_catalog_identity_retries_unresolved_series_immediately(tmp_path, monkeypatch):
+    api = Metadata(tmp_path, api_key="test")
+    identity = {"tmdb_id": 246, "imdb_id": "tt0417299"}
+    api.overrides["series_identities"] = {"748": identity}
+    api.data["series"]["748"] = {"status": "unresolved", "retry_after": "2999-01-01"}
+    monkeypatch.setattr("lenka_sync.metadata.rows", lambda _: [dict(series_id=748, season=1, episode=1)])
+
+    def fail(_row):
+        raise MetadataUnavailable("Unavailable")
+
+    monkeypatch.setattr(api, "resolve_series", fail)
+    assert api.resolve(limit=2)["checked"] == 1
+    assert api.data["series"]["748"]["catalog_identity"] == identity
+    assert api.resolve(limit=2)["checked"] == 0

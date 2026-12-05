@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
 import os
+import re
 import time
 import requests
 
@@ -41,7 +42,42 @@ class Metadata:
             # Request exceptions can contain the API key. Never persist their text.
             raise MetadataUnavailable("Metadata request failed") from None
 
+    def catalog_identity(self, series_id):
+        return self.overrides.get("series_identities", {}).get(str(series_id))
+
     def resolve_series(self, row):
+        identity = self.catalog_identity(row.get("series_id"))
+        if identity:
+            tmdb_id, imdb_id = identity.get("tmdb_id"), identity.get("imdb_id")
+            if type(tmdb_id) is not int or tmdb_id <= 0 or not re.fullmatch(r"tt[0-9]+", str(imdb_id)):
+                raise MetadataUnavailable("Catalog series identity is incomplete")
+            detail = self.get(f"tv/{tmdb_id}", language="en-US", append_to_response="external_ids")
+            if (
+                detail.get("id") != tmdb_id
+                or (detail.get("external_ids") or {}).get("imdb_id") != imdb_id
+                or not detail.get("original_name")
+            ):
+                raise MetadataUnavailable("TMDB and IMDb disagree with the catalog series identity")
+        else:
+            detail = self.resolve_series_by_title(row)
+            tmdb_id = detail["id"]
+        english = detail.get("name") if detail.get("original_language") == "en" else None
+        if not english:
+            translations = self.get(f"tv/{tmdb_id}/translations").get("translations", [])
+            names = {t.get("data", {}).get("name", "").strip() for t in translations if t.get("iso_639_1") == "en"}
+            names.discard("")
+            if len(names) == 1:
+                english = names.pop()
+        return dict(
+            english_title=english.strip() if english else None,
+            original_title=detail["original_name"].strip(),
+            original_language=detail.get("original_language"),
+            tmdb_id=tmdb_id,
+            year=(detail.get("first_air_date") or "")[:4] or None,
+            source=f"https://www.themoviedb.org/tv/{tmdb_id}",
+        )
+
+    def resolve_series_by_title(self, row):
         original = row.get("series_original_title")
         if not original:
             raise MetadataUnavailable("Original database title is missing")
@@ -61,21 +97,7 @@ class Metadata:
         detail = self.get(f"tv/{tmdb_id}", language="en-US")
         if detail.get("id") != tmdb_id or normalized(detail.get("original_name", "")) != normalized(original):
             raise MetadataUnavailable("Series identity changed")
-        english = detail.get("name") if detail.get("original_language") == "en" else None
-        if not english:
-            translations = self.get(f"tv/{tmdb_id}/translations").get("translations", [])
-            names = {t.get("data", {}).get("name", "").strip() for t in translations if t.get("iso_639_1") == "en"}
-            names.discard("")
-            if len(names) == 1:
-                english = names.pop()
-        return dict(
-            english_title=english.strip() if english else None,
-            original_title=detail["original_name"].strip(),
-            original_language=detail.get("original_language"),
-            tmdb_id=tmdb_id,
-            year=(detail.get("first_air_date") or "")[:4] or None,
-            source=f"https://www.themoviedb.org/tv/{tmdb_id}",
-        )
+        return detail
 
     def resolve_episode(self, row, series):
         tmdb_id, season, number = series.get("tmdb_id"), row["season"], row["episode"]
@@ -130,7 +152,8 @@ class Metadata:
             key = str(row["series_id"])
             series = snapshot["series"].get(key, {})
             episode = snapshot["episodes"].get(f"{key}:{row['season']}:{row['episode']}", {})
-            return (bool(series.get("retry_after") or episode.get("retry_after")), not series.get("original_title"))
+            retry = series.get("retry_after") if series.get("catalog_identity") == self.catalog_identity(key) else None
+            return (bool(retry or episode.get("retry_after")), not series.get("original_title"))
 
         # Spend the request budget on unchecked titles that can unlock selected
         # episodes before retrying previously unsuccessful lookups.
@@ -145,7 +168,8 @@ class Metadata:
             episode = snapshot["episodes"].get(identity, {})
             changed = False
             if not series.get("original_title"):
-                if series.get("retry_after", "") > now.isoformat():
+                catalog_identity = self.catalog_identity(key)
+                if series.get("catalog_identity") == catalog_identity and series.get("retry_after", "") > now.isoformat():
                     continue
                 checked += 1
                 try:
@@ -155,7 +179,8 @@ class Metadata:
                     changed = True
                 except MetadataUnavailable:
                     self.data["series"][key] = snapshot["series"][key] = dict(
-                        status="unresolved", retry_after=(now + timedelta(hours=6)).isoformat()
+                        status="unresolved", retry_after=(now + timedelta(hours=6)).isoformat(),
+                        catalog_identity=catalog_identity,
                     )
                     self.save()
                     continue
