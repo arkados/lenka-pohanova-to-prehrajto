@@ -1329752,12 +1329752,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "d83b0486dfd54ae1b4318d839f981bc7-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T19:18:19.572058+00:00",
-        "lease_expires_at": "2026-12-06T01:18:19.572071+00:00"
-      },
       "source": {
         "source_id": "34358111",
         "source_url": "https://sdilej.cz/34358111/blue.bluey.s01e37.dobrodruzstvi.1080p.web-dl.x264-cz-sk-en.mkv",
@@ -1329782,22 +1329776,29 @@
         "display_name": "Bluey S01E37 The Adventure 1080p CZ Dabing",
         "prepared_at": "2026-12-05T19:18:29.971107+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31760446",
-        "size_bytes": 355793992
-      },
-      "transfer_receipt": {
-        "target_video_id": "31760446",
-        "size_bytes": 355793992,
-        "source_bytes_read": 355793992,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31760446",
         "source_bytes_read": 355793992,
         "elapsed_seconds": 37.938,
         "finished_at": "2026-12-05T19:20:14.188654+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31760446",
+          "size_bytes": 355793992,
+          "source_bytes_read": 355793992,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34358111",
+        "source_url": "https://sdilej.cz/34358111/blue.bluey.s01e37.dobrodruzstvi.1080p.web-dl.x264-cz-sk-en.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31760446",
+        "display_name": "Bluey S01E37 The Adventure 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T19:20:32.527423+00:00"
       }
     },
     "9685:1:38": {
@@ -1329876,7 +1329877,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:20:22.709547+00:00",
+  "updated_at": "2026-12-05T19:20:32.527440+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
