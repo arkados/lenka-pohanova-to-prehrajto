@@ -1333373,12 +1333373,6 @@
     },
     "9685:3:7": {
       "episode_key": "blue:s3:e7",
-      "claim": {
-        "worker_id": "04a441d4547648548be33ab0a9c8f0fd-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T20:36:19.397321+00:00",
-        "lease_expires_at": "2026-12-06T02:36:19.397331+00:00"
-      },
       "source": {
         "source_id": "30610722",
         "source_url": "https://sdilej.cz/30610722/bluey-s03e07-1080p-fhd-sk-cz.mkv",
@@ -1333403,22 +1333397,29 @@
         "display_name": "Bluey S03E07 Mini Bluey 1080p CZ Dabing",
         "prepared_at": "2026-12-05T20:36:27.611046+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31762703",
-        "size_bytes": 195650926
-      },
-      "transfer_receipt": {
-        "target_video_id": "31762703",
-        "size_bytes": 195650926,
-        "source_bytes_read": 195650926,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31762703",
         "source_bytes_read": 195650926,
         "elapsed_seconds": 71.863,
         "finished_at": "2026-12-05T20:38:41.726189+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31762703",
+          "size_bytes": 195650926,
+          "source_bytes_read": 195650926,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30610722",
+        "source_url": "https://sdilej.cz/30610722/bluey-s03e07-1080p-fhd-sk-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31762703",
+        "display_name": "Bluey S03E07 Mini Bluey 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T20:38:58.575865+00:00"
       }
     },
     "9685:3:9": {
@@ -1333514,7 +1333515,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T20:38:49.989697+00:00",
+  "updated_at": "2026-12-05T20:38:58.575885+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
