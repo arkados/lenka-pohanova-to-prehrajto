@@ -1325270,12 +1325270,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "9e17ee42a13b4d379d9e21262a94aa53-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T11:08:57.527440+00:00",
-        "lease_expires_at": "2026-12-05T17:08:57.527450+00:00"
-      },
       "source": {
         "source_id": "33102522",
         "source_url": "https://sdilej.cz/33102522/avatar-legenda-o-aangovi-s01e20-cz-dabing.avi",
@@ -1325300,22 +1325294,29 @@
         "display_name": "Avatar: The Last Airbender S01E20 The Siege of the North (2) 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:09:34.352103+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31748973",
-        "size_bytes": 219059104
-      },
-      "transfer_receipt": {
-        "target_video_id": "31748973",
-        "size_bytes": 219059104,
-        "source_bytes_read": 219059104,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31748973",
         "source_bytes_read": 219059104,
         "elapsed_seconds": 27.36,
         "finished_at": "2026-12-05T11:11:01.171887+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31748973",
+          "size_bytes": 219059104,
+          "source_bytes_read": 219059104,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33102522",
+        "source_url": "https://sdilej.cz/33102522/avatar-legenda-o-aangovi-s01e20-cz-dabing.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31748973",
+        "display_name": "Avatar: The Last Airbender S01E20 The Siege of the North (2) 720p CZ Dabing",
+        "uploaded_at": "2026-12-05T11:11:28.159102+00:00"
       }
     },
     "748:2:3": {
@@ -1325695,7 +1325696,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:11:20.109699+00:00",
+  "updated_at": "2026-12-05T11:11:28.159118+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
