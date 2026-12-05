@@ -1329275,12 +1329275,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "47d6bbeace534c59a99539ad1a54d26d-worker-0",
-        "run_id": "47556856078",
-        "claimed_at": "2026-12-05T19:04:27.982444+00:00",
-        "lease_expires_at": "2026-12-06T01:04:27.982453+00:00"
-      },
       "source": {
         "source_id": "28162972",
         "source_url": "https://sdilej.cz/28162972/bluey-s01e32-bumpy-and-the-wise-old-wolfhound.mkv",
@@ -1329305,22 +1329299,29 @@
         "display_name": "Bluey S01E32 Bumpy and the Wise Old Wolfhound 1080p CZ Dabing",
         "prepared_at": "2026-12-05T19:04:36.831858+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31760105",
-        "size_bytes": 201119962
-      },
-      "transfer_receipt": {
-        "target_video_id": "31760105",
-        "size_bytes": 201119962,
-        "source_bytes_read": 201119962,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31760105",
         "source_bytes_read": 201119962,
         "elapsed_seconds": 31.576,
         "finished_at": "2026-12-05T19:06:12.854805+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31760105",
+          "size_bytes": 201119962,
+          "source_bytes_read": 201119962,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28162972",
+        "source_url": "https://sdilej.cz/28162972/bluey-s01e32-bumpy-and-the-wise-old-wolfhound.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31760105",
+        "display_name": "Bluey S01E32 Bumpy and the Wise Old Wolfhound 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T19:06:44.676713+00:00"
       }
     },
     "9685:1:33": {
@@ -1329414,7 +1329415,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:06:31.843943+00:00",
+  "updated_at": "2026-12-05T19:06:44.676729+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
