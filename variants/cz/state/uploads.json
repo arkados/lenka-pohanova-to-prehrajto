@@ -1326884,12 +1326884,6 @@
     },
     "748:3:9": {
       "episode_key": "avatar: legenda o aangovi:s3:e9",
-      "claim": {
-        "worker_id": "103f748501134fb78f0045f3ebdf33dc-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T11:35:32.151077+00:00",
-        "lease_expires_at": "2026-12-05T17:35:32.151092+00:00"
-      },
       "source": {
         "source_id": "33102613",
         "source_url": "https://sdilej.cz/33102613/avatar-legenda-o-aangovi-s03e09-cz-dabing.avi",
@@ -1326913,7 +1326907,18 @@
         },
         "display_name": "Avatar: The Last Airbender S03E09 Nightmares and Daydreams 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:35:50.231910+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33102613:https://sdilej.cz/33102613/avatar-legenda-o-aangovi-s03e09-cz-dabing.avi",
+        "at": "2026-12-05T11:36:18.225405+00:00",
+        "retry_after": "2026-12-05T17:36:18.225405+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T11:36:18.225456+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1326921,7 +1326926,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:36:09.462141+00:00",
+  "updated_at": "2026-12-05T11:36:18.225463+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1328678,6 +1328683,10 @@
         {
           "identity": "748:3:6",
           "at": "2026-12-05T11:32:27.089359+00:00"
+        },
+        {
+          "identity": "748:3:9",
+          "at": "2026-12-05T11:36:18.225405+00:00"
         }
       ]
     }
