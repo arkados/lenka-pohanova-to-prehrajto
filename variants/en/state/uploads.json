@@ -2664,12 +2664,6 @@
     },
     "9685:2:1": {
       "episode_key": "blue:s2:e1",
-      "claim": {
-        "worker_id": "6c1c13d1db65412785c8a538f77392e9-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T19:44:37.452417+00:00",
-        "lease_expires_at": "2026-12-06T01:44:37.452419+00:00"
-      },
       "source": {
         "source_id": "22558771",
         "source_url": "https://sdilej.cz/22558771/bluey.s02e01.1080p.web.h264-salt.mkv",
@@ -2699,22 +2693,29 @@
         "display_name": "Bluey S02E01 Dance Mode 1080p",
         "prepared_at": "2026-12-05T19:44:38.893878+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31761065",
-        "size_bytes": 462532158
-      },
-      "transfer_receipt": {
-        "target_video_id": "31761065",
-        "size_bytes": 462532158,
-        "source_bytes_read": 462532158,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31761065",
         "source_bytes_read": 462532158,
         "elapsed_seconds": 110.82,
         "finished_at": "2026-12-05T19:46:38.740874+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31761065",
+          "size_bytes": 462532158,
+          "source_bytes_read": 462532158,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "22558771",
+        "source_url": "https://sdilej.cz/22558771/bluey.s02e01.1080p.web.h264-salt.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31761065",
+        "display_name": "Bluey S02E01 Dance Mode 1080p",
+        "uploaded_at": "2026-12-05T19:46:41.799985+00:00"
       }
     },
     "9685:2:3": {
@@ -2765,5 +2766,5 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:46:38.740894+00:00"
+  "updated_at": "2026-12-05T19:46:41.800013+00:00"
 }
