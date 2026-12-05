@@ -1337612,12 +1337612,6 @@
     },
     "1235:2:16": {
       "episode_key": "kancl:s2:e16",
-      "claim": {
-        "worker_id": "e908a7e906be435c8104172bf5cbad71-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:26:24.388444+00:00",
-        "lease_expires_at": "2026-12-06T04:26:24.388455+00:00"
-      },
       "source": {
         "source_id": "34886403",
         "source_url": "https://sdilej.cz/34886403/kancl-s02e16-cz-dabing.mkv",
@@ -1337641,7 +1337635,18 @@
         },
         "display_name": "The Office S02E16 Valentine's Day 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:26:41.184898+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886403:https://sdilej.cz/34886403/kancl-s02e16-cz-dabing.mkv",
+        "at": "2026-12-05T22:26:59.436504+00:00",
+        "retry_after": "2026-12-06T04:26:59.436504+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:26:59.436585+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1235:2:17": {
       "episode_key": "kancl:s2:e17",
@@ -1337682,7 +1337687,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:26:49.807810+00:00",
+  "updated_at": "2026-12-05T22:26:59.436592+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1339460,9 +1339465,13 @@
         {
           "identity": "1235:2:15",
           "at": "2026-12-05T22:25:53.149187+00:00"
+        },
+        {
+          "identity": "1235:2:16",
+          "at": "2026-12-05T22:26:59.436504+00:00"
         }
       ],
-      "retry_after": "2026-12-05T22:21:43.295072+00:00"
+      "retry_after": "2026-12-05T22:36:59.436504+00:00"
     },
     "969": {
       "recent_failures": [
