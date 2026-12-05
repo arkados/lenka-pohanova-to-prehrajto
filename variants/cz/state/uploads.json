@@ -1339454,12 +1339454,6 @@
     },
     "2602:1:10": {
       "episode_key": "dobrá práce:s1:e10",
-      "claim": {
-        "worker_id": "b04be66a8d2044b989f5b27575464353-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:53:26.788412+00:00",
-        "lease_expires_at": "2026-12-06T05:53:26.788419+00:00"
-      },
       "source": {
         "source_id": "34045630",
         "source_url": "https://sdilej.cz/34045630/dobra-prace-s01e10-cz-dabing.mkv",
@@ -1339483,7 +1339477,18 @@
         },
         "display_name": "PogSsag SogAssSuDa S01E10 Pum AnUi BaLam Pum AnUi SaLang 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:53:34.289699+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34045630:https://sdilej.cz/34045630/dobra-prace-s01e10-cz-dabing.mkv",
+        "at": "2026-12-05T23:53:43.575333+00:00",
+        "retry_after": "2026-12-06T05:53:43.575333+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:53:43.575382+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339491,7 +1339496,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:53:34.289714+00:00",
+  "updated_at": "2026-12-05T23:53:43.575387+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341295,9 +1341300,13 @@
         {
           "identity": "2602:1:9",
           "at": "2026-12-05T23:53:10.000347+00:00"
+        },
+        {
+          "identity": "2602:1:10",
+          "at": "2026-12-05T23:53:43.575333+00:00"
         }
       ],
-      "retry_after": "2026-12-05T22:31:59.324699+00:00"
+      "retry_after": "2026-12-06T00:03:43.575333+00:00"
     }
   }
 }
