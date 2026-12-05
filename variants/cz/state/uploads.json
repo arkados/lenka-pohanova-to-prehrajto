@@ -1337345,12 +1337345,6 @@
     },
     "2602:1:5": {
       "episode_key": "dobrá práce:s1:e5",
-      "claim": {
-        "worker_id": "347620e7d0fd4221b3281e84d60d7244-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:21:37.523664+00:00",
-        "lease_expires_at": "2026-12-06T04:21:37.523672+00:00"
-      },
       "source": {
         "source_id": "34045496",
         "source_url": "https://sdilej.cz/34045496/dobra-prace-s01e05-cz-dabing.mkv",
@@ -1337374,7 +1337368,18 @@
         },
         "display_name": "PogSsag SogAssSuDa S01E05 HanYeoLeum BamUi ManSeon 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:21:46.635008+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34045496:https://sdilej.cz/34045496/dobra-prace-s01e05-cz-dabing.mkv",
+        "at": "2026-12-05T22:21:59.324699+00:00",
+        "retry_after": "2026-12-06T04:21:59.324699+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:21:59.324783+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1337382,7 +1337387,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:21:46.635043+00:00",
+  "updated_at": "2026-12-05T22:21:59.324791+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1339188,19 +1339193,19 @@
     "2602": {
       "recent_failures": [
         {
-          "identity": "2602:1:2",
-          "at": "2026-12-05T22:20:16.587134+00:00"
-        },
-        {
           "identity": "2602:1:3",
           "at": "2026-12-05T22:21:03.529547+00:00"
         },
         {
           "identity": "2602:1:4",
           "at": "2026-12-05T22:21:29.592591+00:00"
+        },
+        {
+          "identity": "2602:1:5",
+          "at": "2026-12-05T22:21:59.324699+00:00"
         }
       ],
-      "retry_after": "2026-12-05T22:31:29.592591+00:00"
+      "retry_after": "2026-12-05T22:31:59.324699+00:00"
     }
   }
 }
