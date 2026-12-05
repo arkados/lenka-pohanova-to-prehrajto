@@ -1325345,12 +1325345,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "cec9a74a922d4541adf4a7a870301533-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T11:09:06.112708+00:00",
-        "lease_expires_at": "2026-12-05T17:09:06.112722+00:00"
-      },
       "source": {
         "source_id": "30690951",
         "source_url": "https://sdilej.cz/30690951/avatar-legenda-o-aangovi-s02e02-jeskyne-dvou-milencucz.mp4",
@@ -1325375,22 +1325369,29 @@
         "display_name": "Avatar: The Last Airbender S02E02 The Cave of Two Lovers 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:09:42.208777+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31748977",
-        "size_bytes": 377191922
-      },
-      "transfer_receipt": {
-        "target_video_id": "31748977",
-        "size_bytes": 377191922,
-        "source_bytes_read": 377191922,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31748977",
         "source_bytes_read": 377191922,
         "elapsed_seconds": 28.549,
         "finished_at": "2026-12-05T11:11:20.109681+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31748977",
+          "size_bytes": 377191922,
+          "source_bytes_read": 377191922,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30690951",
+        "source_url": "https://sdilej.cz/30690951/avatar-legenda-o-aangovi-s02e02-jeskyne-dvou-milencucz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31748977",
+        "display_name": "Avatar: The Last Airbender S02E02 The Cave of Two Lovers 720p CZ Dabing",
+        "uploaded_at": "2026-12-05T11:11:48.818927+00:00"
       }
     },
     "748:2:1": {
@@ -1325697,7 +1325698,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:11:38.917613+00:00",
+  "updated_at": "2026-12-05T11:11:48.818953+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
