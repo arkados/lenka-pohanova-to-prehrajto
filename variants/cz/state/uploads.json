@@ -1337832,12 +1337832,6 @@
     },
     "1235:2:18": {
       "episode_key": "kancl:s2:e18",
-      "claim": {
-        "worker_id": "6f6781216be7401a8928529e23b8ccfa-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:39:13.787736+00:00",
-        "lease_expires_at": "2026-12-06T04:39:13.787745+00:00"
-      },
       "source": {
         "source_id": "34886411",
         "source_url": "https://sdilej.cz/34886411/kancl-s02e18-cz-dabing.mkv",
@@ -1337861,7 +1337855,18 @@
         },
         "display_name": "The Office S02E18 Take Your Daughter to Work Day 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:39:21.853190+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886411:https://sdilej.cz/34886411/kancl-s02e18-cz-dabing.mkv",
+        "at": "2026-12-05T22:39:31.049664+00:00",
+        "retry_after": "2026-12-06T04:39:31.049664+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:39:31.049714+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1337869,7 +1337874,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:39:21.853208+00:00",
+  "updated_at": "2026-12-05T22:39:31.049719+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1339641,16 +1339646,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:2:11",
-          "at": "2026-12-05T22:22:27.200612+00:00"
-        },
-        {
-          "identity": "1235:2:15",
-          "at": "2026-12-05T22:25:53.149187+00:00"
-        },
-        {
-          "identity": "1235:2:16",
-          "at": "2026-12-05T22:26:59.436504+00:00"
+          "identity": "1235:2:18",
+          "at": "2026-12-05T22:39:31.049664+00:00"
         }
       ],
       "retry_after": "2026-12-05T22:36:59.436504+00:00"
