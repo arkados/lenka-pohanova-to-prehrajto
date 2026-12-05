@@ -1325806,12 +1325806,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "1cf1a34f175c45e8aa260bb2df1e39f9-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T11:17:24.017212+00:00",
-        "lease_expires_at": "2026-12-05T17:17:24.017225+00:00"
-      },
       "source": {
         "source_id": "33102589",
         "source_url": "https://sdilej.cz/33102589/avatar-legenda-o-aangovi-s02e07-cz-dabing.avi",
@@ -1325836,22 +1325830,29 @@
         "display_name": "Avatar: The Last Airbender S02E07 Zuko Alone 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:17:42.758885+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31749119",
-        "size_bytes": 207099942
-      },
-      "transfer_receipt": {
-        "target_video_id": "31749119",
-        "size_bytes": 207099942,
-        "source_bytes_read": 207099942,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31749119",
         "source_bytes_read": 207099942,
         "elapsed_seconds": 15.366,
         "finished_at": "2026-12-05T11:19:13.756252+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31749119",
+          "size_bytes": 207099942,
+          "source_bytes_read": 207099942,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33102589",
+        "source_url": "https://sdilej.cz/33102589/avatar-legenda-o-aangovi-s02e07-cz-dabing.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31749119",
+        "display_name": "Avatar: The Last Airbender S02E07 Zuko Alone 720p CZ Dabing",
+        "uploaded_at": "2026-12-05T11:19:40.094296+00:00"
       }
     },
     "748:2:10": {
@@ -1326097,7 +1326098,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:19:32.225857+00:00",
+  "updated_at": "2026-12-05T11:19:40.094313+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
