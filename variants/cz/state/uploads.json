@@ -1334393,12 +1334393,6 @@
     },
     "9685:3:28": {
       "episode_key": "blue:s3:e28",
-      "claim": {
-        "worker_id": "9b1f30c828f245c48a5b3b36764ca62a-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T20:55:44.091825+00:00",
-        "lease_expires_at": "2026-12-06T02:55:44.091831+00:00"
-      },
       "source": {
         "source_id": "30610745",
         "source_url": "https://sdilej.cz/30610745/bluey-s03e28-1080p-fhd-sk-cz.mkv",
@@ -1334423,22 +1334417,29 @@
         "display_name": "Bluey S03E28 Stories 1080p CZ Dabing",
         "prepared_at": "2026-12-05T20:55:52.304549+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31763174",
-        "size_bytes": 205180920
-      },
-      "transfer_receipt": {
-        "target_video_id": "31763174",
-        "size_bytes": 205180920,
-        "source_bytes_read": 205180920,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31763174",
         "source_bytes_read": 205180920,
         "elapsed_seconds": 24.911,
         "finished_at": "2026-12-05T20:56:59.891618+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31763174",
+          "size_bytes": 205180920,
+          "source_bytes_read": 205180920,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30610745",
+        "source_url": "https://sdilej.cz/30610745/bluey-s03e28-1080p-fhd-sk-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31763174",
+        "display_name": "Bluey S03E28 Stories 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T20:57:17.011845+00:00"
       }
     },
     "9685:3:29": {
@@ -1334484,7 +1334485,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T20:57:08.495743+00:00",
+  "updated_at": "2026-12-05T20:57:17.011865+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
