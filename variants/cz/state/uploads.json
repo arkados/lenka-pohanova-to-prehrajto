@@ -1339073,12 +1339073,6 @@
     },
     "1235:3:11": {
       "episode_key": "kancl:s3:e11",
-      "claim": {
-        "worker_id": "c7527f91c66f4d44ac45aa0b3da842c1-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:33:10.679860+00:00",
-        "lease_expires_at": "2026-12-06T05:33:10.679865+00:00"
-      },
       "source": {
         "source_id": "34886464",
         "source_url": "https://sdilej.cz/34886464/kancl-s03e11-cz-dabing.mkv",
@@ -1339102,7 +1339096,18 @@
         },
         "display_name": "The Office S03E11 Back from Vacation 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:33:18.377007+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886464:https://sdilej.cz/34886464/kancl-s03e11-cz-dabing.mkv",
+        "at": "2026-12-05T23:33:26.710056+00:00",
+        "retry_after": "2026-12-06T05:33:26.710056+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:33:26.710119+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339110,7 +1339115,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:33:18.377022+00:00",
+  "updated_at": "2026-12-05T23:33:26.710124+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1340888,9 +1340893,13 @@
         {
           "identity": "1235:3:9",
           "at": "2026-12-05T23:32:54.387171+00:00"
+        },
+        {
+          "identity": "1235:3:11",
+          "at": "2026-12-05T23:33:26.710056+00:00"
         }
       ],
-      "retry_after": "2026-12-05T23:30:46.003115+00:00"
+      "retry_after": "2026-12-05T23:43:26.710056+00:00"
     },
     "969": {
       "recent_failures": [
