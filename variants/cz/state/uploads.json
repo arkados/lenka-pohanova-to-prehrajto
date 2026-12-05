@@ -1327924,12 +1327924,12 @@
     },
     "9685:1:8": {
       "episode_key": "blue:s1:e8",
-      "claim": {
-        "worker_id": "be55a88009f94d11b4086572e78007b6-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T12:00:55.357109+00:00",
-        "lease_expires_at": "2026-12-05T18:00:55.357118+00:00"
-      }
+      "attempts": [
+        {
+          "at": "2026-12-05T12:02:53.926415+00:00",
+          "error": "RetryError"
+        }
+      ]
     }
   },
   "binding": {
@@ -1327937,7 +1327937,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T12:02:46.072565+00:00",
+  "updated_at": "2026-12-05T12:02:53.926432+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
