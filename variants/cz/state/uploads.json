@@ -1329249,12 +1329249,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "94e82507f9b24dc1bdfc3777992b3154-worker-0",
-        "run_id": "47556856078",
-        "claimed_at": "2026-12-05T19:10:10.367231+00:00",
-        "lease_expires_at": "2026-12-06T01:10:10.367243+00:00"
-      },
       "source": {
         "source_id": "34358012",
         "source_url": "https://sdilej.cz/34358012/blue.bluey.s01e29.zatoka.1080p.web-dl.x264-cz-sk-en.mkv",
@@ -1329279,22 +1329273,29 @@
         "display_name": "Bluey S01E29 The Creek 1080p CZ Dabing",
         "prepared_at": "2026-12-05T19:10:30.938446+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31760245",
-        "size_bytes": 358055661
-      },
-      "transfer_receipt": {
-        "target_video_id": "31760245",
-        "size_bytes": 358055661,
-        "source_bytes_read": 358055661,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31760245",
         "source_bytes_read": 358055661,
         "elapsed_seconds": 41.306,
         "finished_at": "2026-12-05T19:12:15.681849+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31760245",
+          "size_bytes": 358055661,
+          "source_bytes_read": 358055661,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34358012",
+        "source_url": "https://sdilej.cz/34358012/blue.bluey.s01e29.zatoka.1080p.web-dl.x264-cz-sk-en.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31760245",
+        "display_name": "Bluey S01E29 The Creek 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T19:12:43.293150+00:00"
       }
     },
     "9685:1:31": {
@@ -1329682,7 +1329683,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:12:23.000809+00:00",
+  "updated_at": "2026-12-05T19:12:43.293169+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
