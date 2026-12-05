@@ -1338551,12 +1338551,6 @@
     },
     "1235:3:3": {
       "episode_key": "kancl:s3:e3",
-      "claim": {
-        "worker_id": "b0c3b40b5f964cc6854a768007d03809-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:15:51.944418+00:00",
-        "lease_expires_at": "2026-12-06T05:15:51.944426+00:00"
-      },
       "source": {
         "source_id": "34886436",
         "source_url": "https://sdilej.cz/34886436/kancl-s03e03-cz-dabing.mkv",
@@ -1338580,7 +1338574,18 @@
         },
         "display_name": "The Office S03E03 The Coup 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:15:59.356824+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886436:https://sdilej.cz/34886436/kancl-s03e03-cz-dabing.mkv",
+        "at": "2026-12-05T23:16:12.626778+00:00",
+        "retry_after": "2026-12-06T05:16:12.626778+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:16:12.626821+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1338588,7 +1338593,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:15:59.356840+00:00",
+  "updated_at": "2026-12-05T23:16:12.626825+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1340360,16 +1340365,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:2:22",
-          "at": "2026-12-05T23:02:17.061265+00:00"
-        },
-        {
-          "identity": "1235:3:1",
-          "at": "2026-12-05T23:02:57.946867+00:00"
-        },
-        {
-          "identity": "1235:3:2",
-          "at": "2026-12-05T23:03:28.893401+00:00"
+          "identity": "1235:3:3",
+          "at": "2026-12-05T23:16:12.626778+00:00"
         }
       ],
       "retry_after": "2026-12-05T23:13:28.893401+00:00"
