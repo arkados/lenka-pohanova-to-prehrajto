@@ -1336854,12 +1336854,6 @@
     },
     "1235:2:10": {
       "episode_key": "kancl:s2:e10",
-      "claim": {
-        "worker_id": "f0d82c8a97ee4daf93bd1b4be5efdd52-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:11:26.120275+00:00",
-        "lease_expires_at": "2026-12-06T04:11:26.120286+00:00"
-      },
       "source": {
         "source_id": "34886376",
         "source_url": "https://sdilej.cz/34886376/kancl-s02e10-cz-dabing.mkv",
@@ -1336883,7 +1336877,18 @@
         },
         "display_name": "The Office S02E10 Christmas Party 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:11:34.614164+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886376:https://sdilej.cz/34886376/kancl-s02e10-cz-dabing.mkv",
+        "at": "2026-12-05T22:11:43.295072+00:00",
+        "retry_after": "2026-12-06T04:11:43.295072+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:11:43.295230+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1336891,7 +1336896,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:11:34.614182+00:00",
+  "updated_at": "2026-12-05T22:11:43.295240+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1338669,8 +1338674,13 @@
         {
           "identity": "1235:2:9",
           "at": "2026-12-05T22:11:14.208843+00:00"
+        },
+        {
+          "identity": "1235:2:10",
+          "at": "2026-12-05T22:11:43.295072+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-05T22:21:43.295072+00:00"
     }
   }
 }
