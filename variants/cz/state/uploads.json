@@ -1336763,12 +1336763,6 @@
     },
     "1235:2:8": {
       "episode_key": "kancl:s2:e8",
-      "claim": {
-        "worker_id": "43b13f7100cd46599c296a4ae4a2763b-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:09:20.641371+00:00",
-        "lease_expires_at": "2026-12-06T04:09:20.641381+00:00"
-      },
       "source": {
         "source_id": "34886367",
         "source_url": "https://sdilej.cz/34886367/kancl-s02e08-cz-dabing.mkv",
@@ -1336792,7 +1336786,18 @@
         },
         "display_name": "The Office S02E08 Performance Review 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:09:38.599228+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886367:https://sdilej.cz/34886367/kancl-s02e08-cz-dabing.mkv",
+        "at": "2026-12-05T22:10:01.915708+00:00",
+        "retry_after": "2026-12-06T04:10:01.915708+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:10:01.915761+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1336800,7 +1336805,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:09:54.595168+00:00",
+  "updated_at": "2026-12-05T22:10:01.915767+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1338572,8 +1338577,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:2:1",
-          "at": "2026-12-05T22:03:43.064802+00:00"
+          "identity": "1235:2:8",
+          "at": "2026-12-05T22:10:01.915708+00:00"
         }
       ]
     }
