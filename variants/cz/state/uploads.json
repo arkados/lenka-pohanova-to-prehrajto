@@ -1333780,12 +1333780,6 @@
     },
     "9685:3:14": {
       "episode_key": "blue:s3:e14",
-      "claim": {
-        "worker_id": "5e01b2e3a8d94284a3b07cff283bf9ca-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T20:42:41.670158+00:00",
-        "lease_expires_at": "2026-12-06T02:42:41.670168+00:00"
-      },
       "source": {
         "source_id": "28432708",
         "source_url": "https://sdilej.cz/28432708/blue-bluey-s03e14-hd-5.1-cz-dabing.mkv",
@@ -1333810,22 +1333804,29 @@
         "display_name": "Bluey S03E14 Pass the Parcel 1080p CZ Dabing",
         "prepared_at": "2026-12-05T20:43:06.378387+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31762902",
-        "size_bytes": 214768926
-      },
-      "transfer_receipt": {
-        "target_video_id": "31762902",
-        "size_bytes": 214768926,
-        "source_bytes_read": 214768926,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31762902",
         "source_bytes_read": 214768926,
         "elapsed_seconds": 13.217,
         "finished_at": "2026-12-05T20:44:25.177858+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31762902",
+          "size_bytes": 214768926,
+          "source_bytes_read": 214768926,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28432708",
+        "source_url": "https://sdilej.cz/28432708/blue-bluey-s03e14-hd-5.1-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31762902",
+        "display_name": "Bluey S03E14 Pass the Parcel 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T20:44:52.574795+00:00"
       }
     }
   },
@@ -1333834,7 +1333835,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T20:44:41.865310+00:00",
+  "updated_at": "2026-12-05T20:44:52.574815+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
