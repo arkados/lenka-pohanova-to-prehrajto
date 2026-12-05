@@ -1328861,12 +1328861,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "b4c5635a1cd84e18930e3820151a9377-worker-0",
-        "run_id": "47556856078",
-        "claimed_at": "2026-12-05T18:59:53.562685+00:00",
-        "lease_expires_at": "2026-12-06T00:59:53.562696+00:00"
-      },
       "source": {
         "source_id": "34357906",
         "source_url": "https://sdilej.cz/34357906/blue.bluey.s01e23.obchod.1080p.web-dl.x264-cz-sk-en.mkv",
@@ -1328891,22 +1328885,29 @@
         "display_name": "Bluey S01E23 Shops 1080p CZ Dabing",
         "prepared_at": "2026-12-05T19:00:22.708071+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31759983",
-        "size_bytes": 352216536
-      },
-      "transfer_receipt": {
-        "target_video_id": "31759983",
-        "size_bytes": 352216536,
-        "source_bytes_read": 352216536,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31759983",
         "source_bytes_read": 352216536,
         "elapsed_seconds": 27.818,
         "finished_at": "2026-12-05T19:01:47.843361+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31759983",
+          "size_bytes": 352216536,
+          "source_bytes_read": 352216536,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34357906",
+        "source_url": "https://sdilej.cz/34357906/blue.bluey.s01e23.obchod.1080p.web-dl.x264-cz-sk-en.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31759983",
+        "display_name": "Bluey S01E23 Shops 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T19:02:32.442129+00:00"
       }
     },
     "9685:1:24": {
@@ -1329220,7 +1329221,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:02:22.756106+00:00",
+  "updated_at": "2026-12-05T19:02:32.442142+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
