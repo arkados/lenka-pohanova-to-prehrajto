@@ -1338263,12 +1338263,6 @@
     },
     "1235:2:22": {
       "episode_key": "kancl:s2:e22",
-      "claim": {
-        "worker_id": "f3cb5e9f9b1e498ab178c07469f11723-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:01:53.045348+00:00",
-        "lease_expires_at": "2026-12-06T05:01:53.045354+00:00"
-      },
       "source": {
         "source_id": "34886427",
         "source_url": "https://sdilej.cz/34886427/kancl-s02e22-cz-dabing.mkv",
@@ -1338292,7 +1338286,18 @@
         },
         "display_name": "The Office S02E22 Casino Night 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:02:03.710394+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886427:https://sdilej.cz/34886427/kancl-s02e22-cz-dabing.mkv",
+        "at": "2026-12-05T23:02:17.061265+00:00",
+        "retry_after": "2026-12-06T05:02:17.061265+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:02:17.061302+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1338300,7 +1338305,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:02:03.710418+00:00",
+  "updated_at": "2026-12-05T23:02:17.061306+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1340074,6 +1340079,10 @@
         {
           "identity": "1235:2:21",
           "at": "2026-12-05T23:01:45.652278+00:00"
+        },
+        {
+          "identity": "1235:2:22",
+          "at": "2026-12-05T23:02:17.061265+00:00"
         }
       ],
       "retry_after": "2026-12-05T22:50:32.589776+00:00"
