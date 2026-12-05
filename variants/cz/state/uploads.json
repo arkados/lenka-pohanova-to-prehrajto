@@ -1337019,12 +1337019,6 @@
     },
     "969:2:4": {
       "episode_key": "one piece:s2:e4",
-      "claim": {
-        "worker_id": "dac2e97a83504ffb8bf70ffc134fc886-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:14:03.184794+00:00",
-        "lease_expires_at": "2026-12-06T04:14:03.184806+00:00"
-      },
       "source": {
         "source_id": "34934482",
         "source_url": "https://sdilej.cz/34934482/one-piece-s02e04-cz-dabing.mkv",
@@ -1337048,7 +1337042,18 @@
         },
         "display_name": "wanpiisu S02E04 4K CZ Dabing",
         "prepared_at": "2026-12-05T22:14:11.099188+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34934482:https://sdilej.cz/34934482/one-piece-s02e04-cz-dabing.mkv",
+        "at": "2026-12-05T22:14:20.846134+00:00",
+        "retry_after": "2026-12-06T04:14:20.846134+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:14:20.846209+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1337056,7 +1337061,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:14:11.099207+00:00",
+  "updated_at": "2026-12-05T22:14:20.846215+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1338851,8 +1338856,13 @@
         {
           "identity": "969:2:3",
           "at": "2026-12-05T22:13:48.817992+00:00"
+        },
+        {
+          "identity": "969:2:4",
+          "at": "2026-12-05T22:14:20.846134+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-05T22:24:20.846134+00:00"
     }
   }
 }
