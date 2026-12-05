@@ -72,6 +72,7 @@ def planned(queue, titles, states, limit=10, excluded=frozenset(), variants=None
         state = states[variant]
         deferred = state.retry_deferred_identities()
         unavailable_series = state.source_deferred_series()
+        owners = state.ledger_episode_owners()
         for source in queue.get(variant, []):
             identity = source["identity"]
             record = state.data["episodes"].get(identity, {})
@@ -89,6 +90,9 @@ def planned(queue, titles, states, limit=10, excluded=frozenset(), variants=None
                 and not receipt_matches(record)
                 or not upload_eligible(source)
             ):
+                continue
+            key = state.catalog_episode_key(Episode.from_dict(source["episode"]))
+            if owners.get(key, set()) - {identity}:
                 continue
             try:
                 # Keep the allocated source's title and resolution, romanizing only its script.

@@ -228,21 +228,6 @@ def uploaded_video_count(session: requests.Session) -> int | None:
     return int(match.group(1)) if match else None
 
 
-def upload_confirmed_after_baseline(
-    session: requests.Session,
-    video_id: str,
-    display_name: str,
-    baseline_count: int | None,
-) -> bool:
-    current_count = uploaded_video_count(session)
-    return (
-        baseline_count is not None
-        and current_count is not None
-        and current_count >= baseline_count + 1
-        and uploaded_video_confirmed(session, video_id, display_name)
-    )
-
-
 @dataclass(frozen=True)
 class UploadResult:
     video_id: str
@@ -261,8 +246,6 @@ def relay_upload(
     upload_requester: Callable[..., requests.Response] | None = None,
     stall_timeout_seconds: float = 300,
     monitor_interval_seconds: float = 10,
-    confirmation_timeout_seconds: float = 300,
-    confirmation_interval_seconds: float = 5,
 ) -> UploadResult:
     if not candidate.download_url:
         raise PrehrajtoError("Candidate has no authenticated download URL")
@@ -275,7 +258,6 @@ def relay_upload(
     mime_type = candidate.mime_type or mimetypes.guess_type(upload_name)[0]
     mime_type = mime_type or "application/octet-stream"
 
-    baseline_count = uploaded_video_count(target_session)
     source_response = source_session.get(
         candidate.download_url,
         headers={
@@ -348,24 +330,9 @@ def relay_upload(
                     ) from upload_result["error"]
                 response = upload_result["response"]
                 break
-            if reader.position < size:
-                if time.monotonic() - reader.last_progress_at >= stall_timeout_seconds:
-                    raise PrehrajtoError(
-                        "Relay upload made no progress before timeout",
-                        target_video_id=video_id,
-                    )
-                continue
-            if upload_confirmed_after_baseline(
-                target_session, video_id, display_name, baseline_count
-            ):
-                print(
-                    "upload_confirmed=statistics_and_uploaded_listing",
-                    flush=True,
-                )
-                return UploadResult(video_id, size, reader.position)
             if time.monotonic() - reader.last_progress_at >= stall_timeout_seconds:
                 raise PrehrajtoError(
-                    "Target did not confirm completed relay before timeout",
+                    "Relay stalled while sending bytes or waiting for the gateway receipt",
                     target_video_id=video_id,
                 )
 
@@ -382,18 +349,6 @@ def relay_upload(
                 f"Source ended after {reader.position} of {size} bytes",
                 target_video_id=video_id,
             )
-        rename_video(target_session, video_id, display_name)
-        confirmation_deadline = time.monotonic() + confirmation_timeout_seconds
-        while not upload_confirmed_after_baseline(
-            target_session, video_id, display_name, baseline_count
-        ):
-            if time.monotonic() >= confirmation_deadline:
-                raise PrehrajtoError(
-                    "Target statistics did not confirm completed relay",
-                    target_video_id=video_id,
-                )
-            time.sleep(confirmation_interval_seconds)
-        print("upload_confirmed=statistics_and_uploaded_listing", flush=True)
         return UploadResult(video_id, size, reader.position)
     finally:
         source_response.close()

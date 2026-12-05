@@ -22,7 +22,7 @@ from lenka_sync.media.sdilej import SdilejError
 from lenka_sync.series.episodes import EpisodeSourceProvider
 from lenka_sync.series.models import Episode
 from lenka_sync.series.pipeline import EpisodeState, target_session
-from .target import existing_episode, rename_video, owned_name, clean_name
+from .target import rename_video, owned_name, clean_name
 from .policy import upload_eligible
 from .naming import target_text
 from .scheduling import execution_environment
@@ -172,12 +172,8 @@ def uploaded_identities(state: EpisodeState) -> set[str]:
 
 
 def target_confirmed(session, video_id: str, display_name: str) -> bool:
-    # The default listing searches only its current folder. A moved video can
-    # still be verified by its account-owned ID and semantic episode heading.
-    # Callers must also have a completed relay or a matching durable receipt.
-    return prehrajto.uploaded_video_count(session) is not None and existing_episode(
-        session, display_name, video_id
-    ) == str(video_id)
+    visible = owned_name(session, video_id)
+    return visible is not None and clean_name(visible) == clean_name(display_name)
 
 
 def confirm_received_target(session, record: dict, display_name: str) -> bool:
@@ -191,20 +187,28 @@ def confirm_received_target(session, record: dict, display_name: str) -> bool:
     ):
         return False
     video_id = record["prepared_target"]["target_video_id"]
-    visible = owned_name(session, video_id)
-    if visible is None:
-        return False
-    wanted = target_text(display_name)
-    original = record.get("source", {}).get("display_name", display_name)
-    stripped = "".join(
-        char for char in unicodedata.normalize("NFC", original)
-        if not char.isalpha() or unicodedata.name(char, "").startswith("LATIN ")
-    )
-    if clean_name(visible) not in {clean_name(original), clean_name(stripped), clean_name(wanted)}:
-        raise TargetPending("Owned target name changed outside its source binding")
-    if clean_name(visible) != clean_name(wanted):
-        rename_video(session, video_id, wanted)
-    return target_confirmed(session, video_id, wanted)
+    try:
+        visible = owned_name(session, video_id)
+        if visible is None:
+            return False
+        wanted = target_text(display_name)
+        original = record.get("source", {}).get("display_name", display_name)
+        stripped = "".join(
+            char for char in unicodedata.normalize("NFC", original)
+            if not char.isalpha() or unicodedata.name(char, "").startswith("LATIN ")
+        )
+        if clean_name(visible) not in {clean_name(original), clean_name(stripped), clean_name(wanted)}:
+            raise TargetPending("Owned target name changed outside its source binding")
+        if clean_name(visible) != clean_name(wanted):
+            rename_video(session, video_id, wanted)
+            return target_confirmed(session, video_id, wanted)
+        return True
+    except requests.RequestException as error:
+        if not transient_http(error):
+            raise
+        # The receipt is already durable. A title lookup outage can defer
+        # this video's metadata without pausing any other uploads.
+        raise TargetPending("Accepted transfer awaits title verification") from error
 
 
 def upload_continuously(
@@ -261,11 +265,12 @@ def upload_continuously(
             if recover_source_errors:
                 raise SourceUnavailable("Source login unavailable") from error
             raise
-        return provider, (target_login() if target_login else target_session(target_email, target_password))
+        target = target_login() if target_login else target_session(target_email, target_password)
+        if isinstance(target, requests.Session):
+            source_sessions.callback(target.close)
+        return provider, target
 
     with ExitStack() as source_sessions, concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
-        pairs = list(executor.map(login_pair, range(workers)))
-        before = prehrajto.uploaded_video_count(pairs[0][1])
         execution = uuid.uuid4().hex
 
         def take_next_row() -> dict | None:
@@ -362,7 +367,7 @@ def upload_continuously(
 
         def worker(index: int) -> int:
             nonlocal in_flight
-            provider, target = pairs[index]
+            provider, target = None, None
             completed = 0
             while True:
                 row = take_next_row()
@@ -370,6 +375,7 @@ def upload_continuously(
                     return completed
                 upload_request = None
                 source_request = None
+                claiming = False
                 try:
                     if not upload_eligible(row):
                         print(f"upload_deferred=quality_review identity={row['identity']}", flush=True)
@@ -378,62 +384,45 @@ def upload_continuously(
                         continue
                     episode = Episode.from_dict(row["episode"])
                     with state._lock:
+                        if state.ledger_blocks_claim(episode):
+                            continue
+                        prior = state.data["episodes"].get(episode.identity, {})
+                        if prior.get("prepared_target") and not receipt_matches(prior):
+                            continue
+                    if provider is None:
+                        provider, target = login_pair(index)
+                    with state._lock:
                         # Check after acquiring the shared state lock as well:
                         # another worker's checkpoint can outlive the deadline.
                         activate = getattr(state, "activate_source_repair", None)
                         if activate is not None and not activate(row):
                             continue
-                        if admission_closed() or not state.claim(episode, f"{execution}-worker-{index}"):
+                        if admission_closed():
                             continue
-                    candidate = Candidate.from_dict(row["selected"])
-                    if recover_target_errors and state.row(episode).get("prepared_target"):
-                        record = state.row(episode)
-                        if receipt_matches(record):
-                            target_id = record["prepared_target"]["target_video_id"]
-                            name = row["display_name"]
-                            if confirm_received_target(target, record, name):
-                                record["source"]["display_name"] = name
-                                state.success(episode, target_id, name)
-                                completed += 1
-                                continue
+                        claiming = True
+                        if not state.claim(episode, f"{execution}-worker-{index}"):
+                            continue
+                    record = state.row(episode)
+                    if record.get("prepared_target") and not receipt_matches(record):
                         raise TargetPending("Allocated target requires confirmation; no new upload")
-                    def peer_targets():
-                        with state._lock:
-                            return {
-                                str(record[field]["target_video_id"])
-                                for variant, peer in getattr(state, "peers", {}).items()
-                                if variant != state.variant
-                                for record in peer.data["episodes"].values()
-                                for field in ("upload", "prepared_target")
-                                if record.get(field, {}).get("target_video_id")
-                            }
-
-                    existing = existing_episode(
-                        target,
-                        row["display_name"],
-                        state.row(episode).get("prepared_target", {}).get("target_video_id"),
-                        variant=state.variant,
-                        excluded_ids=peer_targets,
-                    )
-                    if existing:
-                        # A title alone is not evidence that our selected file was transferred.
-                        # Reconciliation of owned IDs requires the receipt above.
-                        state.row(episode)["review_target_id"] = existing
-                        state.save()
-                        raise TargetPending("Existing variant has no owned complete-transfer receipt")
-                    if state.row(episode).get("prepared_target"):
-                        raise RuntimeError("Existing upload requires reconciliation")
+                    if record.get("prepared_target"):
+                        target_id = record["prepared_target"]["target_video_id"]
+                        name = row["display_name"]
+                        if not confirm_received_target(target, record, name):
+                            raise TargetPending("Accepted transfer awaits title verification")
+                        record["source"]["display_name"] = name
+                        state.success(episode, target_id, name)
+                        completed += 1
+                        continue
                     if select_source:
-                        # Resolve an upgrade only after the global episode claim,
-                        # and never change a source with an allocated target.
                         row = select_source(row)
-                        candidate = Candidate.from_dict(row["selected"])
-                        with state._lock:
-                            if row.get("source_repair"):
-                                # Consume a fresh repair before the first network
-                                # attempt. A failing replacement keeps its backoff.
-                                state.row(episode)["source_repair_token"] = row["source_repair"]["token"]
-                            state.prepared(episode, candidate, row["display_name"])
+                    candidate = Candidate.from_dict(row["selected"])
+                    with state._lock:
+                        if row.get("source_repair"):
+                            # Consume a fresh repair before the first network
+                            # attempt. A failing replacement keeps its backoff.
+                            record["source_repair_token"] = row["source_repair"]["token"]
+                        state.prepared(episode, candidate, row["display_name"])
                     refreshed = prepare_source(provider, candidate, require_original_size)
 
                     def prepared(video_id: str, size: int) -> None:
@@ -442,17 +431,8 @@ def upload_continuously(
 
                     state.row(episode)["prepared_target"] = {"creation_intent": True}
                     state.save()
-                    upload_request = receipt_requester(state, episode) if recover_target_errors else None
-                    # The SDK's full-name listing check cannot find moved videos.
-                    # Do not spend five minutes repeating that check: on failure,
-                    # reconcile the accepted full transfer against the saved ID.
-                    options = (
-                        {"upload_requester": upload_request, "confirmation_timeout_seconds": 0}
-                        if upload_request
-                        else {"upload_requester": upload_post}
-                    )
-                    # Checkpoints and the SDK's statistics can outlive a media
-                    # URL. Resolve again at its actual GET and retain that stream.
+                    upload_request = receipt_requester(state, episode)
+                    # Resolve the original again at the actual streaming GET.
                     source_request = FreshSourceSession(
                         provider, candidate, require_original_size=require_original_size
                     )
@@ -463,23 +443,18 @@ def upload_continuously(
                         row["display_name"],
                         episode.description,
                         on_prepared=prepared,
-                        **options,
+                        upload_requester=upload_request,
                     )
-                    if upload_request:
-                        # The SDK may return from its monitor while the POST is
-                        # still awaiting a response. Keep this worker occupied
-                        # and retain the allocation until acceptance is durable.
-                        upload_request.finished.wait()
-                        if not receipt_matches(state.row(episode)):
-                            raise TargetPending("Relay returned without a complete accepted-transfer receipt")
-                    rename_video(target, result.video_id, row["display_name"])
-                    if not target_confirmed(target, result.video_id, row["display_name"]):
-                        if recover_target_errors and receipt_matches(state.row(episode)):
-                            raise TargetPending("Accepted transfer awaits matching target listing and statistics")
-                        raise RuntimeError("Target listing and statistics did not confirm the uploaded episode")
+                    upload_request.finished.wait()
+                    if not receipt_matches(record) or str(result.video_id) != str(record["transfer_receipt"]["target_video_id"]):
+                        raise TargetPending("Relay returned without a complete accepted-transfer receipt")
+                    if not confirm_received_target(target, record, row["display_name"]):
+                        raise TargetPending("Accepted transfer awaits title verification")
                     state.success(episode, result.video_id, row["display_name"])
                     completed += 1
                 except Exception as error:
+                    if not claiming:
+                        raise
                     if source_request is not None and source_request.failure_before_return is error:
                         with state._lock:
                             record = state.row(episode)
@@ -523,34 +498,20 @@ def upload_continuously(
                             and bool(state.row(episode).get("prepared_target"))
                         )
                     )
-                    if target_deferred and transient_http(error) and transient_pause is not None:
+                    if (target_deferred and not isinstance(error, TargetPending)
+                            and transient_http(error) and transient_pause is not None):
                         transient_pause.set()
                     if stop_event is not None and not (source_deferred or target_deferred):
                         stop_event.set()
-                    try:
-                        # A newly allocated target can appear in the listing
-                        # before its bytes arrive. Strict replay must not call
-                        # that a successful transfer after an exception.
-                        reconciled = None
-                        record = state.row(episode)
-                        if require_original_size:
-                            if (
-                                recover_target_errors
-                                and isinstance(error, prehrajto.PrehrajtoError)
-                                and receipt_matches(record)
-                            ):
-                                saved_id = record["prepared_target"]["target_video_id"]
-                                name = row["display_name"]
-                                if confirm_received_target(target, record, name):
-                                    record["source"]["display_name"] = name
-                                    row["display_name"] = name
-                                    reconciled = saved_id
-                        else:
-                            reconciled = existing_episode(
-                                target, row["display_name"], record.get("prepared_target", {}).get("target_video_id")
-                            )
-                    except Exception:
-                        reconciled = None
+                    reconciled = None
+                    record = state.row(episode)
+                    if recover_target_errors and isinstance(error, prehrajto.PrehrajtoError) and receipt_matches(record):
+                        try:
+                            if confirm_received_target(target, record, row["display_name"]):
+                                reconciled = record["transfer_receipt"]["target_video_id"]
+                                record["source"]["display_name"] = row["display_name"]
+                        except (TargetPending, requests.RequestException):
+                            pass
                     if reconciled:
                         state.success(episode, reconciled, row["display_name"])
                         completed += 1
@@ -573,20 +534,9 @@ def upload_continuously(
                         queue_condition.notify_all()
 
         completed = sum(executor.map(worker, range(workers)))
-        try:
-            after = prehrajto.uploaded_video_count(pairs[0][1])
-        except Exception as error:
-            if not recover_target_errors or not transient_http(error):
-                raise
-            after = None
-            if transient_pause is not None:
-                transient_pause.set()
-            print(f"target_statistics_deferred error={error_evidence(error)}", flush=True)
     return {
         "released_orphaned_claims": released,
         "queued": len(known_identities),
         "uploaded_or_reconciled": completed,
-        "target_video_count_before": before,
-        "target_video_count_after": after,
         "claim_deadline_reached": admission_closed(),
     }

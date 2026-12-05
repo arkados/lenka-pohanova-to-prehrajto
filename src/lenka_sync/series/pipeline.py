@@ -88,31 +88,42 @@ class EpisodeState:
             if self.on_save:
                 self.on_save(self.path)
 
+    @staticmethod
+    def catalog_episode_key(episode: Episode) -> str:
+        return episode_key(f"{episode.series_title} {episode.code}")
+
+    def ledger_episode_owners(self) -> dict[str, set[str]]:
+        with self._lock:
+            owners = {}
+            now = now_iso()
+            for identity, row in self.data["episodes"].items():
+                upload = row.get("upload") or {}
+                active_claim = (row.get("claim") or {}).get("lease_expires_at", "") > now
+                if not (upload.get("target_video_id") or row.get("prepared_target")
+                        or row.get("review_target_id") or active_claim):
+                    continue
+                key = row.get("episode_key") or episode_key(upload.get("display_name", ""))
+                if key:
+                    owners.setdefault(key, set()).add(identity)
+            return owners
+
+    def ledger_blocks_claim(self, episode: Episode) -> bool:
+        with self._lock:
+            row = self.data["episodes"].get(episode.identity, {})
+            if row.get("upload", {}).get("target_video_id") or row.get("review_target_id"):
+                return True
+            expiry = (row.get("claim") or {}).get("lease_expires_at")
+            if expiry and datetime.fromisoformat(expiry) > datetime.now(UTC):
+                return True
+            key = self.catalog_episode_key(episode)
+            return bool(self.ledger_episode_owners().get(key, set()) - {episode.identity})
+
     def claim(self, episode: Episode, worker_id: str, *, lease_hours: int = 6) -> bool:
         with self._lock:
-            if episode.identity in self.retry_deferred_identities():
+            if self.ledger_blocks_claim(episode) or episode.identity in self.retry_deferred_identities():
                 return False
             row = self.row(episode)
-            key = episode_key(f"{episode.series_title} {episode.code}")
-            row["episode_key"] = key
-            for identity, other in self.data["episodes"].items():
-                if identity == episode.identity:
-                    continue
-                other_key = other.get("episode_key") or episode_key(other.get("upload", {}).get("display_name", ""))
-                if other_key != key:
-                    continue
-                if other.get("upload", {}).get("target_video_id"):
-                    row["upload"] = dict(other["upload"])
-                    self.save()
-                    return False
-                if other.get("claim") or other.get("prepared_target"):
-                    return False
-            if row.get("upload", {}).get("target_video_id"):
-                return False
-            existing = row.get("claim") or {}
-            expiry = existing.get("lease_expires_at")
-            if expiry and datetime.fromisoformat(expiry) > datetime.now(UTC):
-                return False
+            row["episode_key"] = self.catalog_episode_key(episode)
             row["claim"] = {
                 "worker_id": worker_id,
                 "run_id": os.environ.get("GITHUB_RUN_ID"),

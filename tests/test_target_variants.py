@@ -191,16 +191,18 @@ def test_real_english_transfer_allocates_a_different_id_than_existing_czech(tmp_
     assert states["en"].row(episode)["completion_evidence"]["receipt"]["http_status"] == 201
 
 
-def test_untracked_existing_variant_is_not_counted_as_a_completed_transfer(tmp_path, english_row, monkeypatch):
+def test_legacy_review_target_in_ledger_is_not_uploaded(tmp_path, english_row, monkeypatch):
     state = VariantState(tmp_path / "en.json", "en")
     english_row["display_name"] = "The Big Bang Theory S01E01 Pilot 1080p"
-    session = SimpleNamespace(get=lambda *_, **__: response(listing("99", english_row["display_name"])))
-    monkeypatch.setattr(transfer.EpisodeSourceProvider, "authenticated", lambda *_: SimpleNamespace(session=object()))
-    monkeypatch.setattr(transfer.prehrajto, "uploaded_video_count", lambda _: 1)
+    episode = Episode.from_dict(english_row["episode"])
+    state.row(episode)["review_target_id"] = "99"
+    state.save()
+    monkeypatch.setattr(transfer.EpisodeSourceProvider, "authenticated",
+                        lambda *_: pytest.fail("A saved review target does not need authentication"))
     monkeypatch.setattr(
         transfer.prehrajto,
         "relay_upload",
-        lambda *_, **__: pytest.fail("Untracked existing variant must not be replayed"),
+        lambda *_, **__: pytest.fail("A saved review target must not be replayed"),
     )
     result = transfer.upload_continuously(
         [english_row],
@@ -210,7 +212,7 @@ def test_untracked_existing_variant_is_not_counted_as_a_completed_transfer(tmp_p
         source_password="test",
         target_email="target@example.invalid",
         target_password="test",
-        target_login=lambda: session,
+        target_login=lambda: pytest.fail("A saved review target does not need target login"),
         require_original_size=True,
         recover_target_errors=True,
     )

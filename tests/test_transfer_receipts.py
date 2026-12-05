@@ -1,7 +1,11 @@
 from types import SimpleNamespace
 import copy
+from dataclasses import replace
+from io import BytesIO
 import json
+from threading import Event
 import pytest
+import requests
 
 from lenka_sync.series.models import Episode
 from lenka_sync import transfer
@@ -13,13 +17,12 @@ from lenka_sync.series.resilience import TargetPending
 def setup_transfer(monkeypatch):
     monkeypatch.setattr(transfer, "rename_video", lambda *_: None)
     monkeypatch.setattr(transfer.EpisodeSourceProvider, "authenticated", lambda *_: SimpleNamespace(session=object()))
-    monkeypatch.setattr(transfer.prehrajto, "uploaded_video_count", lambda _: 1)
-    monkeypatch.setattr(transfer, "existing_episode", lambda *_, **__: None)
+    monkeypatch.setattr(transfer, "owned_name", lambda *_: "The Big Bang Theory S01E01 Pilot CZ Dabing")
     monkeypatch.setattr(transfer, "prepare_source", lambda _, candidate, __: candidate)
     monkeypatch.setattr(transfer, "target_confirmed", lambda *_: True)
 
 
-def run(row, state):
+def run(row, state, *, target_login=lambda: object(), transient_pause=None):
     return transfer.upload_continuously(
         row if isinstance(row, list) else [row],
         state,
@@ -28,11 +31,12 @@ def run(row, state):
         source_password="test",
         target_email="target@example.invalid",
         target_password="test",
-        target_login=lambda: object(),
+        target_login=target_login,
         require_original_size=True,
         select_source=lambda value: value,
         recover_source_errors=True,
         recover_target_errors=True,
+        transient_pause=transient_pause,
     )
 
 
@@ -203,7 +207,7 @@ def test_outside_title_change_is_not_silently_overwritten(tmp_path, czech_row, m
         transfer.confirm_received_target(object(), record, "Show S01E01 Pilot 1080p CZ Dabing")
 
 
-def test_one_unreadable_owned_target_does_not_stop_next_episode(tmp_path, czech_row, monkeypatch):
+def test_one_owned_target_timeout_does_not_stop_next_episode(tmp_path, czech_row, monkeypatch):
     setup_transfer(monkeypatch)
     state = VariantState(tmp_path / "uploads.json", "cz")
     first, second = copy.deepcopy(czech_row), copy.deepcopy(czech_row)
@@ -216,11 +220,75 @@ def test_one_unreadable_owned_target_does_not_stop_next_episode(tmp_path, czech_
 
     def owned(_, video_id):
         if video_id == "777":
-            raise TargetPending("Owned heading is ambiguous")
+            unavailable = requests.Response()
+            unavailable.status_code = 504
+            unavailable.raise_for_status()
         return second["display_name"]
 
     monkeypatch.setattr(transfer, "owned_name", owned)
     monkeypatch.setattr(transfer.prehrajto, "relay_upload", lambda *_, **__: pytest.fail("Neither accepted transfer needs another POST"))
-    assert run([first, second], state)["uploaded_or_reconciled"] == 1
+    pause = Event()
+    assert run([first, second], state, transient_pause=pause)["uploaded_or_reconciled"] == 1
+    assert not pause.is_set()
     assert a.get("prepared_target") and a.get("transfer_receipt") and not a.get("upload")
     assert b["upload"]["target_video_id"] == "778"
+
+
+@pytest.mark.parametrize("alias", [False, True])
+def test_ledger_duplicate_requires_no_network(tmp_path, czech_row, monkeypatch, alias):
+    czech_row["display_name"] = "The Big Bang Theory S01E01 Pilot CZ Dabing"
+    episode = Episode.from_dict(czech_row["episode"])
+    path = tmp_path / "uploads.json"
+    initial = VariantState(path, "cz")
+    assert initial.claim(episode, "original")
+    initial.success(episode, "777", czech_row["display_name"])
+    if alias:
+        czech_row["identity"] = "43:1:1"
+        czech_row["episode"].update(series_id=43, episode_id=101)
+
+    def unexpected_network(*_):
+        pytest.fail("A ledger duplicate must be rejected before authentication")
+
+    monkeypatch.setattr(transfer.EpisodeSourceProvider, "authenticated", unexpected_network)
+    assert run(czech_row, VariantState(path, "cz"), target_login=unexpected_network)["uploaded_or_reconciled"] == 0
+    assert list(VariantState(path, "cz").data["episodes"]) == [episode.identity]
+
+
+def test_gateway_receipt_completes_upload_when_profile_search_times_out(tmp_path, czech_row, monkeypatch):
+    state = VariantState(tmp_path / "uploads.json", "cz")
+    name = "The Big Bang Theory S01E01 Pilot 1080p CZ Dabing"
+    czech_row["display_name"] = name
+    monkeypatch.setattr(transfer.EpisodeSourceProvider, "authenticated", lambda *_: SimpleNamespace(session=object()))
+    media = b"x" * (1024 * 1024)
+    czech_row["selected"]["size_bytes"] = len(media)
+    monkeypatch.setattr(
+        transfer, "prepare_source", lambda _, candidate, __: replace(candidate, download_url="https://source.invalid/video")
+    )
+    monkeypatch.setattr(transfer.FreshSourceSession, "get", lambda *_, **__: SimpleNamespace(
+        status_code=200, headers={"Content-Length": str(len(media))}, raw=BytesIO(media), close=lambda: None
+    ))
+    monkeypatch.setattr(transfer.prehrajto, "prepare_video", lambda *_, **__: (
+        "777", dict(response="", project="", nonce="", params="", signature="")
+    ))
+
+    def accept_gateway(*_, data, **__):
+        while data.read(64 * 1024):
+            pass
+        return SimpleNamespace(status_code=201)
+
+    monkeypatch.setattr(transfer.requests, "post", accept_gateway)
+    requests_made = []
+
+    def get(url, **kwargs):
+        requests_made.append(url)
+        result = requests.Response()
+        result.url = url
+        result.status_code = 200 if url.endswith("/uprava-slozky-videa") else 504
+        result._content = f"<h1>Změna složky videa</h1><h2>{name}</h2>".encode()
+        return result
+
+    assert run(czech_row, state, target_login=lambda: SimpleNamespace(get=get))["uploaded_or_reconciled"] == 1
+    record = VariantState(state.path, "cz").data["episodes"][czech_row["identity"]]
+    assert record["upload"]["target_video_id"] == "777"
+    assert record["completion_evidence"]["receipt"]["http_status"] == 201
+    assert all(url.endswith("/uprava-slozky-videa") for url in requests_made)
