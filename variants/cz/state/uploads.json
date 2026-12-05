@@ -1335974,12 +1335974,6 @@
     },
     "1213:4:1": {
       "episode_key": "sherlock:s4:e1",
-      "claim": {
-        "worker_id": "94f761cfa0dc454ea9c8414301484e76-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T21:47:38.831246+00:00",
-        "lease_expires_at": "2026-12-06T03:47:38.831259+00:00"
-      },
       "source": {
         "source_id": "33205680",
         "source_url": "https://sdilej.cz/33205680/sherlock-s04e01-03-2017-cz-dab-sest-zeleznych-dam.mkv",
@@ -1336004,22 +1335998,29 @@
         "display_name": "Sherlock S04E01 The Six Thatchers 1080p CZ Dabing",
         "prepared_at": "2026-12-05T21:47:46.943579+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31764319",
-        "size_bytes": 1506648068
-      },
-      "transfer_receipt": {
-        "target_video_id": "31764319",
-        "size_bytes": 1506648068,
-        "source_bytes_read": 1506648068,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31764319",
         "source_bytes_read": 1506648068,
         "elapsed_seconds": 403.968,
         "finished_at": "2026-12-05T21:55:01.378499+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31764319",
+          "size_bytes": 1506648068,
+          "source_bytes_read": 1506648068,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33205680",
+        "source_url": "https://sdilej.cz/33205680/sherlock-s04e01-03-2017-cz-dab-sest-zeleznych-dam.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31764319",
+        "display_name": "Sherlock S04E01 The Six Thatchers 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T21:55:10.967574+00:00"
       }
     },
     "1213:4:2": {
@@ -1336102,7 +1336103,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T21:55:01.378520+00:00",
+  "updated_at": "2026-12-05T21:55:10.967593+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
