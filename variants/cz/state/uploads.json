@@ -1325515,12 +1325515,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "2c56cb3a6c854cc7a4c035db199df783-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T11:15:33.385525+00:00",
-        "lease_expires_at": "2026-12-05T17:15:33.385538+00:00"
-      },
       "source": {
         "source_id": "33102570",
         "source_url": "https://sdilej.cz/33102570/avatar-legenda-o-aangovi-s02e06-cz-dabing.avi",
@@ -1325545,22 +1325539,29 @@
         "display_name": "Avatar: The Last Airbender S02E06 The Blind Bandit 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:16:07.465081+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31749091",
-        "size_bytes": 235906244
-      },
-      "transfer_receipt": {
-        "target_video_id": "31749091",
-        "size_bytes": 235906244,
-        "source_bytes_read": 235906244,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31749091",
         "source_bytes_read": 235906244,
         "elapsed_seconds": 29.549,
         "finished_at": "2026-12-05T11:17:32.710348+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31749091",
+          "size_bytes": 235906244,
+          "source_bytes_read": 235906244,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33102570",
+        "source_url": "https://sdilej.cz/33102570/avatar-legenda-o-aangovi-s02e06-cz-dabing.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31749091",
+        "display_name": "Avatar: The Last Airbender S02E06 The Blind Bandit 720p CZ Dabing",
+        "uploaded_at": "2026-12-05T11:17:51.097181+00:00"
       }
     },
     "748:2:5": {
@@ -1326001,7 +1326002,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:17:42.758902+00:00",
+  "updated_at": "2026-12-05T11:17:51.097196+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
