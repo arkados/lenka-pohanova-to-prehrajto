@@ -1329232,12 +1329232,6 @@
           "error": "RetryError"
         }
       ],
-      "claim": {
-        "worker_id": "4a20f4a878c94061bfb813253cda3b9e-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T19:16:28.801623+00:00",
-        "lease_expires_at": "2026-12-06T01:16:28.801632+00:00"
-      },
       "source": {
         "source_id": "34358038",
         "source_url": "https://sdilej.cz/34358038/blue.bluey.s01e30.vily.1080p.web-dl.x264-cz-sk-en.mkv",
@@ -1329262,22 +1329256,29 @@
         "display_name": "Bluey S01E30 Fairies 1080p CZ Dabing",
         "prepared_at": "2026-12-05T19:17:09.596656+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31760426",
-        "size_bytes": 355259707
-      },
-      "transfer_receipt": {
-        "target_video_id": "31760426",
-        "size_bytes": 355259707,
-        "source_bytes_read": 355259707,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31760426",
         "source_bytes_read": 355259707,
         "elapsed_seconds": 29.109,
         "finished_at": "2026-12-05T19:19:07.733087+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31760426",
+          "size_bytes": 355259707,
+          "source_bytes_read": 355259707,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34358038",
+        "source_url": "https://sdilej.cz/34358038/blue.bluey.s01e30.vily.1080p.web-dl.x264-cz-sk-en.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31760426",
+        "display_name": "Bluey S01E30 Fairies 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T19:19:25.525783+00:00"
       }
     },
     "9685:1:29": {
@@ -1329801,7 +1329802,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:19:17.861121+00:00",
+  "updated_at": "2026-12-05T19:19:25.525801+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
