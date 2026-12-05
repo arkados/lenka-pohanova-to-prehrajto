@@ -1337383,12 +1337383,6 @@
     },
     "1235:2:11": {
       "episode_key": "kancl:s2:e11",
-      "claim": {
-        "worker_id": "4d9ad8d802c84206a763416e18b0ad16-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T22:22:07.453143+00:00",
-        "lease_expires_at": "2026-12-06T04:22:07.453151+00:00"
-      },
       "source": {
         "source_id": "34886381",
         "source_url": "https://sdilej.cz/34886381/kancl-s02e11-cz-dabing.mkv",
@@ -1337412,7 +1337406,18 @@
         },
         "display_name": "The Office S02E11 Booze Cruise 1080p CZ Dabing",
         "prepared_at": "2026-12-05T22:22:16.192205+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886381:https://sdilej.cz/34886381/kancl-s02e11-cz-dabing.mkv",
+        "at": "2026-12-05T22:22:27.200612+00:00",
+        "retry_after": "2026-12-06T04:22:27.200612+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T22:22:27.200661+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1337420,7 +1337425,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T22:22:16.192224+00:00",
+  "updated_at": "2026-12-05T22:22:27.200666+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1339192,16 +1339197,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:2:8",
-          "at": "2026-12-05T22:10:01.915708+00:00"
-        },
-        {
-          "identity": "1235:2:9",
-          "at": "2026-12-05T22:11:14.208843+00:00"
-        },
-        {
-          "identity": "1235:2:10",
-          "at": "2026-12-05T22:11:43.295072+00:00"
+          "identity": "1235:2:11",
+          "at": "2026-12-05T22:22:27.200612+00:00"
         }
       ],
       "retry_after": "2026-12-05T22:21:43.295072+00:00"
