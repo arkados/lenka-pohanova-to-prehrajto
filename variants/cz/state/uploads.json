@@ -1326955,12 +1326955,6 @@
     },
     "748:3:11": {
       "episode_key": "avatar: legenda o aangovi:s3:e11",
-      "claim": {
-        "worker_id": "8abc02c4aafe45248b688fa240009f55-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T11:36:41.381535+00:00",
-        "lease_expires_at": "2026-12-05T17:36:41.381553+00:00"
-      },
       "source": {
         "source_id": "33102620",
         "source_url": "https://sdilej.cz/33102620/avatar-legenda-o-aangovi-s03e11-cz-dabing.avi",
@@ -1326984,7 +1326978,18 @@
         },
         "display_name": "Avatar: The Last Airbender S03E11 The Day of Black Sun: The Eclipse (2) 720p CZ Dabing",
         "prepared_at": "2026-12-05T11:36:50.472762+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33102620:https://sdilej.cz/33102620/avatar-legenda-o-aangovi-s03e11-cz-dabing.avi",
+        "at": "2026-12-05T11:37:09.284865+00:00",
+        "retry_after": "2026-12-05T17:37:09.284865+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T11:37:09.284959+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1326992,7 +1326997,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T11:37:00.894127+00:00",
+  "updated_at": "2026-12-05T11:37:09.284970+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1328753,8 +1328758,13 @@
         {
           "identity": "748:3:9",
           "at": "2026-12-05T11:36:18.225405+00:00"
+        },
+        {
+          "identity": "748:3:11",
+          "at": "2026-12-05T11:37:09.284865+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-05T11:47:09.284865+00:00"
     }
   }
 }
