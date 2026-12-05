@@ -1328357,12 +1328357,6 @@
     },
     "9685:1:18": {
       "episode_key": "blue:s1:e18",
-      "claim": {
-        "worker_id": "4d4901c2d322452b9a50e9d17f9aa6bb-worker-0",
-        "run_id": "47502072870",
-        "claimed_at": "2026-12-05T12:14:04.521134+00:00",
-        "lease_expires_at": "2026-12-05T18:14:04.521145+00:00"
-      },
       "source": {
         "source_id": "30932873",
         "source_url": "https://sdilej.cz/30932873/bluey-s01e18.mkv",
@@ -1328403,7 +1328397,13 @@
         "elapsed_seconds": 35.279,
         "finished_at": "2026-12-05T12:16:45.422402+00:00",
         "environment": "github_actions"
-      }
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T12:18:23.418724+00:00",
+          "error": "RetryError"
+        }
+      ]
     }
   },
   "binding": {
@@ -1328411,7 +1328411,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T12:17:09.635725+00:00",
+  "updated_at": "2026-12-05T12:18:23.418744+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
