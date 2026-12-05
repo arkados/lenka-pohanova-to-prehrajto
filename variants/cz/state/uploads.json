@@ -1334851,12 +1334851,6 @@
     },
     "9685:3:37": {
       "episode_key": "blue:s3:e37",
-      "claim": {
-        "worker_id": "1f5214156bfb4e14a5e515a732197b64-worker-0",
-        "run_id": "47558543938",
-        "claimed_at": "2026-12-05T21:03:27.970599+00:00",
-        "lease_expires_at": "2026-12-06T03:03:27.970609+00:00"
-      },
       "source": {
         "source_id": "30610754",
         "source_url": "https://sdilej.cz/30610754/bluey-s03e37-1080p-fhd-sk-cz.mkv",
@@ -1334881,22 +1334875,29 @@
         "display_name": "Bluey S03E37 The Decider 1080p CZ Dabing",
         "prepared_at": "2026-12-05T21:03:44.240310+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31763328",
-        "size_bytes": 205869401
-      },
-      "transfer_receipt": {
-        "target_video_id": "31763328",
-        "size_bytes": 205869401,
-        "source_bytes_read": 205869401,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31763328",
         "source_bytes_read": 205869401,
         "elapsed_seconds": 15.95,
         "finished_at": "2026-12-05T21:05:06.908688+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31763328",
+          "size_bytes": 205869401,
+          "source_bytes_read": 205869401,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30610754",
+        "source_url": "https://sdilej.cz/30610754/bluey-s03e37-1080p-fhd-sk-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31763328",
+        "display_name": "Bluey S03E37 The Decider 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T21:05:32.323291+00:00"
       }
     },
     "9685:3:38": {
@@ -1334941,7 +1334942,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T21:05:23.814885+00:00",
+  "updated_at": "2026-12-05T21:05:32.323308+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
