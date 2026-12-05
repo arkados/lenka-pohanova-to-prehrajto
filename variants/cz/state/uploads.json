@@ -1322354,12 +1322354,6 @@
     },
     "619:3:8": {
       "episode_key": "tohle nikdo nechce:s3:e8",
-      "claim": {
-        "worker_id": "f8a3f3a452004a44826bdff8de11b346-worker-0",
-        "run_id": "47457983884",
-        "claimed_at": "2026-12-05T06:15:55.919728+00:00",
-        "lease_expires_at": "2026-12-05T12:15:55.919741+00:00"
-      },
       "source": {
         "source_id": "35356003",
         "source_url": "https://sdilej.cz/35356003/tohle-nikdo-nechce-s03e08-jedna-ku-milionu-1080p-h.265-cz-dab-.mkv",
@@ -1322384,22 +1322378,29 @@
         "display_name": "Nobody Wants This S03E08 One in a Million 1080p CZ Dabing",
         "prepared_at": "2026-12-05T06:16:18.060019+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31741099",
-        "size_bytes": 1091130020
-      },
-      "transfer_receipt": {
-        "target_video_id": "31741099",
-        "size_bytes": 1091130020,
-        "source_bytes_read": 1091130020,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31741099",
         "source_bytes_read": 1091130020,
         "elapsed_seconds": 70.78,
         "finished_at": "2026-12-05T06:17:56.161219+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31741099",
+          "size_bytes": 1091130020,
+          "source_bytes_read": 1091130020,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35356003",
+        "source_url": "https://sdilej.cz/35356003/tohle-nikdo-nechce-s03e08-jedna-ku-milionu-1080p-h.265-cz-dab-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31741099",
+        "display_name": "Nobody Wants This S03E08 One in a Million 1080p CZ Dabing",
+        "uploaded_at": "2026-12-05T06:18:15.022983+00:00"
       }
     }
   },
@@ -1322408,7 +1322409,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T06:18:07.523954+00:00",
+  "updated_at": "2026-12-05T06:18:15.023000+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
