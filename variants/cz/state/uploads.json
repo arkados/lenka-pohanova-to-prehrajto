@@ -1339326,12 +1339326,6 @@
     },
     "1235:3:15": {
       "episode_key": "kancl:s3:e15",
-      "claim": {
-        "worker_id": "0d28bf06476d43f6af81b0e49faf1620-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-05T23:51:38.183046+00:00",
-        "lease_expires_at": "2026-12-06T05:51:38.183051+00:00"
-      },
       "source": {
         "source_id": "34886479",
         "source_url": "https://sdilej.cz/34886479/kancl-s03e15-cz-dabing.mkv",
@@ -1339355,7 +1339349,18 @@
         },
         "display_name": "The Office S03E15 Phyllis' Wedding 1080p CZ Dabing",
         "prepared_at": "2026-12-05T23:51:48.260016+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886479:https://sdilej.cz/34886479/kancl-s03e15-cz-dabing.mkv",
+        "at": "2026-12-05T23:51:57.197630+00:00",
+        "retry_after": "2026-12-06T05:51:57.197630+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-05T23:51:57.197689+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339363,7 +1339368,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T23:51:48.260035+00:00",
+  "updated_at": "2026-12-05T23:51:57.197694+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341135,19 +1341140,19 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:3:12",
-          "at": "2026-12-05T23:50:10.661689+00:00"
-        },
-        {
           "identity": "1235:3:13",
           "at": "2026-12-05T23:50:39.881149+00:00"
         },
         {
           "identity": "1235:3:14",
           "at": "2026-12-05T23:51:29.397697+00:00"
+        },
+        {
+          "identity": "1235:3:15",
+          "at": "2026-12-05T23:51:57.197630+00:00"
         }
       ],
-      "retry_after": "2026-12-06T00:01:29.397697+00:00"
+      "retry_after": "2026-12-06T00:01:57.197630+00:00"
     },
     "969": {
       "recent_failures": [
