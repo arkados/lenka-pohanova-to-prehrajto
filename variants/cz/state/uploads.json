@@ -1328979,24 +1328979,18 @@
       "episode_key": "blue:s1:e26",
       "attempts": [
         {
-          "at": "2026-12-05T18:08:42.651522+00:00",
-          "error": "RetryError"
-        },
-        {
           "at": "2026-12-05T18:28:48.976455+00:00",
           "error": "RetryError"
         },
         {
           "at": "2026-12-05T18:49:32.458545+00:00",
           "error": "RetryError"
+        },
+        {
+          "at": "2026-12-05T19:05:56.401699+00:00",
+          "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "a8b2741bca9044e79cd9626ed8813b3c-worker-0",
-        "run_id": "47556856078",
-        "claimed_at": "2026-12-05T19:05:13.023459+00:00",
-        "lease_expires_at": "2026-12-06T01:05:13.023471+00:00"
-      },
       "source": {
         "source_id": "28162955",
         "source_url": "https://sdilej.cz/28162955/bluey-s01e26-the-beach.mkv",
@@ -1329020,6 +1329014,11 @@
         },
         "display_name": "Bluey S01E26 The Beach 1080p CZ Dabing",
         "prepared_at": "2026-12-05T19:05:38.553636+00:00"
+      },
+      "source_repair_requested": {
+        "base": "28162955:https://sdilej.cz/28162955/bluey-s01e26-the-beach.mkv",
+        "at": "2026-12-05T19:05:56.401664+00:00",
+        "retry_after": "2026-12-06T01:05:56.401664+00:00"
       }
     },
     "9685:1:25": {
@@ -1329392,7 +1329391,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-05T19:05:48.032290+00:00",
+  "updated_at": "2026-12-05T19:05:56.401705+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1331152,6 +1331151,14 @@
         }
       ],
       "retry_after": "2026-12-05T11:47:09.284865+00:00"
+    },
+    "9685": {
+      "recent_failures": [
+        {
+          "identity": "9685:1:26",
+          "at": "2026-12-05T19:05:56.401664+00:00"
+        }
+      ]
     }
   }
 }
