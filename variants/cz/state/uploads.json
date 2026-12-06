@@ -1386884,12 +1386884,6 @@
     },
     "1003:3:4": {
       "episode_key": "yellowstone:s3:e4",
-      "claim": {
-        "worker_id": "c36e7953e32a49d1a549096ec96ac156-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T22:49:17.015842+00:00",
-        "lease_expires_at": "2026-12-07T04:49:17.015853+00:00"
-      },
       "source": {
         "source_id": "34788081",
         "source_url": "https://sdilej.cz/34788081/yellowstone-s03e04-1080p-fhd-cz-.mkv",
@@ -1386914,22 +1386908,29 @@
         "display_name": "Yellowstone S03E04 Going Back to Cali 1080p CZ Dabing",
         "prepared_at": "2026-12-06T22:49:36.530096+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31802328",
-        "size_bytes": 1588198530
-      },
-      "transfer_receipt": {
-        "target_video_id": "31802328",
-        "size_bytes": 1588198530,
-        "source_bytes_read": 1588198530,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31802328",
         "source_bytes_read": 1588198530,
         "elapsed_seconds": 153.13,
         "finished_at": "2026-12-06T22:53:08.800803+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31802328",
+          "size_bytes": 1588198530,
+          "source_bytes_read": 1588198530,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34788081",
+        "source_url": "https://sdilej.cz/34788081/yellowstone-s03e04-1080p-fhd-cz-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31802328",
+        "display_name": "Yellowstone S03E04 Going Back to Cali 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T22:53:26.087628+00:00"
       }
     },
     "1003:3:5": {
@@ -1387011,7 +1387012,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T22:53:18.255667+00:00",
+  "updated_at": "2026-12-06T22:53:26.087645+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
