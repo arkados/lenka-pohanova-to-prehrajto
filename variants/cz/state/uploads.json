@@ -1341459,12 +1341459,6 @@
     },
     "1235:5:6": {
       "episode_key": "kancl:s5:e6",
-      "claim": {
-        "worker_id": "ed82317f97214c30b84861d4af05f1db-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T01:00:54.042965+00:00",
-        "lease_expires_at": "2026-12-06T07:00:54.042970+00:00"
-      },
       "source": {
         "source_id": "33973085",
         "source_url": "https://sdilej.cz/33973085/kancl-s05e06-prevod-zamestnankyne.mkv",
@@ -1341489,22 +1341483,29 @@
         "display_name": "The Office S05E06 Customer Survey 1080p CZ Dabing",
         "prepared_at": "2026-12-06T01:01:01.890696+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31768714",
-        "size_bytes": 392877749
-      },
-      "transfer_receipt": {
-        "target_video_id": "31768714",
-        "size_bytes": 392877749,
-        "source_bytes_read": 392877749,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31768714",
         "source_bytes_read": 392877749,
         "elapsed_seconds": 79.598,
         "finished_at": "2026-12-06T01:03:13.465681+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31768714",
+          "size_bytes": 392877749,
+          "source_bytes_read": 392877749,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33973085",
+        "source_url": "https://sdilej.cz/33973085/kancl-s05e06-prevod-zamestnankyne.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31768714",
+        "display_name": "The Office S05E06 Customer Survey 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T01:03:21.819521+00:00"
       }
     }
   },
@@ -1341513,7 +1341514,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T01:03:13.465720+00:00",
+  "updated_at": "2026-12-06T01:03:21.819531+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
