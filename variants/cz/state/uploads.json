@@ -1362053,12 +1362053,6 @@
     },
     "918:2:1": {
       "episode_key": "dr. house:s2:e1",
-      "claim": {
-        "worker_id": "2d1ba433e63a4676b7c4d698bd7a32b4-worker-0",
-        "run_id": "47634424730",
-        "claimed_at": "2026-12-06T11:35:04.772067+00:00",
-        "lease_expires_at": "2026-12-06T17:35:04.772074+00:00"
-      },
       "source": {
         "source_id": "35084172",
         "source_url": "https://sdilej.cz/35084172/dr.-house-s02e01-smireni-cz-dabing.mkv",
@@ -1362082,7 +1362076,18 @@
         },
         "display_name": "House S02E01 Acceptance 1080p CZ Dabing",
         "prepared_at": "2026-12-06T11:35:13.120773+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35084172:https://sdilej.cz/35084172/dr.-house-s02e01-smireni-cz-dabing.mkv",
+        "at": "2026-12-06T11:35:23.039262+00:00",
+        "retry_after": "2026-12-06T17:35:23.039262+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T11:35:23.039302+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1362090,7 +1362095,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T11:35:13.120797+00:00",
+  "updated_at": "2026-12-06T11:35:23.039307+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1363885,8 +1363890,8 @@
     "918": {
       "recent_failures": [
         {
-          "identity": "918:1:11",
-          "at": "2026-12-06T11:16:12.154258+00:00"
+          "identity": "918:2:1",
+          "at": "2026-12-06T11:35:23.039262+00:00"
         }
       ]
     }
