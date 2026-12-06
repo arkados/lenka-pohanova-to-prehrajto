@@ -1340590,12 +1340590,6 @@
     },
     "1235:4:6": {
       "episode_key": "kancl:s4:e6",
-      "claim": {
-        "worker_id": "5b81810bf1fa4ff792eab4d250f04246-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:35:51.002182+00:00",
-        "lease_expires_at": "2026-12-06T06:35:51.002187+00:00"
-      },
       "source": {
         "source_id": "34886541",
         "source_url": "https://sdilej.cz/34886541/kancl-s04e06-cz-dabing.mkv",
@@ -1340619,7 +1340613,18 @@
         },
         "display_name": "The Office S04E06 Branch Wars 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:35:58.865070+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886541:https://sdilej.cz/34886541/kancl-s04e06-cz-dabing.mkv",
+        "at": "2026-12-06T00:36:07.739025+00:00",
+        "retry_after": "2026-12-06T06:36:07.739025+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:36:07.739064+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1340627,7 +1340632,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:35:58.865086+00:00",
+  "updated_at": "2026-12-06T00:36:07.739068+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1342401,6 +1342406,10 @@
         {
           "identity": "1235:4:5",
           "at": "2026-12-06T00:35:34.651266+00:00"
+        },
+        {
+          "identity": "1235:4:6",
+          "at": "2026-12-06T00:36:07.739025+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:34:01.153416+00:00"
