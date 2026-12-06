@@ -1381467,12 +1381467,6 @@
     },
     "1078:2:12": {
       "episode_key": "dům z karet:s2:e12",
-      "claim": {
-        "worker_id": "a62c3ff3882348afa2c7a1cae6b15101-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T20:19:19.363767+00:00",
-        "lease_expires_at": "2026-12-07T02:19:19.363773+00:00"
-      },
       "source": {
         "source_id": "31848650",
         "source_url": "https://sdilej.cz/31848650/dum-z-karet-s02e12-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1381496,7 +1381490,18 @@
         },
         "display_name": "House of Cards S02E12 Chapter 25 1080p CZ Dabing",
         "prepared_at": "2026-12-06T20:19:29.507282+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31848650:https://sdilej.cz/31848650/dum-z-karet-s02e12-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T20:19:40.740053+00:00",
+        "retry_after": "2026-12-07T02:19:40.740053+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T20:19:40.740133+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1381504,7 +1381509,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T20:19:29.507299+00:00",
+  "updated_at": "2026-12-06T20:19:40.740141+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1383347,9 +1383352,13 @@
         {
           "identity": "1078:2:10",
           "at": "2026-12-06T20:18:01.000014+00:00"
+        },
+        {
+          "identity": "1078:2:12",
+          "at": "2026-12-06T20:19:40.740053+00:00"
         }
       ],
-      "retry_after": "2026-12-06T20:14:05.230014+00:00"
+      "retry_after": "2026-12-06T20:29:40.740053+00:00"
     }
   }
 }
