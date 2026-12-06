@@ -1381139,12 +1381139,6 @@
     },
     "917:6:3": {
       "episode_key": "dexter:s6:e3",
-      "claim": {
-        "worker_id": "954972301c8c48349bd1818b753a8cfb-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T20:14:04.900715+00:00",
-        "lease_expires_at": "2026-12-07T02:14:04.900722+00:00"
-      },
       "source": {
         "source_id": "34846174",
         "source_url": "https://sdilej.cz/34846174/dexter-s06e03-cz-dabing-1080p.mkv",
@@ -1381168,7 +1381162,18 @@
         },
         "display_name": "Dexter S06E03 Smokey and the Bandit 1080p CZ Dabing",
         "prepared_at": "2026-12-06T20:14:21.512919+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34846174:https://sdilej.cz/34846174/dexter-s06e03-cz-dabing-1080p.mkv",
+        "at": "2026-12-06T20:14:39.537913+00:00",
+        "retry_after": "2026-12-07T02:14:39.537913+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T20:14:39.537950+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "917:6:4": {
       "episode_key": "dexter:s6:e4",
@@ -1381185,7 +1381190,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T20:14:30.472154+00:00",
+  "updated_at": "2026-12-06T20:14:39.537956+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1383007,6 +1383012,10 @@
         {
           "identity": "917:6:2",
           "at": "2026-12-06T20:14:12.496509+00:00"
+        },
+        {
+          "identity": "917:6:3",
+          "at": "2026-12-06T20:14:39.537913+00:00"
         }
       ],
       "retry_after": "2026-12-06T20:05:07.391641+00:00"
