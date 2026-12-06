@@ -1386021,12 +1386021,6 @@
     },
     "1078:5:10": {
       "episode_key": "dům z karet:s5:e10",
-      "claim": {
-        "worker_id": "4e450a22ec334db8b2ef0d1f9b566687-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T22:24:55.089674+00:00",
-        "lease_expires_at": "2026-12-07T04:24:55.089681+00:00"
-      },
       "source": {
         "source_id": "29569778",
         "source_url": "https://sdilej.cz/29569778/dum-z-karet-2013-s05e10-1080p-cz-en-audio.mkv",
@@ -1386050,7 +1386044,18 @@
         },
         "display_name": "House of Cards S05E10 Chapter 62 1080p CZ Dabing",
         "prepared_at": "2026-12-06T22:25:04.722091+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29569778:https://sdilej.cz/29569778/dum-z-karet-2013-s05e10-1080p-cz-en-audio.mkv",
+        "at": "2026-12-06T22:25:18.003372+00:00",
+        "retry_after": "2026-12-07T04:25:18.003372+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T22:25:18.003443+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1386058,7 +1386063,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T22:25:04.722116+00:00",
+  "updated_at": "2026-12-06T22:25:18.003447+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1387891,19 +1387896,19 @@
     "1078": {
       "recent_failures": [
         {
-          "identity": "1078:5:7",
-          "at": "2026-12-06T22:23:23.467559+00:00"
-        },
-        {
           "identity": "1078:5:8",
           "at": "2026-12-06T22:24:18.650662+00:00"
         },
         {
           "identity": "1078:5:9",
           "at": "2026-12-06T22:24:48.207700+00:00"
+        },
+        {
+          "identity": "1078:5:10",
+          "at": "2026-12-06T22:25:18.003372+00:00"
         }
       ],
-      "retry_after": "2026-12-06T22:34:48.207700+00:00"
+      "retry_after": "2026-12-06T22:35:18.003372+00:00"
     }
   }
 }
