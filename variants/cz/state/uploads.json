@@ -1344625,12 +1344625,6 @@
     },
     "1235:7:10": {
       "episode_key": "kancl:s7:e10",
-      "claim": {
-        "worker_id": "7e25491ed48d4de5acac1b8d6f811313-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T02:49:31.183175+00:00",
-        "lease_expires_at": "2026-12-06T08:49:31.183182+00:00"
-      },
       "source": {
         "source_id": "34012848",
         "source_url": "https://sdilej.cz/34012848/kancl-s07e10-cina.mkv",
@@ -1344655,22 +1344649,29 @@
         "display_name": "The Office S07E10 China 1080p CZ Dabing",
         "prepared_at": "2026-12-06T02:49:47.058105+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31771484",
-        "size_bytes": 422638650
-      },
-      "transfer_receipt": {
-        "target_video_id": "31771484",
-        "size_bytes": 422638650,
-        "source_bytes_read": 422638650,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31771484",
         "source_bytes_read": 422638650,
         "elapsed_seconds": 180.687,
         "finished_at": "2026-12-06T02:53:59.820132+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31771484",
+          "size_bytes": 422638650,
+          "source_bytes_read": 422638650,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34012848",
+        "source_url": "https://sdilej.cz/34012848/kancl-s07e10-cina.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31771484",
+        "display_name": "The Office S07E10 China 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T02:54:17.322386+00:00"
       }
     }
   },
@@ -1344679,7 +1344680,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T02:54:07.938875+00:00",
+  "updated_at": "2026-12-06T02:54:17.322405+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
