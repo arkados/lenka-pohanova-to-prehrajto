@@ -1388695,12 +1388695,6 @@
     },
     "2039:1:1": {
       "episode_key": "archer:s1:e1",
-      "claim": {
-        "worker_id": "359e6209c8f946859b3264c1b5d16cc9-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T23:38:40.951255+00:00",
-        "lease_expires_at": "2026-12-07T05:38:40.951261+00:00"
-      },
       "source": {
         "source_id": "35001343",
         "source_url": "https://sdilej.cz/35001343/archer-s01e01-001-2009-hd-cz-dab-s-.mp4",
@@ -1388725,22 +1388719,29 @@
         "display_name": "Archer S01E01 Mole Hunt 720p CZ Dabing",
         "prepared_at": "2026-12-06T23:38:56.811588+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31803663",
-        "size_bytes": 451772050
-      },
-      "transfer_receipt": {
-        "target_video_id": "31803663",
-        "size_bytes": 451772050,
-        "source_bytes_read": 451772050,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31803663",
         "source_bytes_read": 451772050,
         "elapsed_seconds": 119.562,
         "finished_at": "2026-12-06T23:42:00.862424+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31803663",
+          "size_bytes": 451772050,
+          "source_bytes_read": 451772050,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35001343",
+        "source_url": "https://sdilej.cz/35001343/archer-s01e01-001-2009-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31803663",
+        "display_name": "Archer S01E01 Mole Hunt 720p CZ Dabing",
+        "uploaded_at": "2026-12-06T23:42:17.066238+00:00"
       }
     },
     "2039:1:2": {
@@ -1388925,7 +1388926,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T23:42:08.798589+00:00",
+  "updated_at": "2026-12-06T23:42:17.066256+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
