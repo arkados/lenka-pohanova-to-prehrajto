@@ -1339796,12 +1339796,6 @@
     },
     "1235:3:18": {
       "episode_key": "kancl:s3:e18",
-      "claim": {
-        "worker_id": "e0b3e62505f8408eb774765b1417173a-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:03:59.247616+00:00",
-        "lease_expires_at": "2026-12-06T06:03:59.247623+00:00"
-      },
       "source": {
         "source_id": "34886489",
         "source_url": "https://sdilej.cz/34886489/kancl-s03e18-cz-dabing.mkv",
@@ -1339825,7 +1339819,18 @@
         },
         "display_name": "The Office S03E18 The Negotiation 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:04:11.221584+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886489:https://sdilej.cz/34886489/kancl-s03e18-cz-dabing.mkv",
+        "at": "2026-12-06T00:04:21.350953+00:00",
+        "retry_after": "2026-12-06T06:04:21.350953+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:04:21.351028+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339833,7 +1339838,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:04:11.221600+00:00",
+  "updated_at": "2026-12-06T00:04:21.351035+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341611,9 +1341616,13 @@
         {
           "identity": "1235:3:17",
           "at": "2026-12-06T00:03:46.552754+00:00"
+        },
+        {
+          "identity": "1235:3:18",
+          "at": "2026-12-06T00:04:21.350953+00:00"
         }
       ],
-      "retry_after": "2026-12-06T00:01:57.197630+00:00"
+      "retry_after": "2026-12-06T00:14:21.350953+00:00"
     },
     "969": {
       "recent_failures": [
