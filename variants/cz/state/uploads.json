@@ -1339758,12 +1339758,6 @@
     },
     "1235:3:17": {
       "episode_key": "kancl:s3:e17",
-      "claim": {
-        "worker_id": "1ab2614694fa44f095fa380360598759-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:03:28.396918+00:00",
-        "lease_expires_at": "2026-12-06T06:03:28.396927+00:00"
-      },
       "source": {
         "source_id": "34886486",
         "source_url": "https://sdilej.cz/34886486/kancl-s03e17-cz-dabing.mkv",
@@ -1339787,7 +1339781,18 @@
         },
         "display_name": "The Office S03E17 Cocktails 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:03:37.305564+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886486:https://sdilej.cz/34886486/kancl-s03e17-cz-dabing.mkv",
+        "at": "2026-12-06T00:03:46.552754+00:00",
+        "retry_after": "2026-12-06T06:03:46.552754+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:03:46.552792+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1339795,7 +1339800,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:03:37.305590+00:00",
+  "updated_at": "2026-12-06T00:03:46.552796+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341569,6 +1341574,10 @@
         {
           "identity": "1235:3:16",
           "at": "2026-12-06T00:03:15.196476+00:00"
+        },
+        {
+          "identity": "1235:3:17",
+          "at": "2026-12-06T00:03:46.552754+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:01:57.197630+00:00"
