@@ -1340141,12 +1340141,6 @@
     },
     "1235:3:21": {
       "episode_key": "kancl:s3:e21",
-      "claim": {
-        "worker_id": "47984b1a055d467f887529d2653328b3-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:22:53.502463+00:00",
-        "lease_expires_at": "2026-12-06T06:22:53.502469+00:00"
-      },
       "source": {
         "source_id": "34886499",
         "source_url": "https://sdilej.cz/34886499/kancl-s03e21-cz-dabing.mkv",
@@ -1340170,7 +1340164,18 @@
         },
         "display_name": "The Office S03E21 Women's Appreciation 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:23:11.065288+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886499:https://sdilej.cz/34886499/kancl-s03e21-cz-dabing.mkv",
+        "at": "2026-12-06T00:23:26.407023+00:00",
+        "retry_after": "2026-12-06T06:23:26.407023+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:23:26.407234+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1235:3:22": {
       "episode_key": "kancl:s3:e22",
@@ -1340211,7 +1340216,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:23:18.767209+00:00",
+  "updated_at": "2026-12-06T00:23:26.407243+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341989,9 +1341994,13 @@
         {
           "identity": "1235:3:20",
           "at": "2026-12-06T00:22:43.180081+00:00"
+        },
+        {
+          "identity": "1235:3:21",
+          "at": "2026-12-06T00:23:26.407023+00:00"
         }
       ],
-      "retry_after": "2026-12-06T00:14:21.350953+00:00"
+      "retry_after": "2026-12-06T00:33:26.407023+00:00"
     },
     "969": {
       "recent_failures": [
