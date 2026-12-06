@@ -1384807,12 +1384807,6 @@
     },
     "1078:4:4": {
       "episode_key": "dům z karet:s4:e4",
-      "claim": {
-        "worker_id": "41f0f6338c92485da8073d512bf6af03-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T21:54:17.097824+00:00",
-        "lease_expires_at": "2026-12-07T03:54:17.097832+00:00"
-      },
       "source": {
         "source_id": "31858766",
         "source_url": "https://sdilej.cz/31858766/dum-z-karet-s04e04-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1384836,7 +1384830,18 @@
         },
         "display_name": "House of Cards S04E04 Chapter 43 1080p CZ Dabing",
         "prepared_at": "2026-12-06T21:54:24.657227+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31858766:https://sdilej.cz/31858766/dum-z-karet-s04e04-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T21:54:33.856883+00:00",
+        "retry_after": "2026-12-07T03:54:33.856883+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T21:54:33.856929+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1384844,7 +1384849,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T21:54:24.657244+00:00",
+  "updated_at": "2026-12-06T21:54:33.856933+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1386677,16 +1386682,8 @@
     "1078": {
       "recent_failures": [
         {
-          "identity": "1078:3:12",
-          "at": "2026-12-06T21:39:05.053572+00:00"
-        },
-        {
-          "identity": "1078:4:2",
-          "at": "2026-12-06T21:42:50.777965+00:00"
-        },
-        {
-          "identity": "1078:4:3",
-          "at": "2026-12-06T21:43:56.154734+00:00"
+          "identity": "1078:4:4",
+          "at": "2026-12-06T21:54:33.856883+00:00"
         }
       ],
       "retry_after": "2026-12-06T21:53:56.154734+00:00"
