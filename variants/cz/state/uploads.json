@@ -1342874,12 +1342874,6 @@
     },
     "1235:6:5": {
       "episode_key": "kancl:s6:e5",
-      "claim": {
-        "worker_id": "0b52460ebec04307b732ba7d04730843-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T01:51:25.687592+00:00",
-        "lease_expires_at": "2026-12-06T07:51:25.687598+00:00"
-      },
       "source": {
         "source_id": "34886719",
         "source_url": "https://sdilej.cz/34886719/kancl-s06e05-cz-dabing.mkv",
@@ -1342903,7 +1342897,18 @@
         },
         "display_name": "The Office S06E05 Mafia 1080p CZ Dabing",
         "prepared_at": "2026-12-06T01:51:33.153856+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886719:https://sdilej.cz/34886719/kancl-s06e05-cz-dabing.mkv",
+        "at": "2026-12-06T01:52:12.409307+00:00",
+        "retry_after": "2026-12-06T07:52:12.409307+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T01:52:12.409366+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1235:6:6": {
       "episode_key": "kancl:s6:e6",
@@ -1342944,7 +1342949,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T01:52:04.059978+00:00",
+  "updated_at": "2026-12-06T01:52:12.409372+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1344716,12 +1344721,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:5:23",
-          "at": "2026-12-06T01:41:29.673090+00:00"
-        },
-        {
-          "identity": "1235:5:26",
-          "at": "2026-12-06T01:43:57.750619+00:00"
+          "identity": "1235:6:5",
+          "at": "2026-12-06T01:52:12.409307+00:00"
         }
       ],
       "retry_after": "2026-12-06T01:24:20.151423+00:00"
