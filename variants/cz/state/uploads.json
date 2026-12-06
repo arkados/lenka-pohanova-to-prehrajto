@@ -1381177,12 +1381177,6 @@
     },
     "917:6:4": {
       "episode_key": "dexter:s6:e4",
-      "claim": {
-        "worker_id": "7849aa894c304b6ab5859fbaa865aa7c-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T20:14:30.472137+00:00",
-        "lease_expires_at": "2026-12-07T02:14:30.472145+00:00"
-      },
       "source": {
         "source_id": "34272991",
         "source_url": "https://sdilej.cz/34272991/dexter-s06e04-jezdci-apokalypsy-cz-dabing.mkv",
@@ -1381206,7 +1381200,18 @@
         },
         "display_name": "Dexter S06E04 A Horse of a Different Color 1080p CZ Dabing",
         "prepared_at": "2026-12-06T20:14:47.162203+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34272991:https://sdilej.cz/34272991/dexter-s06e04-jezdci-apokalypsy-cz-dabing.mkv",
+        "at": "2026-12-06T20:14:57.085458+00:00",
+        "retry_after": "2026-12-07T02:14:57.085458+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T20:14:57.085517+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1381214,7 +1381219,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T20:14:47.162225+00:00",
+  "updated_at": "2026-12-06T20:14:57.085522+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1383040,9 +1383045,13 @@
         {
           "identity": "917:6:3",
           "at": "2026-12-06T20:14:39.537913+00:00"
+        },
+        {
+          "identity": "917:6:4",
+          "at": "2026-12-06T20:14:57.085458+00:00"
         }
       ],
-      "retry_after": "2026-12-06T20:05:07.391641+00:00"
+      "retry_after": "2026-12-06T20:24:57.085458+00:00"
     },
     "1078": {
       "recent_failures": [
