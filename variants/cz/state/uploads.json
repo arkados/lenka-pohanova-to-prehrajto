@@ -1344063,12 +1344063,6 @@
     },
     "1235:7:3": {
       "episode_key": "kancl:s7:e3",
-      "claim": {
-        "worker_id": "bd20f02798d14448aa051de744f88c3e-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T02:37:09.833031+00:00",
-        "lease_expires_at": "2026-12-06T08:37:09.833036+00:00"
-      },
       "source": {
         "source_id": "34886787",
         "source_url": "https://sdilej.cz/34886787/kancl-s07e03-cz-dabing.mkv",
@@ -1344092,7 +1344086,18 @@
         },
         "display_name": "The Office S07E03 Andy's Play 1080p CZ Dabing",
         "prepared_at": "2026-12-06T02:37:25.522928+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886787:https://sdilej.cz/34886787/kancl-s07e03-cz-dabing.mkv",
+        "at": "2026-12-06T02:37:48.273248+00:00",
+        "retry_after": "2026-12-06T08:37:48.273248+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T02:37:48.273297+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1344100,7 +1344105,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T02:37:40.592345+00:00",
+  "updated_at": "2026-12-06T02:37:48.273303+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1345872,8 +1345877,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:6:19",
-          "at": "2026-12-06T02:24:03.446612+00:00"
+          "identity": "1235:7:3",
+          "at": "2026-12-06T02:37:48.273248+00:00"
         }
       ],
       "retry_after": "2026-12-06T02:11:24.096396+00:00"
