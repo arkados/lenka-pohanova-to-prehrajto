@@ -1384150,12 +1384150,6 @@
     },
     "1078:3:11": {
       "episode_key": "dům z karet:s3:e11",
-      "claim": {
-        "worker_id": "1d0db413cf45432a8f6ebfbaeaee20f3-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T21:35:47.475747+00:00",
-        "lease_expires_at": "2026-12-07T03:35:47.475754+00:00"
-      },
       "source": {
         "source_id": "29486164",
         "source_url": "https://sdilej.cz/29486164/dum-z-karet-2013-s03e11-1080p-cz-en-audio.mkv",
@@ -1384180,22 +1384174,29 @@
         "display_name": "House of Cards S03E11 Chapter 37 1080p CZ Dabing",
         "prepared_at": "2026-12-06T21:35:59.767407+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31800275",
-        "size_bytes": 951000291
-      },
-      "transfer_receipt": {
-        "target_video_id": "31800275",
-        "size_bytes": 951000291,
-        "source_bytes_read": 951000291,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31800275",
         "source_bytes_read": 951000291,
         "elapsed_seconds": 56.258,
         "finished_at": "2026-12-06T21:37:27.828214+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31800275",
+          "size_bytes": 951000291,
+          "source_bytes_read": 951000291,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29486164",
+        "source_url": "https://sdilej.cz/29486164/dum-z-karet-2013-s03e11-1080p-cz-en-audio.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31800275",
+        "display_name": "House of Cards S03E11 Chapter 37 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T21:37:44.000618+00:00"
       }
     }
   },
@@ -1384204,7 +1384205,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T21:37:36.179594+00:00",
+  "updated_at": "2026-12-06T21:37:44.000637+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
