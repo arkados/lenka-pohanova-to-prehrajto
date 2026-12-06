@@ -1340329,12 +1340329,6 @@
     },
     "2602:1:14": {
       "episode_key": "dobrá práce:s1:e14",
-      "claim": {
-        "worker_id": "65da95cd987d48f182ab00322b0902f6-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:24:52.542945+00:00",
-        "lease_expires_at": "2026-12-06T06:24:52.542951+00:00"
-      },
       "source": {
         "source_id": "34045708",
         "source_url": "https://sdilej.cz/34045708/dobra-prace-s01e14-cz-dabing.mkv",
@@ -1340358,7 +1340352,18 @@
         },
         "display_name": "PogSsag SogAssSuDa S01E14 HwolHwol NalLa, HwolHwol NalA BoKyeo 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:25:02.943725+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34045708:https://sdilej.cz/34045708/dobra-prace-s01e14-cz-dabing.mkv",
+        "at": "2026-12-06T00:25:18.216872+00:00",
+        "retry_after": "2026-12-06T06:25:18.216872+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:25:18.216918+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1340366,7 +1340371,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:25:10.668439+00:00",
+  "updated_at": "2026-12-06T00:25:18.216924+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1342166,6 +1342171,10 @@
         {
           "identity": "2602:1:12",
           "at": "2026-12-06T00:24:41.278423+00:00"
+        },
+        {
+          "identity": "2602:1:14",
+          "at": "2026-12-06T00:25:18.216872+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:04:38.522243+00:00"
