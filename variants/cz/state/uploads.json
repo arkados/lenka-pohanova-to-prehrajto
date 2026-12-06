@@ -1343116,12 +1343116,6 @@
     },
     "1235:6:10": {
       "episode_key": "kancl:s6:e10",
-      "claim": {
-        "worker_id": "9fa246953519401ebfa94a6e6edf0b6d-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T01:56:35.178539+00:00",
-        "lease_expires_at": "2026-12-06T07:56:35.178546+00:00"
-      },
       "source": {
         "source_id": "34886738",
         "source_url": "https://sdilej.cz/34886738/kancl-s06e10-cz-dabing.mkv",
@@ -1343145,7 +1343139,18 @@
         },
         "display_name": "The Office S06E10 Shareholder Meeting 1080p CZ Dabing",
         "prepared_at": "2026-12-06T01:56:50.954817+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886738:https://sdilej.cz/34886738/kancl-s06e10-cz-dabing.mkv",
+        "at": "2026-12-06T01:57:06.279585+00:00",
+        "retry_after": "2026-12-06T07:57:06.279585+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T01:57:06.279629+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1235:6:11": {
       "episode_key": "kancl:s6:e11",
@@ -1343186,7 +1343191,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T01:56:58.338509+00:00",
+  "updated_at": "2026-12-06T01:57:06.279639+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1344960,6 +1344965,10 @@
         {
           "identity": "1235:6:5",
           "at": "2026-12-06T01:52:12.409307+00:00"
+        },
+        {
+          "identity": "1235:6:10",
+          "at": "2026-12-06T01:57:06.279585+00:00"
         }
       ],
       "retry_after": "2026-12-06T01:24:20.151423+00:00"
