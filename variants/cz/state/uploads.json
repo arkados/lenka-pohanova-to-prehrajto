@@ -1380666,12 +1380666,6 @@
     },
     "1078:2:5": {
       "episode_key": "dům z karet:s2:e5",
-      "claim": {
-        "worker_id": "3d01f11d4db24b36a0a113cc7e89d67d-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T20:02:18.512234+00:00",
-        "lease_expires_at": "2026-12-07T02:02:18.512242+00:00"
-      },
       "source": {
         "source_id": "31844167",
         "source_url": "https://sdilej.cz/31844167/dum-z-karet-s02e05-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1380695,7 +1380689,18 @@
         },
         "display_name": "House of Cards S02E05 Chapter 18 1080p CZ Dabing",
         "prepared_at": "2026-12-06T20:02:26.940270+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31844167:https://sdilej.cz/31844167/dum-z-karet-s02e05-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T20:02:45.319268+00:00",
+        "retry_after": "2026-12-07T02:02:45.319268+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T20:02:45.319309+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1380703,7 +1380708,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T20:02:36.168295+00:00",
+  "updated_at": "2026-12-06T20:02:45.319314+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1382538,6 +1382543,10 @@
         {
           "identity": "1078:2:2",
           "at": "2026-12-06T20:00:09.041794+00:00"
+        },
+        {
+          "identity": "1078:2:5",
+          "at": "2026-12-06T20:02:45.319268+00:00"
         }
       ]
     }
