@@ -1345035,12 +1345035,6 @@
     },
     "1235:7:17": {
       "episode_key": "kancl:s7:e17",
-      "claim": {
-        "worker_id": "90337629cc1546dcb4f4e46fe26a7d1b-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T03:05:36.978903+00:00",
-        "lease_expires_at": "2026-12-06T09:05:36.978908+00:00"
-      },
       "source": {
         "source_id": "34886834",
         "source_url": "https://sdilej.cz/34886834/kancl-s07e17-cz-dabing.mkv",
@@ -1345064,7 +1345058,18 @@
         },
         "display_name": "The Office S07E17 Todd Packer 1080p CZ Dabing",
         "prepared_at": "2026-12-06T03:05:44.775918+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886834:https://sdilej.cz/34886834/kancl-s07e17-cz-dabing.mkv",
+        "at": "2026-12-06T03:05:53.220230+00:00",
+        "retry_after": "2026-12-06T09:05:53.220230+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T03:05:53.220270+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1345072,7 +1345077,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T03:05:44.775933+00:00",
+  "updated_at": "2026-12-06T03:05:53.220274+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1346844,8 +1346849,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:7:12",
-          "at": "2026-12-06T03:00:01.398409+00:00"
+          "identity": "1235:7:17",
+          "at": "2026-12-06T03:05:53.220230+00:00"
         }
       ],
       "retry_after": "2026-12-06T02:11:24.096396+00:00"
