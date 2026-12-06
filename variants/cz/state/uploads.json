@@ -1371817,12 +1371817,6 @@
     },
     "120:2:1": {
       "episode_key": "řím:s2:e1",
-      "claim": {
-        "worker_id": "6524f96acc3e4f9486927a87d352008a-worker-0",
-        "run_id": "47653890785",
-        "claimed_at": "2026-12-06T15:52:42.704958+00:00",
-        "lease_expires_at": "2026-12-06T21:52:42.704964+00:00"
-      },
       "source": {
         "source_id": "32919688",
         "source_url": "https://sdilej.cz/32919688/rim-s02e01-cz-dabing.mkv",
@@ -1371846,7 +1371840,18 @@
         },
         "display_name": "Rome S02E01 Passover 1080p CZ Dabing",
         "prepared_at": "2026-12-06T15:52:58.954221+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32919688:https://sdilej.cz/32919688/rim-s02e01-cz-dabing.mkv",
+        "at": "2026-12-06T15:53:23.467385+00:00",
+        "retry_after": "2026-12-06T21:53:23.467385+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T15:53:23.467437+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1371854,7 +1371859,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T15:53:14.862699+00:00",
+  "updated_at": "2026-12-06T15:53:23.467443+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1373665,16 +1373670,8 @@
     "120": {
       "recent_failures": [
         {
-          "identity": "120:1:8",
-          "at": "2026-12-06T15:36:18.884655+00:00"
-        },
-        {
-          "identity": "120:1:10",
-          "at": "2026-12-06T15:40:22.783349+00:00"
-        },
-        {
-          "identity": "120:1:11",
-          "at": "2026-12-06T15:40:55.448577+00:00"
+          "identity": "120:2:1",
+          "at": "2026-12-06T15:53:23.467385+00:00"
         }
       ],
       "retry_after": "2026-12-06T15:50:55.448577+00:00"
