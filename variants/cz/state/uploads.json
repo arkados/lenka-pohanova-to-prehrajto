@@ -1386416,12 +1386416,6 @@
     },
     "1078:5:12": {
       "episode_key": "dům z karet:s5:e12",
-      "claim": {
-        "worker_id": "dbd2315fb9d74a34af60fe20b487f7f1-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T22:37:37.886526+00:00",
-        "lease_expires_at": "2026-12-07T04:37:37.886536+00:00"
-      },
       "source": {
         "source_id": "31863703",
         "source_url": "https://sdilej.cz/31863703/dum-z-karet-s05e12-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1386445,7 +1386439,18 @@
         },
         "display_name": "House of Cards S05E12 Chapter 64 1080p CZ Dabing",
         "prepared_at": "2026-12-06T22:37:45.451185+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31863703:https://sdilej.cz/31863703/dum-z-karet-s05e12-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T22:38:02.291127+00:00",
+        "retry_after": "2026-12-07T04:38:02.291127+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T22:38:02.291168+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1386453,7 +1386458,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T22:37:53.444089+00:00",
+  "updated_at": "2026-12-06T22:38:02.291173+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1388288,6 +1388293,10 @@
         {
           "identity": "1078:5:11",
           "at": "2026-12-06T22:37:26.513816+00:00"
+        },
+        {
+          "identity": "1078:5:12",
+          "at": "2026-12-06T22:38:02.291127+00:00"
         }
       ],
       "retry_after": "2026-12-06T22:35:18.003372+00:00"
