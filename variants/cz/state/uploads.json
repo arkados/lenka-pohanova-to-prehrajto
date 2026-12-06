@@ -1362179,12 +1362179,6 @@
     },
     "918:2:4": {
       "episode_key": "dr. house:s2:e4",
-      "claim": {
-        "worker_id": "0f92069f6d3849608a05a5e65a6e5ecd-worker-0",
-        "run_id": "47634424730",
-        "claimed_at": "2026-12-06T11:37:00.604490+00:00",
-        "lease_expires_at": "2026-12-06T17:37:00.604506+00:00"
-      },
       "source": {
         "source_id": "35084190",
         "source_url": "https://sdilej.cz/35084190/dr.-house-s02e04-tuberak-cz-dabing.mkv",
@@ -1362208,7 +1362202,18 @@
         },
         "display_name": "House S02E04 TB or Not TB 1080p CZ Dabing",
         "prepared_at": "2026-12-06T11:37:08.892811+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35084190:https://sdilej.cz/35084190/dr.-house-s02e04-tuberak-cz-dabing.mkv",
+        "at": "2026-12-06T11:37:18.320602+00:00",
+        "retry_after": "2026-12-06T17:37:18.320602+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T11:37:18.320654+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1362216,7 +1362221,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T11:37:08.892831+00:00",
+  "updated_at": "2026-12-06T11:37:18.320659+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1364013,6 +1364018,10 @@
         {
           "identity": "918:2:1",
           "at": "2026-12-06T11:35:23.039262+00:00"
+        },
+        {
+          "identity": "918:2:4",
+          "at": "2026-12-06T11:37:18.320602+00:00"
         }
       ]
     }
