@@ -1341146,12 +1341146,6 @@
     },
     "1235:4:12": {
       "episode_key": "kancl:s4:e12",
-      "claim": {
-        "worker_id": "884d4745a8b94c1ba51240161357f23b-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:53:56.150930+00:00",
-        "lease_expires_at": "2026-12-06T06:53:56.150937+00:00"
-      },
       "source": {
         "source_id": "33973069",
         "source_url": "https://sdilej.cz/33973069/kancl-s04e12-proces.mkv",
@@ -1341176,22 +1341170,29 @@
         "display_name": "The Office S04E12 Did I Stutter? 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:54:27.392602+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31768608",
-        "size_bytes": 400448788
-      },
-      "transfer_receipt": {
-        "target_video_id": "31768608",
-        "size_bytes": 400448788,
-        "source_bytes_read": 400448788,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31768608",
         "source_bytes_read": 400448788,
         "elapsed_seconds": 47.489,
         "finished_at": "2026-12-06T00:56:10.468504+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31768608",
+          "size_bytes": 400448788,
+          "source_bytes_read": 400448788,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33973069",
+        "source_url": "https://sdilej.cz/33973069/kancl-s04e12-proces.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31768608",
+        "display_name": "The Office S04E12 Did I Stutter? 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T00:56:45.611278+00:00"
       }
     }
   },
@@ -1341200,7 +1341201,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:56:37.475053+00:00",
+  "updated_at": "2026-12-06T00:56:45.611299+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
