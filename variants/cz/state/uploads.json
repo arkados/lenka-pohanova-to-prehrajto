@@ -1384998,12 +1384998,6 @@
     },
     "1078:4:8": {
       "episode_key": "dům z karet:s4:e8",
-      "claim": {
-        "worker_id": "27abbdc94b5842d08a8682d9dd8c9b49-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T21:57:34.264382+00:00",
-        "lease_expires_at": "2026-12-07T03:57:34.264386+00:00"
-      },
       "source": {
         "source_id": "31861907",
         "source_url": "https://sdilej.cz/31861907/dum-z-karet-s04e08-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1385027,7 +1385021,18 @@
         },
         "display_name": "House of Cards S04E08 Chapter 47 1080p CZ Dabing",
         "prepared_at": "2026-12-06T21:57:50.239113+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31861907:https://sdilej.cz/31861907/dum-z-karet-s04e08-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T21:58:11.225932+00:00",
+        "retry_after": "2026-12-07T03:58:11.225932+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T21:58:11.225972+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1385035,7 +1385040,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T21:57:58.292320+00:00",
+  "updated_at": "2026-12-06T21:58:11.225977+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1386870,6 +1386875,10 @@
         {
           "identity": "1078:4:4",
           "at": "2026-12-06T21:54:33.856883+00:00"
+        },
+        {
+          "identity": "1078:4:8",
+          "at": "2026-12-06T21:58:11.225932+00:00"
         }
       ],
       "retry_after": "2026-12-06T21:53:56.154734+00:00"
