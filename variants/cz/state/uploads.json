@@ -1344206,12 +1344206,6 @@
     },
     "1235:7:5": {
       "episode_key": "kancl:s7:e5",
-      "claim": {
-        "worker_id": "f5235f6f030c4acaa83b604bc7744bd5-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T02:39:48.767653+00:00",
-        "lease_expires_at": "2026-12-06T08:39:48.767659+00:00"
-      },
       "source": {
         "source_id": "34012843",
         "source_url": "https://sdilej.cz/34012843/kancl-s07e05-podraz.mkv",
@@ -1344236,22 +1344230,29 @@
         "display_name": "The Office S07E05 The Sting 1080p CZ Dabing",
         "prepared_at": "2026-12-06T02:40:04.048992+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31771264",
-        "size_bytes": 412823296
-      },
-      "transfer_receipt": {
-        "target_video_id": "31771264",
-        "size_bytes": 412823296,
-        "source_bytes_read": 412823296,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31771264",
         "source_bytes_read": 412823296,
         "elapsed_seconds": 39.763,
         "finished_at": "2026-12-06T02:41:19.693724+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31771264",
+          "size_bytes": 412823296,
+          "source_bytes_read": 412823296,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34012843",
+        "source_url": "https://sdilej.cz/34012843/kancl-s07e05-podraz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31771264",
+        "display_name": "The Office S07E05 The Sting 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T02:41:37.416609+00:00"
       }
     }
   },
@@ -1344260,7 +1344261,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T02:41:29.302102+00:00",
+  "updated_at": "2026-12-06T02:41:37.416627+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
