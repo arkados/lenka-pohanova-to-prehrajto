@@ -1379647,12 +1379647,6 @@
     },
     "1078:1:9": {
       "episode_key": "dům z karet:s1:e9",
-      "claim": {
-        "worker_id": "158a75910e18450dab2c70da950ef547-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T19:37:14.721072+00:00",
-        "lease_expires_at": "2026-12-07T01:37:14.721078+00:00"
-      },
       "source": {
         "source_id": "31843609",
         "source_url": "https://sdilej.cz/31843609/dum-z-karet-s01e09-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1379676,7 +1379670,18 @@
         },
         "display_name": "House of Cards S01E09 Chapter 9 1080p CZ Dabing",
         "prepared_at": "2026-12-06T19:37:22.736729+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31843609:https://sdilej.cz/31843609/dum-z-karet-s01e09-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T19:37:31.937236+00:00",
+        "retry_after": "2026-12-07T01:37:31.937236+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T19:37:31.937281+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1379684,7 +1379689,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T19:37:22.736744+00:00",
+  "updated_at": "2026-12-06T19:37:31.937286+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1381517,12 +1381522,8 @@
     "1078": {
       "recent_failures": [
         {
-          "identity": "1078:1:3",
-          "at": "2026-12-06T19:31:01.132609+00:00"
-        },
-        {
-          "identity": "1078:1:4",
-          "at": "2026-12-06T19:31:32.495192+00:00"
+          "identity": "1078:1:9",
+          "at": "2026-12-06T19:37:31.937236+00:00"
         }
       ]
     }
