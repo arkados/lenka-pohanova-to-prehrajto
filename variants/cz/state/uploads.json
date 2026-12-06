@@ -1385658,12 +1385658,6 @@
     },
     "1078:5:3": {
       "episode_key": "dům z karet:s5:e3",
-      "claim": {
-        "worker_id": "c18f4fb9716947158fe44163871151e2-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T22:18:18.443763+00:00",
-        "lease_expires_at": "2026-12-07T04:18:18.443775+00:00"
-      },
       "source": {
         "source_id": "31863602",
         "source_url": "https://sdilej.cz/31863602/dum-z-karet-s05e03-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1385687,7 +1385681,18 @@
         },
         "display_name": "House of Cards S05E03 Chapter 55 1080p CZ Dabing",
         "prepared_at": "2026-12-06T22:18:27.304645+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31863602:https://sdilej.cz/31863602/dum-z-karet-s05e03-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T22:18:42.210985+00:00",
+        "retry_after": "2026-12-07T04:18:42.210985+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T22:18:42.211035+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1385695,7 +1385700,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T22:18:34.849391+00:00",
+  "updated_at": "2026-12-06T22:18:42.211039+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1387528,12 +1387533,8 @@
     "1078": {
       "recent_failures": [
         {
-          "identity": "1078:4:11",
-          "at": "2026-12-06T22:05:06.930354+00:00"
-        },
-        {
-          "identity": "1078:4:13",
-          "at": "2026-12-06T22:09:00.504688+00:00"
+          "identity": "1078:5:3",
+          "at": "2026-12-06T22:18:42.210985+00:00"
         }
       ],
       "retry_after": "2026-12-06T21:53:56.154734+00:00"
