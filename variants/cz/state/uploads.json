@@ -1389309,12 +1389309,6 @@
     },
     "607:1:8": {
       "episode_key": "koruna:s1:e8",
-      "claim": {
-        "worker_id": "77bb37c58a644982b1908238c8961fbc-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T23:50:16.340600+00:00",
-        "lease_expires_at": "2026-12-07T05:50:16.340609+00:00"
-      },
       "source": {
         "source_id": "33409654",
         "source_url": "https://sdilej.cz/33409654/the-crown-s01e08-cz-dabing.mkv",
@@ -1389338,7 +1389332,18 @@
         },
         "display_name": "The Crown S01E08 Pride & Joy 1080p CZ Dabing",
         "prepared_at": "2026-12-06T23:50:32.616148+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33409654:https://sdilej.cz/33409654/the-crown-s01e08-cz-dabing.mkv",
+        "at": "2026-12-06T23:50:48.364649+00:00",
+        "retry_after": "2026-12-07T05:50:48.364649+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T23:50:48.364690+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1389346,7 +1389351,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T23:50:40.331541+00:00",
+  "updated_at": "2026-12-06T23:50:48.364695+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1391194,6 +1391199,10 @@
         {
           "identity": "607:1:7",
           "at": "2026-12-06T23:49:46.989844+00:00"
+        },
+        {
+          "identity": "607:1:8",
+          "at": "2026-12-06T23:50:48.364649+00:00"
         }
       ],
       "retry_after": "2026-12-06T23:48:07.800678+00:00"
