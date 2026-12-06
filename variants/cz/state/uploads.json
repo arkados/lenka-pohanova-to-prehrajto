@@ -1344286,12 +1344286,6 @@
     },
     "1235:7:6": {
       "episode_key": "kancl:s7:e6",
-      "claim": {
-        "worker_id": "4d981b2c32364424b35476e5a68c2b60-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T02:42:24.369938+00:00",
-        "lease_expires_at": "2026-12-06T08:42:24.369943+00:00"
-      },
       "source": {
         "source_id": "34886798",
         "source_url": "https://sdilej.cz/34886798/kancl-s07e06-cz-dabing.mkv",
@@ -1344315,7 +1344309,18 @@
         },
         "display_name": "The Office S07E06 Costume Contest 1080p CZ Dabing",
         "prepared_at": "2026-12-06T02:42:32.236796+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886798:https://sdilej.cz/34886798/kancl-s07e06-cz-dabing.mkv",
+        "at": "2026-12-06T02:42:57.931856+00:00",
+        "retry_after": "2026-12-06T08:42:57.931856+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T02:42:57.931915+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1344323,7 +1344328,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T02:42:50.534842+00:00",
+  "updated_at": "2026-12-06T02:42:57.931924+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1346095,8 +1346100,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:7:3",
-          "at": "2026-12-06T02:37:48.273248+00:00"
+          "identity": "1235:7:6",
+          "at": "2026-12-06T02:42:57.931856+00:00"
         }
       ],
       "retry_after": "2026-12-06T02:11:24.096396+00:00"
