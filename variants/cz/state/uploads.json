@@ -1379367,12 +1379367,6 @@
     },
     "1078:1:3": {
       "episode_key": "dům z karet:s1:e3",
-      "claim": {
-        "worker_id": "f82e60a070e1429a947d6dcdd8e6603b-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T19:30:43.845660+00:00",
-        "lease_expires_at": "2026-12-07T01:30:43.845668+00:00"
-      },
       "source": {
         "source_id": "31843493",
         "source_url": "https://sdilej.cz/31843493/dum-z-karet-s01e03-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1379396,7 +1379390,18 @@
         },
         "display_name": "House of Cards S01E03 Chapter 3 1080p CZ Dabing",
         "prepared_at": "2026-12-06T19:30:51.376255+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31843493:https://sdilej.cz/31843493/dum-z-karet-s01e03-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T19:31:01.132609+00:00",
+        "retry_after": "2026-12-07T01:31:01.132609+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T19:31:01.132645+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1379404,7 +1379409,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T19:30:51.376271+00:00",
+  "updated_at": "2026-12-06T19:31:01.132650+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1381233,6 +1381238,14 @@
         }
       ],
       "retry_after": "2026-12-06T19:37:54.425370+00:00"
+    },
+    "1078": {
+      "recent_failures": [
+        {
+          "identity": "1078:1:3",
+          "at": "2026-12-06T19:31:01.132609+00:00"
+        }
+      ]
     }
   }
 }
