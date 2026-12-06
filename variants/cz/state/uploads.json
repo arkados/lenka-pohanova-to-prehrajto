@@ -1340382,12 +1340382,6 @@
     },
     "2602:1:15": {
       "episode_key": "dobrá práce:s1:e15",
-      "claim": {
-        "worker_id": "5d52daab3fb24ee1b447613733fee880-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:25:57.384004+00:00",
-        "lease_expires_at": "2026-12-06T06:25:57.384012+00:00"
-      },
       "source": {
         "source_id": "34045733",
         "source_url": "https://sdilej.cz/34045733/dobra-prace-s01e15-cz-dabing.mkv",
@@ -1340411,7 +1340405,18 @@
         },
         "display_name": "PogSsag SogAssSuDa S01E15 ManNal, Bom 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:26:19.682924+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34045733:https://sdilej.cz/34045733/dobra-prace-s01e15-cz-dabing.mkv",
+        "at": "2026-12-06T00:26:42.371327+00:00",
+        "retry_after": "2026-12-06T06:26:42.371327+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:26:42.371393+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1340419,7 +1340424,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:26:27.812191+00:00",
+  "updated_at": "2026-12-06T00:26:42.371398+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1342223,9 +1342228,13 @@
         {
           "identity": "2602:1:14",
           "at": "2026-12-06T00:25:18.216872+00:00"
+        },
+        {
+          "identity": "2602:1:15",
+          "at": "2026-12-06T00:26:42.371327+00:00"
         }
       ],
-      "retry_after": "2026-12-06T00:04:38.522243+00:00"
+      "retry_after": "2026-12-06T00:36:42.371327+00:00"
     }
   }
 }
