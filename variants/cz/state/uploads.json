@@ -1347459,12 +1347459,6 @@
     },
     "1235:9:17": {
       "episode_key": "kancl:s9:e17",
-      "claim": {
-        "worker_id": "7d5495980c2243c5a0da7113377108f7-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T04:00:24.859168+00:00",
-        "lease_expires_at": "2026-12-06T10:00:24.859172+00:00"
-      },
       "source": {
         "source_id": "34887051",
         "source_url": "https://sdilej.cz/34887051/kancl-s09e17-cz-dabing.mkv",
@@ -1347488,7 +1347482,18 @@
         },
         "display_name": "The Office S09E17 The Farm 1080p CZ Dabing",
         "prepared_at": "2026-12-06T04:00:32.712699+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34887051:https://sdilej.cz/34887051/kancl-s09e17-cz-dabing.mkv",
+        "at": "2026-12-06T04:00:41.278740+00:00",
+        "retry_after": "2026-12-06T10:00:41.278740+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T04:00:41.278779+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1347496,7 +1347501,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T04:00:32.712720+00:00",
+  "updated_at": "2026-12-06T04:00:41.278783+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1349270,6 +1349275,10 @@
         {
           "identity": "1235:9:15",
           "at": "2026-12-06T04:00:09.488468+00:00"
+        },
+        {
+          "identity": "1235:9:17",
+          "at": "2026-12-06T04:00:41.278740+00:00"
         }
       ],
       "retry_after": "2026-12-06T02:11:24.096396+00:00"
