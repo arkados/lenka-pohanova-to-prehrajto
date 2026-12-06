@@ -1378363,12 +1378363,6 @@
     },
     "917:3:3": {
       "episode_key": "dexter:s3:e3",
-      "claim": {
-        "worker_id": "000d5ad7e2dd46a0ae4c9fe837769645-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T19:01:37.800136+00:00",
-        "lease_expires_at": "2026-12-07T01:01:37.800140+00:00"
-      },
       "source": {
         "source_id": "27487571",
         "source_url": "https://sdilej.cz/27487571/dexter-s03e03-cz.mkv",
@@ -1378393,22 +1378387,29 @@
         "display_name": "Dexter S03E03 The Lion Sleeps Tonight 1080p CZ Dabing",
         "prepared_at": "2026-12-06T19:01:54.084190+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31796265",
-        "size_bytes": 1437262258
-      },
-      "transfer_receipt": {
-        "target_video_id": "31796265",
-        "size_bytes": 1437262258,
-        "source_bytes_read": 1437262258,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31796265",
         "source_bytes_read": 1437262258,
         "elapsed_seconds": 170.122,
         "finished_at": "2026-12-06T19:05:46.249260+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31796265",
+          "size_bytes": 1437262258,
+          "source_bytes_read": 1437262258,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27487571",
+        "source_url": "https://sdilej.cz/27487571/dexter-s03e03-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31796265",
+        "display_name": "Dexter S03E03 The Lion Sleeps Tonight 1080p CZ Dabing",
+        "uploaded_at": "2026-12-06T19:05:54.598946+00:00"
       }
     },
     "917:3:4": {
@@ -1378468,7 +1378469,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T19:05:46.249283+00:00",
+  "updated_at": "2026-12-06T19:05:54.598967+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
