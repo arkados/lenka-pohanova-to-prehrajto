@@ -1341647,12 +1341647,6 @@
     },
     "1235:5:9": {
       "episode_key": "kancl:s5:e9",
-      "claim": {
-        "worker_id": "936854f12c45484495a0e23d85b3d392-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T01:07:01.985656+00:00",
-        "lease_expires_at": "2026-12-06T07:07:01.985662+00:00"
-      },
       "source": {
         "source_id": "34886632",
         "source_url": "https://sdilej.cz/34886632/kancl-s05e09-cz-dabing.mkv",
@@ -1341676,7 +1341670,18 @@
         },
         "display_name": "The Office S05E09 The Surplus 1080p CZ Dabing",
         "prepared_at": "2026-12-06T01:07:16.490013+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886632:https://sdilej.cz/34886632/kancl-s05e09-cz-dabing.mkv",
+        "at": "2026-12-06T01:07:32.684392+00:00",
+        "retry_after": "2026-12-06T07:07:32.684392+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T01:07:32.684469+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1341684,7 +1341689,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T01:07:25.397211+00:00",
+  "updated_at": "2026-12-06T01:07:32.684474+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1343456,12 +1343461,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:5:2",
-          "at": "2026-12-06T00:58:15.405315+00:00"
-        },
-        {
-          "identity": "1235:5:5",
-          "at": "2026-12-06T01:00:31.211847+00:00"
+          "identity": "1235:5:9",
+          "at": "2026-12-06T01:07:32.684392+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:48:19.640001+00:00"
