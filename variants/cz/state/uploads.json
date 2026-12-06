@@ -1340552,12 +1340552,6 @@
     },
     "1235:4:5": {
       "episode_key": "kancl:s4:e5",
-      "claim": {
-        "worker_id": "260f0197d4b449589938ea4ce824fa9e-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:35:17.566927+00:00",
-        "lease_expires_at": "2026-12-06T06:35:17.566933+00:00"
-      },
       "source": {
         "source_id": "34886535",
         "source_url": "https://sdilej.cz/34886535/kancl-s04e05-cz-dabing.mkv",
@@ -1340581,7 +1340575,18 @@
         },
         "display_name": "The Office S04E05 Local Ad 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:35:26.049114+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886535:https://sdilej.cz/34886535/kancl-s04e05-cz-dabing.mkv",
+        "at": "2026-12-06T00:35:34.651266+00:00",
+        "retry_after": "2026-12-06T06:35:34.651266+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:35:34.651310+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1340589,7 +1340594,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:35:26.049129+00:00",
+  "updated_at": "2026-12-06T00:35:34.651313+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1342361,16 +1342366,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:3:21",
-          "at": "2026-12-06T00:23:26.407023+00:00"
-        },
-        {
-          "identity": "1235:3:22",
-          "at": "2026-12-06T00:23:43.738255+00:00"
-        },
-        {
-          "identity": "1235:3:23",
-          "at": "2026-12-06T00:24:01.153416+00:00"
+          "identity": "1235:4:5",
+          "at": "2026-12-06T00:35:34.651266+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:34:01.153416+00:00"
