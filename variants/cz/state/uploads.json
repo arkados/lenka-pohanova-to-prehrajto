@@ -1381378,12 +1381378,6 @@
     },
     "1078:2:10": {
       "episode_key": "dům z karet:s2:e10",
-      "claim": {
-        "worker_id": "92a259912ae74346a6cc5be9bc7d2f8d-worker-0",
-        "run_id": "47675768585",
-        "claimed_at": "2026-12-06T20:17:43.949891+00:00",
-        "lease_expires_at": "2026-12-07T02:17:43.949900+00:00"
-      },
       "source": {
         "source_id": "31847875",
         "source_url": "https://sdilej.cz/31847875/dum-z-karet-s02e10-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1381407,7 +1381401,18 @@
         },
         "display_name": "House of Cards S02E10 Chapter 23 1080p CZ Dabing",
         "prepared_at": "2026-12-06T20:17:51.823890+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31847875:https://sdilej.cz/31847875/dum-z-karet-s02e10-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T20:18:01.000014+00:00",
+        "retry_after": "2026-12-07T02:18:01.000014+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T20:18:01.000049+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1381415,7 +1381420,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T20:17:51.823905+00:00",
+  "updated_at": "2026-12-06T20:18:01.000054+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1383254,6 +1383259,10 @@
         {
           "identity": "1078:2:8",
           "at": "2026-12-06T20:16:32.235577+00:00"
+        },
+        {
+          "identity": "1078:2:10",
+          "at": "2026-12-06T20:18:01.000014+00:00"
         }
       ],
       "retry_after": "2026-12-06T20:14:05.230014+00:00"
