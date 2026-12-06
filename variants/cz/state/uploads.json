@@ -1340103,12 +1340103,6 @@
     },
     "1235:3:20": {
       "episode_key": "kancl:s3:e20",
-      "claim": {
-        "worker_id": "bc67489c1fe34cfea0e186301b645d83-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:21:59.599744+00:00",
-        "lease_expires_at": "2026-12-06T06:21:59.599753+00:00"
-      },
       "source": {
         "source_id": "34886497",
         "source_url": "https://sdilej.cz/34886497/kancl-s03e20-cz-dabing.mkv",
@@ -1340132,7 +1340126,18 @@
         },
         "display_name": "The Office S03E20 Product Recall 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:22:21.839527+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886497:https://sdilej.cz/34886497/kancl-s03e20-cz-dabing.mkv",
+        "at": "2026-12-06T00:22:43.180081+00:00",
+        "retry_after": "2026-12-06T06:22:43.180081+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:22:43.180127+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1340140,7 +1340145,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:22:31.014792+00:00",
+  "updated_at": "2026-12-06T00:22:43.180133+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1341914,6 +1341919,10 @@
         {
           "identity": "1235:3:19",
           "at": "2026-12-06T00:21:47.107169+00:00"
+        },
+        {
+          "identity": "1235:3:20",
+          "at": "2026-12-06T00:22:43.180081+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:14:21.350953+00:00"
