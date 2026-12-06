@@ -1340900,12 +1340900,6 @@
     },
     "1235:4:8": {
       "episode_key": "kancl:s4:e8",
-      "claim": {
-        "worker_id": "f708adc0457b425d9909246b8a0876c8-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T00:51:07.022816+00:00",
-        "lease_expires_at": "2026-12-06T06:51:07.022822+00:00"
-      },
       "source": {
         "source_id": "34886549",
         "source_url": "https://sdilej.cz/34886549/kancl-s04e08-cz-dabing.mkv",
@@ -1340929,7 +1340923,18 @@
         },
         "display_name": "The Office S04E08 The Deposition 1080p CZ Dabing",
         "prepared_at": "2026-12-06T00:51:15.102929+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886549:https://sdilej.cz/34886549/kancl-s04e08-cz-dabing.mkv",
+        "at": "2026-12-06T00:51:24.160949+00:00",
+        "retry_after": "2026-12-06T06:51:24.160949+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T00:51:24.160989+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1340937,7 +1340942,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T00:51:15.102947+00:00",
+  "updated_at": "2026-12-06T00:51:24.160993+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1342709,16 +1342714,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:4:5",
-          "at": "2026-12-06T00:35:34.651266+00:00"
-        },
-        {
-          "identity": "1235:4:6",
-          "at": "2026-12-06T00:36:07.739025+00:00"
-        },
-        {
-          "identity": "1235:4:7",
-          "at": "2026-12-06T00:38:19.640001+00:00"
+          "identity": "1235:4:8",
+          "at": "2026-12-06T00:51:24.160949+00:00"
         }
       ],
       "retry_after": "2026-12-06T00:48:19.640001+00:00"
