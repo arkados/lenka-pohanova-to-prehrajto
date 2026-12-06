@@ -1344777,12 +1344777,6 @@
     },
     "1235:7:12": {
       "episode_key": "kancl:s7:e12",
-      "claim": {
-        "worker_id": "21c1a62233d74953b46c54ec65123a0b-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T02:59:14.078829+00:00",
-        "lease_expires_at": "2026-12-06T08:59:14.078835+00:00"
-      },
       "source": {
         "source_id": "34886817",
         "source_url": "https://sdilej.cz/34886817/kancl-s07e12-cz-dabing.mkv",
@@ -1344806,7 +1344800,18 @@
         },
         "display_name": "The Office S07E12 Ultimatum 1080p CZ Dabing",
         "prepared_at": "2026-12-06T02:59:34.469605+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886817:https://sdilej.cz/34886817/kancl-s07e12-cz-dabing.mkv",
+        "at": "2026-12-06T03:00:01.398409+00:00",
+        "retry_after": "2026-12-06T09:00:01.398409+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T03:00:01.398456+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1344814,7 +1344819,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T02:59:49.607373+00:00",
+  "updated_at": "2026-12-06T03:00:01.398462+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1346586,8 +1346591,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:7:6",
-          "at": "2026-12-06T02:42:57.931856+00:00"
+          "identity": "1235:7:12",
+          "at": "2026-12-06T03:00:01.398409+00:00"
         }
       ],
       "retry_after": "2026-12-06T02:11:24.096396+00:00"
