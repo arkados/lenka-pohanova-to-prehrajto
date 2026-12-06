@@ -1371110,12 +1371110,6 @@
     },
     "120:1:4": {
       "episode_key": "řím:s1:e4",
-      "claim": {
-        "worker_id": "2b01f6f31bb04b87912a80c28e216cbf-worker-0",
-        "run_id": "47653890785",
-        "claimed_at": "2026-12-06T15:25:19.112964+00:00",
-        "lease_expires_at": "2026-12-06T21:25:19.112980+00:00"
-      },
       "source": {
         "source_id": "32919634",
         "source_url": "https://sdilej.cz/32919634/rim-s01e04-cz-dabing.mkv",
@@ -1371139,7 +1371133,18 @@
         },
         "display_name": "Rome S01E04 Stealing From Saturn 1080p CZ Dabing",
         "prepared_at": "2026-12-06T15:25:28.891331+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32919634:https://sdilej.cz/32919634/rim-s01e04-cz-dabing.mkv",
+        "at": "2026-12-06T15:25:43.942875+00:00",
+        "retry_after": "2026-12-06T21:25:43.942875+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T15:25:43.942917+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1371147,7 +1371152,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T15:25:36.500577+00:00",
+  "updated_at": "2026-12-06T15:25:43.942922+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1372960,6 +1372965,10 @@
         {
           "identity": "120:1:1",
           "at": "2026-12-06T15:21:03.179486+00:00"
+        },
+        {
+          "identity": "120:1:4",
+          "at": "2026-12-06T15:25:43.942875+00:00"
         }
       ]
     }
