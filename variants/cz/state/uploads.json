@@ -1387519,12 +1387519,6 @@
     },
     "1003:4:7": {
       "episode_key": "yellowstone:s4:e7",
-      "claim": {
-        "worker_id": "e78a3c9ed6d44ed98d2b9e784c80fb01-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T23:06:46.442140+00:00",
-        "lease_expires_at": "2026-12-07T05:06:46.442144+00:00"
-      },
       "source": {
         "source_id": "32827026",
         "source_url": "https://sdilej.cz/32827026/yellowstone-s04e07-cz-dabing.mkv",
@@ -1387548,7 +1387542,18 @@
         },
         "display_name": "Yellowstone S04E07 Keep the Wolves Close 1080p CZ Dabing",
         "prepared_at": "2026-12-06T23:06:54.193779+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32827026:https://sdilej.cz/32827026/yellowstone-s04e07-cz-dabing.mkv",
+        "at": "2026-12-06T23:07:02.710760+00:00",
+        "retry_after": "2026-12-07T05:07:02.710760+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T23:07:02.710795+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1387556,7 +1387561,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T23:06:54.193795+00:00",
+  "updated_at": "2026-12-06T23:07:02.710799+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1389390,6 +1389395,14 @@
         }
       ],
       "retry_after": "2026-12-06T22:35:18.003372+00:00"
+    },
+    "1003": {
+      "recent_failures": [
+        {
+          "identity": "1003:4:7",
+          "at": "2026-12-06T23:07:02.710760+00:00"
+        }
+      ]
     }
   }
 }
