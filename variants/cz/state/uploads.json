@@ -1371348,12 +1371348,6 @@
     },
     "120:1:8": {
       "episode_key": "řím:s1:e8",
-      "claim": {
-        "worker_id": "fb69530babbf4387a1021ff8064a4e02-worker-0",
-        "run_id": "47653890785",
-        "claimed_at": "2026-12-06T15:36:01.503018+00:00",
-        "lease_expires_at": "2026-12-06T21:36:01.503026+00:00"
-      },
       "source": {
         "source_id": "32919658",
         "source_url": "https://sdilej.cz/32919658/rim-s01e08-cz-dabing.mkv",
@@ -1371377,7 +1371371,18 @@
         },
         "display_name": "Rome S01E08 Caesarion 1080p CZ Dabing",
         "prepared_at": "2026-12-06T15:36:09.967382+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32919658:https://sdilej.cz/32919658/rim-s01e08-cz-dabing.mkv",
+        "at": "2026-12-06T15:36:18.884655+00:00",
+        "retry_after": "2026-12-06T21:36:18.884655+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T15:36:18.884697+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1371385,7 +1371390,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T15:36:09.967400+00:00",
+  "updated_at": "2026-12-06T15:36:18.884701+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1373196,12 +1373201,8 @@
     "120": {
       "recent_failures": [
         {
-          "identity": "120:1:4",
-          "at": "2026-12-06T15:25:43.942875+00:00"
-        },
-        {
-          "identity": "120:1:6",
-          "at": "2026-12-06T15:27:15.220416+00:00"
+          "identity": "120:1:8",
+          "at": "2026-12-06T15:36:18.884655+00:00"
         }
       ]
     }
