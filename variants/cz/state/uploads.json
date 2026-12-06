@@ -1384230,12 +1384230,6 @@
     },
     "1078:3:12": {
       "episode_key": "dům z karet:s3:e12",
-      "claim": {
-        "worker_id": "b9be542858384cb38adc48b484184476-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T21:38:25.254322+00:00",
-        "lease_expires_at": "2026-12-07T03:38:25.254331+00:00"
-      },
       "source": {
         "source_id": "31857251",
         "source_url": "https://sdilej.cz/31857251/dum-z-karet-s03e12-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1384259,7 +1384253,18 @@
         },
         "display_name": "House of Cards S03E12 Chapter 38 1080p CZ Dabing",
         "prepared_at": "2026-12-06T21:38:41.043115+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31857251:https://sdilej.cz/31857251/dum-z-karet-s03e12-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T21:39:05.053572+00:00",
+        "retry_after": "2026-12-07T03:39:05.053572+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T21:39:05.053611+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1384267,7 +1384272,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T21:38:56.867083+00:00",
+  "updated_at": "2026-12-06T21:39:05.053615+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1386102,6 +1386107,10 @@
         {
           "identity": "1078:3:8",
           "at": "2026-12-06T21:35:28.740309+00:00"
+        },
+        {
+          "identity": "1078:3:12",
+          "at": "2026-12-06T21:39:05.053572+00:00"
         }
       ],
       "retry_after": "2026-12-06T20:29:40.740053+00:00"
