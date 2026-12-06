@@ -1345729,12 +1345729,6 @@
     },
     "1235:8:7": {
       "episode_key": "kancl:s8:e7",
-      "claim": {
-        "worker_id": "a19e8c09af364e058e54d5a4e07a52b1-worker-0",
-        "run_id": "47585529852",
-        "claimed_at": "2026-12-06T03:19:17.273745+00:00",
-        "lease_expires_at": "2026-12-06T09:19:17.273752+00:00"
-      },
       "source": {
         "source_id": "34886900",
         "source_url": "https://sdilej.cz/34886900/kancl-s08e07-cz-dabing.mkv",
@@ -1345758,7 +1345752,18 @@
         },
         "display_name": "The Office S08E07 Pam's Replacement 1080p CZ Dabing",
         "prepared_at": "2026-12-06T03:19:32.959962+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886900:https://sdilej.cz/34886900/kancl-s08e07-cz-dabing.mkv",
+        "at": "2026-12-06T03:19:48.321103+00:00",
+        "retry_after": "2026-12-06T09:19:48.321103+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T03:19:48.321144+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1345766,7 +1345771,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T03:19:40.426065+00:00",
+  "updated_at": "2026-12-06T03:19:48.321148+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1347538,8 +1347543,8 @@
     "1235": {
       "recent_failures": [
         {
-          "identity": "1235:7:23",
-          "at": "2026-12-06T03:11:23.923393+00:00"
+          "identity": "1235:8:7",
+          "at": "2026-12-06T03:19:48.321103+00:00"
         }
       ],
       "retry_after": "2026-12-06T02:11:24.096396+00:00"
