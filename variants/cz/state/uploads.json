@@ -1389234,12 +1389234,6 @@
     },
     "607:1:7": {
       "episode_key": "koruna:s1:e7",
-      "claim": {
-        "worker_id": "39da39233a9d4066ad88851b9a872efd-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T23:49:14.347316+00:00",
-        "lease_expires_at": "2026-12-07T05:49:14.347325+00:00"
-      },
       "source": {
         "source_id": "33409556",
         "source_url": "https://sdilej.cz/33409556/the-crown-s01e07-cz-dabing.mkv",
@@ -1389263,7 +1389257,18 @@
         },
         "display_name": "The Crown S01E07 Scientia Potentia Est 1080p CZ Dabing",
         "prepared_at": "2026-12-06T23:49:30.999304+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33409556:https://sdilej.cz/33409556/the-crown-s01e07-cz-dabing.mkv",
+        "at": "2026-12-06T23:49:46.989844+00:00",
+        "retry_after": "2026-12-07T05:49:46.989844+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T23:49:46.989890+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1389271,7 +1389276,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T23:49:39.332381+00:00",
+  "updated_at": "2026-12-06T23:49:46.989895+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1391117,16 +1391122,8 @@
     "607": {
       "recent_failures": [
         {
-          "identity": "607:1:1",
-          "at": "2026-12-06T23:35:36.355937+00:00"
-        },
-        {
-          "identity": "607:1:4",
-          "at": "2026-12-06T23:36:35.501348+00:00"
-        },
-        {
-          "identity": "607:1:6",
-          "at": "2026-12-06T23:38:07.800678+00:00"
+          "identity": "607:1:7",
+          "at": "2026-12-06T23:49:46.989844+00:00"
         }
       ],
       "retry_after": "2026-12-06T23:48:07.800678+00:00"
