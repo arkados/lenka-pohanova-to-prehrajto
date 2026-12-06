@@ -1342610,12 +1342610,6 @@
     },
     "1235:5:26": {
       "episode_key": "kancl:s5:e26",
-      "claim": {
-        "worker_id": "5373c1d83f0749d09a3d714b7c48f112-worker-0",
-        "run_id": "47579764481",
-        "claimed_at": "2026-12-06T01:43:32.848976+00:00",
-        "lease_expires_at": "2026-12-06T07:43:32.848982+00:00"
-      },
       "source": {
         "source_id": "34886702",
         "source_url": "https://sdilej.cz/34886702/kancl-s05e26-cz-dabing.mkv",
@@ -1342639,7 +1342633,18 @@
         },
         "display_name": "The Office S05E26 Company Picnic 1080p CZ Dabing",
         "prepared_at": "2026-12-06T01:43:41.940487+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34886702:https://sdilej.cz/34886702/kancl-s05e26-cz-dabing.mkv",
+        "at": "2026-12-06T01:43:57.750619+00:00",
+        "retry_after": "2026-12-06T07:43:57.750619+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T01:43:57.750658+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1342647,7 +1342652,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T01:43:49.790237+00:00",
+  "updated_at": "2026-12-06T01:43:57.750662+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1344421,6 +1344426,10 @@
         {
           "identity": "1235:5:23",
           "at": "2026-12-06T01:41:29.673090+00:00"
+        },
+        {
+          "identity": "1235:5:26",
+          "at": "2026-12-06T01:43:57.750619+00:00"
         }
       ],
       "retry_after": "2026-12-06T01:24:20.151423+00:00"
