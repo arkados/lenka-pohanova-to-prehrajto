@@ -1383540,12 +1383540,6 @@
     },
     "1078:2:13": {
       "episode_key": "dům z karet:s2:e13",
-      "claim": {
-        "worker_id": "83fd81c1d2844f29b5e653d2835ad9a8-worker-0",
-        "run_id": "47677119457",
-        "claimed_at": "2026-12-06T21:17:37.614859+00:00",
-        "lease_expires_at": "2026-12-07T03:17:37.614868+00:00"
-      },
       "source": {
         "source_id": "31849116",
         "source_url": "https://sdilej.cz/31849116/dum-z-karet-s02e13-cz-dabing-1080p-full-hd-house-of-cards.mkv",
@@ -1383569,7 +1383563,18 @@
         },
         "display_name": "House of Cards S02E13 Chapter 26 1080p CZ Dabing",
         "prepared_at": "2026-12-06T21:17:57.253920+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31849116:https://sdilej.cz/31849116/dum-z-karet-s02e13-cz-dabing-1080p-full-hd-house-of-cards.mkv",
+        "at": "2026-12-06T21:18:12.051382+00:00",
+        "retry_after": "2026-12-07T03:18:12.051382+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T21:18:12.051430+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1383577,7 +1383582,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T21:18:04.676355+00:00",
+  "updated_at": "2026-12-06T21:18:12.051435+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1385406,16 +1385411,8 @@
     "1078": {
       "recent_failures": [
         {
-          "identity": "1078:2:8",
-          "at": "2026-12-06T20:16:32.235577+00:00"
-        },
-        {
-          "identity": "1078:2:10",
-          "at": "2026-12-06T20:18:01.000014+00:00"
-        },
-        {
-          "identity": "1078:2:12",
-          "at": "2026-12-06T20:19:40.740053+00:00"
+          "identity": "1078:2:13",
+          "at": "2026-12-06T21:18:12.051382+00:00"
         }
       ],
       "retry_after": "2026-12-06T20:29:40.740053+00:00"
