@@ -1371437,12 +1371437,6 @@
     },
     "120:1:10": {
       "episode_key": "řím:s1:e10",
-      "claim": {
-        "worker_id": "7f9ce014bba644349e7a77f50c38c9b2-worker-0",
-        "run_id": "47653890785",
-        "claimed_at": "2026-12-06T15:40:06.580706+00:00",
-        "lease_expires_at": "2026-12-06T21:40:06.580711+00:00"
-      },
       "source": {
         "source_id": "32919670",
         "source_url": "https://sdilej.cz/32919670/rim-s01e10-cz-dabing.mkv",
@@ -1371466,7 +1371460,18 @@
         },
         "display_name": "Rome S01E10 Triumph 1080p CZ Dabing",
         "prepared_at": "2026-12-06T15:40:13.891685+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32919670:https://sdilej.cz/32919670/rim-s01e10-cz-dabing.mkv",
+        "at": "2026-12-06T15:40:22.783349+00:00",
+        "retry_after": "2026-12-06T21:40:22.783349+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T15:40:22.783401+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1371474,7 +1371479,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T15:40:13.891701+00:00",
+  "updated_at": "2026-12-06T15:40:22.783406+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1373287,6 +1373292,10 @@
         {
           "identity": "120:1:8",
           "at": "2026-12-06T15:36:18.884655+00:00"
+        },
+        {
+          "identity": "120:1:10",
+          "at": "2026-12-06T15:40:22.783349+00:00"
         }
       ]
     }
