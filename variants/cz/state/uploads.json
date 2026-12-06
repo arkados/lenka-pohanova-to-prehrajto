@@ -1361220,12 +1361220,6 @@
     },
     "918:1:7": {
       "episode_key": "dr. house:s1:e7",
-      "claim": {
-        "worker_id": "b1191f893e02446c9dc337a62be52938-worker-0",
-        "run_id": "47634424730",
-        "claimed_at": "2026-12-06T11:07:49.073984+00:00",
-        "lease_expires_at": "2026-12-06T17:07:49.073995+00:00"
-      },
       "source": {
         "source_id": "35083967",
         "source_url": "https://sdilej.cz/35083967/dr.-house-s01e07-vernost-cz-dabing.mkv",
@@ -1361249,7 +1361243,18 @@
         },
         "display_name": "House S01E07 Fidelity 1080p CZ Dabing",
         "prepared_at": "2026-12-06T11:07:56.946948+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35083967:https://sdilej.cz/35083967/dr.-house-s01e07-vernost-cz-dabing.mkv",
+        "at": "2026-12-06T11:08:06.479352+00:00",
+        "retry_after": "2026-12-06T17:08:06.479352+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T11:08:06.479392+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1361257,7 +1361262,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T11:07:56.946965+00:00",
+  "updated_at": "2026-12-06T11:08:06.479397+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1363052,8 +1363057,8 @@
     "918": {
       "recent_failures": [
         {
-          "identity": "918:1:2",
-          "at": "2026-12-06T10:59:37.289529+00:00"
+          "identity": "918:1:7",
+          "at": "2026-12-06T11:08:06.479352+00:00"
         }
       ]
     }
