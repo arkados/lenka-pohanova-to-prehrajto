@@ -1370957,12 +1370957,6 @@
     },
     "120:1:1": {
       "episode_key": "řím:s1:e1",
-      "claim": {
-        "worker_id": "164f9013a12e4968a68945b850edaa58-worker-0",
-        "run_id": "47653890785",
-        "claimed_at": "2026-12-06T15:20:27.750801+00:00",
-        "lease_expires_at": "2026-12-06T21:20:27.750808+00:00"
-      },
       "source": {
         "source_id": "32919619",
         "source_url": "https://sdilej.cz/32919619/rim-s01e01-cz-dabing.mkv",
@@ -1370986,7 +1370980,18 @@
         },
         "display_name": "Rome S01E01 The Stolen Eagle 1080p CZ Dabing",
         "prepared_at": "2026-12-06T15:20:39.116043+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32919619:https://sdilej.cz/32919619/rim-s01e01-cz-dabing.mkv",
+        "at": "2026-12-06T15:21:03.179486+00:00",
+        "retry_after": "2026-12-06T21:21:03.179486+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-06T15:21:03.179518+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "120:1:2": {
       "episode_key": "řím:s1:e2",
@@ -1371027,7 +1371032,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-06T15:20:55.710224+00:00",
+  "updated_at": "2026-12-06T15:21:03.179522+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1372832,6 +1372837,14 @@
         {
           "identity": "918:4:7",
           "at": "2026-12-06T12:45:45.775808+00:00"
+        }
+      ]
+    },
+    "120": {
+      "recent_failures": [
+        {
+          "identity": "120:1:1",
+          "at": "2026-12-06T15:21:03.179486+00:00"
         }
       ]
     }
