@@ -1404553,12 +1404553,6 @@
     },
     "121:3:1": {
       "episode_key": "banda:s3:e1",
-      "claim": {
-        "worker_id": "f805169474be445a8f1b89ca9dd9a054-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T13:35:22.739769+00:00",
-        "lease_expires_at": "2026-12-07T19:35:22.739777+00:00"
-      },
       "source": {
         "source_id": "33222545",
         "source_url": "https://sdilej.cz/33222545/the-boys-s03e01-cz-dabing-ultra-hd.mkv",
@@ -1404582,7 +1404576,18 @@
         },
         "display_name": "The Boys S03E01 Payback 4K CZ Dabing",
         "prepared_at": "2026-12-07T13:35:33.602688+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222545:https://sdilej.cz/33222545/the-boys-s03e01-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T13:35:43.256093+00:00",
+        "retry_after": "2026-12-07T19:35:43.256093+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T13:35:43.256156+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1404590,7 +1404595,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T13:35:33.602708+00:00",
+  "updated_at": "2026-12-07T13:35:43.256161+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1406472,9 +1406477,13 @@
         {
           "identity": "121:2:8",
           "at": "2026-12-07T13:35:13.418812+00:00"
+        },
+        {
+          "identity": "121:3:1",
+          "at": "2026-12-07T13:35:43.256093+00:00"
         }
       ],
-      "retry_after": "2026-12-07T13:28:19.665823+00:00"
+      "retry_after": "2026-12-07T13:45:43.256093+00:00"
     }
   }
 }
