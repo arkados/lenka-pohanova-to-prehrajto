@@ -1401631,12 +1401631,6 @@
     },
     "1105:3:2": {
       "episode_key": "gomora:s3:e2",
-      "claim": {
-        "worker_id": "8f3bf51f9e6d443a86cecd0335f480f5-worker-0",
-        "run_id": "47774296117",
-        "claimed_at": "2026-12-07T10:54:42.207478+00:00",
-        "lease_expires_at": "2026-12-07T16:54:42.207481+00:00"
-      },
       "source": {
         "source_id": "31033639",
         "source_url": "https://sdilej.cz/31033639/gomora-03x02.mp4",
@@ -1401661,22 +1401655,29 @@
         "display_name": "Gomorra - La serie S03E02 Hasta la muerte 720p CZ Dabing",
         "prepared_at": "2026-12-07T10:54:50.188175+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31821080",
-        "size_bytes": 758089024
-      },
-      "transfer_receipt": {
-        "target_video_id": "31821080",
-        "size_bytes": 758089024,
-        "source_bytes_read": 758089024,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31821080",
         "source_bytes_read": 758089024,
         "elapsed_seconds": 369.784,
         "finished_at": "2026-12-07T11:01:33.256232+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31821080",
+          "size_bytes": 758089024,
+          "source_bytes_read": 758089024,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31033639",
+        "source_url": "https://sdilej.cz/31033639/gomora-03x02.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31821080",
+        "display_name": "Gomorra - La serie S03E02 Hasta la muerte 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T11:01:43.214132+00:00"
       }
     },
     "1105:3:3": {
@@ -1401759,7 +1401760,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T11:01:33.256257+00:00",
+  "updated_at": "2026-12-07T11:01:43.214151+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
