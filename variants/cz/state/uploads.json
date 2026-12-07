@@ -1413076,12 +1413076,6 @@
     },
     "568:4:6": {
       "episode_key": "hříšníci:s4:e6",
-      "claim": {
-        "worker_id": "04fb8e9ad4a0497c9977d3035685ef83-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:15:42.876386+00:00",
-        "lease_expires_at": "2026-12-08T03:15:42.876392+00:00"
-      },
       "source": {
         "source_id": "32939394",
         "source_url": "https://sdilej.cz/32939394/hrisnici-s04e06-cz-dabing-1080p-full-hd.mkv",
@@ -1413105,7 +1413099,18 @@
         },
         "display_name": "Shameless S04E06 Iron City 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:16:03.557533+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32939394:https://sdilej.cz/32939394/hrisnici-s04e06-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:16:28.276653+00:00",
+        "retry_after": "2026-12-08T03:16:28.276653+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:16:28.276699+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1413113,7 +1413118,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:16:14.166499+00:00",
+  "updated_at": "2026-12-07T21:16:28.276704+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1414998,16 +1415003,8 @@
     "568": {
       "recent_failures": [
         {
-          "identity": "568:4:1",
-          "at": "2026-12-07T21:00:20.695676+00:00"
-        },
-        {
-          "identity": "568:4:2",
-          "at": "2026-12-07T21:00:50.206143+00:00"
-        },
-        {
-          "identity": "568:4:5",
-          "at": "2026-12-07T21:03:59.597870+00:00"
+          "identity": "568:4:6",
+          "at": "2026-12-07T21:16:28.276653+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:13:59.597870+00:00"
