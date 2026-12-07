@@ -1400597,12 +1400597,6 @@
     },
     "1199:2:4": {
       "episode_key": "sherlock holmes:s2:e4",
-      "claim": {
-        "worker_id": "e54dc5c55416415e915f7aa85733fa04-worker-0",
-        "run_id": "47774296117",
-        "claimed_at": "2026-12-07T09:44:13.448023+00:00",
-        "lease_expires_at": "2026-12-07T15:44:13.448028+00:00"
-      },
       "source": {
         "source_id": "6225047",
         "source_url": "https://sdilej.cz/6225047/sherlock-holmes-s02e04-cz-dabing-by-led.avi",
@@ -1400627,22 +1400621,29 @@
         "display_name": "Sherlock Holmes S02E04 The Resident Patient SD CZ Dabing",
         "prepared_at": "2026-12-07T09:44:21.402593+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31819409",
-        "size_bytes": 526221816
-      },
-      "transfer_receipt": {
-        "target_video_id": "31819409",
-        "size_bytes": 526221816,
-        "source_bytes_read": 526221816,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31819409",
         "source_bytes_read": 526221816,
         "elapsed_seconds": 139.494,
         "finished_at": "2026-12-07T09:47:09.260432+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31819409",
+          "size_bytes": 526221816,
+          "source_bytes_read": 526221816,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "6225047",
+        "source_url": "https://sdilej.cz/6225047/sherlock-holmes-s02e04-cz-dabing-by-led.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31819409",
+        "display_name": "Sherlock Holmes S02E04 The Resident Patient SD CZ Dabing",
+        "uploaded_at": "2026-12-07T09:47:18.324205+00:00"
       }
     },
     "1105:1:1": {
@@ -1400688,7 +1400689,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T09:47:09.260453+00:00",
+  "updated_at": "2026-12-07T09:47:18.324220+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
