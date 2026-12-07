@@ -1403992,12 +1403992,6 @@
     },
     "121:2:2": {
       "episode_key": "banda:s2:e2",
-      "claim": {
-        "worker_id": "f239b306dce94572b4dc8ddcdd227e38-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T13:16:53.386024+00:00",
-        "lease_expires_at": "2026-12-07T19:16:53.386031+00:00"
-      },
       "source": {
         "source_id": "33222363",
         "source_url": "https://sdilej.cz/33222363/the-boys-s02e02-cz-dabing-ultra-hd.mkv",
@@ -1404021,7 +1404015,18 @@
         },
         "display_name": "The Boys S02E02 Proper Preparation and Planning 4K CZ Dabing",
         "prepared_at": "2026-12-07T13:17:02.331197+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222363:https://sdilej.cz/33222363/the-boys-s02e02-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T13:17:12.653251+00:00",
+        "retry_after": "2026-12-07T19:17:12.653251+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T13:17:12.653313+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1404029,7 +1404034,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T13:17:02.331214+00:00",
+  "updated_at": "2026-12-07T13:17:12.653318+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1405901,16 +1405906,8 @@
     "121": {
       "recent_failures": [
         {
-          "identity": "121:1:7",
-          "at": "2026-12-07T13:04:46.865942+00:00"
-        },
-        {
-          "identity": "121:1:8",
-          "at": "2026-12-07T13:05:57.161330+00:00"
-        },
-        {
-          "identity": "121:2:1",
-          "at": "2026-12-07T13:06:16.457194+00:00"
+          "identity": "121:2:2",
+          "at": "2026-12-07T13:17:12.653251+00:00"
         }
       ],
       "retry_after": "2026-12-07T13:16:16.457194+00:00"
