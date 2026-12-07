@@ -1414464,12 +1414464,6 @@
     },
     "568:5:3": {
       "episode_key": "hříšníci:s5:e3",
-      "claim": {
-        "worker_id": "9cf6da29a5ad4ccf90e78ab30e92697d-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:43:54.793154+00:00",
-        "lease_expires_at": "2026-12-08T03:43:54.793163+00:00"
-      },
       "source": {
         "source_id": "32941424",
         "source_url": "https://sdilej.cz/32941424/hrisnici-s05e03-cz-dabing-1080p-full-hd.mkv",
@@ -1414493,7 +1414487,18 @@
         },
         "display_name": "Shameless S05E03 The Two Lisas 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:44:14.079355+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32941424:https://sdilej.cz/32941424/hrisnici-s05e03-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:44:40.190116+00:00",
+        "retry_after": "2026-12-08T03:44:40.190116+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:44:40.190159+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1414501,7 +1414506,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:44:23.548415+00:00",
+  "updated_at": "2026-12-07T21:44:40.190164+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1416394,16 +1416399,8 @@
     "568": {
       "recent_failures": [
         {
-          "identity": "568:4:10",
-          "at": "2026-12-07T21:29:51.726690+00:00"
-        },
-        {
-          "identity": "568:4:11",
-          "at": "2026-12-07T21:30:29.380591+00:00"
-        },
-        {
-          "identity": "568:5:2",
-          "at": "2026-12-07T21:32:59.374744+00:00"
+          "identity": "568:5:3",
+          "at": "2026-12-07T21:44:40.190116+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:42:59.374744+00:00"
