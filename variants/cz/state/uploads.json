@@ -1397649,12 +1397649,6 @@
     },
     "1201:3:2": {
       "episode_key": "newsroom:s3:e2",
-      "claim": {
-        "worker_id": "6a9bc1afd51e46678851f491c1216adf-worker-0",
-        "run_id": "47746272192",
-        "claimed_at": "2026-12-07T04:42:57.701602+00:00",
-        "lease_expires_at": "2026-12-07T10:42:57.701611+00:00"
-      },
       "source": {
         "source_id": "30317515",
         "source_url": "https://sdilej.cz/30317515/newsroom-s03e02-czdab.mp4",
@@ -1397679,22 +1397673,29 @@
         "display_name": "The Newsroom S03E02 Run SD CZ Dabing",
         "prepared_at": "2026-12-07T04:43:05.384825+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31811394",
-        "size_bytes": 1036826039
-      },
-      "transfer_receipt": {
-        "target_video_id": "31811394",
-        "size_bytes": 1036826039,
-        "source_bytes_read": 1036826039,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31811394",
         "source_bytes_read": 1036826039,
         "elapsed_seconds": 590.937,
         "finished_at": "2026-12-07T04:53:29.384195+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31811394",
+          "size_bytes": 1036826039,
+          "source_bytes_read": 1036826039,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30317515",
+        "source_url": "https://sdilej.cz/30317515/newsroom-s03e02-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31811394",
+        "display_name": "The Newsroom S03E02 Run SD CZ Dabing",
+        "uploaded_at": "2026-12-07T04:53:40.038812+00:00"
       }
     },
     "1201:3:3": {
@@ -1397777,7 +1397778,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T04:53:29.384214+00:00",
+  "updated_at": "2026-12-07T04:53:40.038832+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
