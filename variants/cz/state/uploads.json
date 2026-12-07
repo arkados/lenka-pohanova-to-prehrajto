@@ -1394251,12 +1394251,6 @@
     },
     "2039:5:5": {
       "episode_key": "archer:s5:e5",
-      "claim": {
-        "worker_id": "02246b768b8448089ef066c2f2fb201e-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T02:02:45.707995+00:00",
-        "lease_expires_at": "2026-12-07T08:02:45.708000+00:00"
-      },
       "source": {
         "source_id": "35002399",
         "source_url": "https://sdilej.cz/35002399/archer-s05e05-054-2014-hd-cz-dab-s-.mp4",
@@ -1394281,22 +1394275,29 @@
         "display_name": "Archer S05E05 Southbound and Down 720p CZ Dabing",
         "prepared_at": "2026-12-07T02:02:54.116859+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31806993",
-        "size_bytes": 440608067
-      },
-      "transfer_receipt": {
-        "target_video_id": "31806993",
-        "size_bytes": 440608067,
-        "source_bytes_read": 440608067,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31806993",
         "source_bytes_read": 440608067,
         "elapsed_seconds": 67.172,
         "finished_at": "2026-12-07T02:04:31.399734+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31806993",
+          "size_bytes": 440608067,
+          "source_bytes_read": 440608067,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35002399",
+        "source_url": "https://sdilej.cz/35002399/archer-s05e05-054-2014-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31806993",
+        "display_name": "Archer S05E05 Southbound and Down 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T02:04:44.214711+00:00"
       }
     }
   },
@@ -1394305,7 +1394306,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T02:04:31.399751+00:00",
+  "updated_at": "2026-12-07T02:04:44.214727+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
