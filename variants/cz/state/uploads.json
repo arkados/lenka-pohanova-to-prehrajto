@@ -1407156,12 +1407156,6 @@
     },
     "8:3:9": {
       "episode_key": "vikingové:s3:e9",
-      "claim": {
-        "worker_id": "8da27ac50fae4eb28748186eee3cf54c-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T18:04:12.200912+00:00",
-        "lease_expires_at": "2026-12-08T00:04:12.200920+00:00"
-      },
       "source": {
         "source_id": "12683162",
         "source_url": "https://sdilej.cz/12683162/vikings.s03e09.1080p.10bit.bluray.ac3.x265.hevc-mzabi-czaudio-.mkv",
@@ -1407186,22 +1407180,29 @@
         "display_name": "Vikings S03E09 Breaking Point 1080p CZ Dabing",
         "prepared_at": "2026-12-07T18:04:20.642475+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31833145",
-        "size_bytes": 738117735
-      },
-      "transfer_receipt": {
-        "target_video_id": "31833145",
-        "size_bytes": 738117735,
-        "source_bytes_read": 738117735,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31833145",
         "source_bytes_read": 738117735,
         "elapsed_seconds": 108.715,
         "finished_at": "2026-12-07T18:06:45.557807+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31833145",
+          "size_bytes": 738117735,
+          "source_bytes_read": 738117735,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12683162",
+        "source_url": "https://sdilej.cz/12683162/vikings.s03e09.1080p.10bit.bluray.ac3.x265.hevc-mzabi-czaudio-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31833145",
+        "display_name": "Vikings S03E09 Breaking Point 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T18:06:56.536833+00:00"
       }
     }
   },
@@ -1407210,7 +1407211,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T18:06:45.557828+00:00",
+  "updated_at": "2026-12-07T18:06:56.536852+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
