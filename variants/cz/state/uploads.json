@@ -1393398,12 +1393398,6 @@
     },
     "2039:3:10": {
       "episode_key": "archer:s3:e10",
-      "claim": {
-        "worker_id": "0d0419081f644d8897ade74b5aeb3fa9-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T01:41:47.296365+00:00",
-        "lease_expires_at": "2026-12-07T07:41:47.296371+00:00"
-      },
       "source": {
         "source_id": "35002226",
         "source_url": "https://sdilej.cz/35002226/archer-s03e10-033-2011-hd-cz-dab-s-.mp4",
@@ -1393428,22 +1393422,29 @@
         "display_name": "Archer S03E10 Space Race (2) 720p CZ Dabing",
         "prepared_at": "2026-12-07T01:42:05.623186+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31806439",
-        "size_bytes": 433425871
-      },
-      "transfer_receipt": {
-        "target_video_id": "31806439",
-        "size_bytes": 433425871,
-        "source_bytes_read": 433425871,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31806439",
         "source_bytes_read": 433425871,
         "elapsed_seconds": 53.25,
         "finished_at": "2026-12-07T01:44:01.358563+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31806439",
+          "size_bytes": 433425871,
+          "source_bytes_read": 433425871,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35002226",
+        "source_url": "https://sdilej.cz/35002226/archer-s03e10-033-2011-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31806439",
+        "display_name": "Archer S03E10 Space Race (2) 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T01:44:18.860172+00:00"
       }
     },
     "2039:4:2": {
@@ -1393489,7 +1393490,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T01:44:01.358580+00:00",
+  "updated_at": "2026-12-07T01:44:18.860188+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
