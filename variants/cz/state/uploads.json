@@ -1397190,12 +1397190,6 @@
     },
     "1201:2:2": {
       "episode_key": "newsroom:s2:e2",
-      "claim": {
-        "worker_id": "1612c7e49db14ce58e158e3b8035f2b4-worker-0",
-        "run_id": "47746272192",
-        "claimed_at": "2026-12-07T04:21:02.547689+00:00",
-        "lease_expires_at": "2026-12-07T10:21:02.547696+00:00"
-      },
       "source": {
         "source_id": "33674393",
         "source_url": "https://sdilej.cz/33674393/newsroom-s02e02-czdab.mp4",
@@ -1397220,22 +1397214,29 @@
         "display_name": "The Newsroom S02E02 The Genoa Tip SD CZ Dabing",
         "prepared_at": "2026-12-07T04:21:10.107472+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31810859",
-        "size_bytes": 617603051
-      },
-      "transfer_receipt": {
-        "target_video_id": "31810859",
-        "size_bytes": 617603051,
-        "source_bytes_read": 617603051,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31810859",
         "source_bytes_read": 617603051,
         "elapsed_seconds": 260.798,
         "finished_at": "2026-12-07T04:26:06.265208+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31810859",
+          "size_bytes": 617603051,
+          "source_bytes_read": 617603051,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33674393",
+        "source_url": "https://sdilej.cz/33674393/newsroom-s02e02-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31810859",
+        "display_name": "The Newsroom S02E02 The Genoa Tip SD CZ Dabing",
+        "uploaded_at": "2026-12-07T04:26:21.221448+00:00"
       }
     },
     "1201:2:3": {
@@ -1397277,7 +1397278,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T04:26:13.403760+00:00",
+  "updated_at": "2026-12-07T04:26:21.221466+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
