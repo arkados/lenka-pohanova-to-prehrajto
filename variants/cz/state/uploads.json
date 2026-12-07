@@ -1412462,12 +1412462,6 @@
     },
     "568:4:5": {
       "episode_key": "hříšníci:s4:e5",
-      "claim": {
-        "worker_id": "354cb270dac94bc1a695c34ac482bca9-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:03:32.841910+00:00",
-        "lease_expires_at": "2026-12-08T03:03:32.841918+00:00"
-      },
       "source": {
         "source_id": "32939321",
         "source_url": "https://sdilej.cz/32939321/hrisnici-s04e05-cz-dabing-1080p-full-hd.mkv",
@@ -1412491,7 +1412485,18 @@
         },
         "display_name": "Shameless S04E05 There's the Rub 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:03:41.098743+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32939321:https://sdilej.cz/32939321/hrisnici-s04e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:03:59.597870+00:00",
+        "retry_after": "2026-12-08T03:03:59.597870+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:03:59.597940+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1412499,7 +1412504,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:03:49.765564+00:00",
+  "updated_at": "2026-12-07T21:03:59.597946+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1414390,9 +1414395,13 @@
         {
           "identity": "568:4:2",
           "at": "2026-12-07T21:00:50.206143+00:00"
+        },
+        {
+          "identity": "568:4:5",
+          "at": "2026-12-07T21:03:59.597870+00:00"
         }
       ],
-      "retry_after": "2026-12-07T20:27:18.701405+00:00"
+      "retry_after": "2026-12-07T21:13:59.597870+00:00"
     }
   }
 }
