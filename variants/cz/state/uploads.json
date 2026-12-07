@@ -1415111,12 +1415111,6 @@
     },
     "568:6:6": {
       "episode_key": "hříšníci:s6:e6",
-      "claim": {
-        "worker_id": "68a5678734364965a45f0d169ded8fa8-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T22:00:49.093794+00:00",
-        "lease_expires_at": "2026-12-08T04:00:49.093799+00:00"
-      },
       "source": {
         "source_id": "32942155",
         "source_url": "https://sdilej.cz/32942155/hrisnici-s06e06-cz-dabing-1080p-full-hd.mkv",
@@ -1415140,7 +1415134,18 @@
         },
         "display_name": "Shameless S06E06 NSFW 1080p CZ Dabing",
         "prepared_at": "2026-12-07T22:01:15.325889+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32942155:https://sdilej.cz/32942155/hrisnici-s06e06-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T22:01:44.620676+00:00",
+        "retry_after": "2026-12-08T04:01:44.620676+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T22:01:44.620718+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1415148,7 +1415153,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T22:01:34.031962+00:00",
+  "updated_at": "2026-12-07T22:01:44.620722+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1417043,6 +1417048,10 @@
         {
           "identity": "568:6:5",
           "at": "2026-12-07T22:01:34.031918+00:00"
+        },
+        {
+          "identity": "568:6:6",
+          "at": "2026-12-07T22:01:44.620676+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:42:59.374744+00:00"
