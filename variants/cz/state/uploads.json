@@ -1407105,12 +1407105,6 @@
     },
     "8:3:7": {
       "episode_key": "vikingové:s3:e7",
-      "claim": {
-        "worker_id": "3cb8704b0c5b4fce9e34e40af0fedcd3-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T17:56:50.384115+00:00",
-        "lease_expires_at": "2026-12-07T23:56:50.384122+00:00"
-      },
       "source": {
         "source_id": "33204903",
         "source_url": "https://sdilej.cz/33204903/vikingove-s03e07-pariz.mkv",
@@ -1407135,22 +1407129,29 @@
         "display_name": "Vikings S03E07 Paris 1080p CZ Dabing",
         "prepared_at": "2026-12-07T17:56:59.184059+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31832933",
-        "size_bytes": 936403363
-      },
-      "transfer_receipt": {
-        "target_video_id": "31832933",
-        "size_bytes": 936403363,
-        "source_bytes_read": 936403363,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31832933",
         "source_bytes_read": 936403363,
         "elapsed_seconds": 297.511,
         "finished_at": "2026-12-07T18:02:32.645072+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31832933",
+          "size_bytes": 936403363,
+          "source_bytes_read": 936403363,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33204903",
+        "source_url": "https://sdilej.cz/33204903/vikingove-s03e07-pariz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31832933",
+        "display_name": "Vikings S03E07 Paris 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T18:02:48.909461+00:00"
       }
     }
   },
@@ -1407159,7 +1407160,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T18:02:32.645091+00:00",
+  "updated_at": "2026-12-07T18:02:48.909475+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
