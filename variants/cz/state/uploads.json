@@ -1392262,12 +1392262,6 @@
     },
     "607:5:2": {
       "episode_key": "koruna:s5:e2",
-      "claim": {
-        "worker_id": "3ac7ea734a3b4ce5a7ed63c8a43bbe3c-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T01:01:31.819096+00:00",
-        "lease_expires_at": "2026-12-07T07:01:31.819103+00:00"
-      },
       "source": {
         "source_id": "33412267",
         "source_url": "https://sdilej.cz/33412267/the-crown-s05e02-cz-dabing.mkv",
@@ -1392291,7 +1392285,18 @@
         },
         "display_name": "The Crown S05E02 The System 1080p CZ Dabing",
         "prepared_at": "2026-12-07T01:01:49.350328+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33412267:https://sdilej.cz/33412267/the-crown-s05e02-cz-dabing.mkv",
+        "at": "2026-12-07T01:02:13.531644+00:00",
+        "retry_after": "2026-12-07T07:02:13.531644+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T01:02:13.531681+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "607:5:3": {
       "episode_key": "koruna:s5:e3",
@@ -1392332,7 +1392337,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T01:01:59.950732+00:00",
+  "updated_at": "2026-12-07T01:02:13.531686+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1394180,6 +1394185,10 @@
         {
           "identity": "607:4:9",
           "at": "2026-12-07T00:58:53.039774+00:00"
+        },
+        {
+          "identity": "607:5:2",
+          "at": "2026-12-07T01:02:13.531644+00:00"
         }
       ],
       "retry_after": "2026-12-07T00:54:53.615195+00:00"
