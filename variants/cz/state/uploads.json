@@ -1410248,12 +1410248,6 @@
     },
     "568:1:1": {
       "episode_key": "hříšníci:s1:e1",
-      "claim": {
-        "worker_id": "10286e3d01c74bda8c440e9915c149bd-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T20:03:19.144273+00:00",
-        "lease_expires_at": "2026-12-08T02:03:19.144278+00:00"
-      },
       "source": {
         "source_id": "31769033",
         "source_url": "https://sdilej.cz/31769033/hrisnici-s01e01-fhd-1080p-cz-pilot.mkv",
@@ -1410278,22 +1410272,29 @@
         "display_name": "Shameless S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-07T20:03:37.107855+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31836299",
-        "size_bytes": 684888882
-      },
-      "transfer_receipt": {
-        "target_video_id": "31836299",
-        "size_bytes": 684888882,
-        "source_bytes_read": 684888882,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31836299",
         "source_bytes_read": 684888882,
         "elapsed_seconds": 60.713,
         "finished_at": "2026-12-07T20:05:16.619646+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31836299",
+          "size_bytes": 684888882,
+          "source_bytes_read": 684888882,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31769033",
+        "source_url": "https://sdilej.cz/31769033/hrisnici-s01e01-fhd-1080p-cz-pilot.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31836299",
+        "display_name": "Shameless S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T20:05:26.605097+00:00"
       }
     },
     "568:1:2": {
@@ -1410339,7 +1410340,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T20:05:16.619664+00:00",
+  "updated_at": "2026-12-07T20:05:26.605111+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
