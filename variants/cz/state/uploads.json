@@ -1409045,12 +1409045,6 @@
     },
     "8:5:16": {
       "episode_key": "vikingové:s5:e16",
-      "claim": {
-        "worker_id": "02dee8b38e5d4dbc813a77744cc4cf3e-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T19:24:58.292554+00:00",
-        "lease_expires_at": "2026-12-08T01:24:58.292561+00:00"
-      },
       "source": {
         "source_id": "34958628",
         "source_url": "https://sdilej.cz/34958628/vikingove-s05e16-buddha-cz-dabing.mkv",
@@ -1409074,7 +1409068,18 @@
         },
         "display_name": "Vikings S05E16 The Buddha 1080p CZ Dabing",
         "prepared_at": "2026-12-07T19:25:06.522702+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34958628:https://sdilej.cz/34958628/vikingove-s05e16-buddha-cz-dabing.mkv",
+        "at": "2026-12-07T19:25:16.379903+00:00",
+        "retry_after": "2026-12-08T01:25:16.379903+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T19:25:16.379940+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1409082,7 +1409087,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T19:25:06.522718+00:00",
+  "updated_at": "2026-12-07T19:25:16.379944+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1410959,8 +1410964,8 @@
     "8": {
       "recent_failures": [
         {
-          "identity": "8:5:4",
-          "at": "2026-12-07T19:04:49.107999+00:00"
+          "identity": "8:5:16",
+          "at": "2026-12-07T19:25:16.379903+00:00"
         }
       ]
     }
