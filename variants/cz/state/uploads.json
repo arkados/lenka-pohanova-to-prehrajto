@@ -1392817,12 +1392817,6 @@
     },
     "607:6:2": {
       "episode_key": "koruna:s6:e2",
-      "claim": {
-        "worker_id": "bf0045a0f4fd48f487e047031d106223-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T01:20:46.295612+00:00",
-        "lease_expires_at": "2026-12-07T07:20:46.295620+00:00"
-      },
       "source": {
         "source_id": "34086629",
         "source_url": "https://sdilej.cz/34086629/koruna-s06e02-cz-dabing.mkv",
@@ -1392846,7 +1392840,18 @@
         },
         "display_name": "The Crown S06E02 Two Photographs 1080p CZ Dabing",
         "prepared_at": "2026-12-07T01:21:04.335082+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34086629:https://sdilej.cz/34086629/koruna-s06e02-cz-dabing.mkv",
+        "at": "2026-12-07T01:21:24.825927+00:00",
+        "retry_after": "2026-12-07T07:21:24.825927+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T01:21:24.825967+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1392854,7 +1392859,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T01:21:15.768876+00:00",
+  "updated_at": "2026-12-07T01:21:24.825973+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1394704,12 +1394709,8 @@
     "607": {
       "recent_failures": [
         {
-          "identity": "607:4:9",
-          "at": "2026-12-07T00:58:53.039774+00:00"
-        },
-        {
-          "identity": "607:5:2",
-          "at": "2026-12-07T01:02:13.531644+00:00"
+          "identity": "607:6:2",
+          "at": "2026-12-07T01:21:24.825927+00:00"
         }
       ],
       "retry_after": "2026-12-07T00:54:53.615195+00:00"
