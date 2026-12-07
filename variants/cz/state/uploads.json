@@ -1404629,12 +1404629,6 @@
     },
     "8:2:4": {
       "episode_key": "vikingové:s2:e4",
-      "claim": {
-        "worker_id": "a2943b9fe0604af89e7dfb1f7c6a46d5-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T13:36:21.012947+00:00",
-        "lease_expires_at": "2026-12-07T19:36:21.012956+00:00"
-      },
       "source": {
         "source_id": "34972166",
         "source_url": "https://sdilej.cz/34972166/vikingove-s02e04-cz-dabing.mkv",
@@ -1404658,7 +1404652,18 @@
         },
         "display_name": "Vikings S02E04 Eye for an Eye 1080p CZ Dabing",
         "prepared_at": "2026-12-07T13:36:32.322737+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34972166:https://sdilej.cz/34972166/vikingove-s02e04-cz-dabing.mkv",
+        "at": "2026-12-07T13:36:42.248013+00:00",
+        "retry_after": "2026-12-07T19:36:42.248013+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T13:36:42.248046+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1404666,7 +1404671,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T13:36:32.322759+00:00",
+  "updated_at": "2026-12-07T13:36:42.248050+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1406555,6 +1406560,14 @@
         }
       ],
       "retry_after": "2026-12-07T13:46:11.306018+00:00"
+    },
+    "8": {
+      "recent_failures": [
+        {
+          "identity": "8:2:4",
+          "at": "2026-12-07T13:36:42.248013+00:00"
+        }
+      ]
     }
   }
 }
