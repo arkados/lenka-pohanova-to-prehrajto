@@ -1413939,12 +1413939,6 @@
     },
     "568:5:2": {
       "episode_key": "hříšníci:s5:e2",
-      "claim": {
-        "worker_id": "9229d28d0fe247a5bea97926f0aa40d7-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:32:41.067194+00:00",
-        "lease_expires_at": "2026-12-08T03:32:41.067202+00:00"
-      },
       "source": {
         "source_id": "32940709",
         "source_url": "https://sdilej.cz/32940709/hrisnici-s05e02-cz-dabing-1080p-full-hd.mkv",
@@ -1413968,7 +1413962,18 @@
         },
         "display_name": "Shameless S05E02 I'm the Liver 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:32:49.639152+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32940709:https://sdilej.cz/32940709/hrisnici-s05e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:32:59.374744+00:00",
+        "retry_after": "2026-12-08T03:32:59.374744+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:32:59.374814+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1413976,7 +1413981,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:32:49.639168+00:00",
+  "updated_at": "2026-12-07T21:32:59.374821+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1415867,9 +1415872,13 @@
         {
           "identity": "568:4:11",
           "at": "2026-12-07T21:30:29.380591+00:00"
+        },
+        {
+          "identity": "568:5:2",
+          "at": "2026-12-07T21:32:59.374744+00:00"
         }
       ],
-      "retry_after": "2026-12-07T21:28:00.391529+00:00"
+      "retry_after": "2026-12-07T21:42:59.374744+00:00"
     }
   }
 }
