@@ -1405563,12 +1405563,6 @@
     },
     "8:3:6": {
       "episode_key": "vikingové:s3:e6",
-      "claim": {
-        "worker_id": "e93e9a143c2b4a6cb14a4f569af86864-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T14:09:23.699732+00:00",
-        "lease_expires_at": "2026-12-07T20:09:23.699739+00:00"
-      },
       "source": {
         "source_id": "33204901",
         "source_url": "https://sdilej.cz/33204901/vikingove-s03e06-znovuzrozeni.mkv",
@@ -1405593,22 +1405587,29 @@
         "display_name": "Vikings S03E06 Born Again 1080p CZ Dabing",
         "prepared_at": "2026-12-07T14:09:32.623796+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31826975",
-        "size_bytes": 1008550877
-      },
-      "transfer_receipt": {
-        "target_video_id": "31826975",
-        "size_bytes": 1008550877,
-        "source_bytes_read": 1008550877,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31826975",
         "source_bytes_read": 1008550877,
         "elapsed_seconds": 284.144,
         "finished_at": "2026-12-07T14:14:46.801199+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31826975",
+          "size_bytes": 1008550877,
+          "source_bytes_read": 1008550877,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33204901",
+        "source_url": "https://sdilej.cz/33204901/vikingove-s03e06-znovuzrozeni.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31826975",
+        "display_name": "Vikings S03E06 Born Again 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T14:14:56.722125+00:00"
       }
     }
   },
@@ -1405617,7 +1405618,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T14:14:46.801220+00:00",
+  "updated_at": "2026-12-07T14:14:56.722141+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
