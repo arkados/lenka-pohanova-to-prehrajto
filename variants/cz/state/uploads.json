@@ -1404858,12 +1404858,6 @@
     },
     "121:3:3": {
       "episode_key": "banda:s3:e3",
-      "claim": {
-        "worker_id": "993a424af0e04d20908ae9a3de306259-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T13:50:27.081839+00:00",
-        "lease_expires_at": "2026-12-07T19:50:27.081851+00:00"
-      },
       "source": {
         "source_id": "33222632",
         "source_url": "https://sdilej.cz/33222632/the-boys-s03e03-cz-dabing-ultra-hd.mkv",
@@ -1404887,7 +1404881,18 @@
         },
         "display_name": "The Boys S03E03 Barbary Coast 4K CZ Dabing",
         "prepared_at": "2026-12-07T13:50:37.662024+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222632:https://sdilej.cz/33222632/the-boys-s03e03-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T13:50:46.925457+00:00",
+        "retry_after": "2026-12-07T19:50:46.925457+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T13:50:46.925500+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1404895,7 +1404900,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T13:50:37.662048+00:00",
+  "updated_at": "2026-12-07T13:50:46.925505+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1406767,16 +1406772,8 @@
     "121": {
       "recent_failures": [
         {
-          "identity": "121:2:8",
-          "at": "2026-12-07T13:35:13.418812+00:00"
-        },
-        {
-          "identity": "121:3:1",
-          "at": "2026-12-07T13:35:43.256093+00:00"
-        },
-        {
-          "identity": "121:3:2",
-          "at": "2026-12-07T13:36:11.306018+00:00"
+          "identity": "121:3:3",
+          "at": "2026-12-07T13:50:46.925457+00:00"
         }
       ],
       "retry_after": "2026-12-07T13:46:11.306018+00:00"
