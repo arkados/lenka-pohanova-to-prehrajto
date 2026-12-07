@@ -1402266,12 +1402266,6 @@
     },
     "1105:4:4": {
       "episode_key": "gomora:s4:e4",
-      "claim": {
-        "worker_id": "449ab22ca17142dbbe4df437d22b22b2-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T11:34:40.517553+00:00",
-        "lease_expires_at": "2026-12-07T17:34:40.517560+00:00"
-      },
       "source": {
         "source_id": "12072604",
         "source_url": "https://sdilej.cz/12072604/gomora.04x04.1080i.hdtv.cz.mkv",
@@ -1402296,22 +1402290,29 @@
         "display_name": "Gomorra - La serie S04E04 1080p CZ Dabing",
         "prepared_at": "2026-12-07T11:34:48.757645+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31822048",
-        "size_bytes": 1847048425
-      },
-      "transfer_receipt": {
-        "target_video_id": "31822048",
-        "size_bytes": 1847048425,
-        "source_bytes_read": 1847048425,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31822048",
         "source_bytes_read": 1847048425,
         "elapsed_seconds": 192.366,
         "finished_at": "2026-12-07T11:38:36.341334+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31822048",
+          "size_bytes": 1847048425,
+          "source_bytes_read": 1847048425,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12072604",
+        "source_url": "https://sdilej.cz/12072604/gomora.04x04.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31822048",
+        "display_name": "Gomorra - La serie S04E04 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T11:38:48.673945+00:00"
       }
     }
   },
@@ -1402320,7 +1402321,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T11:38:36.341354+00:00",
+  "updated_at": "2026-12-07T11:38:48.673963+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
