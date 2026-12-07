@@ -1413147,12 +1413147,6 @@
     },
     "568:4:8": {
       "episode_key": "hříšníci:s4:e8",
-      "claim": {
-        "worker_id": "467cf21c60084bc1a682922b261b7c8a-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:16:52.463612+00:00",
-        "lease_expires_at": "2026-12-08T03:16:52.463616+00:00"
-      },
       "source": {
         "source_id": "33102693",
         "source_url": "https://sdilej.cz/33102693/shameless-s04e08-cz-dabing.mkv",
@@ -1413176,7 +1413170,18 @@
         },
         "display_name": "Shameless S04E08 Hope Springs Paternal 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:17:12.148977+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33102693:https://sdilej.cz/33102693/shameless-s04e08-cz-dabing.mkv",
+        "at": "2026-12-07T21:17:42.358393+00:00",
+        "retry_after": "2026-12-08T03:17:42.358393+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:17:42.358433+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "568:4:9": {
       "episode_key": "hříšníci:s4:e9",
@@ -1413217,7 +1413222,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:17:30.559058+00:00",
+  "updated_at": "2026-12-07T21:17:42.358438+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1415104,6 +1415109,10 @@
         {
           "identity": "568:4:6",
           "at": "2026-12-07T21:16:28.276653+00:00"
+        },
+        {
+          "identity": "568:4:8",
+          "at": "2026-12-07T21:17:42.358393+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:13:59.597870+00:00"
