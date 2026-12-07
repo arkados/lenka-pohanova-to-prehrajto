@@ -2899,12 +2899,6 @@
     },
     "1235:7:12": {
       "episode_key": "kancl:s7:e12",
-      "claim": {
-        "worker_id": "929e4d0482024444b7fa5130876c8378-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T18:03:02.796045+00:00",
-        "lease_expires_at": "2026-12-08T00:03:02.796047+00:00"
-      },
       "source": {
         "source_id": "21530915",
         "source_url": "https://sdilej.cz/21530915/the-office-s07e12-classy-christmas-part-2.mkv",
@@ -2934,22 +2928,29 @@
         "display_name": "The Office S07E12 Ultimatum 720p",
         "prepared_at": "2026-12-07T18:03:04.230614+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31833103",
-        "size_bytes": 752229470
-      },
-      "transfer_receipt": {
-        "target_video_id": "31833103",
-        "size_bytes": 752229470,
-        "source_bytes_read": 752229470,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31833103",
         "source_bytes_read": 752229470,
         "elapsed_seconds": 256.784,
         "finished_at": "2026-12-07T18:07:40.440515+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31833103",
+          "size_bytes": 752229470,
+          "source_bytes_read": 752229470,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "21530915",
+        "source_url": "https://sdilej.cz/21530915/the-office-s07e12-classy-christmas-part-2.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31833103",
+        "display_name": "The Office S07E12 Ultimatum 720p",
+        "uploaded_at": "2026-12-07T18:07:52.545643+00:00"
       }
     }
   },
@@ -2958,7 +2959,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T18:07:40.440535+00:00",
+  "updated_at": "2026-12-07T18:07:52.545661+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
