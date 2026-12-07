@@ -1402141,12 +1402141,6 @@
     },
     "1105:3:11": {
       "episode_key": "gomora:s3:e11",
-      "claim": {
-        "worker_id": "73b94acb979640a19c607e0a45b3b590-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T11:23:11.762079+00:00",
-        "lease_expires_at": "2026-12-07T17:23:11.762084+00:00"
-      },
       "source": {
         "source_id": "13602806",
         "source_url": "https://sdilej.cz/13602806/gomorrah.-2014-.s03e11.1080p.10bit.bluray.ac3.x265.hevc-r00t-czaudio-.mkv",
@@ -1402171,22 +1402165,29 @@
         "display_name": "Gomorra - La serie S03E11 Fede 1080p CZ Dabing",
         "prepared_at": "2026-12-07T11:23:42.642575+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31821813",
-        "size_bytes": 922927333
-      },
-      "transfer_receipt": {
-        "target_video_id": "31821813",
-        "size_bytes": 922927333,
-        "source_bytes_read": 922927333,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31821813",
         "source_bytes_read": 922927333,
         "elapsed_seconds": 476.445,
         "finished_at": "2026-12-07T11:33:47.747930+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31821813",
+          "size_bytes": 922927333,
+          "source_bytes_read": 922927333,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13602806",
+        "source_url": "https://sdilej.cz/13602806/gomorrah.-2014-.s03e11.1080p.10bit.bluray.ac3.x265.hevc-r00t-czaudio-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31821813",
+        "display_name": "Gomorra - La serie S03E11 Fede 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T11:34:14.300267+00:00"
       }
     },
     "1105:4:2": {
@@ -1402268,7 +1402269,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T11:34:05.609001+00:00",
+  "updated_at": "2026-12-07T11:34:14.300296+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
