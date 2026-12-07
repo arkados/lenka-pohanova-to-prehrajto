@@ -1405392,12 +1405392,6 @@
     },
     "121:4:2": {
       "episode_key": "banda:s4:e2",
-      "claim": {
-        "worker_id": "3d21ea51560844e6be46c05def23d9a6-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T14:04:12.309427+00:00",
-        "lease_expires_at": "2026-12-07T20:04:12.309432+00:00"
-      },
       "source": {
         "source_id": "31903888",
         "source_url": "https://sdilej.cz/31903888/banda-s04e02-cz-dabing-2160p-4k-the-boys.mkv",
@@ -1405421,7 +1405415,18 @@
         },
         "display_name": "The Boys S04E02 Life Among the Septics 4K CZ Dabing",
         "prepared_at": "2026-12-07T14:04:28.506739+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31903888:https://sdilej.cz/31903888/banda-s04e02-cz-dabing-2160p-4k-the-boys.mkv",
+        "at": "2026-12-07T14:04:46.943438+00:00",
+        "retry_after": "2026-12-07T20:04:46.943438+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T14:04:46.943512+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "121:4:1": {
       "episode_key": "banda:s4:e1",
@@ -1405462,7 +1405467,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T14:04:38.772712+00:00",
+  "updated_at": "2026-12-07T14:04:46.943518+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1407340,9 +1407345,13 @@
         {
           "identity": "121:3:8",
           "at": "2026-12-07T14:03:58.362300+00:00"
+        },
+        {
+          "identity": "121:4:2",
+          "at": "2026-12-07T14:04:46.943438+00:00"
         }
       ],
-      "retry_after": "2026-12-07T14:02:16.687488+00:00"
+      "retry_after": "2026-12-07T14:14:46.943438+00:00"
     },
     "8": {
       "recent_failures": [
