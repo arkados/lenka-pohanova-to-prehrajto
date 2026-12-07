@@ -1410591,12 +1410591,6 @@
     },
     "568:1:8": {
       "episode_key": "hříšníci:s1:e8",
-      "claim": {
-        "worker_id": "fb5dc351f8f94b5a88842b92650ef679-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T20:13:07.758696+00:00",
-        "lease_expires_at": "2026-12-08T02:13:07.758707+00:00"
-      },
       "source": {
         "source_id": "33065776",
         "source_url": "https://sdilej.cz/33065776/shameless-s01e08-cz-dabing.mkv",
@@ -1410620,7 +1410614,18 @@
         },
         "display_name": "Shameless S01E08 It's Time to Kill the Turtle 1080p CZ Dabing",
         "prepared_at": "2026-12-07T20:13:42.667990+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33065776:https://sdilej.cz/33065776/shameless-s01e08-cz-dabing.mkv",
+        "at": "2026-12-07T20:13:57.016715+00:00",
+        "retry_after": "2026-12-08T02:13:57.016715+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T20:13:57.016743+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1410628,7 +1410633,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T20:13:42.668008+00:00",
+  "updated_at": "2026-12-07T20:13:57.016749+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1412507,6 +1412512,14 @@
         {
           "identity": "8:5:16",
           "at": "2026-12-07T19:25:16.379903+00:00"
+        }
+      ]
+    },
+    "568": {
+      "recent_failures": [
+        {
+          "identity": "568:1:8",
+          "at": "2026-12-07T20:13:57.016715+00:00"
         }
       ]
     }
