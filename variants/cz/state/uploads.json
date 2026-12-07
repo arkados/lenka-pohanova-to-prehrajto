@@ -1414413,12 +1414413,6 @@
     },
     "1072:3:4": {
       "episode_key": "futurama:s3:e4",
-      "claim": {
-        "worker_id": "33c00d0f17524c2da1866bb31dd5bd83-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:42:29.921265+00:00",
-        "lease_expires_at": "2026-12-08T03:42:29.931627+00:00"
-      },
       "source": {
         "source_id": "33502680",
         "source_url": "https://sdilej.cz/33502680/futurama-s03e04-parasites-lost.mkv",
@@ -1414443,22 +1414437,29 @@
         "display_name": "Futurama S03E04 Parasites Lost 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:42:47.220831+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31841276",
-        "size_bytes": 268912628
-      },
-      "transfer_receipt": {
-        "target_video_id": "31841276",
-        "size_bytes": 268912628,
-        "source_bytes_read": 268912628,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31841276",
         "source_bytes_read": 268912628,
         "elapsed_seconds": 26.571,
         "finished_at": "2026-12-07T21:44:05.051367+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31841276",
+          "size_bytes": 268912628,
+          "source_bytes_read": 268912628,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33502680",
+        "source_url": "https://sdilej.cz/33502680/futurama-s03e04-parasites-lost.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31841276",
+        "display_name": "Futurama S03E04 Parasites Lost 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T21:44:23.548397+00:00"
       }
     },
     "568:5:3": {
@@ -1414500,7 +1414501,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:44:14.079372+00:00",
+  "updated_at": "2026-12-07T21:44:23.548415+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
