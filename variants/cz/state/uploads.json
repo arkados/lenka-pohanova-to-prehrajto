@@ -1404667,12 +1404667,6 @@
     },
     "8:2:5": {
       "episode_key": "vikingové:s2:e5",
-      "claim": {
-        "worker_id": "0831bf4917f44c7abdd2d9cde818bbcd-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T13:36:51.260456+00:00",
-        "lease_expires_at": "2026-12-07T19:36:51.260467+00:00"
-      },
       "source": {
         "source_id": "34972180",
         "source_url": "https://sdilej.cz/34972180/vikingove-s02e05-cz-dabing.mkv",
@@ -1404696,7 +1404690,18 @@
         },
         "display_name": "Vikings S02E05 Answers in Blood 1080p CZ Dabing",
         "prepared_at": "2026-12-07T13:37:03.066266+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34972180:https://sdilej.cz/34972180/vikingove-s02e05-cz-dabing.mkv",
+        "at": "2026-12-07T13:37:13.272924+00:00",
+        "retry_after": "2026-12-07T19:37:13.272924+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T13:37:13.272964+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1404704,7 +1404709,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T13:37:03.066305+00:00",
+  "updated_at": "2026-12-07T13:37:13.272969+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1406599,6 +1406604,10 @@
         {
           "identity": "8:2:4",
           "at": "2026-12-07T13:36:42.248013+00:00"
+        },
+        {
+          "identity": "8:2:5",
+          "at": "2026-12-07T13:37:13.272924+00:00"
         }
       ]
     }
