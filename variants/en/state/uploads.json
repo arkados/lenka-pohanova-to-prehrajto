@@ -3067,12 +3067,6 @@
     },
     "366:1:4": {
       "episode_key": "vigil:s1:e4",
-      "claim": {
-        "worker_id": "02391e9584dc4aa4b00de6d1dfbabbd4-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T19:16:46.062568+00:00",
-        "lease_expires_at": "2026-12-08T01:16:46.062572+00:00"
-      },
       "source": {
         "source_id": "35075104",
         "source_url": "https://sdilej.cz/35075104/vigil-s01e04.en.webrip.1080p.10b.hevc.c4u.mkv",
@@ -3102,22 +3096,29 @@
         "display_name": "Vigil S01E04 1080p",
         "prepared_at": "2026-12-07T19:16:47.468497+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31834887",
-        "size_bytes": 1147182155
-      },
-      "transfer_receipt": {
-        "target_video_id": "31834887",
-        "size_bytes": 1147182155,
-        "source_bytes_read": 1147182155,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31834887",
         "source_bytes_read": 1147182155,
         "elapsed_seconds": 114.513,
         "finished_at": "2026-12-07T19:19:24.891927+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31834887",
+          "size_bytes": 1147182155,
+          "source_bytes_read": 1147182155,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "35075104",
+        "source_url": "https://sdilej.cz/35075104/vigil-s01e04.en.webrip.1080p.10b.hevc.c4u.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31834887",
+        "display_name": "Vigil S01E04 1080p",
+        "uploaded_at": "2026-12-07T19:19:26.984074+00:00"
       }
     }
   },
@@ -3126,7 +3127,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T19:19:24.891946+00:00",
+  "updated_at": "2026-12-07T19:19:26.984093+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
