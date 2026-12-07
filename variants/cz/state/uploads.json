@@ -1412821,12 +1412821,6 @@
     },
     "1072:1:9": {
       "episode_key": "futurama:s1:e9",
-      "claim": {
-        "worker_id": "9917590dcf8f404d867849ec078e0585-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:09:30.929609+00:00",
-        "lease_expires_at": "2026-12-08T03:09:30.929613+00:00"
-      },
       "source": {
         "source_id": "33256975",
         "source_url": "https://sdilej.cz/33256975/futurama.s01e09.1080p.mkv",
@@ -1412851,22 +1412845,29 @@
         "display_name": "Futurama S01E09 Hell Is Other Robots 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:10:00.853613+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31838012",
-        "size_bytes": 264319051
-      },
-      "transfer_receipt": {
-        "target_video_id": "31838012",
-        "size_bytes": 264319051,
-        "source_bytes_read": 264319051,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31838012",
         "source_bytes_read": 264319051,
         "elapsed_seconds": 25.15,
         "finished_at": "2026-12-07T21:11:40.084986+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31838012",
+          "size_bytes": 264319051,
+          "source_bytes_read": 264319051,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33256975",
+        "source_url": "https://sdilej.cz/33256975/futurama.s01e09.1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31838012",
+        "display_name": "Futurama S01E09 Hell Is Other Robots 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T21:12:08.980591+00:00"
       }
     },
     "1072:2:1": {
@@ -1412926,7 +1412927,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:12:00.924905+00:00",
+  "updated_at": "2026-12-07T21:12:08.980607+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
