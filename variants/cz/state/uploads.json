@@ -1390875,12 +1390875,6 @@
     },
     "607:4:1": {
       "episode_key": "koruna:s4:e1",
-      "claim": {
-        "worker_id": "0fd4212615dd47cea0daec207bc7708f-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T00:30:24.688301+00:00",
-        "lease_expires_at": "2026-12-07T06:30:24.688308+00:00"
-      },
       "source": {
         "source_id": "33411475",
         "source_url": "https://sdilej.cz/33411475/the-crown-s04e01-cz-dabing.mkv",
@@ -1390904,7 +1390898,18 @@
         },
         "display_name": "The Crown S04E01 Gold Stick 1080p CZ Dabing",
         "prepared_at": "2026-12-07T00:30:35.696443+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33411475:https://sdilej.cz/33411475/the-crown-s04e01-cz-dabing.mkv",
+        "at": "2026-12-07T00:30:45.687226+00:00",
+        "retry_after": "2026-12-07T06:30:45.687226+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T00:30:45.687265+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1390912,7 +1390917,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T00:30:35.696462+00:00",
+  "updated_at": "2026-12-07T00:30:45.687270+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1392760,6 +1392765,10 @@
         {
           "identity": "607:3:7",
           "at": "2026-12-07T00:27:03.000140+00:00"
+        },
+        {
+          "identity": "607:4:1",
+          "at": "2026-12-07T00:30:45.687226+00:00"
         }
       ],
       "retry_after": "2026-12-07T00:01:57.596278+00:00"
