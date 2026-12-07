@@ -1402843,12 +1402843,6 @@
     },
     "1105:5:3": {
       "episode_key": "gomora:s5:e3",
-      "claim": {
-        "worker_id": "3a54e8d7e1224b688248c94982ef3552-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T12:13:41.951686+00:00",
-        "lease_expires_at": "2026-12-07T18:13:41.951690+00:00"
-      },
       "source": {
         "source_id": "33988845",
         "source_url": "https://sdilej.cz/33988845/gomora-s05e03-cz-dabing.mkv",
@@ -1402872,7 +1402866,18 @@
         },
         "display_name": "Gomorra - La serie S05E03 1080p CZ Dabing",
         "prepared_at": "2026-12-07T12:13:59.614468+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33988845:https://sdilej.cz/33988845/gomora-s05e03-cz-dabing.mkv",
+        "at": "2026-12-07T12:14:17.888896+00:00",
+        "retry_after": "2026-12-07T18:14:17.888896+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T12:14:17.888936+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1402880,7 +1402885,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T12:14:09.514380+00:00",
+  "updated_at": "2026-12-07T12:14:17.888941+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1404743,8 +1404748,8 @@
     "1105": {
       "recent_failures": [
         {
-          "identity": "1105:5:1",
-          "at": "2026-12-07T12:03:30.752629+00:00"
+          "identity": "1105:5:3",
+          "at": "2026-12-07T12:14:17.888896+00:00"
         }
       ]
     }
