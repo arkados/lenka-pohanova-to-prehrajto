@@ -1401733,12 +1401733,6 @@
     },
     "1105:3:4": {
       "episode_key": "gomora:s3:e4",
-      "claim": {
-        "worker_id": "216ecf11853d4e96ba62319ee54880e8-worker-0",
-        "run_id": "47774296117",
-        "claimed_at": "2026-12-07T11:00:55.579598+00:00",
-        "lease_expires_at": "2026-12-07T17:00:55.579603+00:00"
-      },
       "source": {
         "source_id": "31033596",
         "source_url": "https://sdilej.cz/31033596/gomora-03x04.mp4",
@@ -1401763,22 +1401757,29 @@
         "display_name": "Gomorra - La serie S03E04 Il filo e la Moira 720p CZ Dabing",
         "prepared_at": "2026-12-07T11:01:05.173404+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31821216",
-        "size_bytes": 806165725
-      },
-      "transfer_receipt": {
-        "target_video_id": "31821216",
-        "size_bytes": 806165725,
-        "source_bytes_read": 806165725,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31821216",
         "source_bytes_read": 806165725,
         "elapsed_seconds": 605.062,
         "finished_at": "2026-12-07T11:11:39.992303+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31821216",
+          "size_bytes": 806165725,
+          "source_bytes_read": 806165725,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31033596",
+        "source_url": "https://sdilej.cz/31033596/gomora-03x04.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31821216",
+        "display_name": "Gomorra - La serie S03E04 Il filo e la Moira 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T11:11:49.392146+00:00"
       }
     },
     "1105:3:6": {
@@ -1401875,7 +1401876,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T11:11:39.992326+00:00",
+  "updated_at": "2026-12-07T11:11:49.392164+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
