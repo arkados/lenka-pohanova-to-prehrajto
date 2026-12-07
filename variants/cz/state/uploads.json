@@ -1413114,12 +1413114,6 @@
     },
     "568:4:7": {
       "episode_key": "hříšníci:s4:e7",
-      "claim": {
-        "worker_id": "9e6b396c45a941d4b29aa083b06cbd53-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:16:43.518474+00:00",
-        "lease_expires_at": "2026-12-08T03:16:43.518479+00:00"
-      },
       "source": {
         "source_id": "32939766",
         "source_url": "https://sdilej.cz/32939766/hrisnici-s04e07-cz-dabing-1080p-full-hd.mkv",
@@ -1413143,7 +1413137,18 @@
         },
         "display_name": "Shameless S04E07 A Jailbird, Invalid, Martyr, Cutter, Retard, and Parasitic Twin 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:17:20.634857+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32939766:https://sdilej.cz/32939766/hrisnici-s04e07-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:17:50.369183+00:00",
+        "retry_after": "2026-12-08T03:17:50.369183+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:17:50.369269+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "568:4:8": {
       "episode_key": "hříšníci:s4:e8",
@@ -1413222,7 +1413227,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:17:42.358438+00:00",
+  "updated_at": "2026-12-07T21:17:50.369274+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1415113,9 +1415118,13 @@
         {
           "identity": "568:4:8",
           "at": "2026-12-07T21:17:42.358393+00:00"
+        },
+        {
+          "identity": "568:4:7",
+          "at": "2026-12-07T21:17:50.369183+00:00"
         }
       ],
-      "retry_after": "2026-12-07T21:13:59.597870+00:00"
+      "retry_after": "2026-12-07T21:27:50.369183+00:00"
     }
   }
 }
