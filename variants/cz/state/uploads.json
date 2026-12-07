@@ -1410945,12 +1410945,6 @@
     },
     "1072:1:2": {
       "episode_key": "futurama:s1:e2",
-      "claim": {
-        "worker_id": "aa26dc4e7c444e489c20b40b749b144d-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T20:26:44.984475+00:00",
-        "lease_expires_at": "2026-12-08T02:26:44.984480+00:00"
-      },
       "source": {
         "source_id": "33256987",
         "source_url": "https://sdilej.cz/33256987/futurama.s01e02.1080p.mkv",
@@ -1410975,22 +1410969,29 @@
         "display_name": "Futurama S01E02 The Series Has Landed 1080p CZ Dabing",
         "prepared_at": "2026-12-07T20:26:53.300104+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31836893",
-        "size_bytes": 259147769
-      },
-      "transfer_receipt": {
-        "target_video_id": "31836893",
-        "size_bytes": 259147769,
-        "source_bytes_read": 259147769,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31836893",
         "source_bytes_read": 259147769,
         "elapsed_seconds": 18.875,
         "finished_at": "2026-12-07T20:27:41.421270+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31836893",
+          "size_bytes": 259147769,
+          "source_bytes_read": 259147769,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33256987",
+        "source_url": "https://sdilej.cz/33256987/futurama.s01e02.1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31836893",
+        "display_name": "Futurama S01E02 The Series Has Landed 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T20:27:50.900779+00:00"
       }
     }
   },
@@ -1410999,7 +1411000,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T20:27:41.421288+00:00",
+  "updated_at": "2026-12-07T20:27:50.900797+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
