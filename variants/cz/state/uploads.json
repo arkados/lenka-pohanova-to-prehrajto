@@ -1406558,12 +1406558,6 @@
     },
     "121:4:8": {
       "episode_key": "banda:s4:e8",
-      "claim": {
-        "worker_id": "9b6770fd30a9475b922ff5cc880c383f-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T16:57:10.685712+00:00",
-        "lease_expires_at": "2026-12-07T22:57:10.685721+00:00"
-      },
       "source": {
         "source_id": "33222803",
         "source_url": "https://sdilej.cz/33222803/the-boys-s04e08-cz-dabing-ultra-hd.mkv",
@@ -1406587,7 +1406581,18 @@
         },
         "display_name": "The Boys S04E08 Season Four Finale 4K CZ Dabing",
         "prepared_at": "2026-12-07T16:57:19.465729+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222803:https://sdilej.cz/33222803/the-boys-s04e08-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T16:57:29.790179+00:00",
+        "retry_after": "2026-12-07T22:57:29.790179+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T16:57:29.790219+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1406595,7 +1406600,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T16:57:19.465746+00:00",
+  "updated_at": "2026-12-07T16:57:29.790224+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1408469,6 +1408474,10 @@
         {
           "identity": "121:4:7",
           "at": "2026-12-07T16:56:55.923091+00:00"
+        },
+        {
+          "identity": "121:4:8",
+          "at": "2026-12-07T16:57:29.790179+00:00"
         }
       ],
       "retry_after": "2026-12-07T16:41:11.153465+00:00"
