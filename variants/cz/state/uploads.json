@@ -1413977,12 +1413977,6 @@
     },
     "1072:2:16": {
       "episode_key": "futurama:s2:e16",
-      "claim": {
-        "worker_id": "08fd7c4a68934c3eae143db2e61490c4-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:33:11.579385+00:00",
-        "lease_expires_at": "2026-12-08T03:33:11.579390+00:00"
-      },
       "source": {
         "source_id": "34060328",
         "source_url": "https://sdilej.cz/34060328/futurama-s02e16.mkv",
@@ -1414007,22 +1414001,29 @@
         "display_name": "Futurama S02E16 The Deep South 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:33:20.467253+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31840401",
-        "size_bytes": 236559146
-      },
-      "transfer_receipt": {
-        "target_video_id": "31840401",
-        "size_bytes": 236559146,
-        "source_bytes_read": 236559146,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31840401",
         "source_bytes_read": 236559146,
         "elapsed_seconds": 14.554,
         "finished_at": "2026-12-07T21:34:04.182659+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31840401",
+          "size_bytes": 236559146,
+          "source_bytes_read": 236559146,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34060328",
+        "source_url": "https://sdilej.cz/34060328/futurama-s02e16.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31840401",
+        "display_name": "Futurama S02E16 The Deep South 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T21:34:14.808762+00:00"
       }
     }
   },
@@ -1414031,7 +1414032,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:34:04.182679+00:00",
+  "updated_at": "2026-12-07T21:34:14.808776+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
