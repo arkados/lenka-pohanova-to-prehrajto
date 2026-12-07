@@ -1397315,12 +1397315,6 @@
     },
     "1201:2:5": {
       "episode_key": "newsroom:s2:e5",
-      "claim": {
-        "worker_id": "97c55d6675c34a62b2af494a0988c66a-worker-0",
-        "run_id": "47746272192",
-        "claimed_at": "2026-12-07T04:27:12.806411+00:00",
-        "lease_expires_at": "2026-12-07T10:27:12.806418+00:00"
-      },
       "source": {
         "source_id": "30317501",
         "source_url": "https://sdilej.cz/30317501/newsroom-s02e05-czdab.mp4",
@@ -1397345,22 +1397339,29 @@
         "display_name": "The Newsroom S02E05 News Night with Will McAvoy SD CZ Dabing",
         "prepared_at": "2026-12-07T04:27:27.242728+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31810987",
-        "size_bytes": 563565216
-      },
-      "transfer_receipt": {
-        "target_video_id": "31810987",
-        "size_bytes": 563565216,
-        "source_bytes_read": 563565216,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31810987",
         "source_bytes_read": 563565216,
         "elapsed_seconds": 186.347,
         "finished_at": "2026-12-07T04:31:01.429454+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31810987",
+          "size_bytes": 563565216,
+          "source_bytes_read": 563565216,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30317501",
+        "source_url": "https://sdilej.cz/30317501/newsroom-s02e05-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31810987",
+        "display_name": "The Newsroom S02E05 News Night with Will McAvoy SD CZ Dabing",
+        "uploaded_at": "2026-12-07T04:31:10.921668+00:00"
       }
     }
   },
@@ -1397369,7 +1397370,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T04:31:01.429473+00:00",
+  "updated_at": "2026-12-07T04:31:10.921686+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
