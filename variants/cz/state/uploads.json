@@ -1413788,12 +1413788,6 @@
     },
     "568:4:10": {
       "episode_key": "hříšníci:s4:e10",
-      "claim": {
-        "worker_id": "dbb658f9cbf64e9ab5cde8a2d228e7bb-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:29:03.730592+00:00",
-        "lease_expires_at": "2026-12-08T03:29:03.730601+00:00"
-      },
       "source": {
         "source_id": "32940114",
         "source_url": "https://sdilej.cz/32940114/hrisnici-s04e10-cz-dabing-1080p-full-hd.mkv",
@@ -1413817,7 +1413811,18 @@
         },
         "display_name": "Shameless S04E10 Liver, I Hardly Know Her 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:29:14.326841+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32940114:https://sdilej.cz/32940114/hrisnici-s04e10-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:29:51.726690+00:00",
+        "retry_after": "2026-12-08T03:29:51.726690+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:29:51.726739+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1413825,7 +1413830,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:29:42.634156+00:00",
+  "updated_at": "2026-12-07T21:29:51.726745+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1415710,16 +1415715,8 @@
     "568": {
       "recent_failures": [
         {
-          "identity": "568:4:8",
-          "at": "2026-12-07T21:17:42.358393+00:00"
-        },
-        {
-          "identity": "568:4:7",
-          "at": "2026-12-07T21:17:50.369183+00:00"
-        },
-        {
-          "identity": "568:4:9",
-          "at": "2026-12-07T21:18:00.391529+00:00"
+          "identity": "568:4:10",
+          "at": "2026-12-07T21:29:51.726690+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:28:00.391529+00:00"
