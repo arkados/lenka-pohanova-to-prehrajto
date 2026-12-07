@@ -1391455,12 +1391455,6 @@
     },
     "607:4:4": {
       "episode_key": "koruna:s4:e4",
-      "claim": {
-        "worker_id": "ee898b2a026b4c2792b2761ba1025c17-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T00:43:11.812732+00:00",
-        "lease_expires_at": "2026-12-07T06:43:11.812740+00:00"
-      },
       "source": {
         "source_id": "33411702",
         "source_url": "https://sdilej.cz/33411702/the-crown-s04e04-cz-dabing.mkv",
@@ -1391484,7 +1391478,18 @@
         },
         "display_name": "The Crown S04E04 Favourites 1080p CZ Dabing",
         "prepared_at": "2026-12-07T00:43:22.364230+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33411702:https://sdilej.cz/33411702/the-crown-s04e04-cz-dabing.mkv",
+        "at": "2026-12-07T00:43:31.213822+00:00",
+        "retry_after": "2026-12-07T06:43:31.213822+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T00:43:31.213859+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1391492,7 +1391497,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T00:43:22.364251+00:00",
+  "updated_at": "2026-12-07T00:43:31.213864+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1393340,6 +1393345,10 @@
         {
           "identity": "607:4:3",
           "at": "2026-12-07T00:43:03.212067+00:00"
+        },
+        {
+          "identity": "607:4:4",
+          "at": "2026-12-07T00:43:31.213822+00:00"
         }
       ],
       "retry_after": "2026-12-07T00:41:15.294975+00:00"
