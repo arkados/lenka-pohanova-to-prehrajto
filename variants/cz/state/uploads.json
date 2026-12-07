@@ -1391545,12 +1391545,6 @@
     },
     "607:4:6": {
       "episode_key": "koruna:s4:e6",
-      "claim": {
-        "worker_id": "9ef34eb09d674eecbfcdc34c338fe5e1-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T00:44:32.857783+00:00",
-        "lease_expires_at": "2026-12-07T06:44:32.857790+00:00"
-      },
       "source": {
         "source_id": "33411819",
         "source_url": "https://sdilej.cz/33411819/the-crown-s04e06-cz-dabing.mkv",
@@ -1391574,7 +1391568,18 @@
         },
         "display_name": "The Crown S04E06 Terra Nullius 1080p CZ Dabing",
         "prepared_at": "2026-12-07T00:44:42.303362+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33411819:https://sdilej.cz/33411819/the-crown-s04e06-cz-dabing.mkv",
+        "at": "2026-12-07T00:44:53.615195+00:00",
+        "retry_after": "2026-12-07T06:44:53.615195+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T00:44:53.615289+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1391582,7 +1391587,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T00:44:42.303390+00:00",
+  "updated_at": "2026-12-07T00:44:53.615299+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1393428,19 +1393433,19 @@
     "607": {
       "recent_failures": [
         {
-          "identity": "607:4:3",
-          "at": "2026-12-07T00:43:03.212067+00:00"
-        },
-        {
           "identity": "607:4:4",
           "at": "2026-12-07T00:43:31.213822+00:00"
         },
         {
           "identity": "607:4:5",
           "at": "2026-12-07T00:44:08.847205+00:00"
+        },
+        {
+          "identity": "607:4:6",
+          "at": "2026-12-07T00:44:53.615195+00:00"
         }
       ],
-      "retry_after": "2026-12-07T00:54:08.847205+00:00"
+      "retry_after": "2026-12-07T00:54:53.615195+00:00"
     }
   }
 }
