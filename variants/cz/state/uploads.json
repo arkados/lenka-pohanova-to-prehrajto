@@ -1405430,12 +1405430,6 @@
     },
     "121:4:1": {
       "episode_key": "banda:s4:e1",
-      "claim": {
-        "worker_id": "6ecd203c272d42cdafda0e916e41436f-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T14:04:20.213061+00:00",
-        "lease_expires_at": "2026-12-07T20:04:20.213068+00:00"
-      },
       "source": {
         "source_id": "34518216",
         "source_url": "https://sdilej.cz/34518216/banda-the-boys-s04e01-cz-dabing-2160p-uhd.mkv",
@@ -1405459,7 +1405453,18 @@
         },
         "display_name": "The Boys S04E01 Department of Dirty Tricks 4K CZ Dabing",
         "prepared_at": "2026-12-07T14:04:38.772692+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34518216:https://sdilej.cz/34518216/banda-the-boys-s04e01-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-07T14:04:56.912577+00:00",
+        "retry_after": "2026-12-07T20:04:56.912577+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T14:04:56.912757+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1405467,7 +1405472,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T14:04:46.943518+00:00",
+  "updated_at": "2026-12-07T14:04:56.912766+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1407339,19 +1407344,19 @@
     "121": {
       "recent_failures": [
         {
-          "identity": "121:3:7",
-          "at": "2026-12-07T14:03:45.697665+00:00"
-        },
-        {
           "identity": "121:3:8",
           "at": "2026-12-07T14:03:58.362300+00:00"
         },
         {
           "identity": "121:4:2",
           "at": "2026-12-07T14:04:46.943438+00:00"
+        },
+        {
+          "identity": "121:4:1",
+          "at": "2026-12-07T14:04:56.912577+00:00"
         }
       ],
-      "retry_after": "2026-12-07T14:14:46.943438+00:00"
+      "retry_after": "2026-12-07T14:14:56.912577+00:00"
     },
     "8": {
       "recent_failures": [
