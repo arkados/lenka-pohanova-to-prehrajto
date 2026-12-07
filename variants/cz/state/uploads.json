@@ -1397802,12 +1397802,6 @@
     },
     "1201:3:5": {
       "episode_key": "newsroom:s3:e5",
-      "claim": {
-        "worker_id": "738e01b9f6064c3fa63a4f4d298ce734-worker-0",
-        "run_id": "47746272192",
-        "claimed_at": "2026-12-07T04:54:16.131238+00:00",
-        "lease_expires_at": "2026-12-07T10:54:16.131247+00:00"
-      },
       "source": {
         "source_id": "33674410",
         "source_url": "https://sdilej.cz/33674410/newsroom-s03e05-czdab.mp4",
@@ -1397832,22 +1397826,29 @@
         "display_name": "The Newsroom S03E05 Oh Shenandoah SD CZ Dabing",
         "prepared_at": "2026-12-07T04:54:24.851905+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31811736",
-        "size_bytes": 1032817522
-      },
-      "transfer_receipt": {
-        "target_video_id": "31811736",
-        "size_bytes": 1032817522,
-        "source_bytes_read": 1032817522,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31811736",
         "source_bytes_read": 1032817522,
         "elapsed_seconds": 725.35,
         "finished_at": "2026-12-07T05:07:03.154522+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31811736",
+          "size_bytes": 1032817522,
+          "source_bytes_read": 1032817522,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33674410",
+        "source_url": "https://sdilej.cz/33674410/newsroom-s03e05-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31811736",
+        "display_name": "The Newsroom S03E05 Oh Shenandoah SD CZ Dabing",
+        "uploaded_at": "2026-12-07T05:07:12.546843+00:00"
       }
     },
     "1201:3:6": {
@@ -1397930,7 +1397931,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T05:07:03.154543+00:00",
+  "updated_at": "2026-12-07T05:07:12.546861+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
