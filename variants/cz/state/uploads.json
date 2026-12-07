@@ -1406290,12 +1406290,6 @@
     },
     "121:4:4": {
       "episode_key": "banda:s4:e4",
-      "claim": {
-        "worker_id": "d1b6a9abd1c4447c80b83be0b602efb8-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T16:29:15.076463+00:00",
-        "lease_expires_at": "2026-12-07T22:29:15.076469+00:00"
-      },
       "source": {
         "source_id": "33222770",
         "source_url": "https://sdilej.cz/33222770/the-boys-s04e04-cz-dabing-ultra-hd.mkv",
@@ -1406319,7 +1406313,18 @@
         },
         "display_name": "The Boys S04E04 Wisdom of the Ages 4K CZ Dabing",
         "prepared_at": "2026-12-07T16:29:34.113730+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222770:https://sdilej.cz/33222770/the-boys-s04e04-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T16:29:54.997218+00:00",
+        "retry_after": "2026-12-07T22:29:54.997218+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T16:29:54.997256+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1406327,7 +1406332,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T16:29:45.041084+00:00",
+  "updated_at": "2026-12-07T16:29:54.997261+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1408199,8 +1408204,8 @@
     "121": {
       "recent_failures": [
         {
-          "identity": "121:4:3",
-          "at": "2026-12-07T14:28:37.960579+00:00"
+          "identity": "121:4:4",
+          "at": "2026-12-07T16:29:54.997218+00:00"
         }
       ],
       "retry_after": "2026-12-07T14:14:56.912577+00:00"
