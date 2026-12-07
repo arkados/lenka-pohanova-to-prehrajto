@@ -1407411,12 +1407411,6 @@
     },
     "8:4:4": {
       "episode_key": "vikingové:s4:e4",
-      "claim": {
-        "worker_id": "4fdb0d4aa3514d72a993e8f2fd662961-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T18:18:18.017986+00:00",
-        "lease_expires_at": "2026-12-08T00:18:18.017994+00:00"
-      },
       "source": {
         "source_id": "12683175",
         "source_url": "https://sdilej.cz/12683175/vikings.s04e04.1080p.10bit.bluray.ac3.x265.hevc-mzabi-czaudio-.mkv",
@@ -1407441,22 +1407435,29 @@
         "display_name": "Vikings S04E04 Yol 1080p CZ Dabing",
         "prepared_at": "2026-12-07T18:18:30.428547+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31833519",
-        "size_bytes": 745206810
-      },
-      "transfer_receipt": {
-        "target_video_id": "31833519",
-        "size_bytes": 745206810,
-        "source_bytes_read": 745206810,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31833519",
         "source_bytes_read": 745206810,
         "elapsed_seconds": 261.103,
         "finished_at": "2026-12-07T18:23:42.410738+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31833519",
+          "size_bytes": 745206810,
+          "source_bytes_read": 745206810,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12683175",
+        "source_url": "https://sdilej.cz/12683175/vikings.s04e04.1080p.10bit.bluray.ac3.x265.hevc-mzabi-czaudio-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31833519",
+        "display_name": "Vikings S04E04 Yol 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T18:23:53.567040+00:00"
       }
     },
     "8:4:5": {
@@ -1407502,7 +1407503,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T18:23:42.410758+00:00",
+  "updated_at": "2026-12-07T18:23:53.567056+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
