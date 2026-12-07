@@ -1392108,12 +1392108,6 @@
     },
     "607:4:9": {
       "episode_key": "koruna:s4:e9",
-      "claim": {
-        "worker_id": "e7042dae07a34aa59ff254ada1913206-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T00:58:11.511455+00:00",
-        "lease_expires_at": "2026-12-07T06:58:11.511461+00:00"
-      },
       "source": {
         "source_id": "33412005",
         "source_url": "https://sdilej.cz/33412005/the-crown-s04e09-cz-dabing.mkv",
@@ -1392137,7 +1392131,18 @@
         },
         "display_name": "The Crown S04E09 Avalanche 1080p CZ Dabing",
         "prepared_at": "2026-12-07T00:58:30.904616+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33412005:https://sdilej.cz/33412005/the-crown-s04e09-cz-dabing.mkv",
+        "at": "2026-12-07T00:58:53.039774+00:00",
+        "retry_after": "2026-12-07T06:58:53.039774+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T00:58:53.039819+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1392145,7 +1392150,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T00:58:43.125242+00:00",
+  "updated_at": "2026-12-07T00:58:53.039824+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1393991,16 +1393996,8 @@
     "607": {
       "recent_failures": [
         {
-          "identity": "607:4:4",
-          "at": "2026-12-07T00:43:31.213822+00:00"
-        },
-        {
-          "identity": "607:4:5",
-          "at": "2026-12-07T00:44:08.847205+00:00"
-        },
-        {
-          "identity": "607:4:6",
-          "at": "2026-12-07T00:44:53.615195+00:00"
+          "identity": "607:4:9",
+          "at": "2026-12-07T00:58:53.039774+00:00"
         }
       ],
       "retry_after": "2026-12-07T00:54:53.615195+00:00"
