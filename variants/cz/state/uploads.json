@@ -1406366,12 +1406366,6 @@
     },
     "121:4:6": {
       "episode_key": "banda:s4:e6",
-      "claim": {
-        "worker_id": "94842580facc4995a299d9975bb45962-worker-0",
-        "run_id": "47849605224",
-        "claimed_at": "2026-12-07T16:30:50.759556+00:00",
-        "lease_expires_at": "2026-12-07T22:30:50.759563+00:00"
-      },
       "source": {
         "source_id": "33222781",
         "source_url": "https://sdilej.cz/33222781/the-boys-s04e06-cz-dabing-ultra-hd.mkv",
@@ -1406395,7 +1406389,18 @@
         },
         "display_name": "The Boys S04E06 Dirty Business 4K CZ Dabing",
         "prepared_at": "2026-12-07T16:31:00.016630+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222781:https://sdilej.cz/33222781/the-boys-s04e06-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T16:31:11.153465+00:00",
+        "retry_after": "2026-12-07T22:31:11.153465+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T16:31:11.158865+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1406403,7 +1406408,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T16:31:00.016649+00:00",
+  "updated_at": "2026-12-07T16:31:11.158879+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1408281,9 +1408286,13 @@
         {
           "identity": "121:4:5",
           "at": "2026-12-07T16:30:32.693644+00:00"
+        },
+        {
+          "identity": "121:4:6",
+          "at": "2026-12-07T16:31:11.153465+00:00"
         }
       ],
-      "retry_after": "2026-12-07T14:14:56.912577+00:00"
+      "retry_after": "2026-12-07T16:41:11.153465+00:00"
     },
     "8": {
       "recent_failures": [
