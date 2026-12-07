@@ -1414655,12 +1414655,6 @@
     },
     "568:5:7": {
       "episode_key": "hříšníci:s5:e7",
-      "claim": {
-        "worker_id": "54422932ad2442e1a6a28c8ef449f2d0-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T21:50:07.397913+00:00",
-        "lease_expires_at": "2026-12-08T03:50:07.397919+00:00"
-      },
       "source": {
         "source_id": "32941189",
         "source_url": "https://sdilej.cz/32941189/hrisnici-s05e07-cz-dabing-1080p-full-hd.mkv",
@@ -1414684,7 +1414678,18 @@
         },
         "display_name": "Shameless S05E07 Tell Me You F**king Need Me 1080p CZ Dabing",
         "prepared_at": "2026-12-07T21:50:24.195539+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32941189:https://sdilej.cz/32941189/hrisnici-s05e07-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-07T21:50:34.465256+00:00",
+        "retry_after": "2026-12-08T03:50:34.465256+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T21:50:34.465294+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1414692,7 +1414697,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T21:50:24.195561+00:00",
+  "updated_at": "2026-12-07T21:50:34.465299+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1416585,8 +1416590,8 @@
     "568": {
       "recent_failures": [
         {
-          "identity": "568:5:3",
-          "at": "2026-12-07T21:44:40.190116+00:00"
+          "identity": "568:5:7",
+          "at": "2026-12-07T21:50:34.465256+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:42:59.374744+00:00"
