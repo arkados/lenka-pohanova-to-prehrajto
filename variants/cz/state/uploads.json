@@ -1404068,12 +1404068,6 @@
     },
     "121:2:4": {
       "episode_key": "banda:s2:e4",
-      "claim": {
-        "worker_id": "40cc345fb9b249289de830460c1a384b-worker-0",
-        "run_id": "47777232024",
-        "claimed_at": "2026-12-07T13:17:58.595522+00:00",
-        "lease_expires_at": "2026-12-07T19:17:58.595528+00:00"
-      },
       "source": {
         "source_id": "33222413",
         "source_url": "https://sdilej.cz/33222413/the-boys-s02e04-cz-dabing-ultra-hd.mkv",
@@ -1404097,7 +1404091,18 @@
         },
         "display_name": "The Boys S02E04 Nothing Like It in the World 4K CZ Dabing",
         "prepared_at": "2026-12-07T13:18:07.247432+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33222413:https://sdilej.cz/33222413/the-boys-s02e04-cz-dabing-ultra-hd.mkv",
+        "at": "2026-12-07T13:18:19.665823+00:00",
+        "retry_after": "2026-12-07T19:18:19.665823+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-07T13:18:19.665884+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1404105,7 +1404110,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T13:18:07.247448+00:00",
+  "updated_at": "2026-12-07T13:18:19.665889+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1405983,9 +1405988,13 @@
         {
           "identity": "121:2:3",
           "at": "2026-12-07T13:17:45.311865+00:00"
+        },
+        {
+          "identity": "121:2:4",
+          "at": "2026-12-07T13:18:19.665823+00:00"
         }
       ],
-      "retry_after": "2026-12-07T13:16:16.457194+00:00"
+      "retry_after": "2026-12-07T13:28:19.665823+00:00"
     }
   }
 }
