@@ -3123,12 +3123,6 @@
     },
     "1235:9:18": {
       "episode_key": "kancl:s9:e18",
-      "claim": {
-        "worker_id": "784944594bdb4a8b8228d414a28c4ffe-worker-0",
-        "run_id": "47927739519",
-        "claimed_at": "2026-12-07T22:24:10.925223+00:00",
-        "lease_expires_at": "2026-12-08T04:24:10.925225+00:00"
-      },
       "source": {
         "source_id": "21521801",
         "source_url": "https://sdilej.cz/21521801/the-office-s09e18-the-farm.mkv",
@@ -3158,22 +3152,29 @@
         "display_name": "The Office S09E18 Promos 720p",
         "prepared_at": "2026-12-07T22:24:12.615269+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31843591",
-        "size_bytes": 747095745
-      },
-      "transfer_receipt": {
-        "target_video_id": "31843591",
-        "size_bytes": 747095745,
-        "source_bytes_read": 747095745,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31843591",
         "source_bytes_read": 747095745,
         "elapsed_seconds": 58.331,
         "finished_at": "2026-12-07T22:25:39.207832+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31843591",
+          "size_bytes": 747095745,
+          "source_bytes_read": 747095745,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "21521801",
+        "source_url": "https://sdilej.cz/21521801/the-office-s09e18-the-farm.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31843591",
+        "display_name": "The Office S09E18 Promos 720p",
+        "uploaded_at": "2026-12-07T22:25:47.812752+00:00"
       }
     }
   },
@@ -3182,7 +3183,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T22:25:39.207854+00:00",
+  "updated_at": "2026-12-07T22:25:47.812782+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
