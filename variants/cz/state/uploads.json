@@ -1396319,12 +1396319,6 @@
     },
     "2039:9:1": {
       "episode_key": "archer:s9:e1",
-      "claim": {
-        "worker_id": "69a7be7d9f41450093b5b0438797e4cd-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T03:07:16.632924+00:00",
-        "lease_expires_at": "2026-12-07T09:07:16.632929+00:00"
-      },
       "source": {
         "source_id": "35002654",
         "source_url": "https://sdilej.cz/35002654/archer-s09e01-094-2018-hd-cz-dab-s-.mp4",
@@ -1396349,22 +1396343,29 @@
         "display_name": "Archer S09E01 Strange Pilot 720p CZ Dabing",
         "prepared_at": "2026-12-07T03:07:25.738901+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31809062",
-        "size_bytes": 421549044
-      },
-      "transfer_receipt": {
-        "target_video_id": "31809062",
-        "size_bytes": 421549044,
-        "source_bytes_read": 421549044,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31809062",
         "source_bytes_read": 421549044,
         "elapsed_seconds": 205.364,
         "finished_at": "2026-12-07T03:11:29.862964+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31809062",
+          "size_bytes": 421549044,
+          "source_bytes_read": 421549044,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35002654",
+        "source_url": "https://sdilej.cz/35002654/archer-s09e01-094-2018-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31809062",
+        "display_name": "Archer S09E01 Strange Pilot 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T03:11:40.417161+00:00"
       }
     },
     "2039:9:2": {
@@ -1396447,7 +1396448,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T03:11:29.862984+00:00",
+  "updated_at": "2026-12-07T03:11:40.417176+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
