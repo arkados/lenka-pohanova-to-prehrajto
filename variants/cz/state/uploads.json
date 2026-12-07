@@ -1391881,12 +1391881,6 @@
     },
     "2039:3:6": {
       "episode_key": "archer:s3:e6",
-      "claim": {
-        "worker_id": "dd4ad98369ed4b9bb47633366de0effc-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T00:53:54.442459+00:00",
-        "lease_expires_at": "2026-12-07T06:53:54.442466+00:00"
-      },
       "source": {
         "source_id": "35002195",
         "source_url": "https://sdilej.cz/35002195/archer-s03e06-029-2011-hd-cz-dab-s-.mp4",
@@ -1391911,22 +1391905,29 @@
         "display_name": "Archer S03E06 Bloody Ferlin 720p CZ Dabing",
         "prepared_at": "2026-12-07T00:54:15.317577+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31805367",
-        "size_bytes": 398860061
-      },
-      "transfer_receipt": {
-        "target_video_id": "31805367",
-        "size_bytes": 398860061,
-        "source_bytes_read": 398860061,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31805367",
         "source_bytes_read": 398860061,
         "elapsed_seconds": 32.58,
         "finished_at": "2026-12-07T00:55:58.535398+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31805367",
+          "size_bytes": 398860061,
+          "source_bytes_read": 398860061,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35002195",
+        "source_url": "https://sdilej.cz/35002195/archer-s03e06-029-2011-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31805367",
+        "display_name": "Archer S03E06 Bloody Ferlin 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T00:56:18.764578+00:00"
       }
     },
     "2039:3:7": {
@@ -1392009,7 +1392010,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T00:56:09.819677+00:00",
+  "updated_at": "2026-12-07T00:56:18.764592+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
