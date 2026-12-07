@@ -1395845,12 +1395845,6 @@
     },
     "2039:7:10": {
       "episode_key": "archer:s7:e10",
-      "claim": {
-        "worker_id": "a38b3942b67a4485b73e42b58833de2c-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T02:51:15.431894+00:00",
-        "lease_expires_at": "2026-12-07T08:51:15.431899+00:00"
-      },
       "source": {
         "source_id": "35002601",
         "source_url": "https://sdilej.cz/35002601/archer-s07e10-085-2016-hd-cz-dab-s-.mp4",
@@ -1395875,22 +1395869,29 @@
         "display_name": "Archer S07E10 Deadly Velvet (2) 720p CZ Dabing",
         "prepared_at": "2026-12-07T02:51:23.561176+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31808455",
-        "size_bytes": 526775519
-      },
-      "transfer_receipt": {
-        "target_video_id": "31808455",
-        "size_bytes": 526775519,
-        "source_bytes_read": 526775519,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31808455",
         "source_bytes_read": 526775519,
         "elapsed_seconds": 120.73,
         "finished_at": "2026-12-07T02:54:00.763671+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31808455",
+          "size_bytes": 526775519,
+          "source_bytes_read": 526775519,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35002601",
+        "source_url": "https://sdilej.cz/35002601/archer-s07e10-085-2016-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31808455",
+        "display_name": "Archer S07E10 Deadly Velvet (2) 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T02:54:18.489247+00:00"
       }
     }
   },
@@ -1395899,7 +1395900,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T02:54:10.539148+00:00",
+  "updated_at": "2026-12-07T02:54:18.489262+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
