@@ -1411047,12 +1411047,6 @@
     },
     "568:2:1": {
       "episode_key": "hříšníci:s2:e1",
-      "claim": {
-        "worker_id": "530f6d7234d34795bf119e73744f0b8b-worker-0",
-        "run_id": "47893728467",
-        "claimed_at": "2026-12-07T20:30:09.975751+00:00",
-        "lease_expires_at": "2026-12-08T02:30:09.975758+00:00"
-      },
       "source": {
         "source_id": "31783004",
         "source_url": "https://sdilej.cz/31783004/hrisnici-s02e01-fhd-1080p-cz-summertime.mkv",
@@ -1411077,22 +1411071,29 @@
         "display_name": "Shameless S02E01 Summertime 1080p CZ Dabing",
         "prepared_at": "2026-12-07T20:30:18.348402+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31836973",
-        "size_bytes": 648314357
-      },
-      "transfer_receipt": {
-        "target_video_id": "31836973",
-        "size_bytes": 648314357,
-        "source_bytes_read": 648314357,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31836973",
         "source_bytes_read": 648314357,
         "elapsed_seconds": 70.064,
         "finished_at": "2026-12-07T20:32:03.481993+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31836973",
+          "size_bytes": 648314357,
+          "source_bytes_read": 648314357,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31783004",
+        "source_url": "https://sdilej.cz/31783004/hrisnici-s02e01-fhd-1080p-cz-summertime.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31836973",
+        "display_name": "Shameless S02E01 Summertime 1080p CZ Dabing",
+        "uploaded_at": "2026-12-07T20:32:13.480452+00:00"
       }
     }
   },
@@ -1411101,7 +1411102,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T20:32:03.482012+00:00",
+  "updated_at": "2026-12-07T20:32:13.480468+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
