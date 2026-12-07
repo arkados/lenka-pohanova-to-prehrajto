@@ -1393602,12 +1393602,6 @@
     },
     "2039:4:5": {
       "episode_key": "archer:s4:e5",
-      "claim": {
-        "worker_id": "aa3d41f480734fc6a1205c589f8257a1-worker-0",
-        "run_id": "47715660797",
-        "claimed_at": "2026-12-07T01:47:05.887376+00:00",
-        "lease_expires_at": "2026-12-07T07:47:05.887381+00:00"
-      },
       "source": {
         "source_id": "35002304",
         "source_url": "https://sdilej.cz/35002304/archer-s04e05-041-2013-hd-cz-dab-s-.mp4",
@@ -1393632,22 +1393626,29 @@
         "display_name": "Archer S04E05 Viscous Coupling 720p CZ Dabing",
         "prepared_at": "2026-12-07T01:47:24.407012+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31806588",
-        "size_bytes": 439689427
-      },
-      "transfer_receipt": {
-        "target_video_id": "31806588",
-        "size_bytes": 439689427,
-        "source_bytes_read": 439689427,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31806588",
         "source_bytes_read": 439689427,
         "elapsed_seconds": 32.296,
         "finished_at": "2026-12-07T01:48:41.760707+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31806588",
+          "size_bytes": 439689427,
+          "source_bytes_read": 439689427,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35002304",
+        "source_url": "https://sdilej.cz/35002304/archer-s04e05-041-2013-hd-cz-dab-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31806588",
+        "display_name": "Archer S04E05 Viscous Coupling 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T01:48:52.794093+00:00"
       }
     }
   },
@@ -1393656,7 +1393657,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T01:48:41.760728+00:00",
+  "updated_at": "2026-12-07T01:48:52.794116+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
