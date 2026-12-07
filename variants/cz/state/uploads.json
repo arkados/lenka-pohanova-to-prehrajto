@@ -1401770,12 +1401770,6 @@
     },
     "1105:3:6": {
       "episode_key": "gomora:s3:e6",
-      "claim": {
-        "worker_id": "b04d216053d74f62a552098813f0e7ce-worker-0",
-        "run_id": "47774296117",
-        "claimed_at": "2026-12-07T11:01:55.043935+00:00",
-        "lease_expires_at": "2026-12-07T17:01:55.043944+00:00"
-      },
       "source": {
         "source_id": "31033603",
         "source_url": "https://sdilej.cz/31033603/gomora-03x06.mp4",
@@ -1401800,22 +1401794,29 @@
         "display_name": "Gomorra - La serie S03E06 Come nascere 720p CZ Dabing",
         "prepared_at": "2026-12-07T11:02:02.997022+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31821237",
-        "size_bytes": 718109446
-      },
-      "transfer_receipt": {
-        "target_video_id": "31821237",
-        "size_bytes": 718109446,
-        "source_bytes_read": 718109446,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31821237",
         "source_bytes_read": 718109446,
         "elapsed_seconds": 439.404,
         "finished_at": "2026-12-07T11:09:50.988950+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31821237",
+          "size_bytes": 718109446,
+          "source_bytes_read": 718109446,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31033603",
+        "source_url": "https://sdilej.cz/31033603/gomora-03x06.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31821237",
+        "display_name": "Gomorra - La serie S03E06 Come nascere 720p CZ Dabing",
+        "uploaded_at": "2026-12-07T11:10:00.775834+00:00"
       }
     },
     "1105:3:7": {
@@ -1401861,7 +1401862,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-07T11:09:50.988971+00:00",
+  "updated_at": "2026-12-07T11:10:00.775856+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
