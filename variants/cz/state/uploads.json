@@ -1454419,12 +1454419,6 @@
     },
     "47:10:19": {
       "episode_key": "lovci duchů:s10:e19",
-      "claim": {
-        "worker_id": "5ca6d949911b4c4ba78f0a04fe2022f8-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T18:15:55.093240+00:00",
-        "lease_expires_at": "2026-12-09T00:15:55.093247+00:00"
-      },
       "source": {
         "source_id": "34118968",
         "source_url": "https://sdilej.cz/34118968/lovci-duchu-s10e19-projekt-werther.mkv",
@@ -1454448,7 +1454442,18 @@
         },
         "display_name": "Supernatural S10E19 The Werther Project 1080p CZ Dabing",
         "prepared_at": "2026-12-08T18:16:02.064447+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118968:https://sdilej.cz/34118968/lovci-duchu-s10e19-projekt-werther.mkv",
+        "at": "2026-12-08T18:16:10.104138+00:00",
+        "retry_after": "2026-12-09T00:16:10.104138+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T18:16:10.104181+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1454456,7 +1454461,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T18:16:02.064463+00:00",
+  "updated_at": "2026-12-08T18:16:10.104186+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1456388,16 +1456393,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:10:16",
-          "at": "2026-12-08T18:03:52.443009+00:00"
-        },
-        {
-          "identity": "47:10:17",
-          "at": "2026-12-08T18:04:44.718983+00:00"
-        },
-        {
-          "identity": "47:10:18",
-          "at": "2026-12-08T18:04:50.639798+00:00"
+          "identity": "47:10:19",
+          "at": "2026-12-08T18:16:10.104138+00:00"
         }
       ],
       "retry_after": "2026-12-08T18:14:50.639798+00:00"
