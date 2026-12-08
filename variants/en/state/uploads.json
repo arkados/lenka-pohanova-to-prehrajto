@@ -3683,12 +3683,6 @@
     },
     "9747:2:4": {
       "episode_key": "jurský svět: teorie chaosu:s2:e4",
-      "claim": {
-        "worker_id": "e7d331f46e7e46b287ebd01b94816510-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T19:20:06.772855+00:00",
-        "lease_expires_at": "2026-12-09T01:20:06.772857+00:00"
-      },
       "source": {
         "source_id": "29865748",
         "source_url": "https://sdilej.cz/29865748/jurassic.world.chaos.theory.s02e04.1080p.web.h264-dolores.mkv",
@@ -3718,22 +3712,29 @@
         "display_name": "Jurassic World: Chaos Theory S02E04 The Adjustment 1080p",
         "prepared_at": "2026-12-08T19:20:09.631375+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31887747",
-        "size_bytes": 968809446
-      },
-      "transfer_receipt": {
-        "target_video_id": "31887747",
-        "size_bytes": 968809446,
-        "source_bytes_read": 968809446,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31887747",
         "source_bytes_read": 968809446,
         "elapsed_seconds": 119.533,
         "finished_at": "2026-12-08T19:22:19.573442+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31887747",
+          "size_bytes": 968809446,
+          "source_bytes_read": 968809446,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29865748",
+        "source_url": "https://sdilej.cz/29865748/jurassic.world.chaos.theory.s02e04.1080p.web.h264-dolores.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31887747",
+        "display_name": "Jurassic World: Chaos Theory S02E04 The Adjustment 1080p",
+        "uploaded_at": "2026-12-08T19:22:29.885363+00:00"
       }
     }
   },
@@ -3742,7 +3743,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T19:22:19.573463+00:00",
+  "updated_at": "2026-12-08T19:22:29.885379+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
