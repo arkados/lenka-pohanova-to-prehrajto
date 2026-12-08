@@ -1454457,12 +1454457,6 @@
     },
     "47:10:20": {
       "episode_key": "lovci duchů:s10:e20",
-      "claim": {
-        "worker_id": "c0fc16b3f2a04b7284e35304bde3addb-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T18:16:23.507342+00:00",
-        "lease_expires_at": "2026-12-09T00:16:23.507346+00:00"
-      },
       "source": {
         "source_id": "34118972",
         "source_url": "https://sdilej.cz/34118972/lovci-duchu-s10e20-andelske-srdce.mkv",
@@ -1454486,7 +1454480,18 @@
         },
         "display_name": "Supernatural S10E20 Angel Heart 1080p CZ Dabing",
         "prepared_at": "2026-12-08T18:16:29.820473+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118972:https://sdilej.cz/34118972/lovci-duchu-s10e20-andelske-srdce.mkv",
+        "at": "2026-12-08T18:16:37.842837+00:00",
+        "retry_after": "2026-12-09T00:16:37.842837+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T18:16:37.842875+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1454494,7 +1454499,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T18:16:29.820489+00:00",
+  "updated_at": "2026-12-08T18:16:37.842880+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1456428,6 +1456433,10 @@
         {
           "identity": "47:10:19",
           "at": "2026-12-08T18:16:10.104138+00:00"
+        },
+        {
+          "identity": "47:10:20",
+          "at": "2026-12-08T18:16:37.842837+00:00"
         }
       ],
       "retry_after": "2026-12-08T18:14:50.639798+00:00"
