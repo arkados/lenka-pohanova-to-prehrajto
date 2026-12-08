@@ -1433097,12 +1433097,6 @@
     },
     "934:1:3": {
       "episode_key": "bosch:s1:e3",
-      "claim": {
-        "worker_id": "9e578a58646342fd847de8d76062c3fc-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T07:42:08.163518+00:00",
-        "lease_expires_at": "2026-12-08T13:42:08.163528+00:00"
-      },
       "source": {
         "source_id": "32689934",
         "source_url": "https://sdilej.cz/32689934/bosch-s01e03-cz-dabing.mkv",
@@ -1433126,7 +1433120,18 @@
         },
         "display_name": "Bosch S01E03 Chapter Three: Blue Religion 1080p CZ Dabing",
         "prepared_at": "2026-12-08T07:42:14.259550+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32689934:https://sdilej.cz/32689934/bosch-s01e03-cz-dabing.mkv",
+        "at": "2026-12-08T07:42:21.057146+00:00",
+        "retry_after": "2026-12-08T13:42:21.057146+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T07:42:21.057181+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1433134,7 +1433139,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T07:42:14.259568+00:00",
+  "updated_at": "2026-12-08T07:42:21.057186+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1435051,6 +1435056,14 @@
         {
           "identity": "1118:2:2",
           "at": "2026-12-08T03:22:35.195388+00:00"
+        }
+      ]
+    },
+    "934": {
+      "recent_failures": [
+        {
+          "identity": "934:1:3",
+          "at": "2026-12-08T07:42:21.057146+00:00"
         }
       ]
     }
