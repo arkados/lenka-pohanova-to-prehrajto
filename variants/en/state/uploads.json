@@ -3179,12 +3179,6 @@
     },
     "10377:1:4": {
       "episode_key": "viktoriánky:s1:e4",
-      "claim": {
-        "worker_id": "0038df7bdbc24f64a5aaea97ce627d0f-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:26:28.368704+00:00",
-        "lease_expires_at": "2026-12-08T23:26:28.368706+00:00"
-      },
       "source": {
         "source_id": "16944524",
         "source_url": "https://sdilej.cz/16944524/the-nevers-2021-s01e04-hevc-cz-titulky.mkv",
@@ -3214,22 +3208,29 @@
         "display_name": "The Nevers S01E04 Undertaking 720p",
         "prepared_at": "2026-12-08T17:26:29.852277+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31885203",
-        "size_bytes": 260343094
-      },
-      "transfer_receipt": {
-        "target_video_id": "31885203",
-        "size_bytes": 260343094,
-        "source_bytes_read": 260343094,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31885203",
         "source_bytes_read": 260343094,
         "elapsed_seconds": 28.697,
         "finished_at": "2026-12-08T17:27:19.884823+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31885203",
+          "size_bytes": 260343094,
+          "source_bytes_read": 260343094,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "16944524",
+        "source_url": "https://sdilej.cz/16944524/the-nevers-2021-s01e04-hevc-cz-titulky.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31885203",
+        "display_name": "The Nevers S01E04 Undertaking 720p",
+        "uploaded_at": "2026-12-08T17:27:23.510408+00:00"
       }
     }
   },
@@ -3238,7 +3239,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:27:19.884843+00:00",
+  "updated_at": "2026-12-08T17:27:23.510430+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
