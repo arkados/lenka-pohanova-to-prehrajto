@@ -1418927,12 +1418927,6 @@
     },
     "568:11:11": {
       "episode_key": "hříšníci:s11:e11",
-      "claim": {
-        "worker_id": "de01e233d0da4ffeb56de31d300e8136-worker-0",
-        "run_id": "47927739519",
-        "claimed_at": "2026-12-08T01:04:20.884466+00:00",
-        "lease_expires_at": "2026-12-08T07:04:20.884471+00:00"
-      },
       "source": {
         "source_id": "32944667",
         "source_url": "https://sdilej.cz/32944667/hrisnici-s11e11-cz-dabing-1080p-full-hd.mkv",
@@ -1418956,7 +1418950,18 @@
         },
         "display_name": "Shameless S11E11 The Fickle Lady Is Calling It Quits 1080p CZ Dabing",
         "prepared_at": "2026-12-08T01:04:26.592743+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32944667:https://sdilej.cz/32944667/hrisnici-s11e11-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-08T01:04:33.052898+00:00",
+        "retry_after": "2026-12-08T07:04:33.052898+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T01:04:33.052934+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1418964,7 +1418969,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T01:04:26.592759+00:00",
+  "updated_at": "2026-12-08T01:04:33.052939+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1420851,6 +1420856,10 @@
         {
           "identity": "568:11:9",
           "at": "2026-12-08T01:02:26.017725+00:00"
+        },
+        {
+          "identity": "568:11:11",
+          "at": "2026-12-08T01:04:33.052898+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:42:59.374744+00:00"
