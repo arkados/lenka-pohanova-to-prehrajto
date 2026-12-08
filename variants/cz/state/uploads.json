@@ -1447594,12 +1447594,6 @@
     },
     "47:6:5": {
       "episode_key": "lovci duchů:s6:e5",
-      "claim": {
-        "worker_id": "ab4c901a6cfa4d0b82b42bf1be1d8387-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T14:47:35.297650+00:00",
-        "lease_expires_at": "2026-12-08T20:47:35.297658+00:00"
-      },
       "source": {
         "source_id": "34118161",
         "source_url": "https://sdilej.cz/34118161/lovci-duchu-s06e05-trochu-jine-stmivani.mkv",
@@ -1447623,7 +1447617,18 @@
         },
         "display_name": "Supernatural S06E05 Live Free or Twihard 1080p CZ Dabing",
         "prepared_at": "2026-12-08T14:47:42.161453+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118161:https://sdilej.cz/34118161/lovci-duchu-s06e05-trochu-jine-stmivani.mkv",
+        "at": "2026-12-08T14:47:49.275355+00:00",
+        "retry_after": "2026-12-08T20:47:49.275355+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T14:47:49.275393+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1447631,7 +1447636,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T14:47:42.161470+00:00",
+  "updated_at": "2026-12-08T14:47:49.275396+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1449565,6 +1449570,10 @@
         {
           "identity": "47:6:4",
           "at": "2026-12-08T14:47:29.071597+00:00"
+        },
+        {
+          "identity": "47:6:5",
+          "at": "2026-12-08T14:47:49.275355+00:00"
         }
       ],
       "retry_after": "2026-12-08T14:45:50.055882+00:00"
