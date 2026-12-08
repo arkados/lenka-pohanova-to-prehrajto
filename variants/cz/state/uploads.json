@@ -1419170,12 +1419170,6 @@
     },
     "1072:3:8": {
       "episode_key": "futurama:s3:e8",
-      "claim": {
-        "worker_id": "fa9fd01ffb544017a182cab17ccb4724-worker-0",
-        "run_id": "47927739519",
-        "claimed_at": "2026-12-08T01:24:02.931478+00:00",
-        "lease_expires_at": "2026-12-08T07:24:02.931483+00:00"
-      },
       "source": {
         "source_id": "33959150",
         "source_url": "https://sdilej.cz/33959150/futurama-s03e08-that-s-lobstertainment-.mkv",
@@ -1419199,7 +1419193,18 @@
         },
         "display_name": "Futurama S03E08 That's Lobstertainment! 1080p CZ Dabing",
         "prepared_at": "2026-12-08T01:24:11.404139+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33959150:https://sdilej.cz/33959150/futurama-s03e08-that-s-lobstertainment-.mkv",
+        "at": "2026-12-08T01:24:18.271143+00:00",
+        "retry_after": "2026-12-08T07:24:18.271143+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T01:24:18.271181+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1419207,7 +1419212,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T01:24:11.404174+00:00",
+  "updated_at": "2026-12-08T01:24:18.271186+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1421107,6 +1421112,10 @@
         {
           "identity": "1072:3:7",
           "at": "2026-12-08T01:23:57.093118+00:00"
+        },
+        {
+          "identity": "1072:3:8",
+          "at": "2026-12-08T01:24:18.271143+00:00"
         }
       ]
     }
