@@ -1437411,12 +1437411,6 @@
     },
     "934:5:4": {
       "episode_key": "bosch:s5:e4",
-      "claim": {
-        "worker_id": "367a663f2c1e47d28f3fbbdf63018ba5-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:24:49.369863+00:00",
-        "lease_expires_at": "2026-12-08T15:24:49.369870+00:00"
-      },
       "source": {
         "source_id": "30107849",
         "source_url": "https://sdilej.cz/30107849/bosch-s05e04-cz.mkv",
@@ -1437441,22 +1437435,29 @@
         "display_name": "Bosch S05E04 Raise the Dead 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:25:01.924925+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31869362",
-        "size_bytes": 1003951250
-      },
-      "transfer_receipt": {
-        "target_video_id": "31869362",
-        "size_bytes": 1003951250,
-        "source_bytes_read": 1003951250,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31869362",
         "source_bytes_read": 1003951250,
         "elapsed_seconds": 61.036,
         "finished_at": "2026-12-08T09:26:46.571463+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31869362",
+          "size_bytes": 1003951250,
+          "source_bytes_read": 1003951250,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30107849",
+        "source_url": "https://sdilej.cz/30107849/bosch-s05e04-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31869362",
+        "display_name": "Bosch S05E04 Raise the Dead 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:27:07.661732+00:00"
       }
     }
   },
@@ -1437465,7 +1437466,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:26:55.547262+00:00",
+  "updated_at": "2026-12-08T09:27:07.661753+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
