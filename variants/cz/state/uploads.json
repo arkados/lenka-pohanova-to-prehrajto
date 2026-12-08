@@ -1436902,12 +1436902,6 @@
     },
     "934:4:4": {
       "episode_key": "bosch:s4:e4",
-      "claim": {
-        "worker_id": "0ecc8c083f5640469850b97115bb2c7a-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:11:21.422163+00:00",
-        "lease_expires_at": "2026-12-08T15:11:21.422173+00:00"
-      },
       "source": {
         "source_id": "29865432",
         "source_url": "https://sdilej.cz/29865432/bosch-s04e04-1080p-cz-dabing.mkv",
@@ -1436932,22 +1436926,29 @@
         "display_name": "Bosch S04E04 Past Lives 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:11:42.404831+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31868987",
-        "size_bytes": 831170307
-      },
-      "transfer_receipt": {
-        "target_video_id": "31868987",
-        "size_bytes": 831170307,
-        "source_bytes_read": 831170307,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31868987",
         "source_bytes_read": 831170307,
         "elapsed_seconds": 60.351,
         "finished_at": "2026-12-08T09:13:43.792394+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31868987",
+          "size_bytes": 831170307,
+          "source_bytes_read": 831170307,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29865432",
+        "source_url": "https://sdilej.cz/29865432/bosch-s04e04-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31868987",
+        "display_name": "Bosch S04E04 Past Lives 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:13:51.293354+00:00"
       }
     }
   },
@@ -1436956,7 +1436957,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:13:43.792420+00:00",
+  "updated_at": "2026-12-08T09:13:51.293373+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
