@@ -1460420,12 +1460420,6 @@
     },
     "47:13:19": {
       "episode_key": "lovci duchů:s13:e19",
-      "claim": {
-        "worker_id": "d6dc4f188d0e469faee6146fd9e3ac36-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T20:48:11.350999+00:00",
-        "lease_expires_at": "2026-12-09T02:48:11.351005+00:00"
-      },
       "source": {
         "source_id": "34122515",
         "source_url": "https://sdilej.cz/34122515/lovci-duchu-s13e19-pohreb.mkv",
@@ -1460449,7 +1460443,18 @@
         },
         "display_name": "Supernatural S13E19 Funeralia 1080p CZ Dabing",
         "prepared_at": "2026-12-08T20:48:26.405347+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34122515:https://sdilej.cz/34122515/lovci-duchu-s13e19-pohreb.mkv",
+        "at": "2026-12-08T20:48:42.735657+00:00",
+        "retry_after": "2026-12-09T02:48:42.735657+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T20:48:42.735721+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1460457,7 +1460462,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T20:48:36.328613+00:00",
+  "updated_at": "2026-12-08T20:48:42.735730+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1462389,16 +1462394,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:13:14",
-          "at": "2026-12-08T20:33:31.017777+00:00"
-        },
-        {
-          "identity": "47:13:16",
-          "at": "2026-12-08T20:35:11.800366+00:00"
-        },
-        {
-          "identity": "47:13:17",
-          "at": "2026-12-08T20:35:46.188340+00:00"
+          "identity": "47:13:19",
+          "at": "2026-12-08T20:48:42.735657+00:00"
         }
       ],
       "retry_after": "2026-12-08T20:45:46.188340+00:00"
