@@ -1420535,12 +1420535,6 @@
     },
     "1072:5:2": {
       "episode_key": "futurama:s5:e2",
-      "claim": {
-        "worker_id": "0c796f13207742d18c1fdaa0ab9b3e12-worker-0",
-        "run_id": "47966224936",
-        "claimed_at": "2026-12-08T01:56:41.793102+00:00",
-        "lease_expires_at": "2026-12-08T07:56:41.793109+00:00"
-      },
       "source": {
         "source_id": "33502804",
         "source_url": "https://sdilej.cz/33502804/futurama-s05e02-jurassic-bark.mkv",
@@ -1420565,22 +1420559,29 @@
         "display_name": "Futurama S05E02 Jurassic Bark 1080p CZ Dabing",
         "prepared_at": "2026-12-08T01:56:54.512237+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31855989",
-        "size_bytes": 269024127
-      },
-      "transfer_receipt": {
-        "target_video_id": "31855989",
-        "size_bytes": 269024127,
-        "source_bytes_read": 269024127,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31855989",
         "source_bytes_read": 269024127,
         "elapsed_seconds": 13.9,
         "finished_at": "2026-12-08T01:58:00.176774+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31855989",
+          "size_bytes": 269024127,
+          "source_bytes_read": 269024127,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33502804",
+        "source_url": "https://sdilej.cz/33502804/futurama-s05e02-jurassic-bark.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31855989",
+        "display_name": "Futurama S05E02 Jurassic Bark 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T01:58:19.641645+00:00"
       }
     },
     "1072:5:3": {
@@ -1420625,7 +1420626,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T01:58:12.408091+00:00",
+  "updated_at": "2026-12-08T01:58:19.641662+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
