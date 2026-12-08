@@ -1437820,12 +1437820,6 @@
     },
     "934:6:3": {
       "episode_key": "bosch:s6:e3",
-      "claim": {
-        "worker_id": "2070398ef887486cbc2d5cc2a947d638-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:37:29.826273+00:00",
-        "lease_expires_at": "2026-12-08T15:37:29.826283+00:00"
-      },
       "source": {
         "source_id": "29698110",
         "source_url": "https://sdilej.cz/29698110/bosch-2014-s06e03-1080p-cz-en-audio.mkv",
@@ -1437850,22 +1437844,29 @@
         "display_name": "Bosch S06E03 Three Widows 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:37:36.548848+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31869701",
-        "size_bytes": 1690797294
-      },
-      "transfer_receipt": {
-        "target_video_id": "31869701",
-        "size_bytes": 1690797294,
-        "source_bytes_read": 1690797294,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31869701",
         "source_bytes_read": 1690797294,
         "elapsed_seconds": 198.596,
         "finished_at": "2026-12-08T09:41:46.732413+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31869701",
+          "size_bytes": 1690797294,
+          "source_bytes_read": 1690797294,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29698110",
+        "source_url": "https://sdilej.cz/29698110/bosch-2014-s06e03-1080p-cz-en-audio.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31869701",
+        "display_name": "Bosch S06E03 Three Widows 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:41:55.161448+00:00"
       }
     },
     "934:6:4": {
@@ -1438013,7 +1438014,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:41:46.732433+00:00",
+  "updated_at": "2026-12-08T09:41:55.161465+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
