@@ -1436508,12 +1436508,6 @@
     },
     "934:3:7": {
       "episode_key": "bosch:s3:e7",
-      "claim": {
-        "worker_id": "4738bece7e774c31bab4b6d1aa3ff35c-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:56:30.146582+00:00",
-        "lease_expires_at": "2026-12-08T14:56:30.146592+00:00"
-      },
       "source": {
         "source_id": "29605468",
         "source_url": "https://sdilej.cz/29605468/bosch-s03e07-1080p-cz-dabing.mkv",
@@ -1436538,22 +1436532,29 @@
         "display_name": "Bosch S03E07 Right Play 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:56:36.539749+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31868642",
-        "size_bytes": 684114854
-      },
-      "transfer_receipt": {
-        "target_video_id": "31868642",
-        "size_bytes": 684114854,
-        "source_bytes_read": 684114854,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31868642",
         "source_bytes_read": 684114854,
         "elapsed_seconds": 53.275,
         "finished_at": "2026-12-08T08:58:20.242734+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31868642",
+          "size_bytes": 684114854,
+          "source_bytes_read": 684114854,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29605468",
+        "source_url": "https://sdilej.cz/29605468/bosch-s03e07-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31868642",
+        "display_name": "Bosch S03E07 Right Play 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T08:58:39.333837+00:00"
       }
     },
     "934:3:8": {
@@ -1436636,7 +1436637,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:58:31.488256+00:00",
+  "updated_at": "2026-12-08T08:58:39.333856+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
