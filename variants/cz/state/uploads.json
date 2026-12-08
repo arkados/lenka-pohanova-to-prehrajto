@@ -1437273,12 +1437273,6 @@
     },
     "934:5:2": {
       "episode_key": "bosch:s5:e2",
-      "claim": {
-        "worker_id": "befcb3022ec842178b2f0b1b3c0281a3-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:21:34.587433+00:00",
-        "lease_expires_at": "2026-12-08T15:21:34.587442+00:00"
-      },
       "source": {
         "source_id": "30107831",
         "source_url": "https://sdilej.cz/30107831/bosch-s05e02-cz.mkv",
@@ -1437303,22 +1437297,29 @@
         "display_name": "Bosch S05E02 Pill Shills 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:21:41.361879+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31869272",
-        "size_bytes": 1024674617
-      },
-      "transfer_receipt": {
-        "target_video_id": "31869272",
-        "size_bytes": 1024674617,
-        "source_bytes_read": 1024674617,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31869272",
         "source_bytes_read": 1024674617,
         "elapsed_seconds": 82.73,
         "finished_at": "2026-12-08T09:23:41.157680+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31869272",
+          "size_bytes": 1024674617,
+          "source_bytes_read": 1024674617,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30107831",
+        "source_url": "https://sdilej.cz/30107831/bosch-s05e02-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31869272",
+        "display_name": "Bosch S05E02 Pill Shills 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:24:16.132384+00:00"
       }
     }
   },
@@ -1437327,7 +1437328,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:24:05.288803+00:00",
+  "updated_at": "2026-12-08T09:24:16.132401+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
