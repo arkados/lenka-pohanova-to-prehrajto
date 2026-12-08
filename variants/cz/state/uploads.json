@@ -1444627,12 +1444627,6 @@
     },
     "47:3:6": {
       "episode_key": "lovci duchů:s3:e6",
-      "claim": {
-        "worker_id": "35445f37c3ba4450b7959e31b81e17cb-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T12:47:11.199760+00:00",
-        "lease_expires_at": "2026-12-08T18:47:11.199771+00:00"
-      },
       "source": {
         "source_id": "34112518",
         "source_url": "https://sdilej.cz/34112518/lovci-duchu-s03e06-lod-duchu.mkv",
@@ -1444656,7 +1444650,18 @@
         },
         "display_name": "Supernatural S03E06 Red Sky at Morning 1080p CZ Dabing",
         "prepared_at": "2026-12-08T12:47:23.413003+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34112518:https://sdilej.cz/34112518/lovci-duchu-s03e06-lod-duchu.mkv",
+        "at": "2026-12-08T12:47:49.767939+00:00",
+        "retry_after": "2026-12-08T18:47:49.767939+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T12:47:49.767986+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1444664,7 +1444669,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T12:47:43.088264+00:00",
+  "updated_at": "2026-12-08T12:47:49.767990+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1446596,8 +1446601,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:2:2",
-          "at": "2026-12-08T11:59:32.964258+00:00"
+          "identity": "47:3:6",
+          "at": "2026-12-08T12:47:49.767939+00:00"
         }
       ]
     }
