@@ -1461550,12 +1461550,6 @@
     },
     "47:14:18": {
       "episode_key": "lovci duchů:s14:e18",
-      "claim": {
-        "worker_id": "29ee4f11b8814a7091df3da2621ec175-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T21:09:10.320720+00:00",
-        "lease_expires_at": "2026-12-09T03:09:10.320727+00:00"
-      },
       "source": {
         "source_id": "34128878",
         "source_url": "https://sdilej.cz/34128878/lovci-duchu-s14e18-absence-dobra.mkv",
@@ -1461579,7 +1461573,18 @@
         },
         "display_name": "Supernatural S14E18 Absence 1080p CZ Dabing",
         "prepared_at": "2026-12-08T21:09:20.714977+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34128878:https://sdilej.cz/34128878/lovci-duchu-s14e18-absence-dobra.mkv",
+        "at": "2026-12-08T21:09:34.966339+00:00",
+        "retry_after": "2026-12-09T03:09:34.966339+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T21:09:34.966408+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "47:14:19": {
       "episode_key": "lovci duchů:s14:e19",
@@ -1461596,7 +1461601,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T21:09:27.416439+00:00",
+  "updated_at": "2026-12-08T21:09:34.966415+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1463528,19 +1463533,19 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:14:15",
-          "at": "2026-12-08T21:07:16.545349+00:00"
-        },
-        {
           "identity": "47:14:16",
           "at": "2026-12-08T21:07:49.683218+00:00"
         },
         {
           "identity": "47:14:17",
           "at": "2026-12-08T21:09:03.048626+00:00"
+        },
+        {
+          "identity": "47:14:18",
+          "at": "2026-12-08T21:09:34.966339+00:00"
         }
       ],
-      "retry_after": "2026-12-08T21:19:03.048626+00:00"
+      "retry_after": "2026-12-08T21:19:34.966339+00:00"
     },
     "935": {
       "recent_failures": [
