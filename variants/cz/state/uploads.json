@@ -1453374,12 +1453374,6 @@
     },
     "47:10:12": {
       "episode_key": "lovci duchů:s10:e12",
-      "claim": {
-        "worker_id": "387be443f21940aaba8771ddcd90d8a2-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:47:25.754150+00:00",
-        "lease_expires_at": "2026-12-08T23:47:25.754157+00:00"
-      },
       "source": {
         "source_id": "34118943",
         "source_url": "https://sdilej.cz/34118943/lovci-duchu-s10e12-o-chlapci.mkv",
@@ -1453403,7 +1453397,18 @@
         },
         "display_name": "Supernatural S10E12 About a Boy 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:47:32.109969+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118943:https://sdilej.cz/34118943/lovci-duchu-s10e12-o-chlapci.mkv",
+        "at": "2026-12-08T17:47:40.398825+00:00",
+        "retry_after": "2026-12-08T23:47:40.398825+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:47:40.398888+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453411,7 +1453416,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:47:32.109985+00:00",
+  "updated_at": "2026-12-08T17:47:40.398892+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1455349,9 +1455354,13 @@
         {
           "identity": "47:10:11",
           "at": "2026-12-08T17:47:14.867645+00:00"
+        },
+        {
+          "identity": "47:10:12",
+          "at": "2026-12-08T17:47:40.398825+00:00"
         }
       ],
-      "retry_after": "2026-12-08T17:40:39.820583+00:00"
+      "retry_after": "2026-12-08T17:57:40.398825+00:00"
     },
     "935": {
       "recent_failures": [
