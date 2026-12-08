@@ -1453947,12 +1453947,6 @@
     },
     "47:10:16": {
       "episode_key": "lovci duchů:s10:e16",
-      "claim": {
-        "worker_id": "ae8dc7ddc3f24d9a833368c62c377909-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T18:03:19.027224+00:00",
-        "lease_expires_at": "2026-12-09T00:03:19.027230+00:00"
-      },
       "source": {
         "source_id": "34118956",
         "source_url": "https://sdilej.cz/34118956/lovci-duchu-s10e16-namaluj-to-cerne.mkv",
@@ -1453976,7 +1453970,18 @@
         },
         "display_name": "Supernatural S10E16 Paint It Black 1080p CZ Dabing",
         "prepared_at": "2026-12-08T18:03:36.665440+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118956:https://sdilej.cz/34118956/lovci-duchu-s10e16-namaluj-to-cerne.mkv",
+        "at": "2026-12-08T18:03:52.443009+00:00",
+        "retry_after": "2026-12-09T00:03:52.443009+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T18:03:52.443073+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453984,7 +1453989,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T18:03:45.403102+00:00",
+  "updated_at": "2026-12-08T18:03:52.443079+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1455916,16 +1455921,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:10:10",
-          "at": "2026-12-08T17:46:42.964464+00:00"
-        },
-        {
-          "identity": "47:10:11",
-          "at": "2026-12-08T17:47:14.867645+00:00"
-        },
-        {
-          "identity": "47:10:12",
-          "at": "2026-12-08T17:47:40.398825+00:00"
+          "identity": "47:10:16",
+          "at": "2026-12-08T18:03:52.443009+00:00"
         }
       ],
       "retry_after": "2026-12-08T17:57:40.398825+00:00"
