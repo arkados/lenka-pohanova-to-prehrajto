@@ -1452683,12 +1452683,6 @@
     },
     "47:10:4": {
       "episode_key": "lovci duchů:s10:e4",
-      "claim": {
-        "worker_id": "036d99111be646efa513fa0bcdc67ae9-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:30:17.329011+00:00",
-        "lease_expires_at": "2026-12-08T23:30:17.329018+00:00"
-      },
       "source": {
         "source_id": "34118917",
         "source_url": "https://sdilej.cz/34118917/lovci-duchu-s10e04-papirovy-mesic.mkv",
@@ -1452712,7 +1452706,18 @@
         },
         "display_name": "Supernatural S10E04 Paper Moon 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:30:25.241257+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118917:https://sdilej.cz/34118917/lovci-duchu-s10e04-papirovy-mesic.mkv",
+        "at": "2026-12-08T17:30:39.820583+00:00",
+        "retry_after": "2026-12-08T23:30:39.820583+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:30:39.820654+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1452720,7 +1452725,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:30:31.915878+00:00",
+  "updated_at": "2026-12-08T17:30:39.820660+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1454666,9 +1454671,13 @@
         {
           "identity": "47:10:3",
           "at": "2026-12-08T17:30:05.268595+00:00"
+        },
+        {
+          "identity": "47:10:4",
+          "at": "2026-12-08T17:30:39.820583+00:00"
         }
       ],
-      "retry_after": "2026-12-08T15:09:44.142032+00:00"
+      "retry_after": "2026-12-08T17:40:39.820583+00:00"
     },
     "935": {
       "recent_failures": [
