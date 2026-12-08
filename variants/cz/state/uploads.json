@@ -1456805,12 +1456805,6 @@
     },
     "935:3:4": {
       "episode_key": "spartakus:s3:e4",
-      "claim": {
-        "worker_id": "5e2bbf1ce4404cd9916dde12d69b9bb0-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T19:19:15.653563+00:00",
-        "lease_expires_at": "2026-12-09T01:19:15.653567+00:00"
-      },
       "source": {
         "source_id": "34601686",
         "source_url": "https://sdilej.cz/34601686/spartakus-s03e04-10-2012-cz-dabing-1080p-fhd-pomsta-prazdne-ruce.mkv",
@@ -1456835,22 +1456829,29 @@
         "display_name": "Spartacus S03E04 Decimation 1080p CZ Dabing",
         "prepared_at": "2026-12-08T19:19:22.037799+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31887732",
-        "size_bytes": 928260494
-      },
-      "transfer_receipt": {
-        "target_video_id": "31887732",
-        "size_bytes": 928260494,
-        "source_bytes_read": 928260494,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31887732",
         "source_bytes_read": 928260494,
         "elapsed_seconds": 112.299,
         "finished_at": "2026-12-08T19:21:45.306208+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31887732",
+          "size_bytes": 928260494,
+          "source_bytes_read": 928260494,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34601686",
+        "source_url": "https://sdilej.cz/34601686/spartakus-s03e04-10-2012-cz-dabing-1080p-fhd-pomsta-prazdne-ruce.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31887732",
+        "display_name": "Spartacus S03E04 Decimation 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T19:22:00.756515+00:00"
       }
     },
     "935:3:5": {
@@ -1456896,7 +1456897,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T19:21:51.597044+00:00",
+  "updated_at": "2026-12-08T19:22:00.756531+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
