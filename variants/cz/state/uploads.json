@@ -1452995,12 +1452995,6 @@
     },
     "935:1:8": {
       "episode_key": "spartakus:s1:e8",
-      "claim": {
-        "worker_id": "aafd4c981a6b4384ae2cd73f4dc993cb-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:40:06.687916+00:00",
-        "lease_expires_at": "2026-12-08T23:40:06.687921+00:00"
-      },
       "source": {
         "source_id": "34971537",
         "source_url": "https://sdilej.cz/34971537/spartakus-s01e08-cz-dabing.mkv",
@@ -1453024,7 +1453018,18 @@
         },
         "display_name": "Spartacus S01E08 Mark of the Brotherhood 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:40:22.326453+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971537:https://sdilej.cz/34971537/spartakus-s01e08-cz-dabing.mkv",
+        "at": "2026-12-08T17:40:42.009332+00:00",
+        "retry_after": "2026-12-08T23:40:42.009332+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:40:42.009410+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453032,7 +1453037,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:40:28.921394+00:00",
+  "updated_at": "2026-12-08T17:40:42.009414+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1454981,19 +1454986,19 @@
     "935": {
       "recent_failures": [
         {
-          "identity": "935:1:5",
-          "at": "2026-12-08T17:38:27.276955+00:00"
-        },
-        {
           "identity": "935:1:6",
           "at": "2026-12-08T17:39:52.545608+00:00"
         },
         {
           "identity": "935:1:7",
           "at": "2026-12-08T17:40:28.920828+00:00"
+        },
+        {
+          "identity": "935:1:8",
+          "at": "2026-12-08T17:40:42.009332+00:00"
         }
       ],
-      "retry_after": "2026-12-08T17:50:28.920828+00:00"
+      "retry_after": "2026-12-08T17:50:42.009332+00:00"
     }
   }
 }
