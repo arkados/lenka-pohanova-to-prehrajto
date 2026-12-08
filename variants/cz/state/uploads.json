@@ -1447809,12 +1447809,6 @@
     },
     "935:1:1": {
       "episode_key": "spartakus:s1:e1",
-      "claim": {
-        "worker_id": "d8bca2b86163432393a392beb82f4336-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T14:54:31.754470+00:00",
-        "lease_expires_at": "2026-12-08T20:54:31.754478+00:00"
-      },
       "source": {
         "source_id": "34971496",
         "source_url": "https://sdilej.cz/34971496/spartakus-s01e01-cz-dabing.mkv",
@@ -1447838,7 +1447832,18 @@
         },
         "display_name": "Spartacus S01E01 The Red Serpent 1080p CZ Dabing",
         "prepared_at": "2026-12-08T14:54:38.289392+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971496:https://sdilej.cz/34971496/spartakus-s01e01-cz-dabing.mkv",
+        "at": "2026-12-08T14:54:45.460419+00:00",
+        "retry_after": "2026-12-08T20:54:45.460419+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T14:54:45.460454+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1447846,7 +1447851,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T14:54:38.289410+00:00",
+  "updated_at": "2026-12-08T14:54:45.460458+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1449791,6 +1449796,14 @@
         }
       ],
       "retry_after": "2026-12-08T14:58:08.734181+00:00"
+    },
+    "935": {
+      "recent_failures": [
+        {
+          "identity": "935:1:1",
+          "at": "2026-12-08T14:54:45.460419+00:00"
+        }
+      ]
     }
   }
 }
