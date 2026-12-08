@@ -1453668,12 +1453668,6 @@
     },
     "935:1:11": {
       "episode_key": "spartakus:s1:e11",
-      "claim": {
-        "worker_id": "6cf91789fa824066a885a5aa75a849b0-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:56:42.265013+00:00",
-        "lease_expires_at": "2026-12-08T23:56:42.265020+00:00"
-      },
       "source": {
         "source_id": "34971567",
         "source_url": "https://sdilej.cz/34971567/spartakus-s01e11-cz-dabing.mkv",
@@ -1453697,7 +1453691,18 @@
         },
         "display_name": "Spartacus S01E11 Old Wounds 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:56:56.027943+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971567:https://sdilej.cz/34971567/spartakus-s01e11-cz-dabing.mkv",
+        "at": "2026-12-08T17:57:03.920144+00:00",
+        "retry_after": "2026-12-08T23:57:03.920144+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:57:03.920185+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453705,7 +1453710,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:56:56.027968+00:00",
+  "updated_at": "2026-12-08T17:57:03.920191+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1455656,6 +1455661,10 @@
         {
           "identity": "935:1:10",
           "at": "2026-12-08T17:56:20.279158+00:00"
+        },
+        {
+          "identity": "935:1:11",
+          "at": "2026-12-08T17:57:03.920144+00:00"
         }
       ],
       "retry_after": "2026-12-08T17:51:06.670345+00:00"
