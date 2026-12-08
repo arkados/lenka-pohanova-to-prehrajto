@@ -1448364,12 +1448364,6 @@
     },
     "47:6:11": {
       "episode_key": "lovci duchů:s6:e11",
-      "claim": {
-        "worker_id": "f68ca782636c48d284daa00b51115f87-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T15:15:41.312007+00:00",
-        "lease_expires_at": "2026-12-08T21:15:41.312014+00:00"
-      },
       "source": {
         "source_id": "34118240",
         "source_url": "https://sdilej.cz/34118240/lovci-duchu-s06e11-schuzka-se-smrti.mkv",
@@ -1448393,7 +1448387,18 @@
         },
         "display_name": "Supernatural S06E11 Appointment in Samarra 1080p CZ Dabing",
         "prepared_at": "2026-12-08T15:15:55.379043+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118240:https://sdilej.cz/34118240/lovci-duchu-s06e11-schuzka-se-smrti.mkv",
+        "at": "2026-12-08T15:16:07.581775+00:00",
+        "retry_after": "2026-12-08T21:16:07.581775+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T15:16:07.581817+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1448401,7 +1448406,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T15:16:01.854295+00:00",
+  "updated_at": "2026-12-08T15:16:07.581821+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1450333,16 +1450338,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:6:8",
-          "at": "2026-12-08T14:58:45.154226+00:00"
-        },
-        {
-          "identity": "47:6:9",
-          "at": "2026-12-08T14:59:14.332753+00:00"
-        },
-        {
-          "identity": "47:6:10",
-          "at": "2026-12-08T14:59:44.142032+00:00"
+          "identity": "47:6:11",
+          "at": "2026-12-08T15:16:07.581775+00:00"
         }
       ],
       "retry_after": "2026-12-08T15:09:44.142032+00:00"
