@@ -1435396,12 +1435396,6 @@
     },
     "934:2:6": {
       "episode_key": "bosch:s2:e6",
-      "claim": {
-        "worker_id": "9ac07c0942cb4aeeb17a961cf633afca-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:22:19.234206+00:00",
-        "lease_expires_at": "2026-12-08T14:22:19.234217+00:00"
-      },
       "source": {
         "source_id": "32691352",
         "source_url": "https://sdilej.cz/32691352/bosch-s02e06-cz-dabing.mkv",
@@ -1435425,7 +1435419,18 @@
         },
         "display_name": "Bosch S02E06 Heart Attack 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:22:26.016923+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32691352:https://sdilej.cz/32691352/bosch-s02e06-cz-dabing.mkv",
+        "at": "2026-12-08T08:22:34.217566+00:00",
+        "retry_after": "2026-12-08T14:22:34.217566+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T08:22:34.217602+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1435433,7 +1435438,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:22:26.016949+00:00",
+  "updated_at": "2026-12-08T08:22:34.217607+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1437350,6 +1437355,10 @@
         {
           "identity": "934:2:5",
           "at": "2026-12-08T08:22:10.424859+00:00"
+        },
+        {
+          "identity": "934:2:6",
+          "at": "2026-12-08T08:22:34.217566+00:00"
         }
       ],
       "retry_after": "2026-12-08T08:20:40.575531+00:00"
