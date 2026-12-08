@@ -1433186,12 +1433186,6 @@
     },
     "934:1:5": {
       "episode_key": "bosch:s1:e5",
-      "claim": {
-        "worker_id": "4f114fb67db442ba8632a11d864fd98d-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T07:42:54.699408+00:00",
-        "lease_expires_at": "2026-12-08T13:42:54.699418+00:00"
-      },
       "source": {
         "source_id": "32690142",
         "source_url": "https://sdilej.cz/32690142/bosch-s01e05-cz-dabing.mkv",
@@ -1433215,7 +1433209,18 @@
         },
         "display_name": "Bosch S01E05 Chapter Five: Mama's Boy 1080p CZ Dabing",
         "prepared_at": "2026-12-08T07:43:00.903768+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32690142:https://sdilej.cz/32690142/bosch-s01e05-cz-dabing.mkv",
+        "at": "2026-12-08T07:43:13.936257+00:00",
+        "retry_after": "2026-12-08T13:43:13.936257+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T07:43:13.936327+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1433223,7 +1433228,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T07:43:07.247674+00:00",
+  "updated_at": "2026-12-08T07:43:13.936333+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1435152,8 +1435157,13 @@
         {
           "identity": "934:1:4",
           "at": "2026-12-08T07:42:44.656791+00:00"
+        },
+        {
+          "identity": "934:1:5",
+          "at": "2026-12-08T07:43:13.936257+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-08T07:53:13.936257+00:00"
     }
   }
 }
