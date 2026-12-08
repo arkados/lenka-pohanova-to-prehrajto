@@ -3403,12 +3403,6 @@
     },
     "4657:1:5": {
       "episode_key": "má lady jana:s1:e5",
-      "claim": {
-        "worker_id": "9e05ec260eba49698cbd280694d864b4-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T18:58:28.696825+00:00",
-        "lease_expires_at": "2026-12-09T00:58:28.696827+00:00"
-      },
       "source": {
         "source_id": "29244224",
         "source_url": "https://sdilej.cz/29244224/my.lady.jane.s01e05.720p.10bit.amzn.webrip.2ch.x265.hevc-psa-cz-titulky.mkv",
@@ -3438,22 +3432,29 @@
         "display_name": "My Lady Jane S01E05 I'm Gonna Change the World 720p",
         "prepared_at": "2026-12-08T18:58:43.777575+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31887219",
-        "size_bytes": 297613599
-      },
-      "transfer_receipt": {
-        "target_video_id": "31887219",
-        "size_bytes": 297613599,
-        "source_bytes_read": 297613599,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31887219",
         "source_bytes_read": 297613599,
         "elapsed_seconds": 22.865,
         "finished_at": "2026-12-08T18:59:34.465899+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31887219",
+          "size_bytes": 297613599,
+          "source_bytes_read": 297613599,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29244224",
+        "source_url": "https://sdilej.cz/29244224/my.lady.jane.s01e05.720p.10bit.amzn.webrip.2ch.x265.hevc-psa-cz-titulky.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31887219",
+        "display_name": "My Lady Jane S01E05 I'm Gonna Change the World 720p",
+        "uploaded_at": "2026-12-08T18:59:36.183068+00:00"
       }
     }
   },
@@ -3462,7 +3463,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T18:59:34.465916+00:00",
+  "updated_at": "2026-12-08T18:59:36.183086+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
