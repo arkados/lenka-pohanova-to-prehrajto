@@ -1459674,12 +1459674,6 @@
     },
     "47:13:14": {
       "episode_key": "lovci duchů:s13:e14",
-      "claim": {
-        "worker_id": "9412f5d3d3eb4700902da9255faff146-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T20:33:14.759037+00:00",
-        "lease_expires_at": "2026-12-09T02:33:14.759045+00:00"
-      },
       "source": {
         "source_id": "34122497",
         "source_url": "https://sdilej.cz/34122497/lovci-duchu-s13e14-dobre-umysly.mkv",
@@ -1459703,7 +1459697,18 @@
         },
         "display_name": "Supernatural S13E14 Good Intentions 1080p CZ Dabing",
         "prepared_at": "2026-12-08T20:33:22.575040+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34122497:https://sdilej.cz/34122497/lovci-duchu-s13e14-dobre-umysly.mkv",
+        "at": "2026-12-08T20:33:31.017777+00:00",
+        "retry_after": "2026-12-09T02:33:31.017777+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T20:33:31.017815+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1459711,7 +1459716,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T20:33:22.575062+00:00",
+  "updated_at": "2026-12-08T20:33:31.017820+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1461645,6 +1461650,10 @@
         {
           "identity": "47:13:9",
           "at": "2026-12-08T20:29:44.883099+00:00"
+        },
+        {
+          "identity": "47:13:14",
+          "at": "2026-12-08T20:33:31.017777+00:00"
         }
       ],
       "retry_after": "2026-12-08T20:27:59.012044+00:00"
