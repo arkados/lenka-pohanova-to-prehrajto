@@ -1433683,12 +1433683,6 @@
     },
     "934:1:6": {
       "episode_key": "bosch:s1:e6",
-      "claim": {
-        "worker_id": "3e6562a27704459b96568617ad2ec5d5-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T07:54:22.447530+00:00",
-        "lease_expires_at": "2026-12-08T13:54:22.447538+00:00"
-      },
       "source": {
         "source_id": "32690289",
         "source_url": "https://sdilej.cz/32690289/bosch-s01e06-cz-dabing.mkv",
@@ -1433712,7 +1433706,18 @@
         },
         "display_name": "Bosch S01E06 Chapter Six: Donkey's Years 1080p CZ Dabing",
         "prepared_at": "2026-12-08T07:54:44.213470+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32690289:https://sdilej.cz/32690289/bosch-s01e06-cz-dabing.mkv",
+        "at": "2026-12-08T07:54:56.943973+00:00",
+        "retry_after": "2026-12-08T13:54:56.943973+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T07:54:56.944014+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1433720,7 +1433725,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T07:54:50.842573+00:00",
+  "updated_at": "2026-12-08T07:54:56.944018+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1435635,16 +1435640,8 @@
     "934": {
       "recent_failures": [
         {
-          "identity": "934:1:3",
-          "at": "2026-12-08T07:42:21.057146+00:00"
-        },
-        {
-          "identity": "934:1:4",
-          "at": "2026-12-08T07:42:44.656791+00:00"
-        },
-        {
-          "identity": "934:1:5",
-          "at": "2026-12-08T07:43:13.936257+00:00"
+          "identity": "934:1:6",
+          "at": "2026-12-08T07:54:56.943973+00:00"
         }
       ],
       "retry_after": "2026-12-08T07:53:13.936257+00:00"
