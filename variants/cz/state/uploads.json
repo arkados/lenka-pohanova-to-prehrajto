@@ -1420381,12 +1420381,6 @@
     },
     "1072:4:11": {
       "episode_key": "futurama:s4:e11",
-      "claim": {
-        "worker_id": "9137e792302542e5a8fe2c84da687d62-worker-0",
-        "run_id": "47927739519",
-        "claimed_at": "2026-12-08T01:47:55.710685+00:00",
-        "lease_expires_at": "2026-12-08T07:47:55.710693+00:00"
-      },
       "source": {
         "source_id": "33959194",
         "source_url": "https://sdilej.cz/33959194/futurama-s04e11-the-30-iron-chef.mkv",
@@ -1420411,22 +1420405,29 @@
         "display_name": "Futurama S04E11 30% Iron Chef 1080p CZ Dabing",
         "prepared_at": "2026-12-08T01:48:08.169048+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31855794",
-        "size_bytes": 268619268
-      },
-      "transfer_receipt": {
-        "target_video_id": "31855794",
-        "size_bytes": 268619268,
-        "source_bytes_read": 268619268,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31855794",
         "source_bytes_read": 268619268,
         "elapsed_seconds": 16.691,
         "finished_at": "2026-12-08T01:49:10.883907+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31855794",
+          "size_bytes": 268619268,
+          "source_bytes_read": 268619268,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33959194",
+        "source_url": "https://sdilej.cz/33959194/futurama-s04e11-the-30-iron-chef.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31855794",
+        "display_name": "Futurama S04E11 30% Iron Chef 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T01:49:25.061851+00:00"
       }
     }
   },
@@ -1420435,7 +1420436,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T01:49:16.975802+00:00",
+  "updated_at": "2026-12-08T01:49:25.061866+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
