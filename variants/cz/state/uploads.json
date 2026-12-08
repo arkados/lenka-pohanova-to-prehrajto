@@ -1458559,12 +1458559,6 @@
     },
     "47:13:3": {
       "episode_key": "lovci duchů:s13:e3",
-      "claim": {
-        "worker_id": "9b485f7861314ce39616a455787877d1-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T20:12:33.402125+00:00",
-        "lease_expires_at": "2026-12-09T02:12:33.402133+00:00"
-      },
       "source": {
         "source_id": "34122458",
         "source_url": "https://sdilej.cz/34122458/lovci-duchu-s13e03-trpelivost.mkv",
@@ -1458588,7 +1458582,18 @@
         },
         "display_name": "Supernatural S13E03 Patience 1080p CZ Dabing",
         "prepared_at": "2026-12-08T20:12:47.046133+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34122458:https://sdilej.cz/34122458/lovci-duchu-s13e03-trpelivost.mkv",
+        "at": "2026-12-08T20:13:07.033114+00:00",
+        "retry_after": "2026-12-09T02:13:07.033114+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T20:13:07.033159+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1458596,7 +1458601,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T20:12:55.290445+00:00",
+  "updated_at": "2026-12-08T20:13:07.033165+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1460528,8 +1460533,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:12:12",
-          "at": "2026-12-08T19:35:38.222925+00:00"
+          "identity": "47:13:3",
+          "at": "2026-12-08T20:13:07.033114+00:00"
         }
       ],
       "retry_after": "2026-12-08T19:33:40.432938+00:00"
