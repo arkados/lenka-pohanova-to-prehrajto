@@ -1461473,12 +1461473,6 @@
     },
     "47:14:16": {
       "episode_key": "lovci duchů:s14:e16",
-      "claim": {
-        "worker_id": "bd2388faa3ee4e4985fb26d93d926b76-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T21:07:24.596064+00:00",
-        "lease_expires_at": "2026-12-09T03:07:24.596073+00:00"
-      },
       "source": {
         "source_id": "34128855",
         "source_url": "https://sdilej.cz/34128855/lovci-duchu-s14e16-nechod-do-lesa.mkv",
@@ -1461502,7 +1461496,18 @@
         },
         "display_name": "Supernatural S14E16 Don't Go in the Woods 1080p CZ Dabing",
         "prepared_at": "2026-12-08T21:07:36.314874+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34128855:https://sdilej.cz/34128855/lovci-duchu-s14e16-nechod-do-lesa.mkv",
+        "at": "2026-12-08T21:07:49.683218+00:00",
+        "retry_after": "2026-12-09T03:07:49.683218+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T21:07:49.683256+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1461510,7 +1461515,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T21:07:42.952625+00:00",
+  "updated_at": "2026-12-08T21:07:49.683261+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1463444,6 +1463449,10 @@
         {
           "identity": "47:14:15",
           "at": "2026-12-08T21:07:16.545349+00:00"
+        },
+        {
+          "identity": "47:14:16",
+          "at": "2026-12-08T21:07:49.683218+00:00"
         }
       ],
       "retry_after": "2026-12-08T20:45:46.188340+00:00"
