@@ -1450640,12 +1450640,6 @@
     },
     "47:8:10": {
       "episode_key": "lovci duchů:s8:e10",
-      "claim": {
-        "worker_id": "99215d59200b408f854a8644860e7d08-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T16:37:29.208814+00:00",
-        "lease_expires_at": "2026-12-08T22:37:29.208824+00:00"
-      },
       "source": {
         "source_id": "34118744",
         "source_url": "https://sdilej.cz/34118744/lovci-duchu-s08e10-rozpolceny-a-rozervany.mkv",
@@ -1450669,7 +1450663,18 @@
         },
         "display_name": "Supernatural S08E10 Torn and Frayed 1080p CZ Dabing",
         "prepared_at": "2026-12-08T16:37:36.022336+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118744:https://sdilej.cz/34118744/lovci-duchu-s08e10-rozpolceny-a-rozervany.mkv",
+        "at": "2026-12-08T16:37:44.408608+00:00",
+        "retry_after": "2026-12-08T22:37:44.408608+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T16:37:44.408647+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1450677,7 +1450682,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T16:37:36.022351+00:00",
+  "updated_at": "2026-12-08T16:37:44.408652+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1452617,8 +1452622,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:7:14",
-          "at": "2026-12-08T16:05:17.340998+00:00"
+          "identity": "47:8:10",
+          "at": "2026-12-08T16:37:44.408608+00:00"
         }
       ],
       "retry_after": "2026-12-08T15:09:44.142032+00:00"
