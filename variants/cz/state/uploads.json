@@ -1456703,12 +1456703,6 @@
     },
     "935:3:2": {
       "episode_key": "spartakus:s3:e2",
-      "claim": {
-        "worker_id": "5a111a5222ad463fb330e0a6577ceef1-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T19:16:44.160211+00:00",
-        "lease_expires_at": "2026-12-09T01:16:44.160216+00:00"
-      },
       "source": {
         "source_id": "34601668",
         "source_url": "https://sdilej.cz/34601668/spartakus-s03e02-10-2012-cz-dabing-1080p-fhd-pomsta-misto-na-tomto-svete.mkv",
@@ -1456733,22 +1456727,29 @@
         "display_name": "Spartacus S03E02 Wolves at the Gate 1080p CZ Dabing",
         "prepared_at": "2026-12-08T19:16:57.675047+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31887683",
-        "size_bytes": 837198441
-      },
-      "transfer_receipt": {
-        "target_video_id": "31887683",
-        "size_bytes": 837198441,
-        "source_bytes_read": 837198441,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31887683",
         "source_bytes_read": 837198441,
         "elapsed_seconds": 79.363,
         "finished_at": "2026-12-08T19:18:54.101245+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31887683",
+          "size_bytes": 837198441,
+          "source_bytes_read": 837198441,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34601668",
+        "source_url": "https://sdilej.cz/34601668/spartakus-s03e02-10-2012-cz-dabing-1080p-fhd-pomsta-misto-na-tomto-svete.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31887683",
+        "display_name": "Spartacus S03E02 Wolves at the Gate 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T19:19:03.719860+00:00"
       }
     },
     "935:3:3": {
@@ -1456794,7 +1456795,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T19:18:54.101264+00:00",
+  "updated_at": "2026-12-08T19:19:03.719876+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
