@@ -1453743,12 +1453743,6 @@
     },
     "935:1:13": {
       "episode_key": "spartakus:s1:e13",
-      "claim": {
-        "worker_id": "50271be0a28d49a9bb0f867a935999b8-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:57:36.328464+00:00",
-        "lease_expires_at": "2026-12-08T23:57:36.328471+00:00"
-      },
       "source": {
         "source_id": "34971592",
         "source_url": "https://sdilej.cz/34971592/spartakus-s01e13-cz-dabing.mkv",
@@ -1453772,7 +1453766,18 @@
         },
         "display_name": "Spartacus S01E13 Kill Them All 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:57:55.737527+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971592:https://sdilej.cz/34971592/spartakus-s01e13-cz-dabing.mkv",
+        "at": "2026-12-08T17:58:03.018832+00:00",
+        "retry_after": "2026-12-08T23:58:03.018832+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:58:03.018906+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453780,7 +1453785,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:57:55.737546+00:00",
+  "updated_at": "2026-12-08T17:58:03.018912+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1455735,9 +1455740,13 @@
         {
           "identity": "935:1:11",
           "at": "2026-12-08T17:57:03.920144+00:00"
+        },
+        {
+          "identity": "935:1:13",
+          "at": "2026-12-08T17:58:03.018832+00:00"
         }
       ],
-      "retry_after": "2026-12-08T17:51:06.670345+00:00"
+      "retry_after": "2026-12-08T18:08:03.018832+00:00"
     }
   }
 }
