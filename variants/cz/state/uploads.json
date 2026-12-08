@@ -1434581,12 +1434581,6 @@
     },
     "934:2:2": {
       "episode_key": "bosch:s2:e2",
-      "claim": {
-        "worker_id": "9b6dd5c4ba584012b3a57f10ca188484-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:09:32.693890+00:00",
-        "lease_expires_at": "2026-12-08T14:09:32.693900+00:00"
-      },
       "source": {
         "source_id": "32691101",
         "source_url": "https://sdilej.cz/32691101/bosch-s02e02-cz-dabing.mkv",
@@ -1434610,7 +1434604,18 @@
         },
         "display_name": "Bosch S02E02 The Thing About Secrets 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:09:45.130410+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32691101:https://sdilej.cz/32691101/bosch-s02e02-cz-dabing.mkv",
+        "at": "2026-12-08T08:10:10.803716+00:00",
+        "retry_after": "2026-12-08T14:10:10.803716+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T08:10:10.803758+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "934:2:3": {
       "episode_key": "bosch:s2:e3",
@@ -1434651,7 +1434656,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:10:04.335657+00:00",
+  "updated_at": "2026-12-08T08:10:10.803762+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1436568,6 +1436573,10 @@
         {
           "identity": "934:2:1",
           "at": "2026-12-08T08:09:38.835029+00:00"
+        },
+        {
+          "identity": "934:2:2",
+          "at": "2026-12-08T08:10:10.803716+00:00"
         }
       ],
       "retry_after": "2026-12-08T08:08:39.703696+00:00"
