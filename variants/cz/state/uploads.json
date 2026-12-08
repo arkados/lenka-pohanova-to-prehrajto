@@ -1437208,12 +1437208,6 @@
     },
     "934:5:1": {
       "episode_key": "bosch:s5:e1",
-      "claim": {
-        "worker_id": "0015f45c91614cadb9522060178d0b8e-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:19:30.960446+00:00",
-        "lease_expires_at": "2026-12-08T15:19:30.960452+00:00"
-      },
       "source": {
         "source_id": "30107825",
         "source_url": "https://sdilej.cz/30107825/bosch-s05e01-cz.mkv",
@@ -1437238,22 +1437232,29 @@
         "display_name": "Bosch S05E01 Two Kinds of Truth 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:19:44.362248+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31869205",
-        "size_bytes": 1112521068
-      },
-      "transfer_receipt": {
-        "target_video_id": "31869205",
-        "size_bytes": 1112521068,
-        "source_bytes_read": 1112521068,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31869205",
         "source_bytes_read": 1112521068,
         "elapsed_seconds": 153.0,
         "finished_at": "2026-12-08T09:22:49.112276+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31869205",
+          "size_bytes": 1112521068,
+          "source_bytes_read": 1112521068,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30107825",
+        "source_url": "https://sdilej.cz/30107825/bosch-s05e01-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31869205",
+        "display_name": "Bosch S05E01 Two Kinds of Truth 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:23:03.653709+00:00"
       }
     },
     "934:5:2": {
@@ -1437299,7 +1437300,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:22:49.112295+00:00",
+  "updated_at": "2026-12-08T09:23:03.653725+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
