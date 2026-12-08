@@ -1441223,12 +1441223,6 @@
     },
     "4185:1:1": {
       "episode_key": "párování:s1:e1",
-      "claim": {
-        "worker_id": "53503ea2d1bf4a4797cbc2abb52d5e02-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T11:05:45.672492+00:00",
-        "lease_expires_at": "2026-12-08T17:05:45.672504+00:00"
-      },
       "source": {
         "source_id": "25729855",
         "source_url": "https://sdilej.cz/25729855/parovani.coupling.s01e01.pal.dvd..x264-czdab.mkv",
@@ -1441253,22 +1441247,29 @@
         "display_name": "Coupling S01E01 Flushed SD CZ Dabing",
         "prepared_at": "2026-12-08T11:05:52.873195+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31871842",
-        "size_bytes": 357773003
-      },
-      "transfer_receipt": {
-        "target_video_id": "31871842",
-        "size_bytes": 357773003,
-        "source_bytes_read": 357773003,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31871842",
         "source_bytes_read": 357773003,
         "elapsed_seconds": 29.863,
         "finished_at": "2026-12-08T11:06:47.990267+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31871842",
+          "size_bytes": 357773003,
+          "source_bytes_read": 357773003,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25729855",
+        "source_url": "https://sdilej.cz/25729855/parovani.coupling.s01e01.pal.dvd..x264-czdab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31871842",
+        "display_name": "Coupling S01E01 Flushed SD CZ Dabing",
+        "uploaded_at": "2026-12-08T11:06:56.731802+00:00"
       }
     }
   },
@@ -1441277,7 +1441278,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T11:06:47.990287+00:00",
+  "updated_at": "2026-12-08T11:06:56.731819+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
