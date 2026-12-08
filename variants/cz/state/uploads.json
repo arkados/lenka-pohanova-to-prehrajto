@@ -1435358,12 +1435358,6 @@
     },
     "934:2:5": {
       "episode_key": "bosch:s2:e5",
-      "claim": {
-        "worker_id": "3f814abbb2844f808b8cc9925401bc5d-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:21:38.918892+00:00",
-        "lease_expires_at": "2026-12-08T14:21:38.918898+00:00"
-      },
       "source": {
         "source_id": "32691296",
         "source_url": "https://sdilej.cz/32691296/bosch-s02e05-cz-dabing.mkv",
@@ -1435387,7 +1435381,18 @@
         },
         "display_name": "Bosch S02E05 Gone 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:21:51.644311+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32691296:https://sdilej.cz/32691296/bosch-s02e05-cz-dabing.mkv",
+        "at": "2026-12-08T08:22:10.424859+00:00",
+        "retry_after": "2026-12-08T14:22:10.424859+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T08:22:10.424907+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1435395,7 +1435400,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:22:02.902563+00:00",
+  "updated_at": "2026-12-08T08:22:10.424912+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1437310,16 +1437315,8 @@
     "934": {
       "recent_failures": [
         {
-          "identity": "934:2:2",
-          "at": "2026-12-08T08:10:10.803716+00:00"
-        },
-        {
-          "identity": "934:2:3",
-          "at": "2026-12-08T08:10:17.345789+00:00"
-        },
-        {
-          "identity": "934:2:4",
-          "at": "2026-12-08T08:10:40.575531+00:00"
+          "identity": "934:2:5",
+          "at": "2026-12-08T08:22:10.424859+00:00"
         }
       ],
       "retry_after": "2026-12-08T08:20:40.575531+00:00"
