@@ -1435434,12 +1435434,6 @@
     },
     "934:2:8": {
       "episode_key": "bosch:s2:e8",
-      "claim": {
-        "worker_id": "3aa88e561d9e4a88bd5ef49059e0dfda-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:22:44.535609+00:00",
-        "lease_expires_at": "2026-12-08T14:22:44.535619+00:00"
-      },
       "source": {
         "source_id": "32691386",
         "source_url": "https://sdilej.cz/32691386/bosch-s02e08-cz-dabing.mkv",
@@ -1435463,7 +1435457,18 @@
         },
         "display_name": "Bosch S02E08 Follow the Money 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:23:03.363570+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32691386:https://sdilej.cz/32691386/bosch-s02e08-cz-dabing.mkv",
+        "at": "2026-12-08T08:23:16.181048+00:00",
+        "retry_after": "2026-12-08T14:23:16.181048+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T08:23:16.181264+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "934:2:7": {
       "episode_key": "bosch:s2:e7",
@@ -1435504,7 +1435509,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:23:09.831179+00:00",
+  "updated_at": "2026-12-08T08:23:16.181276+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1437425,9 +1437430,13 @@
         {
           "identity": "934:2:6",
           "at": "2026-12-08T08:22:34.217566+00:00"
+        },
+        {
+          "identity": "934:2:8",
+          "at": "2026-12-08T08:23:16.181048+00:00"
         }
       ],
-      "retry_after": "2026-12-08T08:20:40.575531+00:00"
+      "retry_after": "2026-12-08T08:33:16.181048+00:00"
     }
   }
 }
