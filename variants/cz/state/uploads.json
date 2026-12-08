@@ -1456983,12 +1456983,6 @@
     },
     "47:12:11": {
       "episode_key": "lovci duchů:s12:e11",
-      "claim": {
-        "worker_id": "a4dbbb06ff584e0795cc5a0d584abc7e-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T19:23:07.934962+00:00",
-        "lease_expires_at": "2026-12-09T01:23:07.934970+00:00"
-      },
       "source": {
         "source_id": "34119788",
         "source_url": "https://sdilej.cz/34119788/lovci-duchu-s12e11-ohledne-deana.mkv",
@@ -1457012,7 +1457006,18 @@
         },
         "display_name": "Supernatural S12E11 Regarding Dean 1080p CZ Dabing",
         "prepared_at": "2026-12-08T19:23:24.234651+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119788:https://sdilej.cz/34119788/lovci-duchu-s12e11-ohledne-deana.mkv",
+        "at": "2026-12-08T19:23:40.432938+00:00",
+        "retry_after": "2026-12-09T01:23:40.432938+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T19:23:40.433488+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1457020,7 +1457025,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T19:23:32.695169+00:00",
+  "updated_at": "2026-12-08T19:23:40.433498+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1458958,9 +1458963,13 @@
         {
           "identity": "47:12:10",
           "at": "2026-12-08T19:23:01.139265+00:00"
+        },
+        {
+          "identity": "47:12:11",
+          "at": "2026-12-08T19:23:40.432938+00:00"
         }
       ],
-      "retry_after": "2026-12-08T19:22:08.885112+00:00"
+      "retry_after": "2026-12-08T19:33:40.432938+00:00"
     },
     "935": {
       "recent_failures": [
