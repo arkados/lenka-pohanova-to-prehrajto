@@ -1447328,12 +1447328,6 @@
     },
     "47:6:2": {
       "episode_key": "lovci duchů:s6:e2",
-      "claim": {
-        "worker_id": "6b830adfb8f94f1d932367807e0b7183-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T14:35:12.252671+00:00",
-        "lease_expires_at": "2026-12-08T20:35:12.252679+00:00"
-      },
       "source": {
         "source_id": "34118120",
         "source_url": "https://sdilej.cz/34118120/lovci-duchu-s06e02-dva-a-pul-chlapa.mkv",
@@ -1447357,7 +1447351,18 @@
         },
         "display_name": "Supernatural S06E02 Two and a Half Men 1080p CZ Dabing",
         "prepared_at": "2026-12-08T14:35:18.201887+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118120:https://sdilej.cz/34118120/lovci-duchu-s06e02-dva-a-pul-chlapa.mkv",
+        "at": "2026-12-08T14:35:24.735240+00:00",
+        "retry_after": "2026-12-08T20:35:24.735240+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T14:35:24.735280+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1447365,7 +1447370,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T14:35:18.201907+00:00",
+  "updated_at": "2026-12-08T14:35:24.735284+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1449299,6 +1449304,10 @@
         {
           "identity": "47:6:1",
           "at": "2026-12-08T14:35:02.859490+00:00"
+        },
+        {
+          "identity": "47:6:2",
+          "at": "2026-12-08T14:35:24.735240+00:00"
         }
       ]
     }
