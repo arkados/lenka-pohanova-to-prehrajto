@@ -1433135,12 +1433135,6 @@
     },
     "934:1:4": {
       "episode_key": "bosch:s1:e4",
-      "claim": {
-        "worker_id": "dc4e0059d1ec4f71a1f8b627f97638fb-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T07:42:31.714895+00:00",
-        "lease_expires_at": "2026-12-08T13:42:31.714907+00:00"
-      },
       "source": {
         "source_id": "32690009",
         "source_url": "https://sdilej.cz/32690009/bosch-s01e04-cz-dabing.mkv",
@@ -1433164,7 +1433158,18 @@
         },
         "display_name": "Bosch S01E04 Chapter Four: Fugazi 1080p CZ Dabing",
         "prepared_at": "2026-12-08T07:42:37.876303+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32690009:https://sdilej.cz/32690009/bosch-s01e04-cz-dabing.mkv",
+        "at": "2026-12-08T07:42:44.656791+00:00",
+        "retry_after": "2026-12-08T13:42:44.656791+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T07:42:44.656831+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1433172,7 +1433177,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T07:42:37.876319+00:00",
+  "updated_at": "2026-12-08T07:42:44.656836+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1435097,6 +1435102,10 @@
         {
           "identity": "934:1:3",
           "at": "2026-12-08T07:42:21.057146+00:00"
+        },
+        {
+          "identity": "934:1:4",
+          "at": "2026-12-08T07:42:44.656791+00:00"
         }
       ]
     }
