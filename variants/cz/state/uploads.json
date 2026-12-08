@@ -1418188,12 +1418188,6 @@
     },
     "568:10:8": {
       "episode_key": "hříšníci:s10:e8",
-      "claim": {
-        "worker_id": "6cba3681b59c4a139b894d398e8c71a0-worker-0",
-        "run_id": "47927739519",
-        "claimed_at": "2026-12-08T00:44:00.894947+00:00",
-        "lease_expires_at": "2026-12-08T06:44:00.894952+00:00"
-      },
       "source": {
         "source_id": "32942967",
         "source_url": "https://sdilej.cz/32942967/hrisnici-s10e08-cz-dabing-1080p-full-hd.mkv",
@@ -1418217,7 +1418211,18 @@
         },
         "display_name": "Shameless S10E08 Debbie Might Be a Prostitute 1080p CZ Dabing",
         "prepared_at": "2026-12-08T00:44:06.726740+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32942967:https://sdilej.cz/32942967/hrisnici-s10e08-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-08T00:44:13.437678+00:00",
+        "retry_after": "2026-12-08T06:44:13.437678+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T00:44:13.437715+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1418225,7 +1418230,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T00:44:06.726756+00:00",
+  "updated_at": "2026-12-08T00:44:13.437719+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1420110,8 +1420115,8 @@
     "568": {
       "recent_failures": [
         {
-          "identity": "568:8:10",
-          "at": "2026-12-07T23:59:27.636846+00:00"
+          "identity": "568:10:8",
+          "at": "2026-12-08T00:44:13.437678+00:00"
         }
       ],
       "retry_after": "2026-12-07T21:42:59.374744+00:00"
