@@ -1459445,12 +1459445,6 @@
     },
     "47:13:9": {
       "episode_key": "lovci duchů:s13:e9",
-      "claim": {
-        "worker_id": "02e7dc8fdd2c4e628d6cc5680c50eaaa-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T20:28:50.139235+00:00",
-        "lease_expires_at": "2026-12-09T02:28:50.139241+00:00"
-      },
       "source": {
         "source_id": "34122476",
         "source_url": "https://sdilej.cz/34122476/lovci-duchu-s13e09-spatne-misto.mkv",
@@ -1459474,7 +1459468,18 @@
         },
         "display_name": "Supernatural S13E09 The Bad Place 1080p CZ Dabing",
         "prepared_at": "2026-12-08T20:29:02.825496+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34122476:https://sdilej.cz/34122476/lovci-duchu-s13e09-spatne-misto.mkv",
+        "at": "2026-12-08T20:29:44.883099+00:00",
+        "retry_after": "2026-12-09T02:29:44.883099+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T20:29:44.883148+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "47:13:10": {
       "episode_key": "lovci duchů:s13:e10",
@@ -1459515,7 +1459520,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T20:29:30.990622+00:00",
+  "updated_at": "2026-12-08T20:29:44.883153+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1461447,16 +1461452,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:13:6",
-          "at": "2026-12-08T20:14:57.815162+00:00"
-        },
-        {
-          "identity": "47:13:7",
-          "at": "2026-12-08T20:16:59.064414+00:00"
-        },
-        {
-          "identity": "47:13:8",
-          "at": "2026-12-08T20:17:59.012044+00:00"
+          "identity": "47:13:9",
+          "at": "2026-12-08T20:29:44.883099+00:00"
         }
       ],
       "retry_after": "2026-12-08T20:27:59.012044+00:00"
