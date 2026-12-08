@@ -1452957,12 +1452957,6 @@
     },
     "935:1:7": {
       "episode_key": "spartakus:s1:e7",
-      "claim": {
-        "worker_id": "928d0d3305534c159e494fb18f54b77d-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:39:59.068338+00:00",
-        "lease_expires_at": "2026-12-08T23:39:59.068346+00:00"
-      },
       "source": {
         "source_id": "34971532",
         "source_url": "https://sdilej.cz/34971532/spartakus-s01e07-cz-dabing.mkv",
@@ -1452986,7 +1452980,18 @@
         },
         "display_name": "Spartacus S01E07 Great and Unfortunate Things 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:40:13.939184+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971532:https://sdilej.cz/34971532/spartakus-s01e07-cz-dabing.mkv",
+        "at": "2026-12-08T17:40:28.920828+00:00",
+        "retry_after": "2026-12-08T23:40:28.920828+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:40:28.921383+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "935:1:8": {
       "episode_key": "spartakus:s1:e8",
@@ -1453027,7 +1453032,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:40:22.326472+00:00",
+  "updated_at": "2026-12-08T17:40:28.921394+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1454982,9 +1454987,13 @@
         {
           "identity": "935:1:6",
           "at": "2026-12-08T17:39:52.545608+00:00"
+        },
+        {
+          "identity": "935:1:7",
+          "at": "2026-12-08T17:40:28.920828+00:00"
         }
       ],
-      "retry_after": "2026-12-08T15:08:21.725466+00:00"
+      "retry_after": "2026-12-08T17:50:28.920828+00:00"
     }
   }
 }
