@@ -3277,12 +3277,6 @@
     },
     "4657:1:3": {
       "episode_key": "má lady jana:s1:e3",
-      "claim": {
-        "worker_id": "3ab21ffb8e434bf3abfae744eae12c80-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T18:54:29.511274+00:00",
-        "lease_expires_at": "2026-12-09T00:54:29.511276+00:00"
-      },
       "source": {
         "source_id": "29244222",
         "source_url": "https://sdilej.cz/29244222/my.lady.jane.s01e03.720p.10bit.amzn.webrip.2ch.x265.hevc-psa-cz-titulky.mkv",
@@ -3312,22 +3306,29 @@
         "display_name": "My Lady Jane S01E03 With a Girl Like You 720p",
         "prepared_at": "2026-12-08T18:54:31.058281+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31887137",
-        "size_bytes": 238013109
-      },
-      "transfer_receipt": {
-        "target_video_id": "31887137",
-        "size_bytes": 238013109,
-        "source_bytes_read": 238013109,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31887137",
         "source_bytes_read": 238013109,
         "elapsed_seconds": 16.953,
         "finished_at": "2026-12-08T18:55:24.788577+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31887137",
+          "size_bytes": 238013109,
+          "source_bytes_read": 238013109,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "29244222",
+        "source_url": "https://sdilej.cz/29244222/my.lady.jane.s01e03.720p.10bit.amzn.webrip.2ch.x265.hevc-psa-cz-titulky.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31887137",
+        "display_name": "My Lady Jane S01E03 With a Girl Like You 720p",
+        "uploaded_at": "2026-12-08T18:55:26.754685+00:00"
       }
     }
   },
@@ -3336,7 +3337,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T18:55:24.788596+00:00",
+  "updated_at": "2026-12-08T18:55:26.754703+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
