@@ -1453297,12 +1453297,6 @@
     },
     "47:10:10": {
       "episode_key": "lovci duchů:s10:e10",
-      "claim": {
-        "worker_id": "644fedb95b5842da9ce59c6176adadd9-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:46:02.767494+00:00",
-        "lease_expires_at": "2026-12-08T23:46:02.767500+00:00"
-      },
       "source": {
         "source_id": "34118937",
         "source_url": "https://sdilej.cz/34118937/lovci-duchu-s10e10-lovecke-hry.mkv",
@@ -1453326,7 +1453320,18 @@
         },
         "display_name": "Supernatural S10E10 The Hunter Games 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:46:22.798658+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118937:https://sdilej.cz/34118937/lovci-duchu-s10e10-lovecke-hry.mkv",
+        "at": "2026-12-08T17:46:42.964464+00:00",
+        "retry_after": "2026-12-08T23:46:42.964464+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:46:42.964507+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453334,7 +1453339,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:46:31.385126+00:00",
+  "updated_at": "2026-12-08T17:46:42.964512+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1455266,16 +1455271,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:10:1",
-          "at": "2026-12-08T17:28:57.741400+00:00"
-        },
-        {
-          "identity": "47:10:3",
-          "at": "2026-12-08T17:30:05.268595+00:00"
-        },
-        {
-          "identity": "47:10:4",
-          "at": "2026-12-08T17:30:39.820583+00:00"
+          "identity": "47:10:10",
+          "at": "2026-12-08T17:46:42.964464+00:00"
         }
       ],
       "retry_after": "2026-12-08T17:40:39.820583+00:00"
