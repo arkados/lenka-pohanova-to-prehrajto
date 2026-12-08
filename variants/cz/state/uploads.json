@@ -1442461,12 +1442461,6 @@
     },
     "47:1:5": {
       "episode_key": "lovci duchů:s1:e5",
-      "claim": {
-        "worker_id": "ca981efb77af4835a79e1c0a0844f7fd-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T11:34:29.403212+00:00",
-        "lease_expires_at": "2026-12-08T17:34:29.403221+00:00"
-      },
       "source": {
         "source_id": "34105572",
         "source_url": "https://sdilej.cz/34105572/lovci-duchu-s01e05-krvava-mary.mkv",
@@ -1442490,7 +1442484,18 @@
         },
         "display_name": "Supernatural S01E05 Bloody Mary 1080p CZ Dabing",
         "prepared_at": "2026-12-08T11:34:37.457486+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34105572:https://sdilej.cz/34105572/lovci-duchu-s01e05-krvava-mary.mkv",
+        "at": "2026-12-08T11:34:44.659592+00:00",
+        "retry_after": "2026-12-08T17:34:44.659592+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T11:34:44.659628+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1442498,7 +1442503,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T11:34:37.457514+00:00",
+  "updated_at": "2026-12-08T11:34:44.659633+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1444426,6 +1444431,14 @@
         }
       ],
       "retry_after": "2026-12-08T08:33:49.087133+00:00"
+    },
+    "47": {
+      "recent_failures": [
+        {
+          "identity": "47:1:5",
+          "at": "2026-12-08T11:34:44.659592+00:00"
+        }
+      ]
     }
   }
 }
