@@ -1433046,12 +1433046,6 @@
     },
     "934:1:2": {
       "episode_key": "bosch:s1:e2",
-      "claim": {
-        "worker_id": "459f4b130890476392b6da43ea93a438-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T07:41:07.771200+00:00",
-        "lease_expires_at": "2026-12-08T13:41:07.771211+00:00"
-      },
       "source": {
         "source_id": "29858102",
         "source_url": "https://sdilej.cz/29858102/bosch-s01e02-1080p-cz-dabing.mkv",
@@ -1433076,22 +1433070,29 @@
         "display_name": "Bosch S01E02 Chapter Two: Lost Light 1080p CZ Dabing",
         "prepared_at": "2026-12-08T07:41:13.705384+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31866161",
-        "size_bytes": 192937984
-      },
-      "transfer_receipt": {
-        "target_video_id": "31866161",
-        "size_bytes": 192937984,
-        "source_bytes_read": 192937984,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31866161",
         "source_bytes_read": 192937984,
         "elapsed_seconds": 13.688,
         "finished_at": "2026-12-08T07:41:50.415420+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31866161",
+          "size_bytes": 192937984,
+          "source_bytes_read": 192937984,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29858102",
+        "source_url": "https://sdilej.cz/29858102/bosch-s01e02-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31866161",
+        "display_name": "Bosch S01E02 Chapter Two: Lost Light 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T07:41:56.678940+00:00"
       }
     }
   },
@@ -1433100,7 +1433101,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T07:41:50.415469+00:00",
+  "updated_at": "2026-12-08T07:41:56.678957+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
