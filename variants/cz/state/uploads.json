@@ -1437477,12 +1437477,6 @@
     },
     "934:5:6": {
       "episode_key": "bosch:s5:e6",
-      "claim": {
-        "worker_id": "e9e36a2b35cf4031b649787aa57535b6-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:27:47.387366+00:00",
-        "lease_expires_at": "2026-12-08T15:27:47.387381+00:00"
-      },
       "source": {
         "source_id": "30107782",
         "source_url": "https://sdilej.cz/30107782/bosch-s05e06-cz.mkv",
@@ -1437507,22 +1437501,29 @@
         "display_name": "Bosch S05E06 The Space Between the Stars 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:28:04.762602+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31869453",
-        "size_bytes": 999498496
-      },
-      "transfer_receipt": {
-        "target_video_id": "31869453",
-        "size_bytes": 999498496,
-        "source_bytes_read": 999498496,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31869453",
         "source_bytes_read": 999498496,
         "elapsed_seconds": 173.666,
         "finished_at": "2026-12-08T09:32:07.583828+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31869453",
+          "size_bytes": 999498496,
+          "source_bytes_read": 999498496,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30107782",
+        "source_url": "https://sdilej.cz/30107782/bosch-s05e06-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31869453",
+        "display_name": "Bosch S05E06 The Space Between the Stars 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:32:22.906742+00:00"
       }
     },
     "934:5:7": {
@@ -1437633,7 +1437634,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:32:14.454976+00:00",
+  "updated_at": "2026-12-08T09:32:22.906758+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
