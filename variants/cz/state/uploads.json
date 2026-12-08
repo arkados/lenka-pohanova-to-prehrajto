@@ -1467595,12 +1467595,6 @@
     },
     "1440:3:5": {
       "episode_key": "cobra kai:s3:e5",
-      "claim": {
-        "worker_id": "e19bd68ce3554e4497b79f561a82b5a5-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T23:11:52.446012+00:00",
-        "lease_expires_at": "2026-12-09T05:11:52.446020+00:00"
-      },
       "source": {
         "source_id": "33392389",
         "source_url": "https://sdilej.cz/33392389/cobra-kai-s03e05-cz-dabing-1080p.mkv",
@@ -1467624,7 +1467618,18 @@
         },
         "display_name": "Cobra Kai S03E05 Miyagi-Do 1080p CZ Dabing",
         "prepared_at": "2026-12-08T23:12:07.143174+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33392389:https://sdilej.cz/33392389/cobra-kai-s03e05-cz-dabing-1080p.mkv",
+        "at": "2026-12-08T23:12:29.647422+00:00",
+        "retry_after": "2026-12-09T05:12:29.647422+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T23:12:29.647468+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1467632,7 +1467637,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T23:12:21.580899+00:00",
+  "updated_at": "2026-12-08T23:12:29.647474+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1469600,6 +1469605,10 @@
         {
           "identity": "1440:3:3",
           "at": "2026-12-08T23:11:07.510804+00:00"
+        },
+        {
+          "identity": "1440:3:5",
+          "at": "2026-12-08T23:12:29.647422+00:00"
         }
       ]
     }
