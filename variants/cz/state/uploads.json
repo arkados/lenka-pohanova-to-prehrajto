@@ -1425041,12 +1425041,6 @@
     },
     "1118:2:2": {
       "episode_key": "pán času:s2:e2",
-      "claim": {
-        "worker_id": "9a5b98946e1a4794afedff76d1c99ef7-worker-0",
-        "run_id": "47966224936",
-        "claimed_at": "2026-12-08T03:22:22.017732+00:00",
-        "lease_expires_at": "2026-12-08T09:22:22.017740+00:00"
-      },
       "source": {
         "source_id": "29186884",
         "source_url": "https://sdilej.cz/29186884/pan-casu-s02e02-zub-a-spar-scifi-fantasy-dobrodruzny-drama-cz-dabing-angel-.mkv",
@@ -1425070,7 +1425064,18 @@
         },
         "display_name": "Doctor Who S02E02 Tooth and Claw 1080p CZ Dabing",
         "prepared_at": "2026-12-08T03:22:28.164799+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29186884:https://sdilej.cz/29186884/pan-casu-s02e02-zub-a-spar-scifi-fantasy-dobrodruzny-drama-cz-dabing-angel-.mkv",
+        "at": "2026-12-08T03:22:35.195388+00:00",
+        "retry_after": "2026-12-08T09:22:35.195388+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T03:22:35.195524+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1425078,7 +1425083,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T03:22:28.164815+00:00",
+  "updated_at": "2026-12-08T03:22:35.195529+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1426987,6 +1426992,10 @@
         {
           "identity": "1118:1:13",
           "at": "2026-12-08T03:20:36.372994+00:00"
+        },
+        {
+          "identity": "1118:2:2",
+          "at": "2026-12-08T03:22:35.195388+00:00"
         }
       ]
     }
