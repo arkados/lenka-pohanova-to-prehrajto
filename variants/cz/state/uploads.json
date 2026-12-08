@@ -1453616,12 +1453616,6 @@
     },
     "935:1:10": {
       "episode_key": "spartakus:s1:e10",
-      "claim": {
-        "worker_id": "d91ee3d4142f418eba9bacbccd63869d-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:55:51.054315+00:00",
-        "lease_expires_at": "2026-12-08T23:55:51.054321+00:00"
-      },
       "source": {
         "source_id": "34971554",
         "source_url": "https://sdilej.cz/34971554/spartakus-s01e10-cz-dabing.mkv",
@@ -1453645,7 +1453639,18 @@
         },
         "display_name": "Spartacus S01E10 Party Favors 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:56:05.878394+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971554:https://sdilej.cz/34971554/spartakus-s01e10-cz-dabing.mkv",
+        "at": "2026-12-08T17:56:20.279158+00:00",
+        "retry_after": "2026-12-08T23:56:20.279158+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:56:20.279209+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1453653,7 +1453658,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:56:12.438982+00:00",
+  "updated_at": "2026-12-08T17:56:20.279215+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1455602,16 +1455607,8 @@
     "935": {
       "recent_failures": [
         {
-          "identity": "935:1:7",
-          "at": "2026-12-08T17:40:28.920828+00:00"
-        },
-        {
-          "identity": "935:1:8",
-          "at": "2026-12-08T17:40:42.009332+00:00"
-        },
-        {
-          "identity": "935:1:9",
-          "at": "2026-12-08T17:41:06.670345+00:00"
+          "identity": "935:1:10",
+          "at": "2026-12-08T17:56:20.279158+00:00"
         }
       ],
       "retry_after": "2026-12-08T17:51:06.670345+00:00"
