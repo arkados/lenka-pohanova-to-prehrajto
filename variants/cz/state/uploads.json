@@ -1455893,12 +1455893,6 @@
     },
     "47:12:1": {
       "episode_key": "lovci duchů:s12:e1",
-      "claim": {
-        "worker_id": "f4a68a7d459b427bb0aea6ce67c6d464-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T18:56:10.761972+00:00",
-        "lease_expires_at": "2026-12-09T00:56:10.761981+00:00"
-      },
       "source": {
         "source_id": "34119762",
         "source_url": "https://sdilej.cz/34119762/lovci-duchu-s12e01-zachovejte-klid-a-pokracujte.mkv",
@@ -1455922,7 +1455916,18 @@
         },
         "display_name": "Supernatural S12E01 Keep Calm and Carry On 1080p CZ Dabing",
         "prepared_at": "2026-12-08T18:56:18.596294+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119762:https://sdilej.cz/34119762/lovci-duchu-s12e01-zachovejte-klid-a-pokracujte.mkv",
+        "at": "2026-12-08T18:56:26.036277+00:00",
+        "retry_after": "2026-12-09T00:56:26.036277+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T18:56:26.036324+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1455930,7 +1455935,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T18:56:18.596304+00:00",
+  "updated_at": "2026-12-08T18:56:26.036329+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1457862,12 +1457867,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:10:19",
-          "at": "2026-12-08T18:16:10.104138+00:00"
-        },
-        {
-          "identity": "47:10:20",
-          "at": "2026-12-08T18:16:37.842837+00:00"
+          "identity": "47:12:1",
+          "at": "2026-12-08T18:56:26.036277+00:00"
         }
       ],
       "retry_after": "2026-12-08T18:14:50.639798+00:00"
