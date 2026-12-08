@@ -1419132,12 +1419132,6 @@
     },
     "1072:3:7": {
       "episode_key": "futurama:s3:e7",
-      "claim": {
-        "worker_id": "635fec43dc734b78a09a9c6fd4cbad14-worker-0",
-        "run_id": "47927739519",
-        "claimed_at": "2026-12-08T01:23:44.337426+00:00",
-        "lease_expires_at": "2026-12-08T07:23:44.337430+00:00"
-      },
       "source": {
         "source_id": "33959148",
         "source_url": "https://sdilej.cz/33959148/futurama-s03e07-the-day-the-earth-stood-stupid.mkv",
@@ -1419161,7 +1419155,18 @@
         },
         "display_name": "Futurama S03E07 The Day the Earth Stood Stupid 1080p CZ Dabing",
         "prepared_at": "2026-12-08T01:23:50.280189+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33959148:https://sdilej.cz/33959148/futurama-s03e07-the-day-the-earth-stood-stupid.mkv",
+        "at": "2026-12-08T01:23:57.093118+00:00",
+        "retry_after": "2026-12-08T07:23:57.093118+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T01:23:57.093150+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1419169,7 +1419174,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T01:23:50.280207+00:00",
+  "updated_at": "2026-12-08T01:23:57.093154+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1421063,6 +1421068,14 @@
         }
       ],
       "retry_after": "2026-12-07T21:42:59.374744+00:00"
+    },
+    "1072": {
+      "recent_failures": [
+        {
+          "identity": "1072:3:7",
+          "at": "2026-12-08T01:23:57.093118+00:00"
+        }
+      ]
     }
   }
 }
