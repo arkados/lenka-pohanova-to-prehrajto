@@ -1436101,12 +1436101,6 @@
     },
     "934:3:1": {
       "episode_key": "bosch:s3:e1",
-      "claim": {
-        "worker_id": "ed3e71083eba4ae4a08f7a403e60bb50-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:38:57.948587+00:00",
-        "lease_expires_at": "2026-12-08T14:38:57.948595+00:00"
-      },
       "source": {
         "source_id": "29834783",
         "source_url": "https://sdilej.cz/29834783/bosch-s03e01-1080p-cz-dabing.mkv",
@@ -1436131,22 +1436125,29 @@
         "display_name": "Bosch S03E01 The Smog Cutter 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:39:10.321749+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31867981",
-        "size_bytes": 861020200
-      },
-      "transfer_receipt": {
-        "target_video_id": "31867981",
-        "size_bytes": 861020200,
-        "source_bytes_read": 861020200,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31867981",
         "source_bytes_read": 861020200,
         "elapsed_seconds": 319.7,
         "finished_at": "2026-12-08T08:44:57.300007+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31867981",
+          "size_bytes": 861020200,
+          "source_bytes_read": 861020200,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29834783",
+        "source_url": "https://sdilej.cz/29834783/bosch-s03e01-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31867981",
+        "display_name": "Bosch S03E01 The Smog Cutter 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T08:45:06.078528+00:00"
       }
     }
   },
@@ -1436155,7 +1436156,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:44:57.300029+00:00",
+  "updated_at": "2026-12-08T08:45:06.078551+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
