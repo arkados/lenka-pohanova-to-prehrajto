@@ -1446917,12 +1446917,6 @@
     },
     "47:5:16": {
       "episode_key": "lovci duchů:s5:e16",
-      "claim": {
-        "worker_id": "f37f5e4a57d7428aabbe3a32bcb4e1f8-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T14:17:41.187418+00:00",
-        "lease_expires_at": "2026-12-08T20:17:41.187428+00:00"
-      },
       "source": {
         "source_id": "34117977",
         "source_url": "https://sdilej.cz/34117977/lovci-duchu-s05e16-odvracena-strana-mesice.mkv",
@@ -1446946,7 +1446940,18 @@
         },
         "display_name": "Supernatural S05E16 Dark Side of the Moon 1080p CZ Dabing",
         "prepared_at": "2026-12-08T14:17:47.116303+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34117977:https://sdilej.cz/34117977/lovci-duchu-s05e16-odvracena-strana-mesice.mkv",
+        "at": "2026-12-08T14:17:54.503595+00:00",
+        "retry_after": "2026-12-08T20:17:54.503595+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T14:17:54.503642+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1446954,7 +1446959,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T14:17:47.116320+00:00",
+  "updated_at": "2026-12-08T14:17:54.503645+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1448886,8 +1448891,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:5:9",
-          "at": "2026-12-08T14:06:24.175411+00:00"
+          "identity": "47:5:16",
+          "at": "2026-12-08T14:17:54.503595+00:00"
         }
       ]
     }
