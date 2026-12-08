@@ -1462149,12 +1462149,6 @@
     },
     "47:14:20": {
       "episode_key": "lovci duchů:s14:e20",
-      "claim": {
-        "worker_id": "5e981f34acbb415e90b96a0123d459b3-worker-0",
-        "run_id": "48147257953",
-        "claimed_at": "2026-12-08T21:20:27.849052+00:00",
-        "lease_expires_at": "2026-12-09T03:20:27.849059+00:00"
-      },
       "source": {
         "source_id": "34128896",
         "source_url": "https://sdilej.cz/34128896/lovci-duchu-s14e20-moriah.mkv",
@@ -1462178,7 +1462172,18 @@
         },
         "display_name": "Supernatural S14E20 Moriah 1080p CZ Dabing",
         "prepared_at": "2026-12-08T21:20:37.644412+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34128896:https://sdilej.cz/34128896/lovci-duchu-s14e20-moriah.mkv",
+        "at": "2026-12-08T21:20:52.141248+00:00",
+        "retry_after": "2026-12-09T03:20:52.141248+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T21:20:52.141322+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1462186,7 +1462191,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T21:20:44.141260+00:00",
+  "updated_at": "2026-12-08T21:20:52.141331+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1464118,16 +1464123,8 @@
     "47": {
       "recent_failures": [
         {
-          "identity": "47:14:17",
-          "at": "2026-12-08T21:09:03.048626+00:00"
-        },
-        {
-          "identity": "47:14:18",
-          "at": "2026-12-08T21:09:34.966339+00:00"
-        },
-        {
-          "identity": "47:14:19",
-          "at": "2026-12-08T21:09:53.753801+00:00"
+          "identity": "47:14:20",
+          "at": "2026-12-08T21:20:52.141248+00:00"
         }
       ],
       "retry_after": "2026-12-08T21:19:53.753801+00:00"
