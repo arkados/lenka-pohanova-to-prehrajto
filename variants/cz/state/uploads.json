@@ -1437375,12 +1437375,6 @@
     },
     "934:5:5": {
       "episode_key": "bosch:s5:e5",
-      "claim": {
-        "worker_id": "4fd0ef04942e4a0193c1b631df17bff8-worker-0",
-        "run_id": "48012708459",
-        "claimed_at": "2026-12-08T09:24:42.567812+00:00",
-        "lease_expires_at": "2026-12-08T15:24:42.567818+00:00"
-      },
       "source": {
         "source_id": "30107776",
         "source_url": "https://sdilej.cz/30107776/bosch-s05e05-cz.mkv",
@@ -1437405,22 +1437399,29 @@
         "display_name": "Bosch S05E05 Tunnel Vision 1080p CZ Dabing",
         "prepared_at": "2026-12-08T09:25:08.939111+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31869366",
-        "size_bytes": 1100991084
-      },
-      "transfer_receipt": {
-        "target_video_id": "31869366",
-        "size_bytes": 1100991084,
-        "source_bytes_read": 1100991084,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31869366",
         "source_bytes_read": 1100991084,
         "elapsed_seconds": 62.797,
         "finished_at": "2026-12-08T09:27:13.762447+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31869366",
+          "size_bytes": 1100991084,
+          "source_bytes_read": 1100991084,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30107776",
+        "source_url": "https://sdilej.cz/30107776/bosch-s05e05-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31869366",
+        "display_name": "Bosch S05E05 Tunnel Vision 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T09:27:31.666361+00:00"
       }
     },
     "934:5:4": {
@@ -1437480,7 +1437481,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T09:27:25.227605+00:00",
+  "updated_at": "2026-12-08T09:27:31.666379+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
