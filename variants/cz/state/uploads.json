@@ -1457378,12 +1457378,6 @@
     },
     "1097:1:7": {
       "episode_key": "scrubs: doktůrci:s1:e7",
-      "claim": {
-        "worker_id": "a93ceb6a8e9d4db094f79fb3f89fd29f-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T19:30:49.285342+00:00",
-        "lease_expires_at": "2026-12-09T01:30:49.285346+00:00"
-      },
       "source": {
         "source_id": "28251286",
         "source_url": "https://sdilej.cz/28251286/scrubs.s01e07.me.super-ego.dvdrip.xvid.-ing.mkv",
@@ -1457408,22 +1457402,29 @@
         "display_name": "Scrubs S01E07 My Super Ego SD CZ Dabing",
         "prepared_at": "2026-12-08T19:31:07.904121+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31888045",
-        "size_bytes": 63203085
-      },
-      "transfer_receipt": {
-        "target_video_id": "31888045",
-        "size_bytes": 63203085,
-        "source_bytes_read": 63203085,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31888045",
         "source_bytes_read": 63203085,
         "elapsed_seconds": 30.232,
         "finished_at": "2026-12-08T19:32:11.483062+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31888045",
+          "size_bytes": 63203085,
+          "source_bytes_read": 63203085,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28251286",
+        "source_url": "https://sdilej.cz/28251286/scrubs.s01e07.me.super-ego.dvdrip.xvid.-ing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31888045",
+        "display_name": "Scrubs S01E07 My Super Ego SD CZ Dabing",
+        "uploaded_at": "2026-12-08T19:32:21.041581+00:00"
       }
     }
   },
@@ -1457432,7 +1457433,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T19:32:11.483081+00:00",
+  "updated_at": "2026-12-08T19:32:21.041596+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
