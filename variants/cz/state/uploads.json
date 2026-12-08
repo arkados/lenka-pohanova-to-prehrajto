@@ -1452866,12 +1452866,6 @@
     },
     "935:1:5": {
       "episode_key": "spartakus:s1:e5",
-      "claim": {
-        "worker_id": "9a210b4061b64da5b736981ef99762e8-worker-0",
-        "run_id": "48104336380",
-        "claimed_at": "2026-12-08T17:37:55.971492+00:00",
-        "lease_expires_at": "2026-12-08T23:37:55.971498+00:00"
-      },
       "source": {
         "source_id": "34971520",
         "source_url": "https://sdilej.cz/34971520/spartakus-s01e05-cz-dabing.mkv",
@@ -1452895,7 +1452889,18 @@
         },
         "display_name": "Spartacus S01E05 Shadow Games 1080p CZ Dabing",
         "prepared_at": "2026-12-08T17:38:10.342972+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971520:https://sdilej.cz/34971520/spartakus-s01e05-cz-dabing.mkv",
+        "at": "2026-12-08T17:38:27.276955+00:00",
+        "retry_after": "2026-12-08T23:38:27.276955+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T17:38:27.277000+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1452903,7 +1452908,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T17:38:19.324938+00:00",
+  "updated_at": "2026-12-08T17:38:27.277006+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1454852,16 +1454857,8 @@
     "935": {
       "recent_failures": [
         {
-          "identity": "935:1:1",
-          "at": "2026-12-08T14:54:45.460419+00:00"
-        },
-        {
-          "identity": "935:1:2",
-          "at": "2026-12-08T14:55:11.153465+00:00"
-        },
-        {
-          "identity": "935:1:4",
-          "at": "2026-12-08T14:58:21.725466+00:00"
+          "identity": "935:1:5",
+          "at": "2026-12-08T17:38:27.276955+00:00"
         }
       ],
       "retry_after": "2026-12-08T15:08:21.725466+00:00"
