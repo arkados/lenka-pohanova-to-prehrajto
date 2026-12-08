@@ -1447936,12 +1447936,6 @@
     },
     "935:1:4": {
       "episode_key": "spartakus:s1:e4",
-      "claim": {
-        "worker_id": "5f2ae50535c947b98eddcf0a4e519a4b-worker-0",
-        "run_id": "48063079646",
-        "claimed_at": "2026-12-08T14:58:06.528815+00:00",
-        "lease_expires_at": "2026-12-08T20:58:06.528824+00:00"
-      },
       "source": {
         "source_id": "34971513",
         "source_url": "https://sdilej.cz/34971513/spartakus-s01e04-cz-dabing.mkv",
@@ -1447965,7 +1447959,18 @@
         },
         "display_name": "Spartacus S01E04 The Thing in the Pit 1080p CZ Dabing",
         "prepared_at": "2026-12-08T14:58:13.083969+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34971513:https://sdilej.cz/34971513/spartakus-s01e04-cz-dabing.mkv",
+        "at": "2026-12-08T14:58:21.725466+00:00",
+        "retry_after": "2026-12-08T20:58:21.725466+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T14:58:21.725591+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1447973,7 +1447978,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T14:58:13.083987+00:00",
+  "updated_at": "2026-12-08T14:58:21.725596+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1449928,8 +1449933,13 @@
         {
           "identity": "935:1:2",
           "at": "2026-12-08T14:55:11.153465+00:00"
+        },
+        {
+          "identity": "935:1:4",
+          "at": "2026-12-08T14:58:21.725466+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-08T15:08:21.725466+00:00"
     }
   }
 }
