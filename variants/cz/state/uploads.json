@@ -1436406,12 +1436406,6 @@
     },
     "934:3:5": {
       "episode_key": "bosch:s3:e5",
-      "claim": {
-        "worker_id": "9e4051e1e16a4209a390b04c0c4e7aba-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:53:53.338101+00:00",
-        "lease_expires_at": "2026-12-08T14:53:53.338108+00:00"
-      },
       "source": {
         "source_id": "29834745",
         "source_url": "https://sdilej.cz/29834745/bosch-s03e05-1080p-cz-dabing.mkv",
@@ -1436436,22 +1436430,29 @@
         "display_name": "Bosch S03E05 Blood Under the Bridge 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:54:10.244885+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31868600",
-        "size_bytes": 814384944
-      },
-      "transfer_receipt": {
-        "target_video_id": "31868600",
-        "size_bytes": 814384944,
-        "source_bytes_read": 814384944,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31868600",
         "source_bytes_read": 814384944,
         "elapsed_seconds": 112.751,
         "finished_at": "2026-12-08T08:56:47.996241+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31868600",
+          "size_bytes": 814384944,
+          "source_bytes_read": 814384944,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29834745",
+        "source_url": "https://sdilej.cz/29834745/bosch-s03e05-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31868600",
+        "display_name": "Bosch S03E05 Blood Under the Bridge 1080p CZ Dabing",
+        "uploaded_at": "2026-12-08T08:57:01.493170+00:00"
       }
     },
     "934:3:6": {
@@ -1436533,7 +1436534,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:56:54.918823+00:00",
+  "updated_at": "2026-12-08T08:57:01.493185+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
