@@ -1434657,12 +1434657,6 @@
     },
     "934:2:4": {
       "episode_key": "bosch:s2:e4",
-      "claim": {
-        "worker_id": "a87f5bf811d842e5894ef137927f9bbe-worker-0",
-        "run_id": "47994799623",
-        "claimed_at": "2026-12-08T08:10:25.621107+00:00",
-        "lease_expires_at": "2026-12-08T14:10:25.621117+00:00"
-      },
       "source": {
         "source_id": "32691230",
         "source_url": "https://sdilej.cz/32691230/bosch-s02e04-cz-dabing.mkv",
@@ -1434686,7 +1434680,18 @@
         },
         "display_name": "Bosch S02E04 Who's Lucky Now? 1080p CZ Dabing",
         "prepared_at": "2026-12-08T08:10:32.386505+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32691230:https://sdilej.cz/32691230/bosch-s02e04-cz-dabing.mkv",
+        "at": "2026-12-08T08:10:40.575531+00:00",
+        "retry_after": "2026-12-08T14:10:40.575531+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-08T08:10:40.575626+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1434694,7 +1434699,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-08T08:10:32.386531+00:00",
+  "updated_at": "2026-12-08T08:10:40.575633+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1436609,19 +1436614,19 @@
     "934": {
       "recent_failures": [
         {
-          "identity": "934:2:1",
-          "at": "2026-12-08T08:09:38.835029+00:00"
-        },
-        {
           "identity": "934:2:2",
           "at": "2026-12-08T08:10:10.803716+00:00"
         },
         {
           "identity": "934:2:3",
           "at": "2026-12-08T08:10:17.345789+00:00"
+        },
+        {
+          "identity": "934:2:4",
+          "at": "2026-12-08T08:10:40.575531+00:00"
         }
       ],
-      "retry_after": "2026-12-08T08:20:17.345789+00:00"
+      "retry_after": "2026-12-08T08:20:40.575531+00:00"
     }
   }
 }
