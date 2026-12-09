@@ -1504131,12 +1504131,6 @@
     },
     "248:1:5": {
       "episode_key": "ztraceni:s1:e5",
-      "claim": {
-        "worker_id": "f08e43d1572e41a7a721d1c6f87c17f1-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T12:56:41.028062+00:00",
-        "lease_expires_at": "2026-12-09T18:56:41.028082+00:00"
-      },
       "source": {
         "source_id": "32125406",
         "source_url": "https://sdilej.cz/32125406/ztraceni-s01e05-cz-dabing-1080p-lost.mkv",
@@ -1504160,7 +1504154,18 @@
         },
         "display_name": "Lost S01E05 White Rabbit 1080p CZ Dabing",
         "prepared_at": "2026-12-09T12:56:49.717601+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125406:https://sdilej.cz/32125406/ztraceni-s01e05-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T12:56:56.988014+00:00",
+        "retry_after": "2026-12-09T18:56:56.988014+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T12:56:56.988058+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1504168,7 +1504173,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T12:56:49.717632+00:00",
+  "updated_at": "2026-12-09T12:56:56.988062+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1506192,6 +1506197,10 @@
         {
           "identity": "248:1:4",
           "at": "2026-12-09T12:56:31.261836+00:00"
+        },
+        {
+          "identity": "248:1:5",
+          "at": "2026-12-09T12:56:56.988014+00:00"
         }
       ],
       "retry_after": "2026-12-09T12:55:29.947731+00:00"
