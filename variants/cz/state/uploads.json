@@ -1510870,12 +1510870,6 @@
     },
     "1353:3:2": {
       "episode_key": "barry:s3:e2",
-      "claim": {
-        "worker_id": "83401be5633c40c1a36694808a729f33-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:00:47.368447+00:00",
-        "lease_expires_at": "2026-12-09T21:00:47.368462+00:00"
-      },
       "source": {
         "source_id": "22727823",
         "source_url": "https://sdilej.cz/22727823/barry-s03e02-cz-dabing.mp4",
@@ -1510899,7 +1510893,18 @@
         },
         "display_name": "Barry S03E02 limonada 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:00:54.841678+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "22727823:https://sdilej.cz/22727823/barry-s03e02-cz-dabing.mp4",
+        "at": "2026-12-09T15:01:03.644384+00:00",
+        "retry_after": "2026-12-09T21:01:03.644384+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:01:03.644459+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1510907,7 +1510912,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:00:54.841705+00:00",
+  "updated_at": "2026-12-09T15:01:03.644465+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1512978,9 +1512983,13 @@
         {
           "identity": "1353:2:8",
           "at": "2026-12-09T15:00:38.560119+00:00"
+        },
+        {
+          "identity": "1353:3:2",
+          "at": "2026-12-09T15:01:03.644384+00:00"
         }
       ],
-      "retry_after": "2026-12-09T14:57:55.211339+00:00"
+      "retry_after": "2026-12-09T15:11:03.644384+00:00"
     }
   }
 }
