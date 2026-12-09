@@ -1516250,12 +1516250,6 @@
     },
     "1278:4:11": {
       "episode_key": "californication:s4:e11",
-      "claim": {
-        "worker_id": "3ac3a1ead1de45de91bbf3d69099de7e-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:47:44.388500+00:00",
-        "lease_expires_at": "2026-12-09T22:47:44.388511+00:00"
-      },
       "source": {
         "source_id": "33036664",
         "source_url": "https://sdilej.cz/33036664/californication-s04e11-cz-dabing-1080p.mkv",
@@ -1516279,7 +1516273,18 @@
         },
         "display_name": "Californication S04E11 The Last Supper 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:47:59.904428+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036664:https://sdilej.cz/33036664/californication-s04e11-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T16:48:14.328779+00:00",
+        "retry_after": "2026-12-09T22:48:14.328779+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:48:14.328845+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:4:12": {
       "episode_key": "californication:s4:e12",
@@ -1516320,7 +1516325,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:48:07.402532+00:00",
+  "updated_at": "2026-12-09T16:48:14.328849+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1518376,16 +1518381,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:4:8",
-          "at": "2026-12-09T16:25:16.362783+00:00"
-        },
-        {
-          "identity": "1278:4:10",
-          "at": "2026-12-09T16:28:11.831036+00:00"
-        },
-        {
-          "identity": "1278:4:9",
-          "at": "2026-12-09T16:28:18.662272+00:00"
+          "identity": "1278:4:11",
+          "at": "2026-12-09T16:48:14.328779+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:38:18.662272+00:00"
