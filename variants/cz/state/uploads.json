@@ -1522987,12 +1522987,6 @@
     },
     "1278:7:12": {
       "episode_key": "californication:s7:e12",
-      "claim": {
-        "worker_id": "6284b18db9b846d7abb7590b1e83ab3e-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:37:23.232036+00:00",
-        "lease_expires_at": "2026-12-10T01:37:23.232041+00:00"
-      },
       "source": {
         "source_id": "33040387",
         "source_url": "https://sdilej.cz/33040387/californication-s07e12-cz-dabing-1080p.mkv",
@@ -1523016,7 +1523010,18 @@
         },
         "display_name": "Californication S07E12 Grace 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:37:38.845179+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33040387:https://sdilej.cz/33040387/californication-s07e12-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T19:37:53.425138+00:00",
+        "retry_after": "2026-12-10T01:37:53.425138+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:37:53.425182+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:7:11": {
       "episode_key": "californication:s7:e11",
@@ -1523057,7 +1523062,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:37:46.085258+00:00",
+  "updated_at": "2026-12-09T19:37:53.425187+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1525105,16 +1525110,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:7:8",
-          "at": "2026-12-09T19:25:12.026260+00:00"
-        },
-        {
-          "identity": "1278:7:9",
-          "at": "2026-12-09T19:26:21.579775+00:00"
-        },
-        {
-          "identity": "1278:7:10",
-          "at": "2026-12-09T19:26:31.626408+00:00"
+          "identity": "1278:7:12",
+          "at": "2026-12-09T19:37:53.425138+00:00"
         }
       ],
       "retry_after": "2026-12-09T19:36:31.626408+00:00"
