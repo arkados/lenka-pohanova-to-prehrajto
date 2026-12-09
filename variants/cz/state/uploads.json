@@ -1522093,12 +1522093,6 @@
     },
     "1681:7:1": {
       "episode_key": "letecké katastrofy:s7:e1",
-      "claim": {
-        "worker_id": "3bd696912809486181236627f80d6dfb-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:15:34.485010+00:00",
-        "lease_expires_at": "2026-12-10T01:15:34.485015+00:00"
-      },
       "source": {
         "source_id": "34040708",
         "source_url": "https://sdilej.cz/34040708/letecke-katastrofy-s07e01-cz-dabing.mkv",
@@ -1522122,7 +1522116,18 @@
         },
         "display_name": "Mayday S07E01 Lockerbie Disaster (Pan Am 103) SD CZ Dabing",
         "prepared_at": "2026-12-09T19:15:51.730567+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34040708:https://sdilej.cz/34040708/letecke-katastrofy-s07e01-cz-dabing.mkv",
+        "at": "2026-12-09T19:16:06.140959+00:00",
+        "retry_after": "2026-12-10T01:16:06.140959+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:16:06.140987+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1522130,7 +1522135,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:15:58.606899+00:00",
+  "updated_at": "2026-12-09T19:16:06.140992+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1524206,6 +1524211,14 @@
         {
           "identity": "696:1:6",
           "at": "2026-12-09T15:22:54.817508+00:00"
+        }
+      ]
+    },
+    "1681": {
+      "recent_failures": [
+        {
+          "identity": "1681:7:1",
+          "at": "2026-12-09T19:16:06.140959+00:00"
         }
       ]
     }
