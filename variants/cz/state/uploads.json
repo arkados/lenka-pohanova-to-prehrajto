@@ -1521867,12 +1521867,6 @@
     },
     "1278:7:4": {
       "episode_key": "californication:s7:e4",
-      "claim": {
-        "worker_id": "6bc7fea5b8a14bc2b7fe4831316ca992-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:13:00.441070+00:00",
-        "lease_expires_at": "2026-12-10T01:13:00.441078+00:00"
-      },
       "source": {
         "source_id": "33040366",
         "source_url": "https://sdilej.cz/33040366/californication-s07e04-cz-dabing-1080p.mkv",
@@ -1521896,7 +1521890,18 @@
         },
         "display_name": "Californication S07E04 Dicks 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:13:09.244259+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33040366:https://sdilej.cz/33040366/californication-s07e04-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T19:13:18.482027+00:00",
+        "retry_after": "2026-12-10T01:13:18.482027+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:13:18.482063+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1521904,7 +1521909,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:13:09.244278+00:00",
+  "updated_at": "2026-12-09T19:13:18.482068+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1523946,6 +1523951,10 @@
         {
           "identity": "1278:7:3",
           "at": "2026-12-09T19:12:52.370930+00:00"
+        },
+        {
+          "identity": "1278:7:4",
+          "at": "2026-12-09T19:13:18.482027+00:00"
         }
       ],
       "retry_after": "2026-12-09T19:04:10.851207+00:00"
