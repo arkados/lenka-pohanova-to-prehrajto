@@ -1520496,12 +1520496,6 @@
     },
     "248:6:3": {
       "episode_key": "ztraceni:s6:e3",
-      "claim": {
-        "worker_id": "740b434f92d34fd0af07dfc33ff260d8-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T18:31:28.835007+00:00",
-        "lease_expires_at": "2026-12-10T00:31:28.835012+00:00"
-      },
       "source": {
         "source_id": "32125634",
         "source_url": "https://sdilej.cz/32125634/ztraceni-s06e03-cz-dabing-1080p-lost.mkv",
@@ -1520525,7 +1520519,18 @@
         },
         "display_name": "Lost S06E03 What Kate Does 1080p CZ Dabing",
         "prepared_at": "2026-12-09T18:31:44.428766+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125634:https://sdilej.cz/32125634/ztraceni-s06e03-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T18:31:58.258974+00:00",
+        "retry_after": "2026-12-10T00:31:58.258974+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T18:31:58.259017+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1520533,7 +1520538,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T18:31:51.320307+00:00",
+  "updated_at": "2026-12-09T18:31:58.259022+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1522547,16 +1522552,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:5:3",
-          "at": "2026-12-09T18:05:31.279638+00:00"
-        },
-        {
-          "identity": "248:5:4",
-          "at": "2026-12-09T18:05:59.512151+00:00"
-        },
-        {
-          "identity": "248:5:5",
-          "at": "2026-12-09T18:06:27.762430+00:00"
+          "identity": "248:6:3",
+          "at": "2026-12-09T18:31:58.258974+00:00"
         }
       ],
       "retry_after": "2026-12-09T18:16:27.762430+00:00"
