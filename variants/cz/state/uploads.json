@@ -1521362,12 +1521362,6 @@
     },
     "1278:6:12": {
       "episode_key": "californication:s6:e12",
-      "claim": {
-        "worker_id": "f994a00c70bc48eda2bfdc9c76d7849a-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T18:51:34.881434+00:00",
-        "lease_expires_at": "2026-12-10T00:51:34.881440+00:00"
-      },
       "source": {
         "source_id": "33039988",
         "source_url": "https://sdilej.cz/33039988/californication-s06e12-cz-dabing-1080p.mkv",
@@ -1521391,7 +1521385,18 @@
         },
         "display_name": "Californication S06E12 I'll Lay My Monsters Down 1080p CZ Dabing",
         "prepared_at": "2026-12-09T18:51:53.200979+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33039988:https://sdilej.cz/33039988/californication-s06e12-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T18:52:08.916273+00:00",
+        "retry_after": "2026-12-10T00:52:08.916273+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T18:52:08.916310+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1521399,7 +1521404,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T18:52:00.061282+00:00",
+  "updated_at": "2026-12-09T18:52:08.916315+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1523441,6 +1523446,10 @@
         {
           "identity": "1278:6:11",
           "at": "2026-12-09T18:52:00.061230+00:00"
+        },
+        {
+          "identity": "1278:6:12",
+          "at": "2026-12-09T18:52:08.916273+00:00"
         }
       ],
       "retry_after": "2026-12-09T18:17:57.668218+00:00"
