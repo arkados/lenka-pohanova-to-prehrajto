@@ -1506601,12 +1506601,6 @@
     },
     "1060:3:3": {
       "episode_key": "babylon 5:s3:e3",
-      "claim": {
-        "worker_id": "7b0f4d56aa0044c8949728eee09c4ddf-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T13:50:41.704078+00:00",
-        "lease_expires_at": "2026-12-09T19:50:41.704086+00:00"
-      },
       "source": {
         "source_id": "34329279",
         "source_url": "https://sdilej.cz/34329279/babylon-5-s03e03-cz-dabing.mkv",
@@ -1506630,7 +1506624,18 @@
         },
         "display_name": "Babylon 5 S03E03 A Day in the Strife 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:50:48.582456+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34329279:https://sdilej.cz/34329279/babylon-5-s03e03-cz-dabing.mkv",
+        "at": "2026-12-09T13:50:55.692079+00:00",
+        "retry_after": "2026-12-09T19:50:55.692079+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:50:55.692146+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1506638,7 +1506643,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:50:48.582478+00:00",
+  "updated_at": "2026-12-09T13:50:55.692151+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1508657,9 +1508662,13 @@
         {
           "identity": "1060:2:22",
           "at": "2026-12-09T13:49:04.263406+00:00"
+        },
+        {
+          "identity": "1060:3:3",
+          "at": "2026-12-09T13:50:55.692079+00:00"
         }
       ],
-      "retry_after": "2026-12-09T13:26:59.806877+00:00"
+      "retry_after": "2026-12-09T14:00:55.692079+00:00"
     },
     "248": {
       "recent_failures": [
