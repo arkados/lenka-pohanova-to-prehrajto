@@ -1511373,12 +1511373,6 @@
     },
     "248:2:12": {
       "episode_key": "ztraceni:s2:e12",
-      "claim": {
-        "worker_id": "637d6266b6da488e953d8780a44df231-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:09:24.734725+00:00",
-        "lease_expires_at": "2026-12-09T21:09:24.734733+00:00"
-      },
       "source": {
         "source_id": "32125486",
         "source_url": "https://sdilej.cz/32125486/ztraceni-s02e12-cz-dabing-1080p-lost.mkv",
@@ -1511402,7 +1511396,18 @@
         },
         "display_name": "Lost S02E12 Fire + Water 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:09:37.978193+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125486:https://sdilej.cz/32125486/ztraceni-s02e12-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:09:53.320964+00:00",
+        "retry_after": "2026-12-09T21:09:53.320964+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:09:53.321001+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1511410,7 +1511415,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:09:45.872258+00:00",
+  "updated_at": "2026-12-09T15:09:53.321006+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1513426,6 +1513431,10 @@
         {
           "identity": "248:2:10",
           "at": "2026-12-09T15:08:40.979871+00:00"
+        },
+        {
+          "identity": "248:2:12",
+          "at": "2026-12-09T15:09:53.320964+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:07:23.352378+00:00"
