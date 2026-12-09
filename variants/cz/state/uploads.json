@@ -1490103,12 +1490103,6 @@
     },
     "1636:3:22": {
       "episode_key": "star trek:s3:e22",
-      "claim": {
-        "worker_id": "565bdfb28b1745a79fc0f358cff7b4c4-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T07:54:10.593080+00:00",
-        "lease_expires_at": "2026-12-09T13:54:10.593088+00:00"
-      },
       "source": {
         "source_id": "33221645",
         "source_url": "https://sdilej.cz/33221645/star-trek-s03e22-24-1968-cz-dab-krute-divadlo.mp4",
@@ -1490133,22 +1490127,29 @@
         "display_name": "Star Trek S03E22 The Savage Curtain 1080p CZ Dabing",
         "prepared_at": "2026-12-09T07:54:25.827983+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31907451",
-        "size_bytes": 1011064060
-      },
-      "transfer_receipt": {
-        "target_video_id": "31907451",
-        "size_bytes": 1011064060,
-        "source_bytes_read": 1011064060,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31907451",
         "source_bytes_read": 1011064060,
         "elapsed_seconds": 416.145,
         "finished_at": "2026-12-09T08:02:04.007437+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31907451",
+          "size_bytes": 1011064060,
+          "source_bytes_read": 1011064060,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33221645",
+        "source_url": "https://sdilej.cz/33221645/star-trek-s03e22-24-1968-cz-dab-krute-divadlo.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31907451",
+        "display_name": "Star Trek S03E22 The Savage Curtain 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T08:02:20.034480+00:00"
       }
     },
     "1636:3:23": {
@@ -1490245,7 +1490246,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T08:02:12.600331+00:00",
+  "updated_at": "2026-12-09T08:02:20.034494+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
