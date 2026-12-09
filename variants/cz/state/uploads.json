@@ -1515126,12 +1515126,6 @@
     },
     "248:3:11": {
       "episode_key": "ztraceni:s3:e11",
-      "claim": {
-        "worker_id": "6375cf0fc65c4308bc087c25fc460f3c-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:18:30.750078+00:00",
-        "lease_expires_at": "2026-12-09T22:18:30.750087+00:00"
-      },
       "source": {
         "source_id": "32125544",
         "source_url": "https://sdilej.cz/32125544/ztraceni-s03e11-cz-dabing-1080p-lost.mkv",
@@ -1515155,7 +1515149,18 @@
         },
         "display_name": "Lost S03E11 Enter 77 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:18:47.106133+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125544:https://sdilej.cz/32125544/ztraceni-s03e11-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T16:19:04.481503+00:00",
+        "retry_after": "2026-12-09T22:19:04.481503+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:19:04.481825+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1515163,7 +1515168,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:18:54.082136+00:00",
+  "updated_at": "2026-12-09T16:19:04.481836+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1517191,9 +1517196,13 @@
         {
           "identity": "248:3:10",
           "at": "2026-12-09T16:18:54.082090+00:00"
+        },
+        {
+          "identity": "248:3:11",
+          "at": "2026-12-09T16:19:04.481503+00:00"
         }
       ],
-      "retry_after": "2026-12-09T16:13:55.049962+00:00"
+      "retry_after": "2026-12-09T16:29:04.481503+00:00"
     },
     "101": {
       "recent_failures": [
