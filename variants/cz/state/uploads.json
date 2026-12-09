@@ -1529177,12 +1529177,6 @@
     },
     "1681:23:2": {
       "episode_key": "letecké katastrofy:s23:e2",
-      "claim": {
-        "worker_id": "99480dbd3cf044afb9f41f2716396e4d-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T22:52:58.125157+00:00",
-        "lease_expires_at": "2026-12-10T04:52:58.125164+00:00"
-      },
       "source": {
         "source_id": "34043903",
         "source_url": "https://sdilej.cz/34043903/letecke-katastrofy-s23e02-cz-dabing.mkv",
@@ -1529206,7 +1529200,18 @@
         },
         "display_name": "Mayday S23E02 Mixed Signals (Independent Air Flight 1851) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T22:53:16.139887+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34043903:https://sdilej.cz/34043903/letecke-katastrofy-s23e02-cz-dabing.mkv",
+        "at": "2026-12-09T22:53:31.819232+00:00",
+        "retry_after": "2026-12-10T04:53:31.819232+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T22:53:31.819294+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1681:23:1": {
       "episode_key": "letecké katastrofy:s23:e1",
@@ -1529247,7 +1529252,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T22:53:24.734869+00:00",
+  "updated_at": "2026-12-09T22:53:31.819300+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1531337,8 +1531342,8 @@
     "1681": {
       "recent_failures": [
         {
-          "identity": "1681:12:12",
-          "at": "2026-12-09T20:38:26.881539+00:00"
+          "identity": "1681:23:2",
+          "at": "2026-12-09T22:53:31.819232+00:00"
         }
       ]
     }
