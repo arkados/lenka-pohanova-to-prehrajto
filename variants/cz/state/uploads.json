@@ -1523025,12 +1523025,6 @@
     },
     "1278:7:11": {
       "episode_key": "californication:s7:e11",
-      "claim": {
-        "worker_id": "1853c768a44f48da97b098e2ac359483-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:37:30.244505+00:00",
-        "lease_expires_at": "2026-12-10T01:37:30.244510+00:00"
-      },
       "source": {
         "source_id": "33040385",
         "source_url": "https://sdilej.cz/33040385/californication-s07e11-cz-dabing-1080p.mkv",
@@ -1523054,7 +1523048,18 @@
         },
         "display_name": "Californication S07E11 Daughter 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:37:46.085238+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33040385:https://sdilej.cz/33040385/californication-s07e11-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T19:38:07.267401+00:00",
+        "retry_after": "2026-12-10T01:38:07.267401+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:38:07.267442+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1523062,7 +1523067,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:37:53.425187+00:00",
+  "updated_at": "2026-12-09T19:38:07.267448+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1525112,6 +1525117,10 @@
         {
           "identity": "1278:7:12",
           "at": "2026-12-09T19:37:53.425138+00:00"
+        },
+        {
+          "identity": "1278:7:11",
+          "at": "2026-12-09T19:38:07.267401+00:00"
         }
       ],
       "retry_after": "2026-12-09T19:36:31.626408+00:00"
