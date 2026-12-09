@@ -1518969,12 +1518969,6 @@
     },
     "1278:6:6": {
       "episode_key": "californication:s6:e6",
-      "claim": {
-        "worker_id": "2b5da23aa41d46cfbf2ff52dba5a04b6-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:53:38.040675+00:00",
-        "lease_expires_at": "2026-12-09T23:53:38.040682+00:00"
-      },
       "source": {
         "source_id": "33039201",
         "source_url": "https://sdilej.cz/33039201/californication-s06e06-cz-dabing-1080p.mkv",
@@ -1518998,7 +1518992,18 @@
         },
         "display_name": "Californication S06E06 In the Clouds 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:53:46.195095+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33039201:https://sdilej.cz/33039201/californication-s06e06-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T17:53:54.785487+00:00",
+        "retry_after": "2026-12-09T23:53:54.785487+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:53:54.785573+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1519006,7 +1519011,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:53:46.195114+00:00",
+  "updated_at": "2026-12-09T17:53:54.785583+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1521060,9 +1521065,13 @@
         {
           "identity": "1278:6:5",
           "at": "2026-12-09T17:53:26.886334+00:00"
+        },
+        {
+          "identity": "1278:6:6",
+          "at": "2026-12-09T17:53:54.785487+00:00"
         }
       ],
-      "retry_after": "2026-12-09T17:48:53.376995+00:00"
+      "retry_after": "2026-12-09T18:03:54.785487+00:00"
     },
     "1353": {
       "recent_failures": [
