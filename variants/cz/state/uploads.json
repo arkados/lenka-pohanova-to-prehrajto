@@ -1521905,12 +1521905,6 @@
     },
     "1278:7:5": {
       "episode_key": "californication:s7:e5",
-      "claim": {
-        "worker_id": "ba1c8b9c73c94dfc92f688d34615fa82-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:13:26.964987+00:00",
-        "lease_expires_at": "2026-12-10T01:13:26.964992+00:00"
-      },
       "source": {
         "source_id": "33040368",
         "source_url": "https://sdilej.cz/33040368/californication-s07e05-cz-dabing-1080p.mkv",
@@ -1521934,7 +1521928,18 @@
         },
         "display_name": "Californication S07E05 Getting the Poison Out 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:13:44.089825+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33040368:https://sdilej.cz/33040368/californication-s07e05-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T19:13:57.802630+00:00",
+        "retry_after": "2026-12-10T01:13:57.802630+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:13:57.802719+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:7:6": {
       "episode_key": "californication:s7:e6",
@@ -1521975,7 +1521980,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:13:51.167886+00:00",
+  "updated_at": "2026-12-09T19:13:57.802727+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1524021,9 +1524026,13 @@
         {
           "identity": "1278:7:4",
           "at": "2026-12-09T19:13:18.482027+00:00"
+        },
+        {
+          "identity": "1278:7:5",
+          "at": "2026-12-09T19:13:57.802630+00:00"
         }
       ],
-      "retry_after": "2026-12-09T19:04:10.851207+00:00"
+      "retry_after": "2026-12-09T19:23:57.802630+00:00"
     },
     "1353": {
       "recent_failures": [
