@@ -1508610,12 +1508610,6 @@
     },
     "248:1:22": {
       "episode_key": "ztraceni:s1:e22",
-      "claim": {
-        "worker_id": "38126c9d2e6044f29fc8d66c7b01d222-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:27:21.836392+00:00",
-        "lease_expires_at": "2026-12-09T20:27:21.836403+00:00"
-      },
       "source": {
         "source_id": "32125445",
         "source_url": "https://sdilej.cz/32125445/ztraceni-s01e22-cz-dabing-1080p-lost.mkv",
@@ -1508639,7 +1508633,18 @@
         },
         "display_name": "Lost S01E22 Born to Run 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:27:30.898740+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125445:https://sdilej.cz/32125445/ztraceni-s01e22-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T14:27:39.302882+00:00",
+        "retry_after": "2026-12-09T20:27:39.302882+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:27:39.302923+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1508647,7 +1508652,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:27:30.898761+00:00",
+  "updated_at": "2026-12-09T14:27:39.302928+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1510671,6 +1510676,10 @@
         {
           "identity": "248:1:20",
           "at": "2026-12-09T14:26:49.511131+00:00"
+        },
+        {
+          "identity": "248:1:22",
+          "at": "2026-12-09T14:27:39.302882+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:21:49.665528+00:00"
