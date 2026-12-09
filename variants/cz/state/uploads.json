@@ -1510832,12 +1510832,6 @@
     },
     "1353:2:8": {
       "episode_key": "barry:s2:e8",
-      "claim": {
-        "worker_id": "080acb1bf8a54cb8a3695eee4ccabe71-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:00:00.187528+00:00",
-        "lease_expires_at": "2026-12-09T21:00:00.187538+00:00"
-      },
       "source": {
         "source_id": "33943769",
         "source_url": "https://sdilej.cz/33943769/barry-s02e08-cz-dabing-1080p-full-hd.mkv",
@@ -1510861,7 +1510855,18 @@
         },
         "display_name": "Barry S02E08 berkman > block 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:00:16.409316+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33943769:https://sdilej.cz/33943769/barry-s02e08-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-09T15:00:38.560119+00:00",
+        "retry_after": "2026-12-09T21:00:38.560119+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:00:38.560161+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1510869,7 +1510874,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:00:24.170513+00:00",
+  "updated_at": "2026-12-09T15:00:38.560165+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1512936,6 +1512941,10 @@
         {
           "identity": "1353:3:1",
           "at": "2026-12-09T15:00:24.170456+00:00"
+        },
+        {
+          "identity": "1353:2:8",
+          "at": "2026-12-09T15:00:38.560119+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:57:55.211339+00:00"
