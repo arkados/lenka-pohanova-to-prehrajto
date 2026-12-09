@@ -1517691,12 +1517691,6 @@
     },
     "1278:5:9": {
       "episode_key": "californication:s5:e9",
-      "claim": {
-        "worker_id": "34c7496a554744e394de9ef0ab42cc42-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:20:35.085905+00:00",
-        "lease_expires_at": "2026-12-09T23:20:35.085914+00:00"
-      },
       "source": {
         "source_id": "33037792",
         "source_url": "https://sdilej.cz/33037792/californication-s05e09-cz-dabing-1080p.mkv",
@@ -1517720,7 +1517714,18 @@
         },
         "display_name": "Californication S05E09 At the Movies 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:20:49.603199+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33037792:https://sdilej.cz/33037792/californication-s05e09-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T17:21:04.795761+00:00",
+        "retry_after": "2026-12-09T23:21:04.795761+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:21:04.795800+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1517728,7 +1517733,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:20:56.712463+00:00",
+  "updated_at": "2026-12-09T17:21:04.795805+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1519778,6 +1519783,10 @@
         {
           "identity": "1278:5:8",
           "at": "2026-12-09T17:20:56.712411+00:00"
+        },
+        {
+          "identity": "1278:5:9",
+          "at": "2026-12-09T17:21:04.795761+00:00"
         }
       ],
       "retry_after": "2026-12-09T17:16:00.112773+00:00"
