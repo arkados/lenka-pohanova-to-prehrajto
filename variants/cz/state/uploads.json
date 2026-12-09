@@ -1530404,12 +1530404,6 @@
     },
     "1681:25:1": {
       "episode_key": "letecké katastrofy:s25:e1",
-      "claim": {
-        "worker_id": "eb06f595d29b4d5e8371094de30451cb-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:24:41.886571+00:00",
-        "lease_expires_at": "2026-12-10T05:24:41.886578+00:00"
-      },
       "source": {
         "source_id": "31832957",
         "source_url": "https://sdilej.cz/31832957/mayday-s25e01-pacific-ditching-cz-1080p-.mkv",
@@ -1530434,22 +1530428,29 @@
         "display_name": "Mayday S25E01 Pacific Ditching (Transair Flight 810) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:24:57.660574+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31925551",
-        "size_bytes": 932633546
-      },
-      "transfer_receipt": {
-        "target_video_id": "31925551",
-        "size_bytes": 932633546,
-        "source_bytes_read": 932633546,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31925551",
         "source_bytes_read": 932633546,
         "elapsed_seconds": 162.998,
         "finished_at": "2026-12-09T23:28:21.533966+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31925551",
+          "size_bytes": 932633546,
+          "source_bytes_read": 932633546,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31832957",
+        "source_url": "https://sdilej.cz/31832957/mayday-s25e01-pacific-ditching-cz-1080p-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31925551",
+        "display_name": "Mayday S25E01 Pacific Ditching (Transair Flight 810) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T23:28:29.151569+00:00"
       }
     },
     "1681:23:10": {
@@ -1530532,7 +1530533,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:28:21.533984+00:00",
+  "updated_at": "2026-12-09T23:28:29.151583+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
