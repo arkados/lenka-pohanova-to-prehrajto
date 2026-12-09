@@ -1521610,12 +1521610,6 @@
     },
     "1681:5:8": {
       "episode_key": "letecké katastrofy:s5:e8",
-      "claim": {
-        "worker_id": "aa1ea786f0f94801850db0040969feef-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T18:54:56.067378+00:00",
-        "lease_expires_at": "2026-12-10T00:54:56.067386+00:00"
-      },
       "source": {
         "source_id": "34638873",
         "source_url": "https://sdilej.cz/34638873/letecke-katastrofy-s05e08-pad-do-karibskeho-more-mixed-signals-cz-en-1080p-.mkv",
@@ -1521640,22 +1521634,29 @@
         "display_name": "Mayday S05E08 Fatal Distraction (Eastern Airlines Flight 401) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T18:55:12.650261+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31921463",
-        "size_bytes": 3682200627
-      },
-      "transfer_receipt": {
-        "target_video_id": "31921463",
-        "size_bytes": 3682200627,
-        "source_bytes_read": 3682200627,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31921463",
         "source_bytes_read": 3682200627,
         "elapsed_seconds": 274.893,
         "finished_at": "2026-12-09T19:00:29.059402+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31921463",
+          "size_bytes": 3682200627,
+          "source_bytes_read": 3682200627,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34638873",
+        "source_url": "https://sdilej.cz/34638873/letecke-katastrofy-s05e08-pad-do-karibskeho-more-mixed-signals-cz-en-1080p-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31921463",
+        "display_name": "Mayday S05E08 Fatal Distraction (Eastern Airlines Flight 401) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T19:00:52.572816+00:00"
       }
     }
   },
@@ -1521664,7 +1521665,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:00:44.156218+00:00",
+  "updated_at": "2026-12-09T19:00:52.572834+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
