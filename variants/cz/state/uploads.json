@@ -1521943,12 +1521943,6 @@
     },
     "1278:7:6": {
       "episode_key": "californication:s7:e6",
-      "claim": {
-        "worker_id": "b704e468fb2f4c688f21edfefb333ae1-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:13:35.482907+00:00",
-        "lease_expires_at": "2026-12-10T01:13:35.482912+00:00"
-      },
       "source": {
         "source_id": "33040371",
         "source_url": "https://sdilej.cz/33040371/californication-s07e06-cz-dabing-1080p.mkv",
@@ -1521972,7 +1521966,18 @@
         },
         "display_name": "Californication S07E06 Kickoff 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:13:51.167864+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33040371:https://sdilej.cz/33040371/californication-s07e06-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T19:14:13.870402+00:00",
+        "retry_after": "2026-12-10T01:14:13.870402+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:14:13.870487+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:7:7": {
       "episode_key": "californication:s7:e7",
@@ -1521989,7 +1521994,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:14:05.637228+00:00",
+  "updated_at": "2026-12-09T19:14:13.870498+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1524029,19 +1524034,19 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:7:3",
-          "at": "2026-12-09T19:12:52.370930+00:00"
-        },
-        {
           "identity": "1278:7:4",
           "at": "2026-12-09T19:13:18.482027+00:00"
         },
         {
           "identity": "1278:7:5",
           "at": "2026-12-09T19:13:57.802630+00:00"
+        },
+        {
+          "identity": "1278:7:6",
+          "at": "2026-12-09T19:14:13.870402+00:00"
         }
       ],
-      "retry_after": "2026-12-09T19:23:57.802630+00:00"
+      "retry_after": "2026-12-09T19:24:13.870402+00:00"
     },
     "1353": {
       "recent_failures": [
