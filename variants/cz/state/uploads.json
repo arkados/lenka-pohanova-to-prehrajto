@@ -1512132,12 +1512132,6 @@
     },
     "248:2:17": {
       "episode_key": "ztraceni:s2:e17",
-      "claim": {
-        "worker_id": "93ae4e9636c044f98350057c2a467141-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:21:49.019834+00:00",
-        "lease_expires_at": "2026-12-09T21:21:49.019849+00:00"
-      },
       "source": {
         "source_id": "32125500",
         "source_url": "https://sdilej.cz/32125500/ztraceni-s02e17-cz-dabing-1080p-lost.mkv",
@@ -1512161,7 +1512155,18 @@
         },
         "display_name": "Lost S02E17 Lockdown 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:21:56.325594+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125500:https://sdilej.cz/32125500/ztraceni-s02e17-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:22:05.186273+00:00",
+        "retry_after": "2026-12-09T21:22:05.186273+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:22:05.186342+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1512169,7 +1512174,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:21:56.325619+00:00",
+  "updated_at": "2026-12-09T15:22:05.186347+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514183,19 +1514188,19 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:2:14",
-          "at": "2026-12-09T15:20:55.362379+00:00"
-        },
-        {
           "identity": "248:2:16",
           "at": "2026-12-09T15:21:34.386370+00:00"
         },
         {
           "identity": "248:2:15",
           "at": "2026-12-09T15:21:40.578354+00:00"
+        },
+        {
+          "identity": "248:2:17",
+          "at": "2026-12-09T15:22:05.186273+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:31:40.578354+00:00"
+      "retry_after": "2026-12-09T15:32:05.186273+00:00"
     },
     "101": {
       "recent_failures": [
