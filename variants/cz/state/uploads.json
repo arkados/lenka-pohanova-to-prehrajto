@@ -1529215,12 +1529215,6 @@
     },
     "1681:23:1": {
       "episode_key": "letecké katastrofy:s23:e1",
-      "claim": {
-        "worker_id": "3e4edc938abe4d67afadbd48d7965a39-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T22:53:05.194583+00:00",
-        "lease_expires_at": "2026-12-10T04:53:05.194589+00:00"
-      },
       "source": {
         "source_id": "34043893",
         "source_url": "https://sdilej.cz/34043893/letecke-katastrofy-s23e01-cz-dabing.mkv",
@@ -1529244,7 +1529238,18 @@
         },
         "display_name": "Mayday S23E01 Deadly Exchange (Corporate Airlines Flight 5966) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T22:53:24.734850+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34043893:https://sdilej.cz/34043893/letecke-katastrofy-s23e01-cz-dabing.mkv",
+        "at": "2026-12-09T22:53:38.906073+00:00",
+        "retry_after": "2026-12-10T04:53:38.906073+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T22:53:38.906109+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1529252,7 +1529257,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T22:53:31.819300+00:00",
+  "updated_at": "2026-12-09T22:53:38.906114+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1531344,6 +1531349,10 @@
         {
           "identity": "1681:23:2",
           "at": "2026-12-09T22:53:31.819232+00:00"
+        },
+        {
+          "identity": "1681:23:1",
+          "at": "2026-12-09T22:53:38.906073+00:00"
         }
       ]
     }
