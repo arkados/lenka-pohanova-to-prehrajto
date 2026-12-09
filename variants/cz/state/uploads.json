@@ -1495009,12 +1495009,6 @@
     },
     "678:1:8": {
       "episode_key": "bojovník:s1:e8",
-      "claim": {
-        "worker_id": "c58b0649a4b34b979d404ec8c08d2088-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:45:30.851651+00:00",
-        "lease_expires_at": "2026-12-09T15:45:30.851659+00:00"
-      },
       "source": {
         "source_id": "33199391",
         "source_url": "https://sdilej.cz/33199391/bojovnik-s01e08-cz-dabing.mkv",
@@ -1495038,7 +1495032,18 @@
         },
         "display_name": "Warrior S01E08 They Don't Pay Us Enough to Think 1080p CZ Dabing",
         "prepared_at": "2026-12-09T09:45:40.506917+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33199391:https://sdilej.cz/33199391/bojovnik-s01e08-cz-dabing.mkv",
+        "at": "2026-12-09T09:45:48.064801+00:00",
+        "retry_after": "2026-12-09T15:45:48.064801+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:45:48.064893+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1495046,7 +1495051,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:45:40.506941+00:00",
+  "updated_at": "2026-12-09T09:45:48.064905+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1497040,9 +1497045,13 @@
         {
           "identity": "678:1:7",
           "at": "2026-12-09T09:45:23.681867+00:00"
+        },
+        {
+          "identity": "678:1:8",
+          "at": "2026-12-09T09:45:48.064801+00:00"
         }
       ],
-      "retry_after": "2026-12-09T09:44:05.772405+00:00"
+      "retry_after": "2026-12-09T09:55:48.064801+00:00"
     }
   }
 }
