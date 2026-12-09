@@ -1513755,12 +1513755,6 @@
     },
     "248:3:3": {
       "episode_key": "ztraceni:s3:e3",
-      "claim": {
-        "worker_id": "5b4d1476d45949e78d9a06cb4ffd9d21-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:50:48.091930+00:00",
-        "lease_expires_at": "2026-12-09T21:50:48.091936+00:00"
-      },
       "source": {
         "source_id": "29795873",
         "source_url": "https://sdilej.cz/29795873/lost-s03e03.mkv",
@@ -1513785,22 +1513779,29 @@
         "display_name": "Lost S03E03 Further Instructions 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:51:01.653112+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31918085",
-        "size_bytes": 803736267
-      },
-      "transfer_receipt": {
-        "target_video_id": "31918085",
-        "size_bytes": 803736267,
-        "source_bytes_read": 803736267,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31918085",
         "source_bytes_read": 803736267,
         "elapsed_seconds": 62.785,
         "finished_at": "2026-12-09T15:52:51.719779+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31918085",
+          "size_bytes": 803736267,
+          "source_bytes_read": 803736267,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29795873",
+        "source_url": "https://sdilej.cz/29795873/lost-s03e03.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31918085",
+        "display_name": "Lost S03E03 Further Instructions 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T15:53:08.147779+00:00"
       }
     },
     "1579:1:9": {
@@ -1513898,7 +1513899,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:52:59.824485+00:00",
+  "updated_at": "2026-12-09T15:53:08.147797+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
