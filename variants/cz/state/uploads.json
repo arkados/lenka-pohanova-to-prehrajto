@@ -1530610,12 +1530610,6 @@
     },
     "1681:25:4": {
       "episode_key": "letecké katastrofy:s25:e4",
-      "claim": {
-        "worker_id": "ddd47d45e9ab445f83dbb95985cecbad-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:31:03.951298+00:00",
-        "lease_expires_at": "2026-12-10T05:31:03.951306+00:00"
-      },
       "source": {
         "source_id": "31832983",
         "source_url": "https://sdilej.cz/31832983/mayday-s25e04-second-thoughts-cz-1080p-.mkv",
@@ -1530639,7 +1530633,18 @@
         },
         "display_name": "Mayday S25E04 Second Thoughts (Luxair Flight 9642) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:31:11.990197+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31832983:https://sdilej.cz/31832983/mayday-s25e04-second-thoughts-cz-1080p-.mkv",
+        "at": "2026-12-09T23:31:19.839660+00:00",
+        "retry_after": "2026-12-10T05:31:19.839660+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:31:19.839701+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1530647,7 +1530652,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:31:11.990218+00:00",
+  "updated_at": "2026-12-09T23:31:19.839706+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1532747,6 +1532752,10 @@
         {
           "identity": "1681:25:3",
           "at": "2026-12-09T23:30:53.191185+00:00"
+        },
+        {
+          "identity": "1681:25:4",
+          "at": "2026-12-09T23:31:19.839660+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:20:04.953498+00:00"
