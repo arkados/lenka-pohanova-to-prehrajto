@@ -1531020,12 +1531020,6 @@
     },
     "1376:2:10": {
       "episode_key": "ray donovan:s2:e10",
-      "claim": {
-        "worker_id": "738d0510772648a8a7eb7fc9c9b7bedc-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:40:07.765234+00:00",
-        "lease_expires_at": "2026-12-10T05:40:07.765240+00:00"
-      },
       "source": {
         "source_id": "29850193",
         "source_url": "https://sdilej.cz/29850193/ray-donovan-s02e10-1080p-cz-dabing.mkv",
@@ -1531049,7 +1531043,18 @@
         },
         "display_name": "Ray Donovan S02E10 Volcheck 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:40:22.379885+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29850193:https://sdilej.cz/29850193/ray-donovan-s02e10-1080p-cz-dabing.mkv",
+        "at": "2026-12-09T23:40:44.566855+00:00",
+        "retry_after": "2026-12-10T05:40:44.566855+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:40:44.566897+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1376:2:11": {
       "episode_key": "ray donovan:s2:e11",
@@ -1531090,7 +1531095,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:40:38.007586+00:00",
+  "updated_at": "2026-12-09T23:40:44.566902+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1533205,8 +1533210,8 @@
     "1376": {
       "recent_failures": [
         {
-          "identity": "1376:2:1",
-          "at": "2026-12-09T23:15:34.604021+00:00"
+          "identity": "1376:2:10",
+          "at": "2026-12-09T23:40:44.566855+00:00"
         }
       ]
     }
