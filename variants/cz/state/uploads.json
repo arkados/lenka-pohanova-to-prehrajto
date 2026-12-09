@@ -1517501,12 +1517501,6 @@
     },
     "248:4:3": {
       "episode_key": "ztraceni:s4:e3",
-      "claim": {
-        "worker_id": "435c9957dda84369be8b13a20ac1c827-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:18:15.844889+00:00",
-        "lease_expires_at": "2026-12-09T23:18:15.844893+00:00"
-      },
       "source": {
         "source_id": "32125571",
         "source_url": "https://sdilej.cz/32125571/ztraceni-s04e03-cz-dabing-1080p-lost.mkv",
@@ -1517530,7 +1517524,18 @@
         },
         "display_name": "Lost S04E03 The Economist 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:18:23.821569+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125571:https://sdilej.cz/32125571/ztraceni-s04e03-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T17:18:42.319198+00:00",
+        "retry_after": "2026-12-09T23:18:42.319198+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:18:42.319253+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "248:4:4": {
       "episode_key": "ztraceni:s4:e4",
@@ -1517547,7 +1517552,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:18:32.036410+00:00",
+  "updated_at": "2026-12-09T17:18:42.319258+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1519569,16 +1519574,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:3:22",
-          "at": "2026-12-09T17:02:20.481330+00:00"
-        },
-        {
-          "identity": "248:4:1",
-          "at": "2026-12-09T17:03:05.981849+00:00"
-        },
-        {
-          "identity": "248:4:2",
-          "at": "2026-12-09T17:03:52.633059+00:00"
+          "identity": "248:4:3",
+          "at": "2026-12-09T17:18:42.319198+00:00"
         }
       ],
       "retry_after": "2026-12-09T17:13:52.633059+00:00"
