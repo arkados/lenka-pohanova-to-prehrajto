@@ -1496766,12 +1496766,6 @@
     },
     "678:2:8": {
       "episode_key": "bojovník:s2:e8",
-      "claim": {
-        "worker_id": "5723d6a918e84182a9e9b467d2a9cd91-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T10:16:48.809812+00:00",
-        "lease_expires_at": "2026-12-09T16:16:48.809821+00:00"
-      },
       "source": {
         "source_id": "33199861",
         "source_url": "https://sdilej.cz/33199861/bojovnik-s02e08-cz-dabing.mkv",
@@ -1496795,7 +1496789,18 @@
         },
         "display_name": "Warrior S02E08 All Enemies, Foreign and Domestic 1080p CZ Dabing",
         "prepared_at": "2026-12-09T10:16:56.159768+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33199861:https://sdilej.cz/33199861/bojovnik-s02e08-cz-dabing.mkv",
+        "at": "2026-12-09T10:17:03.139831+00:00",
+        "retry_after": "2026-12-09T16:17:03.139831+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T10:17:03.139876+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1496803,7 +1496808,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T10:16:56.159795+00:00",
+  "updated_at": "2026-12-09T10:17:03.139880+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1498791,16 +1498796,8 @@
     "678": {
       "recent_failures": [
         {
-          "identity": "678:2:1",
-          "at": "2026-12-09T09:58:54.188151+00:00"
-        },
-        {
-          "identity": "678:2:2",
-          "at": "2026-12-09T09:59:09.384015+00:00"
-        },
-        {
-          "identity": "678:2:5",
-          "at": "2026-12-09T10:01:37.635710+00:00"
+          "identity": "678:2:8",
+          "at": "2026-12-09T10:17:03.139831+00:00"
         }
       ],
       "retry_after": "2026-12-09T10:11:37.635710+00:00"
