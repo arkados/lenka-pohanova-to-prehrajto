@@ -1493776,12 +1493776,6 @@
     },
     "1219:2:3": {
       "episode_key": "black books:s2:e3",
-      "claim": {
-        "worker_id": "d1bccc04f8294e9eb6d1bc0ccce05c30-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:25:02.639293+00:00",
-        "lease_expires_at": "2026-12-09T15:25:02.639299+00:00"
-      },
       "source": {
         "source_id": "33036358",
         "source_url": "https://sdilej.cz/33036358/black-books-s02e03-cz-dabing.mp4",
@@ -1493805,7 +1493799,18 @@
         },
         "display_name": "Black Books S02E03 The Fixer 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:25:10.462434+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036358:https://sdilej.cz/33036358/black-books-s02e03-cz-dabing.mp4",
+        "at": "2026-12-09T09:25:19.776759+00:00",
+        "retry_after": "2026-12-09T15:25:19.776759+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:25:19.776839+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1493813,7 +1493818,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:25:10.462460+00:00",
+  "updated_at": "2026-12-09T09:25:19.776846+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1495784,19 +1495789,19 @@
     "1219": {
       "recent_failures": [
         {
-          "identity": "1219:1:6",
-          "at": "2026-12-09T09:24:08.134267+00:00"
-        },
-        {
           "identity": "1219:2:1",
           "at": "2026-12-09T09:24:46.094845+00:00"
         },
         {
           "identity": "1219:2:2",
           "at": "2026-12-09T09:24:53.657163+00:00"
+        },
+        {
+          "identity": "1219:2:3",
+          "at": "2026-12-09T09:25:19.776759+00:00"
         }
       ],
-      "retry_after": "2026-12-09T09:34:53.657163+00:00"
+      "retry_after": "2026-12-09T09:35:19.776759+00:00"
     }
   }
 }
