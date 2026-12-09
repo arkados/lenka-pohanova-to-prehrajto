@@ -1518374,12 +1518374,6 @@
     },
     "1278:6:1": {
       "episode_key": "californication:s6:e1",
-      "claim": {
-        "worker_id": "258a7e2dbadb479696a18d2df3e77279-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:37:25.115592+00:00",
-        "lease_expires_at": "2026-12-09T23:37:25.115599+00:00"
-      },
       "source": {
         "source_id": "33038518",
         "source_url": "https://sdilej.cz/33038518/californication-s06e01-cz-dabing-1080p.mkv",
@@ -1518403,7 +1518397,18 @@
         },
         "display_name": "Californication S06E01 The Unforgiven 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:37:36.466719+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33038518:https://sdilej.cz/33038518/californication-s06e01-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T17:37:44.507548+00:00",
+        "retry_after": "2026-12-09T23:37:44.507548+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:37:44.507586+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1518411,7 +1518416,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:37:36.466747+00:00",
+  "updated_at": "2026-12-09T17:37:44.507591+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1520469,6 +1520474,10 @@
         {
           "identity": "1278:5:12",
           "at": "2026-12-09T17:37:16.387060+00:00"
+        },
+        {
+          "identity": "1278:6:1",
+          "at": "2026-12-09T17:37:44.507548+00:00"
         }
       ],
       "retry_after": "2026-12-09T17:32:50.937861+00:00"
