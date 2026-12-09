@@ -1509584,12 +1509584,6 @@
     },
     "248:2:4": {
       "episode_key": "ztraceni:s2:e4",
-      "claim": {
-        "worker_id": "a1c9e324003a47db97c7babc92adaf06-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:42:32.477675+00:00",
-        "lease_expires_at": "2026-12-09T20:42:32.477683+00:00"
-      },
       "source": {
         "source_id": "32125465",
         "source_url": "https://sdilej.cz/32125465/ztraceni-s02e04-cz-dabing-1080p-lost.mkv",
@@ -1509613,7 +1509607,18 @@
         },
         "display_name": "Lost S02E04 Everybody Hates Hugo 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:42:40.800289+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125465:https://sdilej.cz/32125465/ztraceni-s02e04-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T14:42:51.086639+00:00",
+        "retry_after": "2026-12-09T20:42:51.086639+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:42:51.086717+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1509621,7 +1509626,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:42:40.800314+00:00",
+  "updated_at": "2026-12-09T14:42:51.086723+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1511643,19 +1511648,19 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:2:1",
-          "at": "2026-12-09T14:41:08.879859+00:00"
-        },
-        {
           "identity": "248:2:3",
           "at": "2026-12-09T14:42:13.987645+00:00"
         },
         {
           "identity": "248:2:2",
           "at": "2026-12-09T14:42:22.191914+00:00"
+        },
+        {
+          "identity": "248:2:4",
+          "at": "2026-12-09T14:42:51.086639+00:00"
         }
       ],
-      "retry_after": "2026-12-09T14:52:22.191914+00:00"
+      "retry_after": "2026-12-09T14:52:51.086639+00:00"
     },
     "101": {
       "recent_failures": [
