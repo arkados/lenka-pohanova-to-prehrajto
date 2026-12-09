@@ -1529770,12 +1529770,6 @@
     },
     "1681:23:6": {
       "episode_key": "letecké katastrofy:s23:e6",
-      "claim": {
-        "worker_id": "98698dab333e4e579f04f2e972c6c01e-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:07:43.209761+00:00",
-        "lease_expires_at": "2026-12-10T05:07:43.209768+00:00"
-      },
       "source": {
         "source_id": "34043926",
         "source_url": "https://sdilej.cz/34043926/letecke-katastrofy-s23e06-cz-dabing.mkv",
@@ -1529799,7 +1529793,18 @@
         },
         "display_name": "Mayday S23E06 Cockpit Catastrophe (Sichuan Airlines Flight 8633) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:07:59.625715+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34043926:https://sdilej.cz/34043926/letecke-katastrofy-s23e06-cz-dabing.mkv",
+        "at": "2026-12-09T23:08:13.241690+00:00",
+        "retry_after": "2026-12-10T05:08:13.241690+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:08:13.241733+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1681:23:7": {
       "episode_key": "letecké katastrofy:s23:e7",
@@ -1529840,7 +1529845,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:08:06.437891+00:00",
+  "updated_at": "2026-12-09T23:08:13.241739+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1531938,16 +1531943,8 @@
     "1681": {
       "recent_failures": [
         {
-          "identity": "1681:23:3",
-          "at": "2026-12-09T22:54:46.666874+00:00"
-        },
-        {
-          "identity": "1681:23:4",
-          "at": "2026-12-09T22:55:25.297830+00:00"
-        },
-        {
-          "identity": "1681:23:5",
-          "at": "2026-12-09T22:55:32.431042+00:00"
+          "identity": "1681:23:6",
+          "at": "2026-12-09T23:08:13.241690+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:05:32.431042+00:00"
