@@ -1516122,12 +1516122,6 @@
     },
     "248:3:18": {
       "episode_key": "ztraceni:s3:e18",
-      "claim": {
-        "worker_id": "0c17774ce4ed48c9a76364940b55608f-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:46:12.535417+00:00",
-        "lease_expires_at": "2026-12-09T22:46:12.535430+00:00"
-      },
       "source": {
         "source_id": "32125556",
         "source_url": "https://sdilej.cz/32125556/ztraceni-s03e18-cz-dabing-1080p-lost.mkv",
@@ -1516151,7 +1516145,18 @@
         },
         "display_name": "Lost S03E18 D.O.C. 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:46:20.228261+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125556:https://sdilej.cz/32125556/ztraceni-s03e18-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T16:46:28.085331+00:00",
+        "retry_after": "2026-12-09T22:46:28.085331+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:46:28.085366+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1516159,7 +1516164,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:46:20.228287+00:00",
+  "updated_at": "2026-12-09T16:46:28.085371+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1518183,6 +1518188,10 @@
         {
           "identity": "248:3:17",
           "at": "2026-12-09T16:45:27.068914+00:00"
+        },
+        {
+          "identity": "248:3:18",
+          "at": "2026-12-09T16:46:28.085331+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:41:32.788198+00:00"
