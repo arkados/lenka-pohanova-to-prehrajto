@@ -1492871,12 +1492871,6 @@
     },
     "1219:1:3": {
       "episode_key": "black books:s1:e3",
-      "claim": {
-        "worker_id": "4249494c72c243aeaf3f27c1157e8a1f-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:11:14.377193+00:00",
-        "lease_expires_at": "2026-12-09T15:11:14.377202+00:00"
-      },
       "source": {
         "source_id": "33036329",
         "source_url": "https://sdilej.cz/33036329/black-books-s01e03-cz-dabing.mp4",
@@ -1492900,7 +1492894,18 @@
         },
         "display_name": "Black Books S01E03 Grapes of Wrath 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:11:23.471303+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036329:https://sdilej.cz/33036329/black-books-s01e03-cz-dabing.mp4",
+        "at": "2026-12-09T09:11:32.608744+00:00",
+        "retry_after": "2026-12-09T15:11:32.608744+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:11:32.609056+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1492908,7 +1492913,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:11:23.471324+00:00",
+  "updated_at": "2026-12-09T09:11:32.609067+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1494885,8 +1494890,13 @@
         {
           "identity": "1219:1:2",
           "at": "2026-12-09T09:11:07.073146+00:00"
+        },
+        {
+          "identity": "1219:1:3",
+          "at": "2026-12-09T09:11:32.608744+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-09T09:21:32.608744+00:00"
     }
   }
 }
