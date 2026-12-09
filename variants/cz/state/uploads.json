@@ -1513829,12 +1513829,6 @@
     },
     "1278:3:12": {
       "episode_key": "californication:s3:e12",
-      "claim": {
-        "worker_id": "991bca7dfda64947837a46c76946dbff-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:52:21.344669+00:00",
-        "lease_expires_at": "2026-12-09T21:52:21.344679+00:00"
-      },
       "source": {
         "source_id": "33036525",
         "source_url": "https://sdilej.cz/33036525/californication-s03e12-cz-dabing-1080p.mkv",
@@ -1513858,7 +1513852,18 @@
         },
         "display_name": "Californication S03E12 Mia Culpa 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:52:28.083347+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036525:https://sdilej.cz/33036525/californication-s03e12-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:52:35.919626+00:00",
+        "retry_after": "2026-12-09T21:52:35.919626+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:52:35.919670+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1513866,7 +1513871,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:52:28.083364+00:00",
+  "updated_at": "2026-12-09T15:52:35.919674+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1515922,16 +1515927,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:3:9",
-          "at": "2026-12-09T15:39:48.096228+00:00"
-        },
-        {
-          "identity": "1278:3:10",
-          "at": "2026-12-09T15:40:41.883233+00:00"
-        },
-        {
-          "identity": "1278:3:11",
-          "at": "2026-12-09T15:42:19.051379+00:00"
+          "identity": "1278:3:12",
+          "at": "2026-12-09T15:52:35.919626+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:52:19.051379+00:00"
