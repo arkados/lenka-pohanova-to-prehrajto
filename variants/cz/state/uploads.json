@@ -1498005,12 +1498005,6 @@
     },
     "678:3:10": {
       "episode_key": "bojovník:s3:e10",
-      "claim": {
-        "worker_id": "f863a3a35ac04ca485c8f9b95da164ac-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T11:01:13.431977+00:00",
-        "lease_expires_at": "2026-12-09T17:01:13.431987+00:00"
-      },
       "source": {
         "source_id": "33200558",
         "source_url": "https://sdilej.cz/33200558/bojovnik-s03e10-cz-dabing.mkv",
@@ -1498034,7 +1498028,18 @@
         },
         "display_name": "Warrior S03E10 A Window of F*cking Opportunity 1080p CZ Dabing",
         "prepared_at": "2026-12-09T11:01:28.586432+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33200558:https://sdilej.cz/33200558/bojovnik-s03e10-cz-dabing.mkv",
+        "at": "2026-12-09T11:01:37.945300+00:00",
+        "retry_after": "2026-12-09T17:01:37.945300+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T11:01:37.945348+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1498042,7 +1498047,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T11:01:28.586450+00:00",
+  "updated_at": "2026-12-09T11:01:37.945352+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1500030,12 +1500035,8 @@
     "678": {
       "recent_failures": [
         {
-          "identity": "678:2:8",
-          "at": "2026-12-09T10:17:03.139831+00:00"
-        },
-        {
-          "identity": "678:3:3",
-          "at": "2026-12-09T10:20:57.942580+00:00"
+          "identity": "678:3:10",
+          "at": "2026-12-09T11:01:37.945300+00:00"
         }
       ],
       "retry_after": "2026-12-09T10:11:37.635710+00:00"
