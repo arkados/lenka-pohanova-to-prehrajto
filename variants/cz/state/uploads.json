@@ -1505259,12 +1505259,6 @@
     },
     "248:1:9": {
       "episode_key": "ztraceni:s1:e9",
-      "claim": {
-        "worker_id": "0ad7d9abc3654da78bd5891c28dcfcd6-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T13:18:01.571868+00:00",
-        "lease_expires_at": "2026-12-09T19:18:01.571884+00:00"
-      },
       "source": {
         "source_id": "32125415",
         "source_url": "https://sdilej.cz/32125415/ztraceni-s01e09-cz-dabing-1080p-lost.mkv",
@@ -1505288,7 +1505282,18 @@
         },
         "display_name": "Lost S01E09 Solitary 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:18:11.602620+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125415:https://sdilej.cz/32125415/ztraceni-s01e09-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T13:18:18.861436+00:00",
+        "retry_after": "2026-12-09T19:18:18.861436+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:18:18.861479+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1505296,7 +1505301,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:18:11.602644+00:00",
+  "updated_at": "2026-12-09T13:18:18.861483+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1507320,6 +1507325,10 @@
         {
           "identity": "248:1:8",
           "at": "2026-12-09T13:17:49.185328+00:00"
+        },
+        {
+          "identity": "248:1:9",
+          "at": "2026-12-09T13:18:18.861436+00:00"
         }
       ],
       "retry_after": "2026-12-09T13:07:58.687953+00:00"
