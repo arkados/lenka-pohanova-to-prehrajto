@@ -1529852,12 +1529852,6 @@
     },
     "1681:23:8": {
       "episode_key": "letecké katastrofy:s23:e8",
-      "claim": {
-        "worker_id": "790a2669793b4ad8ada1f63d03884e2b-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:08:55.755628+00:00",
-        "lease_expires_at": "2026-12-10T05:08:55.755638+00:00"
-      },
       "source": {
         "source_id": "34043931",
         "source_url": "https://sdilej.cz/34043931/letecke-katastrofy-s23e08-cz-dabing.mkv",
@@ -1529881,7 +1529875,18 @@
         },
         "display_name": "Mayday S23E08 Deadly Deception (Balkan Bulgarian Flight 013) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:09:11.867232+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34043931:https://sdilej.cz/34043931/letecke-katastrofy-s23e08-cz-dabing.mkv",
+        "at": "2026-12-09T23:09:31.508489+00:00",
+        "retry_after": "2026-12-10T05:09:31.508489+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:09:31.508563+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1529889,7 +1529894,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:09:24.597399+00:00",
+  "updated_at": "2026-12-09T23:09:31.508572+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1531985,9 +1531990,13 @@
         {
           "identity": "1681:23:7",
           "at": "2026-12-09T23:08:21.313254+00:00"
+        },
+        {
+          "identity": "1681:23:8",
+          "at": "2026-12-09T23:09:31.508489+00:00"
         }
       ],
-      "retry_after": "2026-12-09T23:05:32.431042+00:00"
+      "retry_after": "2026-12-09T23:19:31.508489+00:00"
     }
   }
 }
