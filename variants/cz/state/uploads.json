@@ -1512385,12 +1512385,6 @@
     },
     "1278:3:5": {
       "episode_key": "californication:s3:e5",
-      "claim": {
-        "worker_id": "941fd4978af744df8ca414e2a252aee0-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:25:21.324347+00:00",
-        "lease_expires_at": "2026-12-09T21:25:21.324361+00:00"
-      },
       "source": {
         "source_id": "33036499",
         "source_url": "https://sdilej.cz/33036499/californication-s03e05-cz-dabing-1080p.mkv",
@@ -1512414,7 +1512408,18 @@
         },
         "display_name": "Californication S03E05 Slow Happy Boys 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:25:30.552971+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036499:https://sdilej.cz/33036499/californication-s03e05-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:25:37.731152+00:00",
+        "retry_after": "2026-12-09T21:25:37.731152+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:25:37.731193+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1512422,7 +1512427,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:25:30.552997+00:00",
+  "updated_at": "2026-12-09T15:25:37.731198+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514472,6 +1514477,10 @@
         {
           "identity": "1278:3:4",
           "at": "2026-12-09T15:25:12.859971+00:00"
+        },
+        {
+          "identity": "1278:3:5",
+          "at": "2026-12-09T15:25:37.731152+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:24:42.367184+00:00"
