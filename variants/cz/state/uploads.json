@@ -1508856,12 +1508856,6 @@
     },
     "1278:1:11": {
       "episode_key": "californication:s1:e11",
-      "claim": {
-        "worker_id": "a27b1a07f83f4e049cfd37fba83ef534-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:30:45.835121+00:00",
-        "lease_expires_at": "2026-12-09T20:30:45.835132+00:00"
-      },
       "source": {
         "source_id": "33036441",
         "source_url": "https://sdilej.cz/33036441/californication-s01e11-cz-dabing-1080p.mkv",
@@ -1508885,7 +1508879,18 @@
         },
         "display_name": "Californication S01E11 Turn the Page 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:31:01.981095+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036441:https://sdilej.cz/33036441/californication-s01e11-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T14:31:15.958490+00:00",
+        "retry_after": "2026-12-09T20:31:15.958490+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:31:15.958711+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1508893,7 +1508898,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:31:08.786502+00:00",
+  "updated_at": "2026-12-09T14:31:15.958723+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1510955,9 +1510960,13 @@
         {
           "identity": "1278:1:9",
           "at": "2026-12-09T14:30:35.171695+00:00"
+        },
+        {
+          "identity": "1278:1:11",
+          "at": "2026-12-09T14:31:15.958490+00:00"
         }
       ],
-      "retry_after": "2026-12-09T14:25:09.326537+00:00"
+      "retry_after": "2026-12-09T14:41:15.958490+00:00"
     }
   }
 }
