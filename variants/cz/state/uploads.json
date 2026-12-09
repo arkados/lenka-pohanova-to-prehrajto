@@ -1494513,12 +1494513,6 @@
     },
     "1219:2:5": {
       "episode_key": "black books:s2:e5",
-      "claim": {
-        "worker_id": "e14a683eb2c342b59ceb534551ba3441-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:36:49.559207+00:00",
-        "lease_expires_at": "2026-12-09T15:36:49.559215+00:00"
-      },
       "source": {
         "source_id": "33036366",
         "source_url": "https://sdilej.cz/33036366/black-books-s02e05-cz-dabing.mp4",
@@ -1494542,7 +1494536,18 @@
         },
         "display_name": "Black Books S02E05 Hello Sun 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:36:59.772078+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036366:https://sdilej.cz/33036366/black-books-s02e05-cz-dabing.mp4",
+        "at": "2026-12-09T09:37:07.872634+00:00",
+        "retry_after": "2026-12-09T15:37:07.872634+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:37:07.872682+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1494550,7 +1494555,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:36:59.772108+00:00",
+  "updated_at": "2026-12-09T09:37:07.872689+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1496523,6 +1496528,10 @@
         {
           "identity": "1219:2:4",
           "at": "2026-12-09T09:36:41.333424+00:00"
+        },
+        {
+          "identity": "1219:2:5",
+          "at": "2026-12-09T09:37:07.872634+00:00"
         }
       ],
       "retry_after": "2026-12-09T09:35:19.776759+00:00"
