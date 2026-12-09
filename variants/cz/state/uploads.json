@@ -1512018,12 +1512018,6 @@
     },
     "248:2:14": {
       "episode_key": "ztraceni:s2:e14",
-      "claim": {
-        "worker_id": "90da0b806701471c9f434547eb433563-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:20:40.022876+00:00",
-        "lease_expires_at": "2026-12-09T21:20:40.022882+00:00"
-      },
       "source": {
         "source_id": "32125492",
         "source_url": "https://sdilej.cz/32125492/ztraceni-s02e14-cz-dabing-1080p-lost.mkv",
@@ -1512047,7 +1512041,18 @@
         },
         "display_name": "Lost S02E14 One of Them 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:20:47.688431+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125492:https://sdilej.cz/32125492/ztraceni-s02e14-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:20:55.362379+00:00",
+        "retry_after": "2026-12-09T21:20:55.362379+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:20:55.362425+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1512055,7 +1512060,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:20:47.688460+00:00",
+  "updated_at": "2026-12-09T15:20:55.362429+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514069,16 +1514074,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:2:10",
-          "at": "2026-12-09T15:08:40.979871+00:00"
-        },
-        {
-          "identity": "248:2:12",
-          "at": "2026-12-09T15:09:53.320964+00:00"
-        },
-        {
-          "identity": "248:2:13",
-          "at": "2026-12-09T15:10:00.179442+00:00"
+          "identity": "248:2:14",
+          "at": "2026-12-09T15:20:55.362379+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:20:00.179442+00:00"
