@@ -1531432,12 +1531432,6 @@
     },
     "1376:3:3": {
       "episode_key": "ray donovan:s3:e3",
-      "claim": {
-        "worker_id": "6019e7422a2c4fefa20378e56ddc0ae5-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:48:15.525236+00:00",
-        "lease_expires_at": "2026-12-10T05:48:15.525244+00:00"
-      },
       "source": {
         "source_id": "29891258",
         "source_url": "https://sdilej.cz/29891258/ray-donovan-s03e03-1080p-cz-dabing.mkv",
@@ -1531461,7 +1531455,18 @@
         },
         "display_name": "Ray Donovan S03E03 Come and Knock on Our Door 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:48:38.426112+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29891258:https://sdilej.cz/29891258/ray-donovan-s03e03-1080p-cz-dabing.mkv",
+        "at": "2026-12-09T23:48:46.000125+00:00",
+        "retry_after": "2026-12-10T05:48:46.000125+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:48:46.000164+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1531469,7 +1531474,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:48:38.426134+00:00",
+  "updated_at": "2026-12-09T23:48:46.000169+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1533568,8 +1533573,8 @@
     "1376": {
       "recent_failures": [
         {
-          "identity": "1376:2:10",
-          "at": "2026-12-09T23:40:44.566855+00:00"
+          "identity": "1376:3:3",
+          "at": "2026-12-09T23:48:46.000125+00:00"
         }
       ]
     }
