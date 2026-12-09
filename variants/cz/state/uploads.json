@@ -1512475,12 +1512475,6 @@
     },
     "1278:3:8": {
       "episode_key": "californication:s3:e8",
-      "claim": {
-        "worker_id": "1ea11dd9a1c5451b81c533b1b70dff2c-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:27:03.097116+00:00",
-        "lease_expires_at": "2026-12-09T21:27:03.097129+00:00"
-      },
       "source": {
         "source_id": "33036508",
         "source_url": "https://sdilej.cz/33036508/californication-s03e08-cz-dabing-1080p.mkv",
@@ -1512504,7 +1512498,18 @@
         },
         "display_name": "Californication S03E08 The Apartment 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:27:18.811308+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036508:https://sdilej.cz/33036508/californication-s03e08-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:27:37.412954+00:00",
+        "retry_after": "2026-12-09T21:27:37.412954+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:27:37.413034+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:3:7": {
       "episode_key": "californication:s3:e7",
@@ -1512545,7 +1512550,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:27:30.079800+00:00",
+  "updated_at": "2026-12-09T15:27:37.413041+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514593,19 +1514598,19 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:3:4",
-          "at": "2026-12-09T15:25:12.859971+00:00"
-        },
-        {
           "identity": "1278:3:5",
           "at": "2026-12-09T15:25:37.731152+00:00"
         },
         {
           "identity": "1278:3:6",
           "at": "2026-12-09T15:26:56.083304+00:00"
+        },
+        {
+          "identity": "1278:3:8",
+          "at": "2026-12-09T15:27:37.412954+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:36:56.083304+00:00"
+      "retry_after": "2026-12-09T15:37:37.412954+00:00"
     },
     "1353": {
       "recent_failures": [
