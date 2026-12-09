@@ -1493623,12 +1493623,6 @@
     },
     "1219:1:5": {
       "episode_key": "black books:s1:e5",
-      "claim": {
-        "worker_id": "ef867f88e9e24bedb7f2eabe3cdc70b3-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:23:13.038060+00:00",
-        "lease_expires_at": "2026-12-09T15:23:13.038068+00:00"
-      },
       "source": {
         "source_id": "33036341",
         "source_url": "https://sdilej.cz/33036341/black-books-s01e05-cz-dabing.mp4",
@@ -1493652,7 +1493646,18 @@
         },
         "display_name": "Black Books S01E05 The Big Lock-Out 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:23:22.683119+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036341:https://sdilej.cz/33036341/black-books-s01e05-cz-dabing.mp4",
+        "at": "2026-12-09T09:23:35.654234+00:00",
+        "retry_after": "2026-12-09T15:23:35.654234+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:23:35.654291+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1493660,7 +1493665,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:23:29.382244+00:00",
+  "updated_at": "2026-12-09T09:23:35.654296+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1495631,16 +1495636,8 @@
     "1219": {
       "recent_failures": [
         {
-          "identity": "1219:1:2",
-          "at": "2026-12-09T09:11:07.073146+00:00"
-        },
-        {
-          "identity": "1219:1:3",
-          "at": "2026-12-09T09:11:32.608744+00:00"
-        },
-        {
-          "identity": "1219:1:4",
-          "at": "2026-12-09T09:11:59.343101+00:00"
+          "identity": "1219:1:5",
+          "at": "2026-12-09T09:23:35.654234+00:00"
         }
       ],
       "retry_after": "2026-12-09T09:21:59.343101+00:00"
