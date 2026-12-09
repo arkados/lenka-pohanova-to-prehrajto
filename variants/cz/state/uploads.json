@@ -1504093,12 +1504093,6 @@
     },
     "248:1:4": {
       "episode_key": "ztraceni:s1:e4",
-      "claim": {
-        "worker_id": "ce0690786f4a4b9399ee2a5b4585e1ff-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T12:56:01.263274+00:00",
-        "lease_expires_at": "2026-12-09T18:56:01.263279+00:00"
-      },
       "source": {
         "source_id": "32125403",
         "source_url": "https://sdilej.cz/32125403/ztraceni-s01e04-cz-dabing-1080p-lost.mkv",
@@ -1504122,7 +1504116,18 @@
         },
         "display_name": "Lost S01E04 Walkabout 1080p CZ Dabing",
         "prepared_at": "2026-12-09T12:56:15.855057+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125403:https://sdilej.cz/32125403/ztraceni-s01e04-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T12:56:31.261836+00:00",
+        "retry_after": "2026-12-09T18:56:31.261836+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T12:56:31.261891+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1504130,7 +1504135,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T12:56:24.809086+00:00",
+  "updated_at": "2026-12-09T12:56:31.261896+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1506152,16 +1506157,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:1",
-          "at": "2026-12-09T12:44:16.992076+00:00"
-        },
-        {
-          "identity": "248:1:2",
-          "at": "2026-12-09T12:45:04.846616+00:00"
-        },
-        {
-          "identity": "248:1:3",
-          "at": "2026-12-09T12:45:29.947731+00:00"
+          "identity": "248:1:4",
+          "at": "2026-12-09T12:56:31.261836+00:00"
         }
       ],
       "retry_after": "2026-12-09T12:55:29.947731+00:00"
