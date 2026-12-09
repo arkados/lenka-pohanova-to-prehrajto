@@ -1508239,12 +1508239,6 @@
     },
     "1060:4:4": {
       "episode_key": "babylon 5:s4:e4",
-      "claim": {
-        "worker_id": "64884b89621442aa86fd52774bfe8cd1-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:21:12.435788+00:00",
-        "lease_expires_at": "2026-12-09T20:21:12.435801+00:00"
-      },
       "source": {
         "source_id": "34329834",
         "source_url": "https://sdilej.cz/34329834/babylon-5-s04e04-cz-dabing.mkv",
@@ -1508268,7 +1508262,18 @@
         },
         "display_name": "Babylon 5 S04E04 Falling Toward Apotheosis 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:21:28.593650+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34329834:https://sdilej.cz/34329834/babylon-5-s04e04-cz-dabing.mkv",
+        "at": "2026-12-09T14:21:44.981848+00:00",
+        "retry_after": "2026-12-09T20:21:44.981848+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:21:44.981894+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1060:4:5": {
       "episode_key": "babylon 5:s4:e5",
@@ -1508309,7 +1508314,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:21:37.243946+00:00",
+  "updated_at": "2026-12-09T14:21:44.981899+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1510314,16 +1510319,8 @@
     "1060": {
       "recent_failures": [
         {
-          "identity": "1060:3:5",
-          "at": "2026-12-09T14:05:58.671138+00:00"
-        },
-        {
-          "identity": "1060:3:17",
-          "at": "2026-12-09T14:08:12.054269+00:00"
-        },
-        {
-          "identity": "1060:3:22",
-          "at": "2026-12-09T14:09:11.106641+00:00"
+          "identity": "1060:4:4",
+          "at": "2026-12-09T14:21:44.981848+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:19:11.106641+00:00"
