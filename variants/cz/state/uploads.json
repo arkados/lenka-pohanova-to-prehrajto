@@ -1512347,12 +1512347,6 @@
     },
     "1278:3:4": {
       "episode_key": "californication:s3:e4",
-      "claim": {
-        "worker_id": "9dd98e595081441eb2e9ceea9e3a8adf-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:24:54.915919+00:00",
-        "lease_expires_at": "2026-12-09T21:24:54.915928+00:00"
-      },
       "source": {
         "source_id": "33036495",
         "source_url": "https://sdilej.cz/33036495/californication-s03e04-cz-dabing-1080p.mkv",
@@ -1512376,7 +1512370,18 @@
         },
         "display_name": "Californication S03E04 Zoso 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:25:02.872352+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036495:https://sdilej.cz/33036495/californication-s03e04-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:25:12.859971+00:00",
+        "retry_after": "2026-12-09T21:25:12.859971+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:25:12.860019+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1512384,7 +1512389,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:25:02.872375+00:00",
+  "updated_at": "2026-12-09T15:25:12.860024+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514432,16 +1514437,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:3:1",
-          "at": "2026-12-09T15:13:18.183071+00:00"
-        },
-        {
-          "identity": "1278:3:2",
-          "at": "2026-12-09T15:14:16.241585+00:00"
-        },
-        {
-          "identity": "1278:3:3",
-          "at": "2026-12-09T15:14:42.367184+00:00"
+          "identity": "1278:3:4",
+          "at": "2026-12-09T15:25:12.859971+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:24:42.367184+00:00"
