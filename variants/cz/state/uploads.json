@@ -1514420,12 +1514420,6 @@
     },
     "248:3:6": {
       "episode_key": "ztraceni:s3:e6",
-      "claim": {
-        "worker_id": "3e570b7a001446e1838852455ac591e9-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:02:21.860389+00:00",
-        "lease_expires_at": "2026-12-09T22:02:21.860401+00:00"
-      },
       "source": {
         "source_id": "32125532",
         "source_url": "https://sdilej.cz/32125532/ztraceni-s03e06-cz-dabing-1080p-lost.mkv",
@@ -1514449,7 +1514443,18 @@
         },
         "display_name": "Lost S03E06 I Do 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:02:37.793871+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125532:https://sdilej.cz/32125532/ztraceni-s03e06-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T16:02:46.870281+00:00",
+        "retry_after": "2026-12-09T22:02:46.870281+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:02:46.870348+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1514457,7 +1514462,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:02:37.793898+00:00",
+  "updated_at": "2026-12-09T16:02:46.870355+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1516485,9 +1516490,13 @@
         {
           "identity": "248:3:5",
           "at": "2026-12-09T16:02:30.021807+00:00"
+        },
+        {
+          "identity": "248:3:6",
+          "at": "2026-12-09T16:02:46.870281+00:00"
         }
       ],
-      "retry_after": "2026-12-09T16:00:30.857411+00:00"
+      "retry_after": "2026-12-09T16:12:46.870281+00:00"
     },
     "101": {
       "recent_failures": [
