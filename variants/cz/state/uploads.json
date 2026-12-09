@@ -1479183,12 +1479183,6 @@
     },
     "1058:9:5": {
       "episode_key": "24 hodin:s9:e5",
-      "claim": {
-        "worker_id": "a381d1b5c48446818c71db7afdaac2b4-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T04:27:47.058831+00:00",
-        "lease_expires_at": "2026-12-09T10:27:47.058839+00:00"
-      },
       "source": {
         "source_id": "30015710",
         "source_url": "https://sdilej.cz/30015710/24-hodin-2014-s09e05-cz-2.0-avc-1080p.mp4",
@@ -1479213,22 +1479207,29 @@
         "display_name": "24 S09E05 Day 9: 3:00 P.M.-4:00 P.M. 1080p CZ Dabing",
         "prepared_at": "2026-12-09T04:27:52.814318+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31902302",
-        "size_bytes": 585870985
-      },
-      "transfer_receipt": {
-        "target_video_id": "31902302",
-        "size_bytes": 585870985,
-        "source_bytes_read": 585870985,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31902302",
         "source_bytes_read": 585870985,
         "elapsed_seconds": 33.713,
         "finished_at": "2026-12-09T04:28:52.768612+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31902302",
+          "size_bytes": 585870985,
+          "source_bytes_read": 585870985,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30015710",
+        "source_url": "https://sdilej.cz/30015710/24-hodin-2014-s09e05-cz-2.0-avc-1080p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31902302",
+        "display_name": "24 S09E05 Day 9: 3:00 P.M.-4:00 P.M. 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T04:29:11.904407+00:00"
       }
     }
   },
@@ -1479237,7 +1479238,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T04:29:06.340460+00:00",
+  "updated_at": "2026-12-09T04:29:11.904424+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
