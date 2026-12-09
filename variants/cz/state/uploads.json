@@ -1514688,12 +1514688,6 @@
     },
     "1278:4:4": {
       "episode_key": "californication:s4:e4",
-      "claim": {
-        "worker_id": "b8aafe10b2164ab1b90b99b53c9a28dd-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:08:18.088538+00:00",
-        "lease_expires_at": "2026-12-09T22:08:18.088549+00:00"
-      },
       "source": {
         "source_id": "33036610",
         "source_url": "https://sdilej.cz/33036610/californication-s04e04-cz-dabing-1080p.mkv",
@@ -1514717,7 +1514711,18 @@
         },
         "display_name": "Californication S04E04 Monkey Business 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:08:33.908704+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036610:https://sdilej.cz/33036610/californication-s04e04-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T16:08:49.734276+00:00",
+        "retry_after": "2026-12-09T22:08:49.734276+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:08:49.734323+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1514725,7 +1514730,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:08:41.247839+00:00",
+  "updated_at": "2026-12-09T16:08:49.734327+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1516781,16 +1516786,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:4:1",
-          "at": "2026-12-09T15:53:50.582358+00:00"
-        },
-        {
-          "identity": "1278:4:2",
-          "at": "2026-12-09T15:53:56.958635+00:00"
-        },
-        {
-          "identity": "1278:4:3",
-          "at": "2026-12-09T15:54:20.888087+00:00"
+          "identity": "1278:4:4",
+          "at": "2026-12-09T16:08:49.734276+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:04:20.888087+00:00"
