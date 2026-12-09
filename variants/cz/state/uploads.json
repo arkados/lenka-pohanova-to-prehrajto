@@ -1517729,12 +1517729,6 @@
     },
     "1278:5:10": {
       "episode_key": "californication:s5:e10",
-      "claim": {
-        "worker_id": "47b59bd53ed549a283cdf6f8328222f2-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:21:47.587289+00:00",
-        "lease_expires_at": "2026-12-09T23:21:47.587294+00:00"
-      },
       "source": {
         "source_id": "33037971",
         "source_url": "https://sdilej.cz/33037971/californication-s05e10-cz-dabing-1080p.mkv",
@@ -1517758,7 +1517752,18 @@
         },
         "display_name": "Californication S05E10 Perverts & Whores 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:22:02.888724+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33037971:https://sdilej.cz/33037971/californication-s05e10-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T17:22:25.759463+00:00",
+        "retry_after": "2026-12-09T23:22:25.759463+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:22:25.759585+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1517766,7 +1517771,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:22:10.957844+00:00",
+  "updated_at": "2026-12-09T17:22:25.759596+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1519828,9 +1519833,13 @@
         {
           "identity": "1278:5:9",
           "at": "2026-12-09T17:21:04.795761+00:00"
+        },
+        {
+          "identity": "1278:5:10",
+          "at": "2026-12-09T17:22:25.759463+00:00"
         }
       ],
-      "retry_after": "2026-12-09T17:16:00.112773+00:00"
+      "retry_after": "2026-12-09T17:32:25.759463+00:00"
     },
     "1353": {
       "recent_failures": [
