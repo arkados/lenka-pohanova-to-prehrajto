@@ -1522591,12 +1522591,6 @@
     },
     "1278:7:10": {
       "episode_key": "californication:s7:e10",
-      "claim": {
-        "worker_id": "c3f52dea87f34306a56cf8fb27f14663-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:25:49.702962+00:00",
-        "lease_expires_at": "2026-12-10T01:25:49.702970+00:00"
-      },
       "source": {
         "source_id": "33040383",
         "source_url": "https://sdilej.cz/33040383/californication-s07e10-cz-dabing-1080p.mkv",
@@ -1522620,7 +1522614,18 @@
         },
         "display_name": "Californication S07E10 Dinner with Friends 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:26:12.216565+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33040383:https://sdilej.cz/33040383/californication-s07e10-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T19:26:31.626408+00:00",
+        "retry_after": "2026-12-10T01:26:31.626408+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T19:26:31.626492+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1522628,7 +1522633,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:26:21.579826+00:00",
+  "updated_at": "2026-12-09T19:26:31.626501+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1524674,9 +1524679,13 @@
         {
           "identity": "1278:7:9",
           "at": "2026-12-09T19:26:21.579775+00:00"
+        },
+        {
+          "identity": "1278:7:10",
+          "at": "2026-12-09T19:26:31.626408+00:00"
         }
       ],
-      "retry_after": "2026-12-09T19:24:31.715689+00:00"
+      "retry_after": "2026-12-09T19:36:31.626408+00:00"
     },
     "1353": {
       "recent_failures": [
