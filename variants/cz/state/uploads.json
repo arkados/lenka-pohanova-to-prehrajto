@@ -1512858,12 +1512858,6 @@
     },
     "248:2:18": {
       "episode_key": "ztraceni:s2:e18",
-      "claim": {
-        "worker_id": "e36317932f1140b2b45fe99dfe739c83-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:32:57.029706+00:00",
-        "lease_expires_at": "2026-12-09T21:32:57.029715+00:00"
-      },
       "source": {
         "source_id": "32125505",
         "source_url": "https://sdilej.cz/32125505/ztraceni-s02e18-cz-dabing-1080p-lost.mkv",
@@ -1512887,7 +1512881,18 @@
         },
         "display_name": "Lost S02E18 Dave 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:33:04.614797+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125505:https://sdilej.cz/32125505/ztraceni-s02e18-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:33:29.449398+00:00",
+        "retry_after": "2026-12-09T21:33:29.449398+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:33:29.449447+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1512895,7 +1512900,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:33:21.517564+00:00",
+  "updated_at": "2026-12-09T15:33:29.449453+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514909,16 +1514914,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:2:16",
-          "at": "2026-12-09T15:21:34.386370+00:00"
-        },
-        {
-          "identity": "248:2:15",
-          "at": "2026-12-09T15:21:40.578354+00:00"
-        },
-        {
-          "identity": "248:2:17",
-          "at": "2026-12-09T15:22:05.186273+00:00"
+          "identity": "248:2:18",
+          "at": "2026-12-09T15:33:29.449398+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:32:05.186273+00:00"
