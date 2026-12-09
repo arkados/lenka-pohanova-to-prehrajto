@@ -1496013,12 +1496013,6 @@
     },
     "678:2:5": {
       "episode_key": "bojovník:s2:e5",
-      "claim": {
-        "worker_id": "7c88fc48cb0a45ba935358f3ad88bbf6-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T10:01:15.551847+00:00",
-        "lease_expires_at": "2026-12-09T16:01:15.551854+00:00"
-      },
       "source": {
         "source_id": "33199715",
         "source_url": "https://sdilej.cz/33199715/bojovnik-s02e05-cz-dabing.mkv",
@@ -1496042,7 +1496036,18 @@
         },
         "display_name": "Warrior S02E05 Not for a Drink, a F*ck, or a G**damn Prayer 1080p CZ Dabing",
         "prepared_at": "2026-12-09T10:01:22.795997+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33199715:https://sdilej.cz/33199715/bojovnik-s02e05-cz-dabing.mkv",
+        "at": "2026-12-09T10:01:37.635710+00:00",
+        "retry_after": "2026-12-09T16:01:37.635710+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T10:01:37.635786+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1496050,7 +1496055,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T10:01:29.581082+00:00",
+  "updated_at": "2026-12-09T10:01:37.635795+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1498044,9 +1498049,13 @@
         {
           "identity": "678:2:2",
           "at": "2026-12-09T09:59:09.384015+00:00"
+        },
+        {
+          "identity": "678:2:5",
+          "at": "2026-12-09T10:01:37.635710+00:00"
         }
       ],
-      "retry_after": "2026-12-09T09:56:13.718956+00:00"
+      "retry_after": "2026-12-09T10:11:37.635710+00:00"
     }
   }
 }
