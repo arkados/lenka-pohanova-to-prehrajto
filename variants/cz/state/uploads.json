@@ -1512974,12 +1512974,6 @@
     },
     "248:2:20": {
       "episode_key": "ztraceni:s2:e20",
-      "claim": {
-        "worker_id": "db284f51a2d94325991687e8619587b1-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:34:31.027854+00:00",
-        "lease_expires_at": "2026-12-09T21:34:31.027860+00:00"
-      },
       "source": {
         "source_id": "32125511",
         "source_url": "https://sdilej.cz/32125511/ztraceni-s02e20-cz-dabing-1080p-lost.mkv",
@@ -1513003,7 +1512997,18 @@
         },
         "display_name": "Lost S02E20 Two for the Road 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:34:47.739048+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125511:https://sdilej.cz/32125511/ztraceni-s02e20-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:35:13.461749+00:00",
+        "retry_after": "2026-12-09T21:35:13.461749+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:35:13.461831+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1513011,7 +1513016,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:35:01.672341+00:00",
+  "updated_at": "2026-12-09T15:35:13.461836+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1515025,19 +1515030,19 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:2:18",
-          "at": "2026-12-09T15:33:29.449398+00:00"
-        },
-        {
           "identity": "248:2:19",
           "at": "2026-12-09T15:34:16.835530+00:00"
         },
         {
           "identity": "248:2:21",
           "at": "2026-12-09T15:35:01.672276+00:00"
+        },
+        {
+          "identity": "248:2:20",
+          "at": "2026-12-09T15:35:13.461749+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:45:01.672276+00:00"
+      "retry_after": "2026-12-09T15:45:13.461749+00:00"
     },
     "101": {
       "recent_failures": [
