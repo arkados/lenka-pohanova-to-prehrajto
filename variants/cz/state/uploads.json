@@ -1500607,12 +1500607,6 @@
     },
     "263:5:3": {
       "episode_key": "červený trpaslík:s5:e3",
-      "claim": {
-        "worker_id": "9f2427cd3a9e4c93aa679ff9208f09e9-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T11:51:34.598026+00:00",
-        "lease_expires_at": "2026-12-09T17:51:34.598036+00:00"
-      },
       "source": {
         "source_id": "34894275",
         "source_url": "https://sdilej.cz/34894275/cerveny-trpaslik-s05e03-027-1992-fhd-psychoteror-s-.mp4",
@@ -1500637,22 +1500631,29 @@
         "display_name": "Red Dwarf S05E03 Terrorform 1080p CZ Dabing",
         "prepared_at": "2026-12-09T11:51:40.778715+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31913731",
-        "size_bytes": 565902136
-      },
-      "transfer_receipt": {
-        "target_video_id": "31913731",
-        "size_bytes": 565902136,
-        "source_bytes_read": 565902136,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31913731",
         "source_bytes_read": 565902136,
         "elapsed_seconds": 47.688,
         "finished_at": "2026-12-09T11:52:55.833603+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31913731",
+          "size_bytes": 565902136,
+          "source_bytes_read": 565902136,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34894275",
+        "source_url": "https://sdilej.cz/34894275/cerveny-trpaslik-s05e03-027-1992-fhd-psychoteror-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31913731",
+        "display_name": "Red Dwarf S05E03 Terrorform 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T11:53:09.969208+00:00"
       }
     }
   },
@@ -1500661,7 +1500662,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T11:53:03.056415+00:00",
+  "updated_at": "2026-12-09T11:53:09.969230+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
