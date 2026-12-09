@@ -1523151,12 +1523151,6 @@
     },
     "1681:10:1": {
       "episode_key": "letecké katastrofy:s10:e1",
-      "claim": {
-        "worker_id": "cd15053e4d004d00bb57f5b916878bfa-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T19:38:50.133222+00:00",
-        "lease_expires_at": "2026-12-10T01:38:50.133228+00:00"
-      },
       "source": {
         "source_id": "32586797",
         "source_url": "https://sdilej.cz/32586797/mayday-s10e01-selhani-v-kokpitu-cockpit-failure-cz-1080p-iptvrip-.mkv",
@@ -1523181,22 +1523175,29 @@
         "display_name": "Mayday S10E01 Who's in Control (Turkish Airlines Flight 1951) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T19:39:10.083561+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31922121",
-        "size_bytes": 1012225386
-      },
-      "transfer_receipt": {
-        "target_video_id": "31922121",
-        "size_bytes": 1012225386,
-        "source_bytes_read": 1012225386,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31922121",
         "source_bytes_read": 1012225386,
         "elapsed_seconds": 81.705,
         "finished_at": "2026-12-09T19:41:17.116866+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31922121",
+          "size_bytes": 1012225386,
+          "source_bytes_read": 1012225386,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32586797",
+        "source_url": "https://sdilej.cz/32586797/mayday-s10e01-selhani-v-kokpitu-cockpit-failure-cz-1080p-iptvrip-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31922121",
+        "display_name": "Mayday S10E01 Who's in Control (Turkish Airlines Flight 1951) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T19:41:28.293693+00:00"
       }
     }
   },
@@ -1523205,7 +1523206,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T19:41:17.116887+00:00",
+  "updated_at": "2026-12-09T19:41:28.293706+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
