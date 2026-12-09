@@ -1511737,12 +1511737,6 @@
     },
     "1353:4:1": {
       "episode_key": "barry:s4:e1",
-      "claim": {
-        "worker_id": "28d973f68e604d429269d9dfafba3033-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:15:44.243617+00:00",
-        "lease_expires_at": "2026-12-09T21:15:44.243625+00:00"
-      },
       "source": {
         "source_id": "33943986",
         "source_url": "https://sdilej.cz/33943986/barry-s04e01-cz-dabing-1080p-full-hd.mkv",
@@ -1511766,7 +1511760,18 @@
         },
         "display_name": "Barry S04E01 yikes 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:16:10.653986+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33943986:https://sdilej.cz/33943986/barry-s04e01-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-09T15:16:20.539415+00:00",
+        "retry_after": "2026-12-09T21:16:20.539415+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:16:20.539460+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1511774,7 +1511779,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:16:10.654007+00:00",
+  "updated_at": "2026-12-09T15:16:20.539465+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1513841,6 +1513846,10 @@
         {
           "identity": "1353:3:7",
           "at": "2026-12-09T15:15:20.250862+00:00"
+        },
+        {
+          "identity": "1353:4:1",
+          "at": "2026-12-09T15:16:20.539415+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:11:03.644384+00:00"
