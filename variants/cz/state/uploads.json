@@ -1515412,12 +1515412,6 @@
     },
     "1278:4:9": {
       "episode_key": "californication:s4:e9",
-      "claim": {
-        "worker_id": "d256638189da4d21b0b5050913f93ba4-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:27:23.344691+00:00",
-        "lease_expires_at": "2026-12-09T22:27:23.344697+00:00"
-      },
       "source": {
         "source_id": "33036654",
         "source_url": "https://sdilej.cz/33036654/californication-s04e09-cz-dabing-1080p.mkv",
@@ -1515441,7 +1515435,18 @@
         },
         "display_name": "Californication S04E09 Another Perfect Day 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:28:04.939829+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036654:https://sdilej.cz/33036654/californication-s04e09-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T16:28:18.662272+00:00",
+        "retry_after": "2026-12-09T22:28:18.662272+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:28:18.662337+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:4:10": {
       "episode_key": "californication:s4:e10",
@@ -1515487,7 +1515492,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:28:11.831076+00:00",
+  "updated_at": "2026-12-09T16:28:18.662342+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1517549,9 +1517554,13 @@
         {
           "identity": "1278:4:10",
           "at": "2026-12-09T16:28:11.831036+00:00"
+        },
+        {
+          "identity": "1278:4:9",
+          "at": "2026-12-09T16:28:18.662272+00:00"
         }
       ],
-      "retry_after": "2026-12-09T16:20:43.072789+00:00"
+      "retry_after": "2026-12-09T16:38:18.662272+00:00"
     },
     "1353": {
       "recent_failures": [
