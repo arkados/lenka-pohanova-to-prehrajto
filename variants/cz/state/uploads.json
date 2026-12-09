@@ -1516918,12 +1516918,6 @@
     },
     "248:3:23": {
       "episode_key": "ztraceni:s3:e23",
-      "claim": {
-        "worker_id": "a37da288bd0a4270a4b4551c95d2fe3c-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T17:02:36.669429+00:00",
-        "lease_expires_at": "2026-12-09T23:02:36.669435+00:00"
-      },
       "source": {
         "source_id": "26175466",
         "source_url": "https://sdilej.cz/26175466/ztraceni-lost-s03e23-hd-cz-dabing.mkv",
@@ -1516948,22 +1516942,29 @@
         "display_name": "Lost S03E23 Through the Looking Glass (2) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:02:53.493599+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31919506",
-        "size_bytes": 783629321
-      },
-      "transfer_receipt": {
-        "target_video_id": "31919506",
-        "size_bytes": 783629321,
-        "source_bytes_read": 783629321,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31919506",
         "source_bytes_read": 783629321,
         "elapsed_seconds": 110.547,
         "finished_at": "2026-12-09T17:05:44.018295+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31919506",
+          "size_bytes": 783629321,
+          "source_bytes_read": 783629321,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26175466",
+        "source_url": "https://sdilej.cz/26175466/ztraceni-lost-s03e23-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31919506",
+        "display_name": "Lost S03E23 Through the Looking Glass (2) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T17:06:08.668115+00:00"
       }
     },
     "248:4:2": {
@@ -1517195,7 +1517196,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:06:00.112997+00:00",
+  "updated_at": "2026-12-09T17:06:08.668133+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
