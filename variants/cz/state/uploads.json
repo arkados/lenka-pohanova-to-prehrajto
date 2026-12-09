@@ -1518336,12 +1518336,6 @@
     },
     "1278:5:12": {
       "episode_key": "californication:s5:e12",
-      "claim": {
-        "worker_id": "19969f34be524d2b9267197a578375af-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:36:52.473028+00:00",
-        "lease_expires_at": "2026-12-09T23:36:52.473034+00:00"
-      },
       "source": {
         "source_id": "33038337",
         "source_url": "https://sdilej.cz/33038337/californication-s05e12-cz-dabing-1080p.mkv",
@@ -1518365,7 +1518359,18 @@
         },
         "display_name": "Californication S05E12 Hell Ain't a Bad Place to Be 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:37:03.334699+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33038337:https://sdilej.cz/33038337/californication-s05e12-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T17:37:16.387060+00:00",
+        "retry_after": "2026-12-09T23:37:16.387060+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:37:16.387106+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1518373,7 +1518378,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:37:03.334718+00:00",
+  "updated_at": "2026-12-09T17:37:16.387110+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1520429,16 +1520434,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:5:9",
-          "at": "2026-12-09T17:21:04.795761+00:00"
-        },
-        {
-          "identity": "1278:5:10",
-          "at": "2026-12-09T17:22:25.759463+00:00"
-        },
-        {
-          "identity": "1278:5:11",
-          "at": "2026-12-09T17:22:50.937861+00:00"
+          "identity": "1278:5:12",
+          "at": "2026-12-09T17:37:16.387060+00:00"
         }
       ],
       "retry_after": "2026-12-09T17:32:50.937861+00:00"
