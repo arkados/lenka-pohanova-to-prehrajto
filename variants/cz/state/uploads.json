@@ -1518684,12 +1518684,6 @@
     },
     "248:4:12": {
       "episode_key": "ztraceni:s4:e12",
-      "claim": {
-        "worker_id": "2654fc0ee22541cbb8936b1b5000d5b0-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T17:47:56.665984+00:00",
-        "lease_expires_at": "2026-12-09T23:47:56.665989+00:00"
-      },
       "source": {
         "source_id": "32125591",
         "source_url": "https://sdilej.cz/32125591/ztraceni-s04e12-cz-dabing-1080p-lost.mkv",
@@ -1518713,7 +1518707,18 @@
         },
         "display_name": "Lost S04E12 There's No Place Like Home (1) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:48:11.572813+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125591:https://sdilej.cz/32125591/ztraceni-s04e12-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T17:48:28.361522+00:00",
+        "retry_after": "2026-12-09T23:48:28.361522+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:48:28.361568+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1518721,7 +1518726,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:48:20.158931+00:00",
+  "updated_at": "2026-12-09T17:48:28.361574+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1520735,16 +1520740,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:4:8",
-          "at": "2026-12-09T17:34:01.656295+00:00"
-        },
-        {
-          "identity": "248:4:9",
-          "at": "2026-12-09T17:35:53.749159+00:00"
-        },
-        {
-          "identity": "248:4:11",
-          "at": "2026-12-09T17:36:39.705421+00:00"
+          "identity": "248:4:12",
+          "at": "2026-12-09T17:48:28.361522+00:00"
         }
       ],
       "retry_after": "2026-12-09T17:46:39.705421+00:00"
