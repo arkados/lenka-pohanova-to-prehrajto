@@ -1505297,12 +1505297,6 @@
     },
     "248:1:10": {
       "episode_key": "ztraceni:s1:e10",
-      "claim": {
-        "worker_id": "12ae126cb98947f7a313b7311de5d619-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T13:18:38.328398+00:00",
-        "lease_expires_at": "2026-12-09T19:18:38.328417+00:00"
-      },
       "source": {
         "source_id": "32125416",
         "source_url": "https://sdilej.cz/32125416/ztraceni-s01e10-cz-dabing-1080p-lost.mkv",
@@ -1505326,7 +1505320,18 @@
         },
         "display_name": "Lost S01E10 Raised by Another 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:18:58.254421+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125416:https://sdilej.cz/32125416/ztraceni-s01e10-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T13:19:08.142535+00:00",
+        "retry_after": "2026-12-09T19:19:08.142535+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:19:08.142613+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1505334,7 +1505339,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:18:58.254449+00:00",
+  "updated_at": "2026-12-09T13:19:08.142618+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1507362,9 +1507367,13 @@
         {
           "identity": "248:1:9",
           "at": "2026-12-09T13:18:18.861436+00:00"
+        },
+        {
+          "identity": "248:1:10",
+          "at": "2026-12-09T13:19:08.142535+00:00"
         }
       ],
-      "retry_after": "2026-12-09T13:07:58.687953+00:00"
+      "retry_after": "2026-12-09T13:29:08.142535+00:00"
     }
   }
 }
