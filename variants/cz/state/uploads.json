@@ -1474463,12 +1474463,6 @@
     },
     "1058:4:23": {
       "episode_key": "24 hodin:s4:e23",
-      "claim": {
-        "worker_id": "f20a8772fa034535ab0f4de3c854c4b6-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T03:18:57.371934+00:00",
-        "lease_expires_at": "2026-12-09T09:18:57.371943+00:00"
-      },
       "source": {
         "source_id": "28233906",
         "source_url": "https://sdilej.cz/28233906/24-hodin-s04e23-cz-dab-720p-.mp4",
@@ -1474493,22 +1474487,29 @@
         "display_name": "24 S04E23 Day 4: 5:00 A.M.-6:00 A.M. 720p CZ Dabing",
         "prepared_at": "2026-12-09T03:19:08.011718+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31900975",
-        "size_bytes": 427317633
-      },
-      "transfer_receipt": {
-        "target_video_id": "31900975",
-        "size_bytes": 427317633,
-        "source_bytes_read": 427317633,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31900975",
         "source_bytes_read": 427317633,
         "elapsed_seconds": 31.002,
         "finished_at": "2026-12-09T03:20:00.280078+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31900975",
+          "size_bytes": 427317633,
+          "source_bytes_read": 427317633,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28233906",
+        "source_url": "https://sdilej.cz/28233906/24-hodin-s04e23-cz-dab-720p-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31900975",
+        "display_name": "24 S04E23 Day 4: 5:00 A.M.-6:00 A.M. 720p CZ Dabing",
+        "uploaded_at": "2026-12-09T03:20:07.635204+00:00"
       }
     }
   },
@@ -1474517,7 +1474518,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T03:20:00.280097+00:00",
+  "updated_at": "2026-12-09T03:20:07.635218+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
