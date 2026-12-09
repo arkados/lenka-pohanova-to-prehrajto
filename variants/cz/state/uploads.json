@@ -1515445,12 +1515445,6 @@
     },
     "1278:4:10": {
       "episode_key": "californication:s4:e10",
-      "claim": {
-        "worker_id": "21a15d4602544d98b7368c790ce115ff-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:27:35.459970+00:00",
-        "lease_expires_at": "2026-12-09T22:27:35.459979+00:00"
-      },
       "source": {
         "source_id": "33036658",
         "source_url": "https://sdilej.cz/33036658/californication-s04e10-cz-dabing-1080p.mkv",
@@ -1515474,7 +1515468,18 @@
         },
         "display_name": "Californication S04E10 The Trial 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:27:55.837223+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036658:https://sdilej.cz/33036658/californication-s04e10-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T16:28:11.831036+00:00",
+        "retry_after": "2026-12-09T22:28:11.831036+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:28:11.831072+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1515482,7 +1515487,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:28:04.939847+00:00",
+  "updated_at": "2026-12-09T16:28:11.831076+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1517540,6 +1517545,10 @@
         {
           "identity": "1278:4:8",
           "at": "2026-12-09T16:25:16.362783+00:00"
+        },
+        {
+          "identity": "1278:4:10",
+          "at": "2026-12-09T16:28:11.831036+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:20:43.072789+00:00"
