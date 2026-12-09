@@ -1511662,12 +1511662,6 @@
     },
     "1353:3:7": {
       "episode_key": "barry:s3:e7",
-      "claim": {
-        "worker_id": "d0cb04a8b19840fa883c94c49fc59858-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:14:48.913536+00:00",
-        "lease_expires_at": "2026-12-09T21:14:48.913547+00:00"
-      },
       "source": {
         "source_id": "33943942",
         "source_url": "https://sdilej.cz/33943942/barry-s03e07-cz-dabing-1080p-full-hd.mkv",
@@ -1511691,7 +1511685,18 @@
         },
         "display_name": "Barry S03E07 candy asses 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:15:05.944609+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33943942:https://sdilej.cz/33943942/barry-s03e07-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-09T15:15:20.250862+00:00",
+        "retry_after": "2026-12-09T21:15:20.250862+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:15:20.250906+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1353:3:8": {
       "episode_key": "barry:s3:e8",
@@ -1511732,7 +1511737,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:15:13.096659+00:00",
+  "updated_at": "2026-12-09T15:15:20.250911+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1513797,16 +1513802,8 @@
     "1353": {
       "recent_failures": [
         {
-          "identity": "1353:3:1",
-          "at": "2026-12-09T15:00:24.170456+00:00"
-        },
-        {
-          "identity": "1353:2:8",
-          "at": "2026-12-09T15:00:38.560119+00:00"
-        },
-        {
-          "identity": "1353:3:2",
-          "at": "2026-12-09T15:01:03.644384+00:00"
+          "identity": "1353:3:7",
+          "at": "2026-12-09T15:15:20.250862+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:11:03.644384+00:00"
