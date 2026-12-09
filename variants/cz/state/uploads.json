@@ -1495797,12 +1495797,6 @@
     },
     "678:2:1": {
       "episode_key": "bojovník:s2:e1",
-      "claim": {
-        "worker_id": "8ead20841f914136a1099b4c19a71b4c-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:58:09.837782+00:00",
-        "lease_expires_at": "2026-12-09T15:58:09.837787+00:00"
-      },
       "source": {
         "source_id": "33199532",
         "source_url": "https://sdilej.cz/33199532/bojovnik-s02e01-cz-dabing.mkv",
@@ -1495826,7 +1495820,18 @@
         },
         "display_name": "Warrior S02E01 Learn to Endure, or Hire a Bodyguard 1080p CZ Dabing",
         "prepared_at": "2026-12-09T09:58:31.872828+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33199532:https://sdilej.cz/33199532/bojovnik-s02e01-cz-dabing.mkv",
+        "at": "2026-12-09T09:58:54.188151+00:00",
+        "retry_after": "2026-12-09T15:58:54.188151+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:58:54.188195+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "678:2:2": {
       "episode_key": "bojovník:s2:e2",
@@ -1495867,7 +1495872,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:58:47.122440+00:00",
+  "updated_at": "2026-12-09T09:58:54.188201+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1497863,16 +1497868,8 @@
     "678": {
       "recent_failures": [
         {
-          "identity": "678:1:7",
-          "at": "2026-12-09T09:45:23.681867+00:00"
-        },
-        {
-          "identity": "678:1:8",
-          "at": "2026-12-09T09:45:48.064801+00:00"
-        },
-        {
-          "identity": "678:1:9",
-          "at": "2026-12-09T09:46:13.718956+00:00"
+          "identity": "678:2:1",
+          "at": "2026-12-09T09:58:54.188151+00:00"
         }
       ],
       "retry_after": "2026-12-09T09:56:13.718956+00:00"
