@@ -1513933,12 +1513933,6 @@
     },
     "1278:4:2": {
       "episode_key": "californication:s4:e2",
-      "claim": {
-        "worker_id": "46609ebb9358454ba068ba03e608b58a-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:53:29.146248+00:00",
-        "lease_expires_at": "2026-12-09T21:53:29.146257+00:00"
-      },
       "source": {
         "source_id": "33036620",
         "source_url": "https://sdilej.cz/33036620/californication-s04e02-cz-dabing-1080p.mkv",
@@ -1513962,7 +1513956,18 @@
         },
         "display_name": "Californication S04E02 Suicide Solution 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:53:43.957679+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036620:https://sdilej.cz/33036620/californication-s04e02-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:53:56.958635+00:00",
+        "retry_after": "2026-12-09T21:53:56.958635+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:53:56.959034+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1513970,7 +1513975,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:53:50.582401+00:00",
+  "updated_at": "2026-12-09T15:53:56.959045+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1516032,9 +1516037,13 @@
         {
           "identity": "1278:4:1",
           "at": "2026-12-09T15:53:50.582358+00:00"
+        },
+        {
+          "identity": "1278:4:2",
+          "at": "2026-12-09T15:53:56.958635+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:52:19.051379+00:00"
+      "retry_after": "2026-12-09T16:03:56.958635+00:00"
     },
     "1353": {
       "recent_failures": [
