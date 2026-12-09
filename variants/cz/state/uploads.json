@@ -1519429,12 +1519429,6 @@
     },
     "1278:6:8": {
       "episode_key": "californication:s6:e8",
-      "claim": {
-        "worker_id": "dc96b1bed2104307b69e25dc4ec9b958-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T18:06:39.294253+00:00",
-        "lease_expires_at": "2026-12-10T00:06:39.294258+00:00"
-      },
       "source": {
         "source_id": "33039484",
         "source_url": "https://sdilej.cz/33039484/californication-s06e08-cz-dabing-1080p.mkv",
@@ -1519458,7 +1519452,18 @@
         },
         "display_name": "Californication S06E08 Everybody's a F**king Critic 1080p CZ Dabing",
         "prepared_at": "2026-12-09T18:06:46.447365+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33039484:https://sdilej.cz/33039484/californication-s06e08-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T18:06:55.078685+00:00",
+        "retry_after": "2026-12-10T00:06:55.078685+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T18:06:55.078731+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1519466,7 +1519471,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T18:06:46.447379+00:00",
+  "updated_at": "2026-12-09T18:06:55.078737+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1521514,16 +1521519,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:6:5",
-          "at": "2026-12-09T17:53:26.886334+00:00"
-        },
-        {
-          "identity": "1278:6:6",
-          "at": "2026-12-09T17:53:54.785487+00:00"
-        },
-        {
-          "identity": "1278:6:7",
-          "at": "2026-12-09T17:54:40.883572+00:00"
+          "identity": "1278:6:8",
+          "at": "2026-12-09T18:06:55.078685+00:00"
         }
       ],
       "retry_after": "2026-12-09T18:04:40.883572+00:00"
