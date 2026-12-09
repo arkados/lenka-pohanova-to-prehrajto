@@ -1515359,12 +1515359,6 @@
     },
     "1278:4:8": {
       "episode_key": "californication:s4:e8",
-      "claim": {
-        "worker_id": "3522ccc60e4d4a7ba4a1c93a79e03bad-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:24:39.992889+00:00",
-        "lease_expires_at": "2026-12-09T22:24:39.992900+00:00"
-      },
       "source": {
         "source_id": "33036653",
         "source_url": "https://sdilej.cz/33036653/californication-s04e08-cz-dabing-1080p.mkv",
@@ -1515388,7 +1515382,18 @@
         },
         "display_name": "Californication S04E08 Lights, Camera, Asshole 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:24:55.530449+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036653:https://sdilej.cz/33036653/californication-s04e08-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T16:25:16.362783+00:00",
+        "retry_after": "2026-12-09T22:25:16.362783+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:25:16.362853+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1515396,7 +1515401,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:25:02.620896+00:00",
+  "updated_at": "2026-12-09T16:25:16.362859+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1517452,16 +1517457,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:4:5",
-          "at": "2026-12-09T16:09:32.799310+00:00"
-        },
-        {
-          "identity": "1278:4:6",
-          "at": "2026-12-09T16:10:13.288709+00:00"
-        },
-        {
-          "identity": "1278:4:7",
-          "at": "2026-12-09T16:10:43.072789+00:00"
+          "identity": "1278:4:8",
+          "at": "2026-12-09T16:25:16.362783+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:20:43.072789+00:00"
