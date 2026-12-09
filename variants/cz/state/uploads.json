@@ -1516842,12 +1516842,6 @@
     },
     "248:3:22": {
       "episode_key": "ztraceni:s3:e22",
-      "claim": {
-        "worker_id": "fb97f2c37fd94faeb8c40ed2bcf8af6d-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T17:02:04.328767+00:00",
-        "lease_expires_at": "2026-12-09T23:02:04.328776+00:00"
-      },
       "source": {
         "source_id": "32125563",
         "source_url": "https://sdilej.cz/32125563/ztraceni-s03e22-cz-dabing-1080p-lost.mkv",
@@ -1516871,7 +1516865,18 @@
         },
         "display_name": "Lost S03E22 Through the Looking Glass (1) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:02:11.463939+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125563:https://sdilej.cz/32125563/ztraceni-s03e22-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T17:02:20.481330+00:00",
+        "retry_after": "2026-12-09T23:02:20.481330+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:02:20.481368+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1516879,7 +1516884,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:02:11.463962+00:00",
+  "updated_at": "2026-12-09T17:02:20.481373+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1518903,6 +1518908,10 @@
         {
           "identity": "248:3:21",
           "at": "2026-12-09T17:01:10.627379+00:00"
+        },
+        {
+          "identity": "248:3:22",
+          "at": "2026-12-09T17:02:20.481330+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:57:33.394215+00:00"
