@@ -1481678,12 +1481678,6 @@
     },
     "931:3:3": {
       "episode_key": "luther:s3:e3",
-      "claim": {
-        "worker_id": "fbed0c58af51462eb17513381da6b7d7-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T05:06:45.823937+00:00",
-        "lease_expires_at": "2026-12-09T11:06:45.823943+00:00"
-      },
       "source": {
         "source_id": "33399924",
         "source_url": "https://sdilej.cz/33399924/luther-s03e03-cz-dabing-1080p.mkv",
@@ -1481707,7 +1481701,18 @@
         },
         "display_name": "Luther S03E03 1080p CZ Dabing",
         "prepared_at": "2026-12-09T05:06:51.450618+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33399924:https://sdilej.cz/33399924/luther-s03e03-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T05:07:03.330937+00:00",
+        "retry_after": "2026-12-09T11:07:03.330937+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T05:07:03.330969+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1481715,7 +1481720,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T05:06:51.450633+00:00",
+  "updated_at": "2026-12-09T05:07:03.330974+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1483683,6 +1483688,10 @@
         {
           "identity": "931:3:2",
           "at": "2026-12-09T05:06:30.892903+00:00"
+        },
+        {
+          "identity": "931:3:3",
+          "at": "2026-12-09T05:07:03.330937+00:00"
         }
       ],
       "retry_after": "2026-12-09T05:05:22.019842+00:00"
