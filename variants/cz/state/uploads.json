@@ -1512898,12 +1512898,6 @@
     },
     "248:2:19": {
       "episode_key": "ztraceni:s2:e19",
-      "claim": {
-        "worker_id": "4f0b3efdd0b7425898751a759c9cd083-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:33:54.276650+00:00",
-        "lease_expires_at": "2026-12-09T21:33:54.276654+00:00"
-      },
       "source": {
         "source_id": "32125507",
         "source_url": "https://sdilej.cz/32125507/ztraceni-s02e19-cz-dabing-1080p-lost.mkv",
@@ -1512927,7 +1512921,18 @@
         },
         "display_name": "Lost S02E19 S.O.S. 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:34:02.418645+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125507:https://sdilej.cz/32125507/ztraceni-s02e19-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:34:16.835530+00:00",
+        "retry_after": "2026-12-09T21:34:16.835530+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:34:16.835575+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1512935,7 +1512940,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:34:02.418671+00:00",
+  "updated_at": "2026-12-09T15:34:16.835580+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514951,6 +1514956,10 @@
         {
           "identity": "248:2:18",
           "at": "2026-12-09T15:33:29.449398+00:00"
+        },
+        {
+          "identity": "248:2:19",
+          "at": "2026-12-09T15:34:16.835530+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:32:05.186273+00:00"
