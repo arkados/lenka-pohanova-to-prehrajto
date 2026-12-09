@@ -1521324,12 +1521324,6 @@
     },
     "1278:6:11": {
       "episode_key": "californication:s6:e11",
-      "claim": {
-        "worker_id": "cbf10dbb269f4114bcd67fd186c8b8c3-worker-0",
-        "run_id": "48358863380",
-        "claimed_at": "2026-12-09T18:51:27.548126+00:00",
-        "lease_expires_at": "2026-12-10T00:51:27.548133+00:00"
-      },
       "source": {
         "source_id": "33039869",
         "source_url": "https://sdilej.cz/33039869/californication-s06e11-cz-dabing-1080p.mkv",
@@ -1521353,7 +1521347,18 @@
         },
         "display_name": "Californication S06E11 The Abby 1080p CZ Dabing",
         "prepared_at": "2026-12-09T18:51:42.087433+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33039869:https://sdilej.cz/33039869/californication-s06e11-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T18:52:00.061230+00:00",
+        "retry_after": "2026-12-10T00:52:00.061230+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T18:52:00.061276+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1278:6:12": {
       "episode_key": "californication:s6:e12",
@@ -1521394,7 +1521399,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T18:51:53.200998+00:00",
+  "updated_at": "2026-12-09T18:52:00.061282+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1523434,16 +1523439,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:6:8",
-          "at": "2026-12-09T18:06:55.078685+00:00"
-        },
-        {
-          "identity": "1278:6:9",
-          "at": "2026-12-09T18:07:25.612100+00:00"
-        },
-        {
-          "identity": "1278:6:10",
-          "at": "2026-12-09T18:07:57.668218+00:00"
+          "identity": "1278:6:11",
+          "at": "2026-12-09T18:52:00.061230+00:00"
         }
       ],
       "retry_after": "2026-12-09T18:17:57.668218+00:00"
