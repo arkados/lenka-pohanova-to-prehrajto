@@ -1505182,12 +1505182,6 @@
     },
     "1060:2:9": {
       "episode_key": "babylon 5:s2:e9",
-      "claim": {
-        "worker_id": "02fceef8b3e043cd8b9413990130a9cb-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T13:16:04.075536+00:00",
-        "lease_expires_at": "2026-12-09T19:16:04.075567+00:00"
-      },
       "source": {
         "source_id": "34328550",
         "source_url": "https://sdilej.cz/34328550/babylon-5-s02e09-cz-dabing.mkv",
@@ -1505211,7 +1505205,18 @@
         },
         "display_name": "Babylon 5 S02E09 The Coming of Shadows 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:16:30.294410+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34328550:https://sdilej.cz/34328550/babylon-5-s02e09-cz-dabing.mkv",
+        "at": "2026-12-09T13:16:59.806877+00:00",
+        "retry_after": "2026-12-09T19:16:59.806877+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:16:59.806964+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1505219,7 +1505224,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:16:51.806832+00:00",
+  "updated_at": "2026-12-09T13:16:59.806970+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1507224,19 +1507229,19 @@
     "1060": {
       "recent_failures": [
         {
-          "identity": "1060:2:5",
-          "at": "2026-12-09T13:14:30.755811+00:00"
-        },
-        {
           "identity": "1060:2:6",
           "at": "2026-12-09T13:14:54.661490+00:00"
         },
         {
           "identity": "1060:2:8",
           "at": "2026-12-09T13:16:37.319807+00:00"
+        },
+        {
+          "identity": "1060:2:9",
+          "at": "2026-12-09T13:16:59.806877+00:00"
         }
       ],
-      "retry_after": "2026-12-09T13:26:37.319807+00:00"
+      "retry_after": "2026-12-09T13:26:59.806877+00:00"
     },
     "248": {
       "recent_failures": [
