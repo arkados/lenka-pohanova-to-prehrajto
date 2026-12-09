@@ -1489820,12 +1489820,6 @@
     },
     "1636:3:16": {
       "episode_key": "star trek:s3:e16",
-      "claim": {
-        "worker_id": "2e114e02be98453e9b63f7fa9dcf96f1-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T07:45:20.675502+00:00",
-        "lease_expires_at": "2026-12-09T13:45:20.675510+00:00"
-      },
       "source": {
         "source_id": "33221630",
         "source_url": "https://sdilej.cz/33221630/star-trek-s03e16-24-1968-cz-dab-koho-chteji-bohove-znicit.mp4",
@@ -1489850,22 +1489844,29 @@
         "display_name": "Star Trek S03E16 The Mark of Gideon 1080p CZ Dabing",
         "prepared_at": "2026-12-09T07:45:27.529043+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31907110",
-        "size_bytes": 1011126574
-      },
-      "transfer_receipt": {
-        "target_video_id": "31907110",
-        "size_bytes": 1011126574,
-        "source_bytes_read": 1011126574,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31907110",
         "source_bytes_read": 1011126574,
         "elapsed_seconds": 110.824,
         "finished_at": "2026-12-09T07:47:42.642648+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31907110",
+          "size_bytes": 1011126574,
+          "source_bytes_read": 1011126574,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33221630",
+        "source_url": "https://sdilej.cz/33221630/star-trek-s03e16-24-1968-cz-dab-koho-chteji-bohove-znicit.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31907110",
+        "display_name": "Star Trek S03E16 The Mark of Gideon 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T07:47:52.515312+00:00"
       }
     }
   },
@@ -1489874,7 +1489875,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T07:47:42.642667+00:00",
+  "updated_at": "2026-12-09T07:47:52.515325+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
