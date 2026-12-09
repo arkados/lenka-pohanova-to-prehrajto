@@ -1474593,12 +1474593,6 @@
     },
     "1058:5:1": {
       "episode_key": "24 hodin:s5:e1",
-      "claim": {
-        "worker_id": "1be8b57efd9548508fc06fc04ed859c1-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T03:20:56.835135+00:00",
-        "lease_expires_at": "2026-12-09T09:20:56.835141+00:00"
-      },
       "source": {
         "source_id": "28233911",
         "source_url": "https://sdilej.cz/28233911/24-hodin-s05e01-cz-dab-720p-.mp4",
@@ -1474623,22 +1474617,29 @@
         "display_name": "24 S05E01 Day 5: 7:00 A.M.-8:00 A.M. 720p CZ Dabing",
         "prepared_at": "2026-12-09T03:21:07.241408+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31901027",
-        "size_bytes": 582422237
-      },
-      "transfer_receipt": {
-        "target_video_id": "31901027",
-        "size_bytes": 582422237,
-        "source_bytes_read": 582422237,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31901027",
         "source_bytes_read": 582422237,
         "elapsed_seconds": 56.432,
         "finished_at": "2026-12-09T03:22:36.511563+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31901027",
+          "size_bytes": 582422237,
+          "source_bytes_read": 582422237,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28233911",
+        "source_url": "https://sdilej.cz/28233911/24-hodin-s05e01-cz-dab-720p-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31901027",
+        "display_name": "24 S05E01 Day 5: 7:00 A.M.-8:00 A.M. 720p CZ Dabing",
+        "uploaded_at": "2026-12-09T03:22:43.204475+00:00"
       }
     },
     "1058:5:2": {
@@ -1474721,7 +1474722,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T03:22:36.511578+00:00",
+  "updated_at": "2026-12-09T03:22:43.204490+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
