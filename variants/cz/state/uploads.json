@@ -1517031,12 +1517031,6 @@
     },
     "1278:5:5": {
       "episode_key": "californication:s5:e5",
-      "claim": {
-        "worker_id": "6f5b124ceb0d49c8b37332242eba8d3c-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T17:04:26.618198+00:00",
-        "lease_expires_at": "2026-12-09T23:04:26.618214+00:00"
-      },
       "source": {
         "source_id": "33037076",
         "source_url": "https://sdilej.cz/33037076/californication-s05e05-cz-dabing-1080p.mkv",
@@ -1517060,7 +1517054,18 @@
         },
         "display_name": "Californication S05E05 The Ride-Along 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:04:35.606553+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33037076:https://sdilej.cz/33037076/californication-s05e05-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T17:04:44.881173+00:00",
+        "retry_after": "2026-12-09T23:04:44.881173+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:04:44.881213+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1517068,7 +1517073,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:04:35.606579+00:00",
+  "updated_at": "2026-12-09T17:04:44.881218+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1519126,6 +1519131,10 @@
         {
           "identity": "1278:5:4",
           "at": "2026-12-09T17:04:19.251353+00:00"
+        },
+        {
+          "identity": "1278:5:5",
+          "at": "2026-12-09T17:04:44.881173+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:59:35.239195+00:00"
