@@ -1492794,12 +1492794,6 @@
     },
     "1219:1:1": {
       "episode_key": "black books:s1:e1",
-      "claim": {
-        "worker_id": "e32076b39bb5462bac67a16a8405892a-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:09:49.543025+00:00",
-        "lease_expires_at": "2026-12-09T15:09:49.543033+00:00"
-      },
       "source": {
         "source_id": "33036321",
         "source_url": "https://sdilej.cz/33036321/black-books-s01e01-cz-dabing.mp4",
@@ -1492823,7 +1492817,18 @@
         },
         "display_name": "Black Books S01E01 Cooking the Books 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:10:05.448725+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036321:https://sdilej.cz/33036321/black-books-s01e01-cz-dabing.mp4",
+        "at": "2026-12-09T09:10:28.682558+00:00",
+        "retry_after": "2026-12-09T15:10:28.682558+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:10:28.682593+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1492831,7 +1492836,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:10:20.747794+00:00",
+  "updated_at": "2026-12-09T09:10:28.682599+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1494798,6 +1494803,14 @@
         }
       ],
       "retry_after": "2026-12-09T05:32:41.580886+00:00"
+    },
+    "1219": {
+      "recent_failures": [
+        {
+          "identity": "1219:1:1",
+          "at": "2026-12-09T09:10:28.682558+00:00"
+        }
+      ]
     }
   }
 }
