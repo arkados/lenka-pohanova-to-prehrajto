@@ -1470462,12 +1470462,6 @@
     },
     "1058:1:15": {
       "episode_key": "24 hodin:s1:e15",
-      "claim": {
-        "worker_id": "c732c59a31654900a9060c9854b38d85-worker-0",
-        "run_id": "48187392840",
-        "claimed_at": "2026-12-09T01:16:30.376622+00:00",
-        "lease_expires_at": "2026-12-09T07:16:30.376627+00:00"
-      },
       "source": {
         "source_id": "29404317",
         "source_url": "https://sdilej.cz/29404317/24-hodin-s01e15.cz.webrip.1080p.10b.hevc.c4u-02.00-pm-03.00-pm.mkv",
@@ -1470492,22 +1470486,29 @@
         "display_name": "24 S01E15 2:00 P.M.-3:00 P.M. 1080p CZ Dabing",
         "prepared_at": "2026-12-09T01:16:45.285862+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31897209",
-        "size_bytes": 834127149
-      },
-      "transfer_receipt": {
-        "target_video_id": "31897209",
-        "size_bytes": 834127149,
-        "source_bytes_read": 834127149,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31897209",
         "source_bytes_read": 834127149,
         "elapsed_seconds": 162.58,
         "finished_at": "2026-12-09T01:20:17.094851+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31897209",
+          "size_bytes": 834127149,
+          "source_bytes_read": 834127149,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29404317",
+        "source_url": "https://sdilej.cz/29404317/24-hodin-s01e15.cz.webrip.1080p.10b.hevc.c4u-02.00-pm-03.00-pm.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31897209",
+        "display_name": "24 S01E15 2:00 P.M.-3:00 P.M. 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T01:20:25.351815+00:00"
       }
     },
     "1058:1:16": {
@@ -1470553,7 +1470554,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T01:20:17.094871+00:00",
+  "updated_at": "2026-12-09T01:20:25.351830+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
