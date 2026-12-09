@@ -1494589,12 +1494589,6 @@
     },
     "1219:3:1": {
       "episode_key": "black books:s3:e1",
-      "claim": {
-        "worker_id": "34eb3926f80749c6b6910b0173187bb9-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:37:40.666153+00:00",
-        "lease_expires_at": "2026-12-09T15:37:40.666161+00:00"
-      },
       "source": {
         "source_id": "33036374",
         "source_url": "https://sdilej.cz/33036374/black-books-s03e01-cz-dabing.mp4",
@@ -1494618,7 +1494612,18 @@
         },
         "display_name": "Black Books S03E01 Manny Come Home 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:37:50.343421+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036374:https://sdilej.cz/33036374/black-books-s03e01-cz-dabing.mp4",
+        "at": "2026-12-09T09:37:58.131692+00:00",
+        "retry_after": "2026-12-09T15:37:58.131692+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:37:58.131764+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1494626,7 +1494631,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:37:50.343447+00:00",
+  "updated_at": "2026-12-09T09:37:58.131771+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1496597,19 +1496602,19 @@
     "1219": {
       "recent_failures": [
         {
-          "identity": "1219:2:4",
-          "at": "2026-12-09T09:36:41.333424+00:00"
-        },
-        {
           "identity": "1219:2:5",
           "at": "2026-12-09T09:37:07.872634+00:00"
         },
         {
           "identity": "1219:2:6",
           "at": "2026-12-09T09:37:33.414060+00:00"
+        },
+        {
+          "identity": "1219:3:1",
+          "at": "2026-12-09T09:37:58.131692+00:00"
         }
       ],
-      "retry_after": "2026-12-09T09:47:33.414060+00:00"
+      "retry_after": "2026-12-09T09:47:58.131692+00:00"
     },
     "678": {
       "recent_failures": [
