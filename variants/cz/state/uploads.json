@@ -1483066,12 +1483066,6 @@
     },
     "931:5:4": {
       "episode_key": "luther:s5:e4",
-      "claim": {
-        "worker_id": "777d75582896469cb235a78b3c223619-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T05:34:26.812228+00:00",
-        "lease_expires_at": "2026-12-09T11:34:26.812234+00:00"
-      },
       "source": {
         "source_id": "33400043",
         "source_url": "https://sdilej.cz/33400043/luther-s05e04-cz-dabing-1080p.mkv",
@@ -1483095,7 +1483089,18 @@
         },
         "display_name": "Luther S05E04 1080p CZ Dabing",
         "prepared_at": "2026-12-09T05:34:36.474510+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33400043:https://sdilej.cz/33400043/luther-s05e04-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T05:34:57.914681+00:00",
+        "retry_after": "2026-12-09T11:34:57.914681+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T05:34:57.914722+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1483103,7 +1483108,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T05:34:51.434186+00:00",
+  "updated_at": "2026-12-09T05:34:57.914726+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1485071,6 +1485076,10 @@
         {
           "identity": "931:5:3",
           "at": "2026-12-09T05:34:03.121613+00:00"
+        },
+        {
+          "identity": "931:5:4",
+          "at": "2026-12-09T05:34:57.914681+00:00"
         }
       ],
       "retry_after": "2026-12-09T05:32:41.580886+00:00"
