@@ -1505371,12 +1505371,6 @@
     },
     "248:1:11": {
       "episode_key": "ztraceni:s1:e11",
-      "claim": {
-        "worker_id": "49daffed225642da9d1dfceb5cd3a9f4-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T13:19:28.080104+00:00",
-        "lease_expires_at": "2026-12-09T19:19:28.080115+00:00"
-      },
       "source": {
         "source_id": "32125419",
         "source_url": "https://sdilej.cz/32125419/ztraceni-s01e11-cz-dabing-1080p-lost.mkv",
@@ -1505400,7 +1505394,18 @@
         },
         "display_name": "Lost S01E11 All the Best Cowboys Have Daddy Issues 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:19:41.835705+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125419:https://sdilej.cz/32125419/ztraceni-s01e11-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T13:19:54.618409+00:00",
+        "retry_after": "2026-12-09T19:19:54.618409+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:19:54.618494+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1505408,7 +1505413,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:19:48.193883+00:00",
+  "updated_at": "2026-12-09T13:19:54.618500+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1507430,19 +1507435,19 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:8",
-          "at": "2026-12-09T13:17:49.185328+00:00"
-        },
-        {
           "identity": "248:1:9",
           "at": "2026-12-09T13:18:18.861436+00:00"
         },
         {
           "identity": "248:1:10",
           "at": "2026-12-09T13:19:08.142535+00:00"
+        },
+        {
+          "identity": "248:1:11",
+          "at": "2026-12-09T13:19:54.618409+00:00"
         }
       ],
-      "retry_after": "2026-12-09T13:29:08.142535+00:00"
+      "retry_after": "2026-12-09T13:29:54.618409+00:00"
     }
   }
 }
