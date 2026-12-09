@@ -1516326,12 +1516326,6 @@
     },
     "1278:5:1": {
       "episode_key": "californication:s5:e1",
-      "claim": {
-        "worker_id": "23615ed7ef82482c863b6abdb1f661d3-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:48:30.735598+00:00",
-        "lease_expires_at": "2026-12-09T22:48:30.735611+00:00"
-      },
       "source": {
         "source_id": "33036680",
         "source_url": "https://sdilej.cz/33036680/californication-s05e01-cz-dabing-1080p.mkv",
@@ -1516355,7 +1516349,18 @@
         },
         "display_name": "Californication S05E01 JFK to LAX 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:48:38.749714+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036680:https://sdilej.cz/33036680/californication-s05e01-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T16:48:48.154267+00:00",
+        "retry_after": "2026-12-09T22:48:48.154267+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:48:48.154331+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1516363,7 +1516368,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:48:38.749737+00:00",
+  "updated_at": "2026-12-09T16:48:48.154336+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1518425,9 +1518430,13 @@
         {
           "identity": "1278:4:12",
           "at": "2026-12-09T16:48:21.813492+00:00"
+        },
+        {
+          "identity": "1278:5:1",
+          "at": "2026-12-09T16:48:48.154267+00:00"
         }
       ],
-      "retry_after": "2026-12-09T16:38:18.662272+00:00"
+      "retry_after": "2026-12-09T16:58:48.154267+00:00"
     },
     "1353": {
       "recent_failures": [
