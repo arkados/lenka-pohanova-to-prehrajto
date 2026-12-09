@@ -1529267,12 +1529267,6 @@
     },
     "1681:23:3": {
       "episode_key": "letecké katastrofy:s23:e3",
-      "claim": {
-        "worker_id": "90bebb0a0f8f4b74b49d4bd81d0767a7-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T22:54:29.088250+00:00",
-        "lease_expires_at": "2026-12-10T04:54:29.088277+00:00"
-      },
       "source": {
         "source_id": "34043908",
         "source_url": "https://sdilej.cz/34043908/letecke-katastrofy-s23e03-cz-dabing.mkv",
@@ -1529296,7 +1529290,18 @@
         },
         "display_name": "Mayday S23E03 Pressure Point (Japan Airlines Flight 123) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T22:54:36.870054+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34043908:https://sdilej.cz/34043908/letecke-katastrofy-s23e03-cz-dabing.mkv",
+        "at": "2026-12-09T22:54:46.666874+00:00",
+        "retry_after": "2026-12-10T04:54:46.666874+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T22:54:46.666946+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1529304,7 +1529309,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T22:54:36.870080+00:00",
+  "updated_at": "2026-12-09T22:54:46.666956+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1531400,8 +1531405,13 @@
         {
           "identity": "1681:23:1",
           "at": "2026-12-09T22:53:38.906073+00:00"
+        },
+        {
+          "identity": "1681:23:3",
+          "at": "2026-12-09T22:54:46.666874+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-09T23:04:46.666874+00:00"
     }
   }
 }
