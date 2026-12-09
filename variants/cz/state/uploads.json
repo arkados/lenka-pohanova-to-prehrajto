@@ -1505221,12 +1505221,6 @@
     },
     "248:1:8": {
       "episode_key": "ztraceni:s1:e8",
-      "claim": {
-        "worker_id": "1be8a36b5730479ba6fcf0f65ecd50e4-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T13:17:19.599499+00:00",
-        "lease_expires_at": "2026-12-09T19:17:19.599524+00:00"
-      },
       "source": {
         "source_id": "32125412",
         "source_url": "https://sdilej.cz/32125412/ztraceni-s01e08-cz-dabing-1080p-lost.mkv",
@@ -1505250,7 +1505244,18 @@
         },
         "display_name": "Lost S01E08 Confidence Man 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:17:35.997601+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125412:https://sdilej.cz/32125412/ztraceni-s01e08-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T13:17:49.185328+00:00",
+        "retry_after": "2026-12-09T19:17:49.185328+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:17:49.185393+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1505258,7 +1505263,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:17:42.652015+00:00",
+  "updated_at": "2026-12-09T13:17:49.185397+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1507280,16 +1507285,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:5",
-          "at": "2026-12-09T12:56:56.988014+00:00"
-        },
-        {
-          "identity": "248:1:6",
-          "at": "2026-12-09T12:57:34.400371+00:00"
-        },
-        {
-          "identity": "248:1:7",
-          "at": "2026-12-09T12:57:58.687953+00:00"
+          "identity": "248:1:8",
+          "at": "2026-12-09T13:17:49.185328+00:00"
         }
       ],
       "retry_after": "2026-12-09T13:07:58.687953+00:00"
