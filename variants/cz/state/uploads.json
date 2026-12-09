@@ -1506879,12 +1506879,6 @@
     },
     "101:2:8": {
       "episode_key": "fallout:s2:e8",
-      "claim": {
-        "worker_id": "9099c0228a5f4cd4b33792da647d2497-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T13:53:23.710087+00:00",
-        "lease_expires_at": "2026-12-09T19:53:23.710093+00:00"
-      },
       "source": {
         "source_id": "34522279",
         "source_url": "https://sdilej.cz/34522279/fallout-s02e08-cz-dabing-2160p-uhd.mkv",
@@ -1506908,7 +1506902,18 @@
         },
         "display_name": "Fallout S02E08 The Strip 4K CZ Dabing",
         "prepared_at": "2026-12-09T13:53:38.019407+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34522279:https://sdilej.cz/34522279/fallout-s02e08-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-09T13:53:52.230965+00:00",
+        "retry_after": "2026-12-09T19:53:52.230965+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:53:52.231003+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1506916,7 +1506921,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:53:44.555457+00:00",
+  "updated_at": "2026-12-09T13:53:52.231008+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1508959,6 +1508964,14 @@
         }
       ],
       "retry_after": "2026-12-09T14:03:09.291954+00:00"
+    },
+    "101": {
+      "recent_failures": [
+        {
+          "identity": "101:2:8",
+          "at": "2026-12-09T13:53:52.230965+00:00"
+        }
+      ]
     }
   }
 }
