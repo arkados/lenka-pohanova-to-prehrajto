@@ -1508751,12 +1508751,6 @@
     },
     "1278:1:8": {
       "episode_key": "californication:s1:e8",
-      "claim": {
-        "worker_id": "cf23815ba61d4e25946ec166a6e514dd-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:28:52.969737+00:00",
-        "lease_expires_at": "2026-12-09T20:28:52.969743+00:00"
-      },
       "source": {
         "source_id": "33036431",
         "source_url": "https://sdilej.cz/33036431/californication-s01e08-cz-dabing-1080p.mkv",
@@ -1508780,7 +1508774,18 @@
         },
         "display_name": "Californication S01E08 California Son 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:29:30.476142+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036431:https://sdilej.cz/33036431/californication-s01e08-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T14:29:44.956038+00:00",
+        "retry_after": "2026-12-09T20:29:44.956038+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:29:44.956081+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1508788,7 +1508793,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:29:37.418674+00:00",
+  "updated_at": "2026-12-09T14:29:44.956086+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1510844,16 +1510849,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:1:5",
-          "at": "2026-12-09T14:13:56.241296+00:00"
-        },
-        {
-          "identity": "1278:1:6",
-          "at": "2026-12-09T14:14:40.474656+00:00"
-        },
-        {
-          "identity": "1278:1:7",
-          "at": "2026-12-09T14:15:09.326537+00:00"
+          "identity": "1278:1:8",
+          "at": "2026-12-09T14:29:44.956038+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:25:09.326537+00:00"
