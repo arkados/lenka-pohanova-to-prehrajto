@@ -1489055,12 +1489055,6 @@
     },
     "1636:3:1": {
       "episode_key": "star trek:s3:e1",
-      "claim": {
-        "worker_id": "837e1809599b4eb7b8cc53e1fc8c278a-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T07:22:53.869910+00:00",
-        "lease_expires_at": "2026-12-09T13:22:53.869916+00:00"
-      },
       "source": {
         "source_id": "33221603",
         "source_url": "https://sdilej.cz/33221603/star-trek-s03e01-24-1968-cz-dab-prizracna-prestrelka.mp4",
@@ -1489085,22 +1489079,29 @@
         "display_name": "Star Trek S03E01 Spock's Brain 1080p CZ Dabing",
         "prepared_at": "2026-12-09T07:23:06.752455+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31906396",
-        "size_bytes": 1009165352
-      },
-      "transfer_receipt": {
-        "target_video_id": "31906396",
-        "size_bytes": 1009165352,
-        "source_bytes_read": 1009165352,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31906396",
         "source_bytes_read": 1009165352,
         "elapsed_seconds": 58.945,
         "finished_at": "2026-12-09T07:24:38.130445+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31906396",
+          "size_bytes": 1009165352,
+          "source_bytes_read": 1009165352,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33221603",
+        "source_url": "https://sdilej.cz/33221603/star-trek-s03e01-24-1968-cz-dab-prizracna-prestrelka.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31906396",
+        "display_name": "Star Trek S03E01 Spock's Brain 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T07:24:46.257116+00:00"
       }
     }
   },
@@ -1489109,7 +1489110,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T07:24:38.130463+00:00",
+  "updated_at": "2026-12-09T07:24:46.257132+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
