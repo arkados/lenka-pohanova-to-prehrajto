@@ -1509210,12 +1509210,6 @@
     },
     "1060:4:16": {
       "episode_key": "babylon 5:s4:e16",
-      "claim": {
-        "worker_id": "9fd778529b654514bb50b14983f0401f-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:36:25.872260+00:00",
-        "lease_expires_at": "2026-12-09T20:36:25.872272+00:00"
-      },
       "source": {
         "source_id": "34330080",
         "source_url": "https://sdilej.cz/34330080/babylon-5-s04e16-cz-dabing.mkv",
@@ -1509239,7 +1509233,18 @@
         },
         "display_name": "Babylon 5 S04E16 Exercise of Vital Powers 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:36:32.901212+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34330080:https://sdilej.cz/34330080/babylon-5-s04e16-cz-dabing.mkv",
+        "at": "2026-12-09T14:36:49.105962+00:00",
+        "retry_after": "2026-12-09T20:36:49.105962+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:36:49.106001+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1509247,7 +1509252,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:36:39.928262+00:00",
+  "updated_at": "2026-12-09T14:36:49.106006+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1511254,6 +1511259,10 @@
         {
           "identity": "1060:4:15",
           "at": "2026-12-09T14:36:13.640160+00:00"
+        },
+        {
+          "identity": "1060:4:16",
+          "at": "2026-12-09T14:36:49.105962+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:35:26.043168+00:00"
