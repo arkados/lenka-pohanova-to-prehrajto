@@ -1507586,12 +1507586,6 @@
     },
     "248:1:16": {
       "episode_key": "ztraceni:s1:e16",
-      "claim": {
-        "worker_id": "e3980e2e9e3e4ff8af77b39c32da0659-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:09:28.551281+00:00",
-        "lease_expires_at": "2026-12-09T20:09:28.551288+00:00"
-      },
       "source": {
         "source_id": "32125432",
         "source_url": "https://sdilej.cz/32125432/ztraceni-s01e16-cz-dabing-1080p-lost.mkv",
@@ -1507615,7 +1507609,18 @@
         },
         "display_name": "Lost S01E16 Outlaws 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:09:35.598496+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125432:https://sdilej.cz/32125432/ztraceni-s01e16-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T14:09:44.001472+00:00",
+        "retry_after": "2026-12-09T20:09:44.001472+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:09:44.001514+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1507623,7 +1507628,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:09:35.598515+00:00",
+  "updated_at": "2026-12-09T14:09:44.001519+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1509645,16 +1509650,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:13",
-          "at": "2026-12-09T13:52:06.122171+00:00"
-        },
-        {
-          "identity": "248:1:14",
-          "at": "2026-12-09T13:52:43.938876+00:00"
-        },
-        {
-          "identity": "248:1:15",
-          "at": "2026-12-09T13:53:09.291954+00:00"
+          "identity": "248:1:16",
+          "at": "2026-12-09T14:09:44.001472+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:03:09.291954+00:00"
