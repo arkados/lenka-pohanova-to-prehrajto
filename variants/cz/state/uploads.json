@@ -1492197,12 +1492197,6 @@
     },
     "1307:2:1": {
       "episode_key": "jistě, pane premiére:s2:e1",
-      "claim": {
-        "worker_id": "bea1babbd34d446ea91d61daea0b4743-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T08:53:58.839520+00:00",
-        "lease_expires_at": "2026-12-09T14:53:58.839525+00:00"
-      },
       "source": {
         "source_id": "34904411",
         "source_url": "https://sdilej.cz/34904411/jiste-pane-premiere-s02e01-1080p-cz.mkv",
@@ -1492227,22 +1492221,29 @@
         "display_name": "Yes, Prime Minister S02E01 Man Overboard 1080p CZ Dabing",
         "prepared_at": "2026-12-09T08:54:12.952195+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31909474",
-        "size_bytes": 1579658522
-      },
-      "transfer_receipt": {
-        "target_video_id": "31909474",
-        "size_bytes": 1579658522,
-        "source_bytes_read": 1579658522,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31909474",
         "source_bytes_read": 1579658522,
         "elapsed_seconds": 67.279,
         "finished_at": "2026-12-09T08:55:59.773113+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31909474",
+          "size_bytes": 1579658522,
+          "source_bytes_read": 1579658522,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34904411",
+        "source_url": "https://sdilej.cz/34904411/jiste-pane-premiere-s02e01-1080p-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31909474",
+        "display_name": "Yes, Prime Minister S02E01 Man Overboard 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T08:56:13.499203+00:00"
       }
     }
   },
@@ -1492251,7 +1492252,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T08:56:06.675635+00:00",
+  "updated_at": "2026-12-09T08:56:13.499217+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
