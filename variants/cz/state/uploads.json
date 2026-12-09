@@ -1512056,12 +1512056,6 @@
     },
     "248:2:16": {
       "episode_key": "ztraceni:s2:e16",
-      "claim": {
-        "worker_id": "ac8285c7cf514c2cb24c6c65fd5ce804-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:21:02.003754+00:00",
-        "lease_expires_at": "2026-12-09T21:21:02.003765+00:00"
-      },
       "source": {
         "source_id": "32125497",
         "source_url": "https://sdilej.cz/32125497/ztraceni-s02e16-cz-dabing-1080p-lost.mkv",
@@ -1512085,7 +1512079,18 @@
         },
         "display_name": "Lost S02E16 The Whole Truth 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:21:21.848271+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125497:https://sdilej.cz/32125497/ztraceni-s02e16-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:21:34.386370+00:00",
+        "retry_after": "2026-12-09T21:21:34.386370+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:21:34.386407+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "248:2:15": {
       "episode_key": "ztraceni:s2:e15",
@@ -1512126,7 +1512131,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:21:28.285648+00:00",
+  "updated_at": "2026-12-09T15:21:34.386411+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1514142,6 +1514147,10 @@
         {
           "identity": "248:2:14",
           "at": "2026-12-09T15:20:55.362379+00:00"
+        },
+        {
+          "identity": "248:2:16",
+          "at": "2026-12-09T15:21:34.386370+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:20:00.179442+00:00"
