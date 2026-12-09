@@ -1526163,12 +1526163,6 @@
     },
     "1681:15:1": {
       "episode_key": "letecké katastrofy:s15:e1",
-      "claim": {
-        "worker_id": "51eb942b52504b46a05c3e2a90ed43c2-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T21:15:32.903378+00:00",
-        "lease_expires_at": "2026-12-10T03:15:32.903386+00:00"
-      },
       "source": {
         "source_id": "34641942",
         "source_url": "https://sdilej.cz/34641942/letecke-katastrofy-s15e01-osudove-hlaseni-fatal-transmission-cz-en-1080p-.mkv",
@@ -1526193,22 +1526187,29 @@
         "display_name": "Mayday S15E01 Fatal Transmission (United Express Flight 5925) 1080p CZ Dabing",
         "prepared_at": "2026-12-09T21:15:49.542051+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31923373",
-        "size_bytes": 1286114342
-      },
-      "transfer_receipt": {
-        "target_video_id": "31923373",
-        "size_bytes": 1286114342,
-        "source_bytes_read": 1286114342,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31923373",
         "source_bytes_read": 1286114342,
         "elapsed_seconds": 100.191,
         "finished_at": "2026-12-09T21:18:27.835452+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31923373",
+          "size_bytes": 1286114342,
+          "source_bytes_read": 1286114342,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34641942",
+        "source_url": "https://sdilej.cz/34641942/letecke-katastrofy-s15e01-osudove-hlaseni-fatal-transmission-cz-en-1080p-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31923373",
+        "display_name": "Mayday S15E01 Fatal Transmission (United Express Flight 5925) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T21:18:35.757466+00:00"
       }
     }
   },
@@ -1526217,7 +1526218,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T21:18:27.835474+00:00",
+  "updated_at": "2026-12-09T21:18:35.757490+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
