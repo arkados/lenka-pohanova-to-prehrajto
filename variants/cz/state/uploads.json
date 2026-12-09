@@ -1511624,12 +1511624,6 @@
     },
     "1278:3:3": {
       "episode_key": "californication:s3:e3",
-      "claim": {
-        "worker_id": "a510090cc41549a08f9d5fb158c5e888-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:14:24.574628+00:00",
-        "lease_expires_at": "2026-12-09T21:14:24.574636+00:00"
-      },
       "source": {
         "source_id": "33036493",
         "source_url": "https://sdilej.cz/33036493/californication-s03e03-cz-dabing-1080p.mkv",
@@ -1511653,7 +1511647,18 @@
         },
         "display_name": "Californication S03E03 Verities & Balderdash 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:14:35.301030+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036493:https://sdilej.cz/33036493/californication-s03e03-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:14:42.367184+00:00",
+        "retry_after": "2026-12-09T21:14:42.367184+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:14:42.367248+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1511661,7 +1511666,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:14:35.301049+00:00",
+  "updated_at": "2026-12-09T15:14:42.367254+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1513709,19 +1513714,19 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:2:11",
-          "at": "2026-12-09T15:11:50.268116+00:00"
-        },
-        {
           "identity": "1278:3:1",
           "at": "2026-12-09T15:13:18.183071+00:00"
         },
         {
           "identity": "1278:3:2",
           "at": "2026-12-09T15:14:16.241585+00:00"
+        },
+        {
+          "identity": "1278:3:3",
+          "at": "2026-12-09T15:14:42.367184+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:24:16.241585+00:00"
+      "retry_after": "2026-12-09T15:24:42.367184+00:00"
     },
     "1353": {
       "recent_failures": [
