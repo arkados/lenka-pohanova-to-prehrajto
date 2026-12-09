@@ -1513699,12 +1513699,6 @@
     },
     "248:3:2": {
       "episode_key": "ztraceni:s3:e2",
-      "claim": {
-        "worker_id": "70dcc814ad1f4b029890b7a2ec73400b-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:49:49.134478+00:00",
-        "lease_expires_at": "2026-12-09T21:49:49.134485+00:00"
-      },
       "source": {
         "source_id": "32125523",
         "source_url": "https://sdilej.cz/32125523/ztraceni-s03e02-cz-dabing-1080p-lost.mkv",
@@ -1513728,7 +1513722,18 @@
         },
         "display_name": "Lost S03E02 The Glass Ballerina 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:50:13.964210+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125523:https://sdilej.cz/32125523/ztraceni-s03e02-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:50:30.857411+00:00",
+        "retry_after": "2026-12-09T21:50:30.857411+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:50:30.857494+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1513736,7 +1513741,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:50:22.444187+00:00",
+  "updated_at": "2026-12-09T15:50:30.857500+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1515764,9 +1515769,13 @@
         {
           "identity": "248:3:1",
           "at": "2026-12-09T15:49:42.116136+00:00"
+        },
+        {
+          "identity": "248:3:2",
+          "at": "2026-12-09T15:50:30.857411+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:45:38.839270+00:00"
+      "retry_after": "2026-12-09T16:00:30.857411+00:00"
     },
     "101": {
       "recent_failures": [
