@@ -1479346,12 +1479346,6 @@
     },
     "931:1:2": {
       "episode_key": "luther:s1:e2",
-      "claim": {
-        "worker_id": "bf9a2f850bed491a8570e4b4f740f61b-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T04:30:29.024695+00:00",
-        "lease_expires_at": "2026-12-09T10:30:29.024700+00:00"
-      },
       "source": {
         "source_id": "33399720",
         "source_url": "https://sdilej.cz/33399720/luther-s01e02-cz-dabing-1080p.mkv",
@@ -1479375,7 +1479369,18 @@
         },
         "display_name": "Luther S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-09T04:30:34.773068+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33399720:https://sdilej.cz/33399720/luther-s01e02-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T04:30:42.447254+00:00",
+        "retry_after": "2026-12-09T10:30:42.447254+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T04:30:42.447287+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1479383,7 +1479388,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T04:30:34.773084+00:00",
+  "updated_at": "2026-12-09T04:30:42.447290+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1481351,6 +1481356,10 @@
         {
           "identity": "931:1:1",
           "at": "2026-12-09T04:30:02.886246+00:00"
+        },
+        {
+          "identity": "931:1:2",
+          "at": "2026-12-09T04:30:42.447254+00:00"
         }
       ]
     }
