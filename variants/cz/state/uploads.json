@@ -1513271,12 +1513271,6 @@
     },
     "1278:3:10": {
       "episode_key": "californication:s3:e10",
-      "claim": {
-        "worker_id": "e149227e3fa84d86908c73a37828c562-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:40:07.230442+00:00",
-        "lease_expires_at": "2026-12-09T21:40:07.230448+00:00"
-      },
       "source": {
         "source_id": "33036519",
         "source_url": "https://sdilej.cz/33036519/californication-s03e10-cz-dabing-1080p.mkv",
@@ -1513300,7 +1513294,18 @@
         },
         "display_name": "Californication S03E10 Dogtown 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:40:27.789800+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036519:https://sdilej.cz/33036519/californication-s03e10-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:40:41.883233+00:00",
+        "retry_after": "2026-12-09T21:40:41.883233+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:40:41.883274+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1513308,7 +1513313,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:40:34.349670+00:00",
+  "updated_at": "2026-12-09T15:40:41.883278+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1515358,6 +1515363,10 @@
         {
           "identity": "1278:3:9",
           "at": "2026-12-09T15:39:48.096228+00:00"
+        },
+        {
+          "identity": "1278:3:10",
+          "at": "2026-12-09T15:40:41.883233+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:37:47.158777+00:00"
