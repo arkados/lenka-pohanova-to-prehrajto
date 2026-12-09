@@ -1474681,12 +1474681,6 @@
     },
     "1058:5:3": {
       "episode_key": "24 hodin:s5:e3",
-      "claim": {
-        "worker_id": "95ecb7580d1d429b997305e85c78d739-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T03:21:59.674735+00:00",
-        "lease_expires_at": "2026-12-09T09:21:59.674743+00:00"
-      },
       "source": {
         "source_id": "29661450",
         "source_url": "https://sdilej.cz/29661450/24-hodin-2006-s05e03-cz-2.0-avc-1080p.mp4",
@@ -1474711,22 +1474705,29 @@
         "display_name": "24 S05E03 Day 5: 9:00 A.M.-10:00 A.M. 1080p CZ Dabing",
         "prepared_at": "2026-12-09T03:22:10.389005+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31901044",
-        "size_bytes": 809274279
-      },
-      "transfer_receipt": {
-        "target_video_id": "31901044",
-        "size_bytes": 809274279,
-        "source_bytes_read": 809274279,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31901044",
         "source_bytes_read": 809274279,
         "elapsed_seconds": 44.656,
         "finished_at": "2026-12-09T03:23:25.218423+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31901044",
+          "size_bytes": 809274279,
+          "source_bytes_read": 809274279,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29661450",
+        "source_url": "https://sdilej.cz/29661450/24-hodin-2006-s05e03-cz-2.0-avc-1080p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31901044",
+        "display_name": "24 S05E03 Day 5: 9:00 A.M.-10:00 A.M. 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T03:23:31.966560+00:00"
       }
     },
     "1058:5:4": {
@@ -1474772,7 +1474773,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T03:23:25.218438+00:00",
+  "updated_at": "2026-12-09T03:23:31.966573+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
