@@ -1505131,12 +1505131,6 @@
     },
     "1060:2:8": {
       "episode_key": "babylon 5:s2:e8",
-      "claim": {
-        "worker_id": "be962b71cd3846f2ba3894d0a3eb58b6-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T13:15:46.779145+00:00",
-        "lease_expires_at": "2026-12-09T19:15:46.779156+00:00"
-      },
       "source": {
         "source_id": "34328455",
         "source_url": "https://sdilej.cz/34328455/babylon-5-s02e08-cz-dabing.mkv",
@@ -1505160,7 +1505154,18 @@
         },
         "display_name": "Babylon 5 S02E08 A Race Through Dark Places 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:16:16.143470+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34328455:https://sdilej.cz/34328455/babylon-5-s02e08-cz-dabing.mkv",
+        "at": "2026-12-09T13:16:37.319807+00:00",
+        "retry_after": "2026-12-09T19:16:37.319807+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:16:37.319878+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1060:2:9": {
       "episode_key": "babylon 5:s2:e9",
@@ -1505201,7 +1505206,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:16:30.294432+00:00",
+  "updated_at": "2026-12-09T13:16:37.319884+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1507212,9 +1507217,13 @@
         {
           "identity": "1060:2:6",
           "at": "2026-12-09T13:14:54.661490+00:00"
+        },
+        {
+          "identity": "1060:2:8",
+          "at": "2026-12-09T13:16:37.319807+00:00"
         }
       ],
-      "retry_after": "2026-12-09T13:05:25.641285+00:00"
+      "retry_after": "2026-12-09T13:26:37.319807+00:00"
     },
     "248": {
       "recent_failures": [
