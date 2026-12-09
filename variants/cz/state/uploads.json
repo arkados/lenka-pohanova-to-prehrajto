@@ -1482905,12 +1482905,6 @@
     },
     "1090:3:8": {
       "episode_key": "agentura jasno:s3:e8",
-      "claim": {
-        "worker_id": "8bb8de7a60614c1ba76ec07085716011-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T05:29:36.540701+00:00",
-        "lease_expires_at": "2026-12-09T11:29:36.540709+00:00"
-      },
       "source": {
         "source_id": "21714950",
         "source_url": "https://sdilej.cz/21714950/agentura.jasno.03x08.hdtv.cz.avi",
@@ -1482935,22 +1482929,29 @@
         "display_name": "Psych S03E08 Gus Walks into a Bank SD CZ Dabing",
         "prepared_at": "2026-12-09T05:29:52.626381+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31903722",
-        "size_bytes": 664139400
-      },
-      "transfer_receipt": {
-        "target_video_id": "31903722",
-        "size_bytes": 664139400,
-        "source_bytes_read": 664139400,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31903722",
         "source_bytes_read": 664139400,
         "elapsed_seconds": 58.298,
         "finished_at": "2026-12-09T05:31:58.783954+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31903722",
+          "size_bytes": 664139400,
+          "source_bytes_read": 664139400,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "21714950",
+        "source_url": "https://sdilej.cz/21714950/agentura.jasno.03x08.hdtv.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31903722",
+        "display_name": "Psych S03E08 Gus Walks into a Bank SD CZ Dabing",
+        "uploaded_at": "2026-12-09T05:32:21.420904+00:00"
       }
     },
     "1090:3:6": {
@@ -1483010,7 +1483011,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T05:32:11.769850+00:00",
+  "updated_at": "2026-12-09T05:32:21.420921+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
