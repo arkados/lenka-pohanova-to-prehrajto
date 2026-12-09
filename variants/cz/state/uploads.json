@@ -1531161,12 +1531161,6 @@
     },
     "1376:3:1": {
       "episode_key": "ray donovan:s3:e1",
-      "claim": {
-        "worker_id": "8fa25e8b7a544b03b0ab77f7e9073f42-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:41:26.637069+00:00",
-        "lease_expires_at": "2026-12-10T05:41:26.637076+00:00"
-      },
       "source": {
         "source_id": "29891242",
         "source_url": "https://sdilej.cz/29891242/ray-donovan-s03e01-1080p-cz-dabing.mkv",
@@ -1531191,22 +1531185,29 @@
         "display_name": "Ray Donovan S03E01 The Kalamazoo 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:41:42.747560+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31926128",
-        "size_bytes": 608671528
-      },
-      "transfer_receipt": {
-        "target_video_id": "31926128",
-        "size_bytes": 608671528,
-        "source_bytes_read": 608671528,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31926128",
         "source_bytes_read": 608671528,
         "elapsed_seconds": 96.525,
         "finished_at": "2026-12-09T23:44:18.007290+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31926128",
+          "size_bytes": 608671528,
+          "source_bytes_read": 608671528,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29891242",
+        "source_url": "https://sdilej.cz/29891242/ray-donovan-s03e01-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31926128",
+        "display_name": "Ray Donovan S03E01 The Kalamazoo 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T23:44:35.030110+00:00"
       }
     },
     "1376:3:2": {
@@ -1531285,7 +1531286,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:44:25.133431+00:00",
+  "updated_at": "2026-12-09T23:44:35.030124+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
