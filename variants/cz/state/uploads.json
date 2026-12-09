@@ -1506511,12 +1506511,6 @@
     },
     "1060:2:22": {
       "episode_key": "babylon 5:s2:e22",
-      "claim": {
-        "worker_id": "f6f978a46b674306ac853a6afd479d68-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T13:48:35.697194+00:00",
-        "lease_expires_at": "2026-12-09T19:48:35.697200+00:00"
-      },
       "source": {
         "source_id": "34329185",
         "source_url": "https://sdilej.cz/34329185/babylon-5-s02e22-cz-dabing.mkv",
@@ -1506540,7 +1506534,18 @@
         },
         "display_name": "Babylon 5 S02E22 The Fall of Night 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:48:49.395910+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34329185:https://sdilej.cz/34329185/babylon-5-s02e22-cz-dabing.mkv",
+        "at": "2026-12-09T13:49:04.263406+00:00",
+        "retry_after": "2026-12-09T19:49:04.263406+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:49:04.263457+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1506548,7 +1506553,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:48:57.646592+00:00",
+  "updated_at": "2026-12-09T13:49:04.263462+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1508563,6 +1508568,10 @@
         {
           "identity": "1060:2:20",
           "at": "2026-12-09T13:46:57.358500+00:00"
+        },
+        {
+          "identity": "1060:2:22",
+          "at": "2026-12-09T13:49:04.263406+00:00"
         }
       ],
       "retry_after": "2026-12-09T13:26:59.806877+00:00"
