@@ -1511441,12 +1511441,6 @@
     },
     "1278:2:11": {
       "episode_key": "californication:s2:e11",
-      "claim": {
-        "worker_id": "566a056ad7ed47ae82eb2f49a665e8c5-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:11:07.195707+00:00",
-        "lease_expires_at": "2026-12-09T21:11:07.195719+00:00"
-      },
       "source": {
         "source_id": "33036477",
         "source_url": "https://sdilej.cz/33036477/californication-s02e11-cz-dabing-1080p.mkv",
@@ -1511470,7 +1511464,18 @@
         },
         "display_name": "Californication S02E11 Blues from Laurel Canyon 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:11:32.458610+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036477:https://sdilej.cz/33036477/californication-s02e11-cz-dabing-1080p.mkv",
+        "at": "2026-12-09T15:11:50.268116+00:00",
+        "retry_after": "2026-12-09T21:11:50.268116+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:11:50.268160+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1511478,7 +1511483,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:11:43.313257+00:00",
+  "updated_at": "2026-12-09T15:11:50.268164+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1513526,16 +1513531,8 @@
     "1278": {
       "recent_failures": [
         {
-          "identity": "1278:2:8",
-          "at": "2026-12-09T14:59:13.034670+00:00"
-        },
-        {
-          "identity": "1278:2:9",
-          "at": "2026-12-09T14:59:21.442378+00:00"
-        },
-        {
-          "identity": "1278:2:10",
-          "at": "2026-12-09T14:59:45.404426+00:00"
+          "identity": "1278:2:11",
+          "at": "2026-12-09T15:11:50.268116+00:00"
         }
       ],
       "retry_after": "2026-12-09T15:09:45.404426+00:00"
