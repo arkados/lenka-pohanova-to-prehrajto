@@ -1504221,12 +1504221,6 @@
     },
     "248:1:7": {
       "episode_key": "ztraceni:s1:e7",
-      "claim": {
-        "worker_id": "4a6ff10a630242ff934783766da1e803-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T12:57:44.287740+00:00",
-        "lease_expires_at": "2026-12-09T18:57:44.287750+00:00"
-      },
       "source": {
         "source_id": "32125410",
         "source_url": "https://sdilej.cz/32125410/ztraceni-s01e07-cz-dabing-1080p-lost.mkv",
@@ -1504250,7 +1504244,18 @@
         },
         "display_name": "Lost S01E07 The Moth 1080p CZ Dabing",
         "prepared_at": "2026-12-09T12:57:51.455786+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125410:https://sdilej.cz/32125410/ztraceni-s01e07-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T12:57:58.687953+00:00",
+        "retry_after": "2026-12-09T18:57:58.687953+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T12:57:58.688020+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1504258,7 +1504263,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T12:57:51.455814+00:00",
+  "updated_at": "2026-12-09T12:57:58.688025+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1506280,19 +1506285,19 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:4",
-          "at": "2026-12-09T12:56:31.261836+00:00"
-        },
-        {
           "identity": "248:1:5",
           "at": "2026-12-09T12:56:56.988014+00:00"
         },
         {
           "identity": "248:1:6",
           "at": "2026-12-09T12:57:34.400371+00:00"
+        },
+        {
+          "identity": "248:1:7",
+          "at": "2026-12-09T12:57:58.687953+00:00"
         }
       ],
-      "retry_after": "2026-12-09T13:07:34.400371+00:00"
+      "retry_after": "2026-12-09T13:07:58.687953+00:00"
     }
   }
 }
