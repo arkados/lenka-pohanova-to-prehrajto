@@ -1509938,12 +1509938,6 @@
     },
     "1353:2:5": {
       "episode_key": "barry:s2:e5",
-      "claim": {
-        "worker_id": "989169ea0b274c959734782f839af92d-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:46:42.523363+00:00",
-        "lease_expires_at": "2026-12-09T20:46:42.523377+00:00"
-      },
       "source": {
         "source_id": "33943742",
         "source_url": "https://sdilej.cz/33943742/barry-s02e05-cz-dabing-1080p-full-hd.mkv",
@@ -1509967,7 +1509961,18 @@
         },
         "display_name": "Barry S02E05 ronny/lily 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:46:51.832461+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33943742:https://sdilej.cz/33943742/barry-s02e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-09T14:46:59.856505+00:00",
+        "retry_after": "2026-12-09T20:46:59.856505+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:46:59.856545+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1509975,7 +1509980,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:46:51.832488+00:00",
+  "updated_at": "2026-12-09T14:46:59.856550+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1512050,6 +1512055,10 @@
         {
           "identity": "1353:2:4",
           "at": "2026-12-09T14:46:05.303270+00:00"
+        },
+        {
+          "identity": "1353:2:5",
+          "at": "2026-12-09T14:46:59.856505+00:00"
         }
       ]
     }
