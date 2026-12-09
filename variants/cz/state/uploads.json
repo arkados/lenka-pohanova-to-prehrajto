@@ -1507547,12 +1507547,6 @@
     },
     "1060:3:22": {
       "episode_key": "babylon 5:s3:e22",
-      "claim": {
-        "worker_id": "57f484022c454d19a1648fd8c94db6cd-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:08:36.411663+00:00",
-        "lease_expires_at": "2026-12-09T20:08:36.411670+00:00"
-      },
       "source": {
         "source_id": "34329760",
         "source_url": "https://sdilej.cz/34329760/babylon-5-s03e22-cz-dabing.mkv",
@@ -1507576,7 +1507570,18 @@
         },
         "display_name": "Babylon 5 S03E22 Z'ha'dum 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:08:50.090208+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34329760:https://sdilej.cz/34329760/babylon-5-s03e22-cz-dabing.mkv",
+        "at": "2026-12-09T14:09:11.106641+00:00",
+        "retry_after": "2026-12-09T20:09:11.106641+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:09:11.107030+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1507584,7 +1507589,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:09:03.722052+00:00",
+  "updated_at": "2026-12-09T14:09:11.107040+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1509595,9 +1509600,13 @@
         {
           "identity": "1060:3:17",
           "at": "2026-12-09T14:08:12.054269+00:00"
+        },
+        {
+          "identity": "1060:3:22",
+          "at": "2026-12-09T14:09:11.106641+00:00"
         }
       ],
-      "retry_after": "2026-12-09T14:01:19.537132+00:00"
+      "retry_after": "2026-12-09T14:19:11.106641+00:00"
     },
     "248": {
       "recent_failures": [
