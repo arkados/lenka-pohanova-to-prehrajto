@@ -1494475,12 +1494475,6 @@
     },
     "1219:2:4": {
       "episode_key": "black books:s2:e4",
-      "claim": {
-        "worker_id": "f64b5f9655f34c5bbdd7f30145a051c2-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:36:25.138641+00:00",
-        "lease_expires_at": "2026-12-09T15:36:25.138657+00:00"
-      },
       "source": {
         "source_id": "33036363",
         "source_url": "https://sdilej.cz/33036363/black-books-s02e04-cz-dabing.mp4",
@@ -1494504,7 +1494498,18 @@
         },
         "display_name": "Black Books S02E04 Blood 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:36:33.096575+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036363:https://sdilej.cz/33036363/black-books-s02e04-cz-dabing.mp4",
+        "at": "2026-12-09T09:36:41.333424+00:00",
+        "retry_after": "2026-12-09T15:36:41.333424+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:36:41.333467+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1494512,7 +1494517,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:36:33.096600+00:00",
+  "updated_at": "2026-12-09T09:36:41.333473+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1496483,16 +1496488,8 @@
     "1219": {
       "recent_failures": [
         {
-          "identity": "1219:2:1",
-          "at": "2026-12-09T09:24:46.094845+00:00"
-        },
-        {
-          "identity": "1219:2:2",
-          "at": "2026-12-09T09:24:53.657163+00:00"
-        },
-        {
-          "identity": "1219:2:3",
-          "at": "2026-12-09T09:25:19.776759+00:00"
+          "identity": "1219:2:4",
+          "at": "2026-12-09T09:36:41.333424+00:00"
         }
       ],
       "retry_after": "2026-12-09T09:35:19.776759+00:00"
