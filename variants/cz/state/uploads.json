@@ -1494260,12 +1494260,6 @@
     },
     "678:1:2": {
       "episode_key": "bojovník:s1:e2",
-      "claim": {
-        "worker_id": "47f3bc349d2a496c9e9e27edd053bd86-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:32:37.113741+00:00",
-        "lease_expires_at": "2026-12-09T15:32:37.113746+00:00"
-      },
       "source": {
         "source_id": "33199219",
         "source_url": "https://sdilej.cz/33199219/bojovnik-s01e02-cz-dabing.mkv",
@@ -1494289,7 +1494283,18 @@
         },
         "display_name": "Warrior S01E02 There's No China in the Bible 1080p CZ Dabing",
         "prepared_at": "2026-12-09T09:33:08.895389+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33199219:https://sdilej.cz/33199219/bojovnik-s01e02-cz-dabing.mkv",
+        "at": "2026-12-09T09:33:19.200086+00:00",
+        "retry_after": "2026-12-09T15:33:19.200086+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:33:19.200125+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1494297,7 +1494302,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:33:08.895411+00:00",
+  "updated_at": "2026-12-09T09:33:19.200131+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1496287,6 +1496292,10 @@
         {
           "identity": "678:1:1",
           "at": "2026-12-09T09:32:07.804427+00:00"
+        },
+        {
+          "identity": "678:1:2",
+          "at": "2026-12-09T09:33:19.200086+00:00"
         }
       ]
     }
