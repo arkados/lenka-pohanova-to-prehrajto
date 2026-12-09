@@ -1530112,12 +1530112,6 @@
     },
     "1376:2:1": {
       "episode_key": "ray donovan:s2:e1",
-      "claim": {
-        "worker_id": "9746e0dae1904d72b6b2e11e8c6b4fd4-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:15:18.342383+00:00",
-        "lease_expires_at": "2026-12-10T05:15:18.342392+00:00"
-      },
       "source": {
         "source_id": "29850018",
         "source_url": "https://sdilej.cz/29850018/ray-donovan-s02e01-1080p-cz-dabing.mkv",
@@ -1530141,7 +1530135,18 @@
         },
         "display_name": "Ray Donovan S02E01 Yo Soy Capítan 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:15:26.630515+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29850018:https://sdilej.cz/29850018/ray-donovan-s02e01-1080p-cz-dabing.mkv",
+        "at": "2026-12-09T23:15:34.604021+00:00",
+        "retry_after": "2026-12-10T05:15:34.604021+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:15:34.604053+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1530149,7 +1530154,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:15:26.630538+00:00",
+  "updated_at": "2026-12-09T23:15:34.604058+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1532260,6 +1532265,14 @@
         }
       ],
       "retry_after": "2026-12-09T23:20:04.953498+00:00"
+    },
+    "1376": {
+      "recent_failures": [
+        {
+          "identity": "1376:2:1",
+          "at": "2026-12-09T23:15:34.604021+00:00"
+        }
+      ]
     }
   }
 }
