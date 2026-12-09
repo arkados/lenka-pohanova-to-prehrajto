@@ -1530572,12 +1530572,6 @@
     },
     "1681:25:3": {
       "episode_key": "letecké katastrofy:s25:e3",
-      "claim": {
-        "worker_id": "2f9626996b8e4b42a7a1d3b13738efa8-worker-0",
-        "run_id": "48401764397",
-        "claimed_at": "2026-12-09T23:30:22.861078+00:00",
-        "lease_expires_at": "2026-12-10T05:30:22.861087+00:00"
-      },
       "source": {
         "source_id": "31832976",
         "source_url": "https://sdilej.cz/31832976/mayday-s25e03-power-struggle-cz-1080p-.mkv",
@@ -1530601,7 +1530595,18 @@
         },
         "display_name": "Mayday S25E03 Power Struggle 1080p CZ Dabing",
         "prepared_at": "2026-12-09T23:30:37.614282+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31832976:https://sdilej.cz/31832976/mayday-s25e03-power-struggle-cz-1080p-.mkv",
+        "at": "2026-12-09T23:30:53.191185+00:00",
+        "retry_after": "2026-12-10T05:30:53.191185+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T23:30:53.191253+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1530609,7 +1530614,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T23:30:45.935508+00:00",
+  "updated_at": "2026-12-09T23:30:53.191287+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1532707,16 +1532712,8 @@
     "1681": {
       "recent_failures": [
         {
-          "identity": "1681:23:7",
-          "at": "2026-12-09T23:08:21.313254+00:00"
-        },
-        {
-          "identity": "1681:23:8",
-          "at": "2026-12-09T23:09:31.508489+00:00"
-        },
-        {
-          "identity": "1681:23:9",
-          "at": "2026-12-09T23:10:04.953498+00:00"
+          "identity": "1681:25:3",
+          "at": "2026-12-09T23:30:53.191185+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:20:04.953498+00:00"
