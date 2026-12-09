@@ -1476378,12 +1476378,6 @@
     },
     "1058:6:13": {
       "episode_key": "24 hodin:s6:e13",
-      "claim": {
-        "worker_id": "1ad830752db94593b1d7aac5c18cdded-worker-0",
-        "run_id": "48217920695",
-        "claimed_at": "2026-12-09T03:47:38.020059+00:00",
-        "lease_expires_at": "2026-12-09T09:47:38.020067+00:00"
-      },
       "source": {
         "source_id": "8209815",
         "source_url": "https://sdilej.cz/8209815/24-hodin-s06e13-czdab.avi",
@@ -1476408,22 +1476402,29 @@
         "display_name": "24 S06E13 Day 6: 6:00 P.M.-7:00 P.M. SD CZ Dabing",
         "prepared_at": "2026-12-09T03:47:49.527646+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31901491",
-        "size_bytes": 376862720
-      },
-      "transfer_receipt": {
-        "target_video_id": "31901491",
-        "size_bytes": 376862720,
-        "source_bytes_read": 376862720,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31901491",
         "source_bytes_read": 376862720,
         "elapsed_seconds": 21.79,
         "finished_at": "2026-12-09T03:48:46.898459+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31901491",
+          "size_bytes": 376862720,
+          "source_bytes_read": 376862720,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "8209815",
+        "source_url": "https://sdilej.cz/8209815/24-hodin-s06e13-czdab.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31901491",
+        "display_name": "24 S06E13 Day 6: 6:00 P.M.-7:00 P.M. SD CZ Dabing",
+        "uploaded_at": "2026-12-09T03:48:53.763716+00:00"
       }
     }
   },
@@ -1476432,7 +1476433,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T03:48:46.898482+00:00",
+  "updated_at": "2026-12-09T03:48:53.763723+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
