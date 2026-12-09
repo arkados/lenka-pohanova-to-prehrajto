@@ -1516790,12 +1516790,6 @@
     },
     "248:3:21": {
       "episode_key": "ztraceni:s3:e21",
-      "claim": {
-        "worker_id": "84220111c76b435885d76b0336c99ad4-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T17:00:44.038981+00:00",
-        "lease_expires_at": "2026-12-09T23:00:44.038996+00:00"
-      },
       "source": {
         "source_id": "32125561",
         "source_url": "https://sdilej.cz/32125561/ztraceni-s03e21-cz-dabing-1080p-lost.mkv",
@@ -1516819,7 +1516813,18 @@
         },
         "display_name": "Lost S03E21 Greatest Hits 1080p CZ Dabing",
         "prepared_at": "2026-12-09T17:01:00.443947+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125561:https://sdilej.cz/32125561/ztraceni-s03e21-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T17:01:10.627379+00:00",
+        "retry_after": "2026-12-09T23:01:10.627379+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T17:01:10.627422+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1516827,7 +1516832,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T17:01:00.443970+00:00",
+  "updated_at": "2026-12-09T17:01:10.627427+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1518849,16 +1518854,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:3:18",
-          "at": "2026-12-09T16:46:28.085331+00:00"
-        },
-        {
-          "identity": "248:3:19",
-          "at": "2026-12-09T16:46:58.780606+00:00"
-        },
-        {
-          "identity": "248:3:20",
-          "at": "2026-12-09T16:47:33.394215+00:00"
+          "identity": "248:3:21",
+          "at": "2026-12-09T17:01:10.627379+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:57:33.394215+00:00"
