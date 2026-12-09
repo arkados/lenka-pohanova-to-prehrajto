@@ -1469398,12 +1469398,6 @@
     },
     "1440:6:9": {
       "episode_key": "cobra kai:s6:e9",
-      "claim": {
-        "worker_id": "34d8c418a78c4805895e37e04cde7217-worker-0",
-        "run_id": "48187392840",
-        "claimed_at": "2026-12-09T00:37:02.835596+00:00",
-        "lease_expires_at": "2026-12-09T06:37:02.835601+00:00"
-      },
       "source": {
         "source_id": "34625962",
         "source_url": "https://sdilej.cz/34625962/cobra-kai-s06e09-cz-dabing-2160p-uhd.mkv",
@@ -1469427,7 +1469421,18 @@
         },
         "display_name": "Cobra Kai S06E09 Blood In Blood Out 4K CZ Dabing",
         "prepared_at": "2026-12-09T00:37:09.630039+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34625962:https://sdilej.cz/34625962/cobra-kai-s06e09-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-09T00:37:17.379774+00:00",
+        "retry_after": "2026-12-09T06:37:17.379774+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T00:37:17.379816+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1469435,7 +1469440,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T00:37:09.630054+00:00",
+  "updated_at": "2026-12-09T00:37:17.379821+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1471385,12 +1471390,8 @@
     "1440": {
       "recent_failures": [
         {
-          "identity": "1440:3:3",
-          "at": "2026-12-08T23:11:07.510804+00:00"
-        },
-        {
-          "identity": "1440:3:5",
-          "at": "2026-12-08T23:12:29.647422+00:00"
+          "identity": "1440:6:9",
+          "at": "2026-12-09T00:37:17.379774+00:00"
         }
       ]
     }
