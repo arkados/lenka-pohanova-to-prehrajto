@@ -1500105,12 +1500105,6 @@
     },
     "263:3:6": {
       "episode_key": "červený trpaslík:s3:e6",
-      "claim": {
-        "worker_id": "92941da5ae6e4d23868df3836d4650d1-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T11:42:30.121573+00:00",
-        "lease_expires_at": "2026-12-09T17:42:30.121582+00:00"
-      },
       "source": {
         "source_id": "34894235",
         "source_url": "https://sdilej.cz/34894235/cerveny-trpaslik-s03e06-018-1989-fhd-posledni-den-s-.mp4",
@@ -1500134,7 +1500128,18 @@
         },
         "display_name": "Red Dwarf S03E06 The Last Day 1080p CZ Dabing",
         "prepared_at": "2026-12-09T11:42:44.369844+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34894235:https://sdilej.cz/34894235/cerveny-trpaslik-s03e06-018-1989-fhd-posledni-den-s-.mp4",
+        "at": "2026-12-09T11:42:57.008960+00:00",
+        "retry_after": "2026-12-09T17:42:57.008960+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T11:42:57.009000+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1500142,7 +1500147,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T11:42:50.419538+00:00",
+  "updated_at": "2026-12-09T11:42:57.009005+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1502127,6 +1502132,14 @@
         }
       ],
       "retry_after": "2026-12-09T10:11:37.635710+00:00"
+    },
+    "263": {
+      "recent_failures": [
+        {
+          "identity": "263:3:6",
+          "at": "2026-12-09T11:42:57.008960+00:00"
+        }
+      ]
     }
   }
 }
