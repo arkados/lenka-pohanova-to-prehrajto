@@ -1512936,12 +1512936,6 @@
     },
     "248:2:21": {
       "episode_key": "ztraceni:s2:e21",
-      "claim": {
-        "worker_id": "4baa79713b6a4097b1f744c012c6e85d-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T15:34:23.880702+00:00",
-        "lease_expires_at": "2026-12-09T21:34:23.880710+00:00"
-      },
       "source": {
         "source_id": "32125514",
         "source_url": "https://sdilej.cz/32125514/ztraceni-s02e21-cz-dabing-1080p-lost.mkv",
@@ -1512965,7 +1512959,18 @@
         },
         "display_name": "Lost S02E21 ? 1080p CZ Dabing",
         "prepared_at": "2026-12-09T15:34:39.989580+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125514:https://sdilej.cz/32125514/ztraceni-s02e21-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T15:35:01.672276+00:00",
+        "retry_after": "2026-12-09T21:35:01.672276+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T15:35:01.672336+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "248:2:20": {
       "episode_key": "ztraceni:s2:e20",
@@ -1513006,7 +1513011,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T15:34:47.739067+00:00",
+  "updated_at": "2026-12-09T15:35:01.672341+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1515026,9 +1515031,13 @@
         {
           "identity": "248:2:19",
           "at": "2026-12-09T15:34:16.835530+00:00"
+        },
+        {
+          "identity": "248:2:21",
+          "at": "2026-12-09T15:35:01.672276+00:00"
         }
       ],
-      "retry_after": "2026-12-09T15:32:05.186273+00:00"
+      "retry_after": "2026-12-09T15:45:01.672276+00:00"
     },
     "101": {
       "recent_failures": [
