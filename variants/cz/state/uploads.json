@@ -1492909,12 +1492909,6 @@
     },
     "1219:1:4": {
       "episode_key": "black books:s1:e4",
-      "claim": {
-        "worker_id": "0b4a7bf6593f49f9984c506064453401-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:11:40.008407+00:00",
-        "lease_expires_at": "2026-12-09T15:11:40.008414+00:00"
-      },
       "source": {
         "source_id": "33036334",
         "source_url": "https://sdilej.cz/33036334/black-books-s01e04-cz-dabing.mp4",
@@ -1492938,7 +1492932,18 @@
         },
         "display_name": "Black Books S01E04 The Blackout 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:11:49.695840+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036334:https://sdilej.cz/33036334/black-books-s01e04-cz-dabing.mp4",
+        "at": "2026-12-09T09:11:59.343101+00:00",
+        "retry_after": "2026-12-09T15:11:59.343101+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:11:59.343381+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1492946,7 +1492951,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:11:49.695857+00:00",
+  "updated_at": "2026-12-09T09:11:59.343393+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1494917,19 +1494922,19 @@
     "1219": {
       "recent_failures": [
         {
-          "identity": "1219:1:1",
-          "at": "2026-12-09T09:10:28.682558+00:00"
-        },
-        {
           "identity": "1219:1:2",
           "at": "2026-12-09T09:11:07.073146+00:00"
         },
         {
           "identity": "1219:1:3",
           "at": "2026-12-09T09:11:32.608744+00:00"
+        },
+        {
+          "identity": "1219:1:4",
+          "at": "2026-12-09T09:11:59.343101+00:00"
         }
       ],
-      "retry_after": "2026-12-09T09:21:32.608744+00:00"
+      "retry_after": "2026-12-09T09:21:59.343101+00:00"
     }
   }
 }
