@@ -1503774,12 +1503774,6 @@
     },
     "1060:1:10": {
       "episode_key": "babylon 5:s1:e10",
-      "claim": {
-        "worker_id": "d112a22157714a69a541114a1b459848-worker-0",
-        "run_id": "48277832104",
-        "claimed_at": "2026-12-09T12:51:37.055173+00:00",
-        "lease_expires_at": "2026-12-09T18:51:37.055182+00:00"
-      },
       "source": {
         "source_id": "34323601",
         "source_url": "https://sdilej.cz/34323601/babylon-5-s01e10-cz-dabing.mkv",
@@ -1503803,7 +1503797,18 @@
         },
         "display_name": "Babylon 5 S01E10 Believers 1080p CZ Dabing",
         "prepared_at": "2026-12-09T12:51:50.638436+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34323601:https://sdilej.cz/34323601/babylon-5-s01e10-cz-dabing.mkv",
+        "at": "2026-12-09T12:52:24.814185+00:00",
+        "retry_after": "2026-12-09T18:52:24.814185+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T12:52:24.814238+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1060:1:8": {
       "episode_key": "babylon 5:s1:e8",
@@ -1503844,7 +1503849,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T12:52:17.540706+00:00",
+  "updated_at": "2026-12-09T12:52:24.814243+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1505849,16 +1505854,8 @@
     "1060": {
       "recent_failures": [
         {
-          "identity": "1060:1:1",
-          "at": "2026-12-09T12:36:57.111747+00:00"
-        },
-        {
-          "identity": "1060:1:3",
-          "at": "2026-12-09T12:38:03.045660+00:00"
-        },
-        {
-          "identity": "1060:1:7",
-          "at": "2026-12-09T12:40:35.051918+00:00"
+          "identity": "1060:1:10",
+          "at": "2026-12-09T12:52:24.814185+00:00"
         }
       ],
       "retry_after": "2026-12-09T12:50:35.051918+00:00"
