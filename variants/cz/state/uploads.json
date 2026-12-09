@@ -1506805,12 +1506805,6 @@
     },
     "248:1:15": {
       "episode_key": "ztraceni:s1:e15",
-      "claim": {
-        "worker_id": "f5db14f8963345ce9dede8fe75990f05-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T13:52:52.259190+00:00",
-        "lease_expires_at": "2026-12-09T19:52:52.259200+00:00"
-      },
       "source": {
         "source_id": "32125430",
         "source_url": "https://sdilej.cz/32125430/ztraceni-s01e15-cz-dabing-1080p-lost.mkv",
@@ -1506834,7 +1506828,18 @@
         },
         "display_name": "Lost S01E15 Homecoming 1080p CZ Dabing",
         "prepared_at": "2026-12-09T13:53:01.827690+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125430:https://sdilej.cz/32125430/ztraceni-s01e15-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T13:53:09.291954+00:00",
+        "retry_after": "2026-12-09T19:53:09.291954+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T13:53:09.292020+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1506842,7 +1506847,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T13:53:01.827709+00:00",
+  "updated_at": "2026-12-09T13:53:09.292025+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1508872,19 +1508877,19 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:12",
-          "at": "2026-12-09T13:51:42.665122+00:00"
-        },
-        {
           "identity": "248:1:13",
           "at": "2026-12-09T13:52:06.122171+00:00"
         },
         {
           "identity": "248:1:14",
           "at": "2026-12-09T13:52:43.938876+00:00"
+        },
+        {
+          "identity": "248:1:15",
+          "at": "2026-12-09T13:53:09.291954+00:00"
         }
       ],
-      "retry_after": "2026-12-09T14:02:43.938876+00:00"
+      "retry_after": "2026-12-09T14:03:09.291954+00:00"
     }
   }
 }
