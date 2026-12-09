@@ -1510013,12 +1510013,6 @@
     },
     "1353:2:7": {
       "episode_key": "barry:s2:e7",
-      "claim": {
-        "worker_id": "73a12bc1fe2d4d4cb2b36134d361a3ba-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:47:24.587502+00:00",
-        "lease_expires_at": "2026-12-09T20:47:24.587512+00:00"
-      },
       "source": {
         "source_id": "33943755",
         "source_url": "https://sdilej.cz/33943755/barry-s02e07-cz-dabing-1080p-full-hd.mkv",
@@ -1510042,7 +1510036,18 @@
         },
         "display_name": "Barry S02E07 The Audition 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:47:41.006841+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33943755:https://sdilej.cz/33943755/barry-s02e07-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-09T14:47:55.211339+00:00",
+        "retry_after": "2026-12-09T20:47:55.211339+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:47:55.211404+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1510050,7 +1510055,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:47:48.252732+00:00",
+  "updated_at": "2026-12-09T14:47:55.211411+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1512129,8 +1512134,13 @@
         {
           "identity": "1353:2:5",
           "at": "2026-12-09T14:46:59.856505+00:00"
+        },
+        {
+          "identity": "1353:2:7",
+          "at": "2026-12-09T14:47:55.211339+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-09T14:57:55.211339+00:00"
     }
   }
 }
