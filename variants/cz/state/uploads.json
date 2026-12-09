@@ -1494438,12 +1494438,6 @@
     },
     "6952:1:1": {
       "episode_key": "john adams:s1:e1",
-      "claim": {
-        "worker_id": "5cb238dcb97f4b438e6a44c050a2c29b-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:34:48.528743+00:00",
-        "lease_expires_at": "2026-12-09T15:34:48.528749+00:00"
-      },
       "source": {
         "source_id": "25180917",
         "source_url": "https://sdilej.cz/25180917/john-adams-s01e01-pridej-se-nebo-zemri.mkv",
@@ -1494468,22 +1494462,29 @@
         "display_name": "John Adams S01E01 Join or Die 1080p CZ Dabing",
         "prepared_at": "2026-12-09T09:35:04.110681+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31910620",
-        "size_bytes": 2982729663
-      },
-      "transfer_receipt": {
-        "target_video_id": "31910620",
-        "size_bytes": 2982729663,
-        "source_bytes_read": 2982729663,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31910620",
         "source_bytes_read": 2982729663,
         "elapsed_seconds": 279.102,
         "finished_at": "2026-12-09T09:40:16.884675+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31910620",
+          "size_bytes": 2982729663,
+          "source_bytes_read": 2982729663,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25180917",
+        "source_url": "https://sdilej.cz/25180917/john-adams-s01e01-pridej-se-nebo-zemri.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31910620",
+        "display_name": "John Adams S01E01 Join or Die 1080p CZ Dabing",
+        "uploaded_at": "2026-12-09T09:40:24.969921+00:00"
       }
     },
     "1219:2:4": {
@@ -1494718,7 +1494719,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:40:16.884693+00:00",
+  "updated_at": "2026-12-09T09:40:24.969937+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
