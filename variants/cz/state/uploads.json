@@ -1510438,12 +1510438,6 @@
     },
     "248:2:6": {
       "episode_key": "ztraceni:s2:e6",
-      "claim": {
-        "worker_id": "bd786af4c61f4bf3a61470156f5a7b03-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:55:07.109776+00:00",
-        "lease_expires_at": "2026-12-09T20:55:07.109789+00:00"
-      },
       "source": {
         "source_id": "32125470",
         "source_url": "https://sdilej.cz/32125470/ztraceni-s02e06-cz-dabing-1080p-lost.mkv",
@@ -1510467,7 +1510461,18 @@
         },
         "display_name": "Lost S02E06 Abandoned 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:55:25.487501+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125470:https://sdilej.cz/32125470/ztraceni-s02e06-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T14:55:54.373632+00:00",
+        "retry_after": "2026-12-09T20:55:54.373632+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:55:54.373676+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1510475,7 +1510480,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:55:46.121526+00:00",
+  "updated_at": "2026-12-09T14:55:54.373682+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1512491,6 +1512496,10 @@
         {
           "identity": "248:2:5",
           "at": "2026-12-09T14:54:56.106483+00:00"
+        },
+        {
+          "identity": "248:2:6",
+          "at": "2026-12-09T14:55:54.373632+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:52:51.086639+00:00"
