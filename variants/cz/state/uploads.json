@@ -1509389,12 +1509389,6 @@
     },
     "1060:4:22": {
       "episode_key": "babylon 5:s4:e22",
-      "claim": {
-        "worker_id": "3b5300a556c14de1b80700f033163424-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:39:24.807642+00:00",
-        "lease_expires_at": "2026-12-09T20:39:24.807649+00:00"
-      },
       "source": {
         "source_id": "34330206",
         "source_url": "https://sdilej.cz/34330206/babylon-5-s04e22-cz-dabing.mkv",
@@ -1509418,7 +1509412,18 @@
         },
         "display_name": "Babylon 5 S04E22 The Deconstruction of Falling Stars 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:39:44.324103+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34330206:https://sdilej.cz/34330206/babylon-5-s04e22-cz-dabing.mkv",
+        "at": "2026-12-09T14:39:59.610572+00:00",
+        "retry_after": "2026-12-09T20:39:59.610572+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:39:59.610644+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1509426,7 +1509431,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:39:51.233198+00:00",
+  "updated_at": "2026-12-09T14:39:59.610649+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1511431,19 +1511436,19 @@
     "1060": {
       "recent_failures": [
         {
-          "identity": "1060:4:15",
-          "at": "2026-12-09T14:36:13.640160+00:00"
-        },
-        {
           "identity": "1060:4:16",
           "at": "2026-12-09T14:36:49.105962+00:00"
         },
         {
           "identity": "1060:4:18",
           "at": "2026-12-09T14:39:09.697139+00:00"
+        },
+        {
+          "identity": "1060:4:22",
+          "at": "2026-12-09T14:39:59.610572+00:00"
         }
       ],
-      "retry_after": "2026-12-09T14:49:09.697139+00:00"
+      "retry_after": "2026-12-09T14:49:59.610572+00:00"
     },
     "248": {
       "recent_failures": [
