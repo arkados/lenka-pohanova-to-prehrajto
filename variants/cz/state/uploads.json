@@ -1509455,12 +1509455,6 @@
     },
     "248:2:1": {
       "episode_key": "ztraceni:s2:e1",
-      "claim": {
-        "worker_id": "ddad637cf8754f7a9c30694918809181-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T14:40:38.891765+00:00",
-        "lease_expires_at": "2026-12-09T20:40:38.891776+00:00"
-      },
       "source": {
         "source_id": "32125458",
         "source_url": "https://sdilej.cz/32125458/ztraceni-s02e01-cz-dabing-1080p-lost.mkv",
@@ -1509484,7 +1509478,18 @@
         },
         "display_name": "Lost S02E01 Man of Science, Man of Faith 1080p CZ Dabing",
         "prepared_at": "2026-12-09T14:40:53.206756+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125458:https://sdilej.cz/32125458/ztraceni-s02e01-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T14:41:08.879859+00:00",
+        "retry_after": "2026-12-09T20:41:08.879859+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T14:41:08.879907+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1509492,7 +1509497,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T14:40:59.806464+00:00",
+  "updated_at": "2026-12-09T14:41:08.879912+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1511514,16 +1511519,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:1:20",
-          "at": "2026-12-09T14:26:49.511131+00:00"
-        },
-        {
-          "identity": "248:1:22",
-          "at": "2026-12-09T14:27:39.302882+00:00"
-        },
-        {
-          "identity": "248:1:23",
-          "at": "2026-12-09T14:28:21.557924+00:00"
+          "identity": "248:2:1",
+          "at": "2026-12-09T14:41:08.879859+00:00"
         }
       ],
       "retry_after": "2026-12-09T14:38:21.557924+00:00"
