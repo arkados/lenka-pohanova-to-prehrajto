@@ -1515539,12 +1515539,6 @@
     },
     "248:3:13": {
       "episode_key": "ztraceni:s3:e13",
-      "claim": {
-        "worker_id": "30478a4b8981442789f6bb333fac6839-worker-0",
-        "run_id": "48314751141",
-        "claimed_at": "2026-12-09T16:29:53.099091+00:00",
-        "lease_expires_at": "2026-12-09T22:29:53.099100+00:00"
-      },
       "source": {
         "source_id": "32125547",
         "source_url": "https://sdilej.cz/32125547/ztraceni-s03e13-cz-dabing-1080p-lost.mkv",
@@ -1515568,7 +1515562,18 @@
         },
         "display_name": "Lost S03E13 The Man from Tallahassee 1080p CZ Dabing",
         "prepared_at": "2026-12-09T16:29:59.946036+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32125547:https://sdilej.cz/32125547/ztraceni-s03e13-cz-dabing-1080p-lost.mkv",
+        "at": "2026-12-09T16:30:15.325482+00:00",
+        "retry_after": "2026-12-09T22:30:15.325482+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T16:30:15.325531+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1515576,7 +1515581,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T16:30:08.534181+00:00",
+  "updated_at": "2026-12-09T16:30:15.325536+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1517598,16 +1517603,8 @@
     "248": {
       "recent_failures": [
         {
-          "identity": "248:3:10",
-          "at": "2026-12-09T16:18:54.082090+00:00"
-        },
-        {
-          "identity": "248:3:11",
-          "at": "2026-12-09T16:19:04.481503+00:00"
-        },
-        {
-          "identity": "248:3:12",
-          "at": "2026-12-09T16:19:35.366843+00:00"
+          "identity": "248:3:13",
+          "at": "2026-12-09T16:30:15.325482+00:00"
         }
       ],
       "retry_after": "2026-12-09T16:29:35.366843+00:00"
