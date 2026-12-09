@@ -1495264,12 +1495264,6 @@
     },
     "1219:3:5": {
       "episode_key": "black books:s3:e5",
-      "claim": {
-        "worker_id": "0b93110250d544dcaee00c397c808b92-worker-0",
-        "run_id": "48238061484",
-        "claimed_at": "2026-12-09T09:50:04.314929+00:00",
-        "lease_expires_at": "2026-12-09T15:50:04.314937+00:00"
-      },
       "source": {
         "source_id": "33036384",
         "source_url": "https://sdilej.cz/33036384/black-books-s03e05-cz-dabing.mp4",
@@ -1495293,7 +1495287,18 @@
         },
         "display_name": "Black Books S03E05 Travel Writer 720p CZ Dabing",
         "prepared_at": "2026-12-09T09:50:21.472125+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33036384:https://sdilej.cz/33036384/black-books-s03e05-cz-dabing.mp4",
+        "at": "2026-12-09T09:50:36.012146+00:00",
+        "retry_after": "2026-12-09T15:50:36.012146+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-09T09:50:36.012231+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1792:1:5": {
       "episode_key": "spiderman:s1:e5",
@@ -1495334,7 +1495339,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-09T09:50:28.361450+00:00",
+  "updated_at": "2026-12-09T09:50:36.012241+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1497313,19 +1497318,19 @@
     "1219": {
       "recent_failures": [
         {
-          "identity": "1219:3:2",
-          "at": "2026-12-09T09:49:17.168474+00:00"
-        },
-        {
           "identity": "1219:3:3",
           "at": "2026-12-09T09:49:47.316858+00:00"
         },
         {
           "identity": "1219:3:4",
           "at": "2026-12-09T09:49:53.894501+00:00"
+        },
+        {
+          "identity": "1219:3:5",
+          "at": "2026-12-09T09:50:36.012146+00:00"
         }
       ],
-      "retry_after": "2026-12-09T09:59:53.894501+00:00"
+      "retry_after": "2026-12-09T10:00:36.012146+00:00"
     },
     "678": {
       "recent_failures": [
