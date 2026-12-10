@@ -1579940,12 +1579940,6 @@
     },
     "1840:2:1": {
       "episode_key": "na doživotí:s2:e1",
-      "claim": {
-        "worker_id": "3a0022cb8a9e42ec928f254971b18269-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T23:47:17.167152+00:00",
-        "lease_expires_at": "2026-12-11T05:47:17.167167+00:00"
-      },
       "source": {
         "source_id": "34962108",
         "source_url": "https://sdilej.cz/34962108/na-dozivoti-life-s02e01-cz-dabing.avi",
@@ -1579969,7 +1579963,18 @@
         },
         "display_name": "Life S02E01 Find Your Happy Place SD CZ Dabing",
         "prepared_at": "2026-12-10T23:47:26.814396+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34962108:https://sdilej.cz/34962108/na-dozivoti-life-s02e01-cz-dabing.avi",
+        "at": "2026-12-10T23:47:36.872930+00:00",
+        "retry_after": "2026-12-11T05:47:36.872930+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T23:47:36.873020+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1579977,7 +1579982,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T23:47:26.814425+00:00",
+  "updated_at": "2026-12-10T23:47:36.873027+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1582166,8 +1582171,13 @@
         {
           "identity": "1840:1:9",
           "at": "2026-12-10T23:47:09.459779+00:00"
+        },
+        {
+          "identity": "1840:2:1",
+          "at": "2026-12-10T23:47:36.872930+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-10T23:57:36.872930+00:00"
     }
   }
 }
