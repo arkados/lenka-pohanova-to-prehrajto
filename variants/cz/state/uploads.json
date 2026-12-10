@@ -1571903,12 +1571903,6 @@
     },
     "1333:1:8": {
       "episode_key": "království zkažených:s1:e8",
-      "claim": {
-        "worker_id": "229938cec8e14f36b0d17e2b8b0f0959-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T19:39:04.228301+00:00",
-        "lease_expires_at": "2026-12-11T01:39:04.228310+00:00"
-      },
       "source": {
         "source_id": "32871710",
         "source_url": "https://sdilej.cz/32871710/animal-kingdom-s01e08-cz-dabing.mp4",
@@ -1571932,7 +1571926,18 @@
         },
         "display_name": "Animal Kingdom S01E08 Man In 1080p CZ Dabing",
         "prepared_at": "2026-12-10T19:39:11.209472+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871710:https://sdilej.cz/32871710/animal-kingdom-s01e08-cz-dabing.mp4",
+        "at": "2026-12-10T19:39:25.357902+00:00",
+        "retry_after": "2026-12-11T01:39:25.357902+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T19:39:25.357942+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1571940,7 +1571945,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T19:39:11.209488+00:00",
+  "updated_at": "2026-12-10T19:39:25.357947+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1574098,12 +1574103,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:1:4",
-          "at": "2026-12-10T19:30:49.492973+00:00"
-        },
-        {
-          "identity": "1333:1:5",
-          "at": "2026-12-10T19:31:12.915785+00:00"
+          "identity": "1333:1:8",
+          "at": "2026-12-10T19:39:25.357902+00:00"
         }
       ]
     }
