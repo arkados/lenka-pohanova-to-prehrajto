@@ -1537366,12 +1537366,6 @@
     },
     "1182:3:14": {
       "episode_key": "veronica mars:s3:e14",
-      "claim": {
-        "worker_id": "6a3f01b59ad146c7af4fbb2087187994-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T03:43:21.720229+00:00",
-        "lease_expires_at": "2026-12-10T09:43:21.720246+00:00"
-      },
       "source": {
         "source_id": "31035043",
         "source_url": "https://sdilej.cz/31035043/veronica-mars-s03e14-vzkaz-ze-zahrobi.mkv",
@@ -1537395,7 +1537389,18 @@
         },
         "display_name": "Veronica Mars S03E14 Mars, Bars 1080p CZ Dabing",
         "prepared_at": "2026-12-10T03:43:28.900749+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31035043:https://sdilej.cz/31035043/veronica-mars-s03e14-vzkaz-ze-zahrobi.mkv",
+        "at": "2026-12-10T03:43:37.439510+00:00",
+        "retry_after": "2026-12-10T09:43:37.439510+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T03:43:37.439579+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1537403,7 +1537408,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T03:43:28.900767+00:00",
+  "updated_at": "2026-12-10T03:43:37.439585+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1539517,8 +1539522,13 @@
         {
           "identity": "1182:3:12",
           "at": "2026-12-10T03:40:02.618263+00:00"
+        },
+        {
+          "identity": "1182:3:14",
+          "at": "2026-12-10T03:43:37.439510+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-10T03:53:37.439510+00:00"
     }
   }
 }
