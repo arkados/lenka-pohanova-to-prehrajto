@@ -1572727,12 +1572727,6 @@
     },
     "1333:2:13": {
       "episode_key": "království zkažených:s2:e13",
-      "claim": {
-        "worker_id": "f8a7add8b729404fa9945a2a5f29ef98-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T20:17:12.089144+00:00",
-        "lease_expires_at": "2026-12-11T02:17:12.089149+00:00"
-      },
       "source": {
         "source_id": "32871889",
         "source_url": "https://sdilej.cz/32871889/animal-kingdom-s02e13-cz-dabing.mp4",
@@ -1572756,7 +1572750,18 @@
         },
         "display_name": "Animal Kingdom S02E13 Betrayal 1080p CZ Dabing",
         "prepared_at": "2026-12-10T20:17:29.024831+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871889:https://sdilej.cz/32871889/animal-kingdom-s02e13-cz-dabing.mp4",
+        "at": "2026-12-10T20:17:42.731207+00:00",
+        "retry_after": "2026-12-11T02:17:42.731207+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T20:17:42.731309+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1333:3:1": {
       "episode_key": "království zkažených:s3:e1",
@@ -1572797,7 +1572802,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T20:17:36.323367+00:00",
+  "updated_at": "2026-12-10T20:17:42.731317+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1574945,8 +1574950,13 @@
         {
           "identity": "1333:2:12",
           "at": "2026-12-10T20:17:04.867636+00:00"
+        },
+        {
+          "identity": "1333:2:13",
+          "at": "2026-12-10T20:17:42.731207+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-10T20:27:42.731207+00:00"
     }
   }
 }
