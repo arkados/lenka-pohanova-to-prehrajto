@@ -1572527,12 +1572527,6 @@
     },
     "1333:2:10": {
       "episode_key": "království zkažených:s2:e10",
-      "claim": {
-        "worker_id": "60d21a61c0054ce09af7e99e79531ca4-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T20:08:44.221937+00:00",
-        "lease_expires_at": "2026-12-11T02:08:44.221947+00:00"
-      },
       "source": {
         "source_id": "32871872",
         "source_url": "https://sdilej.cz/32871872/animal-kingdom-s02e10-cz-dabing.mp4",
@@ -1572556,7 +1572550,18 @@
         },
         "display_name": "Animal Kingdom S02E10 Treasure 1080p CZ Dabing",
         "prepared_at": "2026-12-10T20:08:50.998155+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871872:https://sdilej.cz/32871872/animal-kingdom-s02e10-cz-dabing.mp4",
+        "at": "2026-12-10T20:08:59.682644+00:00",
+        "retry_after": "2026-12-11T02:08:59.682644+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T20:08:59.682688+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1572564,7 +1572569,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T20:08:50.998172+00:00",
+  "updated_at": "2026-12-10T20:08:59.682693+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1574710,12 +1574715,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:2:3",
-          "at": "2026-12-10T19:54:08.537914+00:00"
-        },
-        {
-          "identity": "1333:2:4",
-          "at": "2026-12-10T19:54:37.790020+00:00"
+          "identity": "1333:2:10",
+          "at": "2026-12-10T20:08:59.682644+00:00"
         }
       ]
     }
