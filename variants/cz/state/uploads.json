@@ -1534116,12 +1534116,6 @@
     },
     "1376:7:2": {
       "episode_key": "ray donovan:s7:e2",
-      "claim": {
-        "worker_id": "2f54787985504987b1857bf2c4978062-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T01:22:51.941773+00:00",
-        "lease_expires_at": "2026-12-10T07:22:51.941787+00:00"
-      },
       "source": {
         "source_id": "32911425",
         "source_url": "https://sdilej.cz/32911425/ray-donovan-s07e02-cz-dabing.mkv",
@@ -1534145,7 +1534139,18 @@
         },
         "display_name": "Ray Donovan S07E02 A Good Man Is Hard to Find 1080p CZ Dabing",
         "prepared_at": "2026-12-10T01:22:59.299866+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32911425:https://sdilej.cz/32911425/ray-donovan-s07e02-cz-dabing.mkv",
+        "at": "2026-12-10T01:23:09.726581+00:00",
+        "retry_after": "2026-12-10T07:23:09.726581+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T01:23:09.726671+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1534153,7 +1534158,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T01:22:59.299891+00:00",
+  "updated_at": "2026-12-10T01:23:09.726678+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1536244,12 +1536249,8 @@
     "1376": {
       "recent_failures": [
         {
-          "identity": "1376:6:10",
-          "at": "2026-12-10T01:10:20.996553+00:00"
-        },
-        {
-          "identity": "1376:7:1",
-          "at": "2026-12-10T01:12:54.575851+00:00"
+          "identity": "1376:7:2",
+          "at": "2026-12-10T01:23:09.726581+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:59:55.829314+00:00"
