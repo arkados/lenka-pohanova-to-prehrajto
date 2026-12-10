@@ -1555116,12 +1555116,6 @@
     },
     "1104:3:14": {
       "episode_key": "chuck:s3:e14",
-      "claim": {
-        "worker_id": "3778eb532a6c4252b821967cfa0c1d55-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T12:02:06.515815+00:00",
-        "lease_expires_at": "2026-12-10T18:02:06.515820+00:00"
-      },
       "source": {
         "source_id": "27733806",
         "source_url": "https://sdilej.cz/27733806/chuck-s03e14-cz.mkv",
@@ -1555146,22 +1555140,29 @@
         "display_name": "Chuck S03E14 Chuck Versus the Honeymooners 1080p CZ Dabing",
         "prepared_at": "2026-12-10T12:02:29.128641+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31939446",
-        "size_bytes": 1918017696
-      },
-      "transfer_receipt": {
-        "target_video_id": "31939446",
-        "size_bytes": 1918017696,
-        "source_bytes_read": 1918017696,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31939446",
         "source_bytes_read": 1918017696,
         "elapsed_seconds": 154.437,
         "finished_at": "2026-12-10T12:05:55.839200+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31939446",
+          "size_bytes": 1918017696,
+          "source_bytes_read": 1918017696,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27733806",
+        "source_url": "https://sdilej.cz/27733806/chuck-s03e14-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31939446",
+        "display_name": "Chuck S03E14 Chuck Versus the Honeymooners 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T12:06:12.261428+00:00"
       }
     },
     "1104:3:13": {
@@ -1555221,7 +1555222,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T12:06:04.838575+00:00",
+  "updated_at": "2026-12-10T12:06:12.261442+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
