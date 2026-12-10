@@ -1579978,12 +1579978,6 @@
     },
     "1840:2:2": {
       "episode_key": "na doživotí:s2:e2",
-      "claim": {
-        "worker_id": "583f97f1fcce48499fbb553932d1ed64-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T23:47:44.443599+00:00",
-        "lease_expires_at": "2026-12-11T05:47:44.443612+00:00"
-      },
       "source": {
         "source_id": "34962111",
         "source_url": "https://sdilej.cz/34962111/na-dozivoti-life-s02e02-cz-dabing.avi",
@@ -1580007,7 +1580001,18 @@
         },
         "display_name": "Life S02E02 Everything… All the Time SD CZ Dabing",
         "prepared_at": "2026-12-10T23:47:54.904325+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34962111:https://sdilej.cz/34962111/na-dozivoti-life-s02e02-cz-dabing.avi",
+        "at": "2026-12-10T23:48:03.295350+00:00",
+        "retry_after": "2026-12-11T05:48:03.295350+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T23:48:03.295444+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1580015,7 +1580020,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T23:47:54.904350+00:00",
+  "updated_at": "2026-12-10T23:48:03.295453+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1582198,19 +1582203,19 @@
     "1840": {
       "recent_failures": [
         {
-          "identity": "1840:1:8",
-          "at": "2026-12-10T23:46:41.694068+00:00"
-        },
-        {
           "identity": "1840:1:9",
           "at": "2026-12-10T23:47:09.459779+00:00"
         },
         {
           "identity": "1840:2:1",
           "at": "2026-12-10T23:47:36.872930+00:00"
+        },
+        {
+          "identity": "1840:2:2",
+          "at": "2026-12-10T23:48:03.295350+00:00"
         }
       ],
-      "retry_after": "2026-12-10T23:57:36.872930+00:00"
+      "retry_after": "2026-12-10T23:58:03.295350+00:00"
     }
   }
 }
