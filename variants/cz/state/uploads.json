@@ -1555438,12 +1555438,6 @@
     },
     "1104:3:19": {
       "episode_key": "chuck:s3:e19",
-      "claim": {
-        "worker_id": "832bb16eee7d4b04974d72b1d8cf1054-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T12:13:41.944750+00:00",
-        "lease_expires_at": "2026-12-10T18:13:41.944756+00:00"
-      },
       "source": {
         "source_id": "12338345",
         "source_url": "https://sdilej.cz/12338345/chuck.-03x19-chuck-a-kruh-ii.mp4",
@@ -1555468,22 +1555462,29 @@
         "display_name": "Chuck S03E19 Chuck Versus the Ring: Part 2 720p CZ Dabing",
         "prepared_at": "2026-12-10T12:13:56.951568+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31939631",
-        "size_bytes": 640394777
-      },
-      "transfer_receipt": {
-        "target_video_id": "31939631",
-        "size_bytes": 640394777,
-        "source_bytes_read": 640394777,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31939631",
         "source_bytes_read": 640394777,
         "elapsed_seconds": 62.011,
         "finished_at": "2026-12-10T12:16:11.440444+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31939631",
+          "size_bytes": 640394777,
+          "source_bytes_read": 640394777,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12338345",
+        "source_url": "https://sdilej.cz/12338345/chuck.-03x19-chuck-a-kruh-ii.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31939631",
+        "display_name": "Chuck S03E19 Chuck Versus the Ring: Part 2 720p CZ Dabing",
+        "uploaded_at": "2026-12-10T12:16:22.201710+00:00"
       }
     },
     "1104:4:1": {
@@ -1555580,7 +1555581,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T12:16:11.440464+00:00",
+  "updated_at": "2026-12-10T12:16:22.201724+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
