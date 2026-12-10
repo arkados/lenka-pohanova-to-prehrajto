@@ -1572124,12 +1572124,6 @@
     },
     "1333:2:3": {
       "episode_key": "království zkažených:s2:e3",
-      "claim": {
-        "worker_id": "dc225a9df2964499b119e8deed31fb0f-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T19:53:52.159494+00:00",
-        "lease_expires_at": "2026-12-11T01:53:52.159507+00:00"
-      },
       "source": {
         "source_id": "32871787",
         "source_url": "https://sdilej.cz/32871787/animal-kingdom-s02e03-cz-dabing.mp4",
@@ -1572153,7 +1572147,18 @@
         },
         "display_name": "Animal Kingdom S02E03 Bleed For It 1080p CZ Dabing",
         "prepared_at": "2026-12-10T19:54:00.577728+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871787:https://sdilej.cz/32871787/animal-kingdom-s02e03-cz-dabing.mp4",
+        "at": "2026-12-10T19:54:08.537914+00:00",
+        "retry_after": "2026-12-11T01:54:08.537914+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T19:54:08.537954+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1572161,7 +1572166,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T19:54:00.577753+00:00",
+  "updated_at": "2026-12-10T19:54:08.537960+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1574311,8 +1574316,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:1:8",
-          "at": "2026-12-10T19:39:25.357902+00:00"
+          "identity": "1333:2:3",
+          "at": "2026-12-10T19:54:08.537914+00:00"
         }
       ]
     }
