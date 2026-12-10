@@ -1548933,12 +1548933,6 @@
     },
     "1140:3:1": {
       "episode_key": "fauda:s3:e1",
-      "claim": {
-        "worker_id": "83b63834547641c0b02bce57c0376afd-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T08:45:21.321514+00:00",
-        "lease_expires_at": "2026-12-10T14:45:21.321528+00:00"
-      },
       "source": {
         "source_id": "25975286",
         "source_url": "https://sdilej.cz/25975286/fauda-s03e01-cz-fullhd.mkv",
@@ -1548963,22 +1548957,29 @@
         "display_name": "f'vdh S03E01 1080p CZ Dabing",
         "prepared_at": "2026-12-10T08:45:36.589495+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31935498",
-        "size_bytes": 1223272419
-      },
-      "transfer_receipt": {
-        "target_video_id": "31935498",
-        "size_bytes": 1223272419,
-        "source_bytes_read": 1223272419,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31935498",
         "source_bytes_read": 1223272419,
         "elapsed_seconds": 78.27,
         "finished_at": "2026-12-10T08:47:36.528401+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31935498",
+          "size_bytes": 1223272419,
+          "source_bytes_read": 1223272419,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25975286",
+        "source_url": "https://sdilej.cz/25975286/fauda-s03e01-cz-fullhd.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31935498",
+        "display_name": "f'vdh S03E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T08:47:50.667788+00:00"
       }
     },
     "1140:3:2": {
@@ -1549098,7 +1549099,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T08:47:43.777741+00:00",
+  "updated_at": "2026-12-10T08:47:50.667803+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
