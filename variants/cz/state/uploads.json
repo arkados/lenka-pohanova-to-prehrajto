@@ -1574315,12 +1574315,6 @@
     },
     "1333:4:2": {
       "episode_key": "království zkažených:s4:e2",
-      "claim": {
-        "worker_id": "65d912c2716c43e4804e5f7792ffd442-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T21:11:46.332122+00:00",
-        "lease_expires_at": "2026-12-11T03:11:46.332129+00:00"
-      },
       "source": {
         "source_id": "32871940",
         "source_url": "https://sdilej.cz/32871940/animal-kingdom-s04e02-cz-dabing.mkv",
@@ -1574344,7 +1574338,18 @@
         },
         "display_name": "Animal Kingdom S04E02 Angela 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:11:59.833473+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871940:https://sdilej.cz/32871940/animal-kingdom-s04e02-cz-dabing.mkv",
+        "at": "2026-12-10T21:12:08.977992+00:00",
+        "retry_after": "2026-12-11T03:12:08.977992+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T21:12:08.978038+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1574352,7 +1574357,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:11:59.833492+00:00",
+  "updated_at": "2026-12-10T21:12:08.978043+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1576494,16 +1576499,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:3:10",
-          "at": "2026-12-10T20:58:52.141317+00:00"
-        },
-        {
-          "identity": "1333:3:11",
-          "at": "2026-12-10T20:59:25.451281+00:00"
-        },
-        {
-          "identity": "1333:4:1",
-          "at": "2026-12-10T21:01:01.128684+00:00"
+          "identity": "1333:4:2",
+          "at": "2026-12-10T21:12:08.977992+00:00"
         }
       ],
       "retry_after": "2026-12-10T21:11:01.128684+00:00"
