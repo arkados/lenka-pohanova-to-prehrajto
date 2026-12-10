@@ -1552839,12 +1552839,6 @@
     },
     "1104:1:5": {
       "episode_key": "chuck:s1:e5",
-      "claim": {
-        "worker_id": "48c7b2a6ea0040fba6f25b10244411eb-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T10:23:48.207684+00:00",
-        "lease_expires_at": "2026-12-10T16:23:48.207700+00:00"
-      },
       "source": {
         "source_id": "27727825",
         "source_url": "https://sdilej.cz/27727825/chuck-s01e05-cz.mkv",
@@ -1552869,22 +1552863,29 @@
         "display_name": "Chuck S01E05 Chuck Versus the Sizzling Shrimp 1080p CZ Dabing",
         "prepared_at": "2026-12-10T10:24:02.321272+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31937543",
-        "size_bytes": 1926460112
-      },
-      "transfer_receipt": {
-        "target_video_id": "31937543",
-        "size_bytes": 1926460112,
-        "source_bytes_read": 1926460112,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31937543",
         "source_bytes_read": 1926460112,
         "elapsed_seconds": 128.405,
         "finished_at": "2026-12-10T10:27:13.983768+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31937543",
+          "size_bytes": 1926460112,
+          "source_bytes_read": 1926460112,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27727825",
+        "source_url": "https://sdilej.cz/27727825/chuck-s01e05-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31937543",
+        "display_name": "Chuck S01E05 Chuck Versus the Sizzling Shrimp 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T10:27:36.238839+00:00"
       }
     },
     "1104:1:6": {
@@ -1552981,7 +1552982,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T10:27:28.823836+00:00",
+  "updated_at": "2026-12-10T10:27:36.238855+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
