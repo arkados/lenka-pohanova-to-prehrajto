@@ -1546238,12 +1546238,6 @@
     },
     "1799:2:3": {
       "episode_key": "famílie:s2:e3",
-      "claim": {
-        "worker_id": "8daaee73847b4f3cb1d6f124f5004f1a-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T07:48:26.605963+00:00",
-        "lease_expires_at": "2026-12-10T13:48:26.605973+00:00"
-      },
       "source": {
         "source_id": "33672268",
         "source_url": "https://sdilej.cz/33672268/familie-s02e03-22-2010-cz-dab-360p-jsem-chladnejsi-nez-si-myslite.avi",
@@ -1546267,7 +1546261,18 @@
         },
         "display_name": "Parenthood S02E03 I'm Cooler than You Think SD CZ Dabing",
         "prepared_at": "2026-12-10T07:48:41.802694+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33672268:https://sdilej.cz/33672268/familie-s02e03-22-2010-cz-dab-360p-jsem-chladnejsi-nez-si-myslite.avi",
+        "at": "2026-12-10T07:48:55.170013+00:00",
+        "retry_after": "2026-12-10T13:48:55.170013+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T07:48:55.170051+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1546275,7 +1546280,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T07:48:48.686732+00:00",
+  "updated_at": "2026-12-10T07:48:55.170056+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1548409,6 +1548414,14 @@
         }
       ],
       "retry_after": "2026-12-10T07:49:56.636309+00:00"
+    },
+    "1799": {
+      "recent_failures": [
+        {
+          "identity": "1799:2:3",
+          "at": "2026-12-10T07:48:55.170013+00:00"
+        }
+      ]
     }
   }
 }
