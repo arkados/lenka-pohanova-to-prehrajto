@@ -1554472,12 +1554472,6 @@
     },
     "1104:3:1": {
       "episode_key": "chuck:s3:e1",
-      "claim": {
-        "worker_id": "55ea82c5f15b4276970f4fbb397ed5e6-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T11:39:10.837797+00:00",
-        "lease_expires_at": "2026-12-10T17:39:10.837807+00:00"
-      },
       "source": {
         "source_id": "27733392",
         "source_url": "https://sdilej.cz/27733392/chuck-s03e01-cz.mkv",
@@ -1554502,22 +1554496,29 @@
         "display_name": "Chuck S03E01 Chuck Versus the Pink Slip 1080p CZ Dabing",
         "prepared_at": "2026-12-10T11:39:25.947262+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31939061",
-        "size_bytes": 1918471203
-      },
-      "transfer_receipt": {
-        "target_video_id": "31939061",
-        "size_bytes": 1918471203,
-        "source_bytes_read": 1918471203,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31939061",
         "source_bytes_read": 1918471203,
         "elapsed_seconds": 161.955,
         "finished_at": "2026-12-10T11:42:49.988710+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31939061",
+          "size_bytes": 1918471203,
+          "source_bytes_read": 1918471203,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27733392",
+        "source_url": "https://sdilej.cz/27733392/chuck-s03e01-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31939061",
+        "display_name": "Chuck S03E01 Chuck Versus the Pink Slip 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T11:43:09.785971+00:00"
       }
     },
     "1104:3:2": {
@@ -1554614,7 +1554615,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T11:42:57.667380+00:00",
+  "updated_at": "2026-12-10T11:43:09.785989+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
