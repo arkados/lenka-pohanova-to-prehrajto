@@ -1533942,12 +1533942,6 @@
     },
     "1376:7:1": {
       "episode_key": "ray donovan:s7:e1",
-      "claim": {
-        "worker_id": "250b0668aecd4469b48744af3206fbbc-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T01:12:19.392586+00:00",
-        "lease_expires_at": "2026-12-10T07:12:19.392641+00:00"
-      },
       "source": {
         "source_id": "32911419",
         "source_url": "https://sdilej.cz/32911419/ray-donovan-s07e01-cz-dabing.mkv",
@@ -1533971,7 +1533965,18 @@
         },
         "display_name": "Ray Donovan S07E01 Faith. Hope. Love. Luck. 1080p CZ Dabing",
         "prepared_at": "2026-12-10T01:12:38.916309+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32911419:https://sdilej.cz/32911419/ray-donovan-s07e01-cz-dabing.mkv",
+        "at": "2026-12-10T01:12:54.575851+00:00",
+        "retry_after": "2026-12-10T07:12:54.575851+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T01:12:54.575927+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1533979,7 +1533984,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T01:12:46.059661+00:00",
+  "updated_at": "2026-12-10T01:12:54.575934+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1536062,12 +1536067,12 @@
     "1376": {
       "recent_failures": [
         {
-          "identity": "1376:6:8",
-          "at": "2026-12-10T01:07:41.500277+00:00"
-        },
-        {
           "identity": "1376:6:10",
           "at": "2026-12-10T01:10:20.996553+00:00"
+        },
+        {
+          "identity": "1376:7:1",
+          "at": "2026-12-10T01:12:54.575851+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:59:55.829314+00:00"
