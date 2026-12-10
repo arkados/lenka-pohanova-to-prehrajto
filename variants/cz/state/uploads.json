@@ -1537277,12 +1537277,6 @@
     },
     "1182:3:12": {
       "episode_key": "veronica mars:s3:e12",
-      "claim": {
-        "worker_id": "481a6f9a0bfa44b2bebadd428eb74eb1-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T03:39:46.612656+00:00",
-        "lease_expires_at": "2026-12-10T09:39:46.612669+00:00"
-      },
       "source": {
         "source_id": "31035000",
         "source_url": "https://sdilej.cz/31035000/veronica-mars-s03e12-vratit-cas.mkv",
@@ -1537306,7 +1537300,18 @@
         },
         "display_name": "Veronica Mars S03E12 There's Got to be a Morning After Pill 1080p CZ Dabing",
         "prepared_at": "2026-12-10T03:39:53.896514+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31035000:https://sdilej.cz/31035000/veronica-mars-s03e12-vratit-cas.mkv",
+        "at": "2026-12-10T03:40:02.618263+00:00",
+        "retry_after": "2026-12-10T09:40:02.618263+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T03:40:02.618310+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1537314,7 +1537319,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T03:39:53.896532+00:00",
+  "updated_at": "2026-12-10T03:40:02.618318+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1539424,6 +1539429,10 @@
         {
           "identity": "1182:3:11",
           "at": "2026-12-10T03:39:32.472613+00:00"
+        },
+        {
+          "identity": "1182:3:12",
+          "at": "2026-12-10T03:40:02.618263+00:00"
         }
       ]
     }
