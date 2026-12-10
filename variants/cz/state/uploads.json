@@ -1549827,12 +1549827,6 @@
     },
     "1140:3:12": {
       "episode_key": "fauda:s3:e12",
-      "claim": {
-        "worker_id": "29f5b307f8444787a1235b01e87f552b-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T09:06:43.042514+00:00",
-        "lease_expires_at": "2026-12-10T15:06:43.042531+00:00"
-      },
       "source": {
         "source_id": "33987214",
         "source_url": "https://sdilej.cz/33987214/fauda-s03e12-cz-dabing.mkv",
@@ -1549856,7 +1549850,18 @@
         },
         "display_name": "f'vdh S03E12 1080p CZ Dabing",
         "prepared_at": "2026-12-10T09:06:58.033660+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33987214:https://sdilej.cz/33987214/fauda-s03e12-cz-dabing.mkv",
+        "at": "2026-12-10T09:07:12.219841+00:00",
+        "retry_after": "2026-12-10T15:07:12.219841+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T09:07:12.219931+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2128:3:11": {
       "episode_key": "báječná léta:s3:e11",
@@ -1549897,7 +1549902,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T09:07:05.284688+00:00",
+  "updated_at": "2026-12-10T09:07:12.219938+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1552024,9 +1552029,13 @@
         {
           "identity": "1140:3:11",
           "at": "2026-12-10T09:06:36.624957+00:00"
+        },
+        {
+          "identity": "1140:3:12",
+          "at": "2026-12-10T09:07:12.219841+00:00"
         }
       ],
-      "retry_after": "2026-12-10T09:05:07.667361+00:00"
+      "retry_after": "2026-12-10T09:17:12.219841+00:00"
     },
     "1799": {
       "recent_failures": [
