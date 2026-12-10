@@ -1542378,12 +1542378,6 @@
     },
     "1609:3:7": {
       "episode_key": "columbo:s3:e7",
-      "claim": {
-        "worker_id": "fc04e9a5b2004dbda74559965f24497e-worker-0",
-        "run_id": "48467764783",
-        "claimed_at": "2026-12-10T05:43:39.050763+00:00",
-        "lease_expires_at": "2026-12-10T11:43:39.050773+00:00"
-      },
       "source": {
         "source_id": "35294810",
         "source_url": "https://sdilej.cz/35294810/columbo-s03e07.mkv",
@@ -1542408,22 +1542402,29 @@
         "display_name": "Columbo S03E07 Swan Song 1080p CZ Dabing",
         "prepared_at": "2026-12-10T05:43:52.182946+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31932415",
-        "size_bytes": 2365386444
-      },
-      "transfer_receipt": {
-        "target_video_id": "31932415",
-        "size_bytes": 2365386444,
-        "source_bytes_read": 2365386444,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31932415",
         "source_bytes_read": 2365386444,
         "elapsed_seconds": 136.252,
         "finished_at": "2026-12-10T05:46:40.719641+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31932415",
+          "size_bytes": 2365386444,
+          "source_bytes_read": 2365386444,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35294810",
+        "source_url": "https://sdilej.cz/35294810/columbo-s03e07.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31932415",
+        "display_name": "Columbo S03E07 Swan Song 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T05:46:48.240973+00:00"
       }
     }
   },
@@ -1542432,7 +1542433,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T05:46:40.719662+00:00",
+  "updated_at": "2026-12-10T05:46:48.240988+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
