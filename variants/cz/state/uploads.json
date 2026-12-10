@@ -1578540,12 +1578540,6 @@
     },
     "2451:4:2": {
       "episode_key": "farscape:s4:e2",
-      "claim": {
-        "worker_id": "a92229e2fbfb4ad39165dd9e20374a44-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T23:07:24.130843+00:00",
-        "lease_expires_at": "2026-12-11T05:07:24.130853+00:00"
-      },
       "source": {
         "source_id": "34888099",
         "source_url": "https://sdilej.cz/34888099/farscape-2002-s04e02-hledani-posadky-czdab.1080p.bluray.mkv",
@@ -1578569,7 +1578563,18 @@
         },
         "display_name": "Farscape S04E02 What Was Lost - Sacrifice (1) 720p CZ Dabing",
         "prepared_at": "2026-12-10T23:07:36.909240+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34888099:https://sdilej.cz/34888099/farscape-2002-s04e02-hledani-posadky-czdab.1080p.bluray.mkv",
+        "at": "2026-12-10T23:08:19.452070+00:00",
+        "retry_after": "2026-12-11T05:08:19.452070+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T23:08:19.452121+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2451:4:3": {
       "episode_key": "farscape:s4:e3",
@@ -1578643,7 +1578648,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T23:08:11.495900+00:00",
+  "updated_at": "2026-12-10T23:08:19.452129+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1580814,8 +1580819,8 @@
     "2451": {
       "recent_failures": [
         {
-          "identity": "2451:1:5",
-          "at": "2026-12-10T21:27:22.286211+00:00"
+          "identity": "2451:4:2",
+          "at": "2026-12-10T23:08:19.452070+00:00"
         }
       ]
     }
