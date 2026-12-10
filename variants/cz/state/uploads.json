@@ -1559816,12 +1559816,6 @@
     },
     "132:3:3": {
       "episode_key": "frasier:s3:e3",
-      "claim": {
-        "worker_id": "4f62f2c12ef54e618f654720fe95b873-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T14:09:18.073952+00:00",
-        "lease_expires_at": "2026-12-10T20:09:18.073968+00:00"
-      },
       "source": {
         "source_id": "33651579",
         "source_url": "https://sdilej.cz/33651579/frasier-s03e03-czdab.mp4",
@@ -1559846,22 +1559840,29 @@
         "display_name": "Frasier S03E03 Martin Does It His Way SD CZ Dabing",
         "prepared_at": "2026-12-10T14:09:37.104694+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31942072",
-        "size_bytes": 140229738
-      },
-      "transfer_receipt": {
-        "target_video_id": "31942072",
-        "size_bytes": 140229738,
-        "source_bytes_read": 140229738,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31942072",
         "source_bytes_read": 140229738,
         "elapsed_seconds": 19.807,
         "finished_at": "2026-12-10T14:11:07.039287+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31942072",
+          "size_bytes": 140229738,
+          "source_bytes_read": 140229738,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33651579",
+        "source_url": "https://sdilej.cz/33651579/frasier-s03e03-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31942072",
+        "display_name": "Frasier S03E03 Martin Does It His Way SD CZ Dabing",
+        "uploaded_at": "2026-12-10T14:11:22.932899+00:00"
       }
     }
   },
@@ -1559870,7 +1559871,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T14:11:15.534475+00:00",
+  "updated_at": "2026-12-10T14:11:22.932913+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
