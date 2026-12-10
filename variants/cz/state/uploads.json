@@ -1573430,12 +1573430,6 @@
     },
     "1333:3:4": {
       "episode_key": "království zkažených:s3:e4",
-      "claim": {
-        "worker_id": "29ed4abf0a2b4ad1b4e4470e2e5d3625-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T20:47:07.784031+00:00",
-        "lease_expires_at": "2026-12-11T02:47:07.784040+00:00"
-      },
       "source": {
         "source_id": "32871907",
         "source_url": "https://sdilej.cz/32871907/animal-kingdom-s03e04-cz-dabing.mp4",
@@ -1573459,7 +1573453,18 @@
         },
         "display_name": "Animal Kingdom S03E04 Wolves 1080p CZ Dabing",
         "prepared_at": "2026-12-10T20:47:15.024326+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871907:https://sdilej.cz/32871907/animal-kingdom-s03e04-cz-dabing.mp4",
+        "at": "2026-12-10T20:47:24.646041+00:00",
+        "retry_after": "2026-12-11T02:47:24.646041+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T20:47:24.646097+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1573467,7 +1573472,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T20:47:15.024342+00:00",
+  "updated_at": "2026-12-10T20:47:24.646101+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1575609,16 +1575614,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:2:11",
-          "at": "2026-12-10T20:15:55.963809+00:00"
-        },
-        {
-          "identity": "1333:2:12",
-          "at": "2026-12-10T20:17:04.867636+00:00"
-        },
-        {
-          "identity": "1333:2:13",
-          "at": "2026-12-10T20:17:42.731207+00:00"
+          "identity": "1333:3:4",
+          "at": "2026-12-10T20:47:24.646041+00:00"
         }
       ],
       "retry_after": "2026-12-10T20:27:42.731207+00:00"
