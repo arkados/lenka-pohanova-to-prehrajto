@@ -1579864,12 +1579864,6 @@
     },
     "1840:1:8": {
       "episode_key": "na doživotí:s1:e8",
-      "claim": {
-        "worker_id": "85204fdf9ae74c99b596fcbfbe9ec570-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T23:46:21.663522+00:00",
-        "lease_expires_at": "2026-12-11T05:46:21.663531+00:00"
-      },
       "source": {
         "source_id": "34962092",
         "source_url": "https://sdilej.cz/34962092/na-dozivoti-life-s01e08-cz-dabing.avi",
@@ -1579893,7 +1579887,18 @@
         },
         "display_name": "Life S01E08 Farthingale SD CZ Dabing",
         "prepared_at": "2026-12-10T23:46:32.618436+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34962092:https://sdilej.cz/34962092/na-dozivoti-life-s01e08-cz-dabing.avi",
+        "at": "2026-12-10T23:46:41.694068+00:00",
+        "retry_after": "2026-12-11T05:46:41.694068+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T23:46:41.694118+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1579901,7 +1579906,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T23:46:32.618462+00:00",
+  "updated_at": "2026-12-10T23:46:41.694125+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1582084,12 +1582089,8 @@
     "1840": {
       "recent_failures": [
         {
-          "identity": "1840:1:1",
-          "at": "2026-12-10T23:36:02.525145+00:00"
-        },
-        {
-          "identity": "1840:1:3",
-          "at": "2026-12-10T23:37:54.832169+00:00"
+          "identity": "1840:1:8",
+          "at": "2026-12-10T23:46:41.694068+00:00"
         }
       ]
     }
