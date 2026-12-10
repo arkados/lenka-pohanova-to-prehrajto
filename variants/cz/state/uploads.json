@@ -1542147,12 +1542147,6 @@
     },
     "1609:3:2": {
       "episode_key": "columbo:s3:e2",
-      "claim": {
-        "worker_id": "6acde6979fe149079377422be1e72d88-worker-0",
-        "run_id": "48467764783",
-        "claimed_at": "2026-12-10T05:38:02.977750+00:00",
-        "lease_expires_at": "2026-12-10T11:38:02.977760+00:00"
-      },
       "source": {
         "source_id": "35294790",
         "source_url": "https://sdilej.cz/35294790/columbo-s03e02.mkv",
@@ -1542177,22 +1542171,29 @@
         "display_name": "Columbo S03E02 Any Old Port in a Storm 1080p CZ Dabing",
         "prepared_at": "2026-12-10T05:38:08.787129+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31932359",
-        "size_bytes": 2277615654
-      },
-      "transfer_receipt": {
-        "target_video_id": "31932359",
-        "size_bytes": 2277615654,
-        "source_bytes_read": 2277615654,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31932359",
         "source_bytes_read": 2277615654,
         "elapsed_seconds": 168.009,
         "finished_at": "2026-12-10T05:41:27.591636+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31932359",
+          "size_bytes": 2277615654,
+          "source_bytes_read": 2277615654,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35294790",
+        "source_url": "https://sdilej.cz/35294790/columbo-s03e02.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31932359",
+        "display_name": "Columbo S03E02 Any Old Port in a Storm 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T05:41:35.488422+00:00"
       }
     },
     "1609:3:3": {
@@ -1542275,7 +1542276,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T05:41:27.591657+00:00",
+  "updated_at": "2026-12-10T05:41:35.488437+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
