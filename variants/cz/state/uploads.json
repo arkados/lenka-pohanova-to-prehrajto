@@ -1534515,12 +1534515,6 @@
     },
     "1376:7:10": {
       "episode_key": "ray donovan:s7:e10",
-      "claim": {
-        "worker_id": "190b018a533b4910b201efde5143739a-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T01:35:46.597813+00:00",
-        "lease_expires_at": "2026-12-10T07:35:46.597821+00:00"
-      },
       "source": {
         "source_id": "32911450",
         "source_url": "https://sdilej.cz/32911450/ray-donovan-s07e10-cz-dabing.mkv",
@@ -1534544,7 +1534538,18 @@
         },
         "display_name": "Ray Donovan S07E10 You'll Never Walk Alone 1080p CZ Dabing",
         "prepared_at": "2026-12-10T01:36:00.964405+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32911450:https://sdilej.cz/32911450/ray-donovan-s07e10-cz-dabing.mkv",
+        "at": "2026-12-10T01:36:09.452783+00:00",
+        "retry_after": "2026-12-10T07:36:09.452783+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T01:36:09.452871+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1534552,7 +1534557,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T01:36:00.964428+00:00",
+  "updated_at": "2026-12-10T01:36:09.452880+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1536657,9 +1536662,13 @@
         {
           "identity": "1376:7:9",
           "at": "2026-12-10T01:35:26.957814+00:00"
+        },
+        {
+          "identity": "1376:7:10",
+          "at": "2026-12-10T01:36:09.452783+00:00"
         }
       ],
-      "retry_after": "2026-12-09T23:59:55.829314+00:00"
+      "retry_after": "2026-12-10T01:46:09.452783+00:00"
     },
     "1182": {
       "recent_failures": [
