@@ -1556597,12 +1556597,6 @@
     },
     "1104:4:23": {
       "episode_key": "chuck:s4:e23",
-      "claim": {
-        "worker_id": "bdacd16da05f4bad9c85eafcb924f01e-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T12:39:49.527938+00:00",
-        "lease_expires_at": "2026-12-10T18:39:49.527944+00:00"
-      },
       "source": {
         "source_id": "8268913",
         "source_url": "https://sdilej.cz/8268913/chuck-s04e23-czdab.avi",
@@ -1556627,22 +1556621,29 @@
         "display_name": "Chuck S04E23 Chuck Versus the Last Details SD CZ Dabing",
         "prepared_at": "2026-12-10T12:39:58.505092+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31940060",
-        "size_bytes": 424694446
-      },
-      "transfer_receipt": {
-        "target_video_id": "31940060",
-        "size_bytes": 424694446,
-        "source_bytes_read": 424694446,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31940060",
         "source_bytes_read": 424694446,
         "elapsed_seconds": 30.988,
         "finished_at": "2026-12-10T12:41:03.070175+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31940060",
+          "size_bytes": 424694446,
+          "source_bytes_read": 424694446,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "8268913",
+        "source_url": "https://sdilej.cz/8268913/chuck-s04e23-czdab.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31940060",
+        "display_name": "Chuck S04E23 Chuck Versus the Last Details SD CZ Dabing",
+        "uploaded_at": "2026-12-10T12:41:12.776842+00:00"
       }
     }
   },
@@ -1556651,7 +1556652,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T12:41:03.070227+00:00",
+  "updated_at": "2026-12-10T12:41:12.776863+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
