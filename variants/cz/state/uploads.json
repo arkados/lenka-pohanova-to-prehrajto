@@ -1547223,12 +1547223,6 @@
     },
     "1140:2:1": {
       "episode_key": "fauda:s2:e1",
-      "claim": {
-        "worker_id": "1aecfdf2af4a4ec7a34106bbe661c476-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T08:05:04.286266+00:00",
-        "lease_expires_at": "2026-12-10T14:05:04.286282+00:00"
-      },
       "source": {
         "source_id": "33983288",
         "source_url": "https://sdilej.cz/33983288/fauda-s02e01-cz-dabing.mkv",
@@ -1547252,7 +1547246,18 @@
         },
         "display_name": "f'vdh S02E01 1080p CZ Dabing",
         "prepared_at": "2026-12-10T08:05:19.336533+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33983288:https://sdilej.cz/33983288/fauda-s02e01-cz-dabing.mkv",
+        "at": "2026-12-10T08:05:38.355704+00:00",
+        "retry_after": "2026-12-10T14:05:38.355704+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T08:05:38.355943+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1547260,7 +1547265,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T08:05:26.937277+00:00",
+  "updated_at": "2026-12-10T08:05:38.355954+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1549383,9 +1549388,13 @@
         {
           "identity": "1140:1:11",
           "at": "2026-12-10T08:04:55.947204+00:00"
+        },
+        {
+          "identity": "1140:2:1",
+          "at": "2026-12-10T08:05:38.355704+00:00"
         }
       ],
-      "retry_after": "2026-12-10T08:02:51.589610+00:00"
+      "retry_after": "2026-12-10T08:15:38.355704+00:00"
     },
     "1799": {
       "recent_failures": [
