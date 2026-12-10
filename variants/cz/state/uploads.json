@@ -1557182,12 +1557182,6 @@
     },
     "1104:5:10": {
       "episode_key": "chuck:s5:e10",
-      "claim": {
-        "worker_id": "906d6ce5acad45e59b2883290d3ccc4f-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T12:55:20.390076+00:00",
-        "lease_expires_at": "2026-12-10T18:55:20.390088+00:00"
-      },
       "source": {
         "source_id": "27736163",
         "source_url": "https://sdilej.cz/27736163/chuck-s05e10-cz.mkv",
@@ -1557212,22 +1557206,29 @@
         "display_name": "Chuck S05E10 Chuck Versus Bo 1080p CZ Dabing",
         "prepared_at": "2026-12-10T12:55:28.469084+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31940404",
-        "size_bytes": 1927904523
-      },
-      "transfer_receipt": {
-        "target_video_id": "31940404",
-        "size_bytes": 1927904523,
-        "source_bytes_read": 1927904523,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31940404",
         "source_bytes_read": 1927904523,
         "elapsed_seconds": 128.83,
         "finished_at": "2026-12-10T12:58:16.707976+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31940404",
+          "size_bytes": 1927904523,
+          "source_bytes_read": 1927904523,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27736163",
+        "source_url": "https://sdilej.cz/27736163/chuck-s05e10-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31940404",
+        "display_name": "Chuck S05E10 Chuck Versus Bo 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T12:58:33.101867+00:00"
       }
     }
   },
@@ -1557236,7 +1557237,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T12:58:25.384750+00:00",
+  "updated_at": "2026-12-10T12:58:33.101884+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
