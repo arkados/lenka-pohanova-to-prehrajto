@@ -1573760,12 +1573760,6 @@
     },
     "1333:3:10": {
       "episode_key": "království zkažených:s3:e10",
-      "claim": {
-        "worker_id": "59b294c9c35040a4bc53c059a235b269-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T20:58:21.670200+00:00",
-        "lease_expires_at": "2026-12-11T02:58:21.670208+00:00"
-      },
       "source": {
         "source_id": "32871931",
         "source_url": "https://sdilej.cz/32871931/animal-kingdom-s03e10-cz-dabing.mp4",
@@ -1573789,7 +1573783,18 @@
         },
         "display_name": "Animal Kingdom S03E10 Off the Tit 1080p CZ Dabing",
         "prepared_at": "2026-12-10T20:58:37.677306+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871931:https://sdilej.cz/32871931/animal-kingdom-s03e10-cz-dabing.mp4",
+        "at": "2026-12-10T20:58:52.141317+00:00",
+        "retry_after": "2026-12-11T02:58:52.141317+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T20:58:52.141362+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1573797,7 +1573802,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T20:58:44.397626+00:00",
+  "updated_at": "2026-12-10T20:58:52.141367+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1575935,12 +1575940,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:3:4",
-          "at": "2026-12-10T20:47:24.646041+00:00"
-        },
-        {
-          "identity": "1333:3:5",
-          "at": "2026-12-10T20:48:27.435577+00:00"
+          "identity": "1333:3:10",
+          "at": "2026-12-10T20:58:52.141317+00:00"
         }
       ],
       "retry_after": "2026-12-10T20:27:42.731207+00:00"
