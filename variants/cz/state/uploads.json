@@ -1575996,12 +1575996,6 @@
     },
     "1333:4:13": {
       "episode_key": "království zkažených:s4:e13",
-      "claim": {
-        "worker_id": "6d6964e9e37545a6a4bd148134392980-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T21:56:22.938125+00:00",
-        "lease_expires_at": "2026-12-11T03:56:22.938136+00:00"
-      },
       "source": {
         "source_id": "32871994",
         "source_url": "https://sdilej.cz/32871994/animal-kingdom-s04e13-cz-dabing.mkv",
@@ -1576025,7 +1576019,18 @@
         },
         "display_name": "Animal Kingdom S04E13 Smurf 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:56:33.499995+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871994:https://sdilej.cz/32871994/animal-kingdom-s04e13-cz-dabing.mkv",
+        "at": "2026-12-10T21:56:42.066696+00:00",
+        "retry_after": "2026-12-11T03:56:42.066696+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T21:56:42.066747+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1576033,7 +1576038,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:56:33.500018+00:00",
+  "updated_at": "2026-12-10T21:56:42.066753+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1578191,16 +1578196,8 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:4:10",
-          "at": "2026-12-10T21:44:52.791513+00:00"
-        },
-        {
-          "identity": "1333:4:11",
-          "at": "2026-12-10T21:45:04.047656+00:00"
-        },
-        {
-          "identity": "1333:4:12",
-          "at": "2026-12-10T21:45:33.543068+00:00"
+          "identity": "1333:4:13",
+          "at": "2026-12-10T21:56:42.066696+00:00"
         }
       ],
       "retry_after": "2026-12-10T21:55:33.543068+00:00"
