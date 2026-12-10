@@ -1549007,12 +1549007,6 @@
     },
     "1140:3:3": {
       "episode_key": "fauda:s3:e3",
-      "claim": {
-        "worker_id": "b6e0ba3ac1704cc3878e790077d5452f-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T08:46:41.058147+00:00",
-        "lease_expires_at": "2026-12-10T14:46:41.058162+00:00"
-      },
       "source": {
         "source_id": "33985725",
         "source_url": "https://sdilej.cz/33985725/fauda-s03e03-cz-dabing.mkv",
@@ -1549036,7 +1549030,18 @@
         },
         "display_name": "f'vdh S03E03 1080p CZ Dabing",
         "prepared_at": "2026-12-10T08:46:56.114736+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33985725:https://sdilej.cz/33985725/fauda-s03e03-cz-dabing.mkv",
+        "at": "2026-12-10T08:47:04.560177+00:00",
+        "retry_after": "2026-12-10T14:47:04.560177+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T08:47:04.560222+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1549044,7 +1549049,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T08:46:56.114760+00:00",
+  "updated_at": "2026-12-10T08:47:04.560228+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1551165,16 +1551170,8 @@
     "1140": {
       "recent_failures": [
         {
-          "identity": "1140:2:11",
-          "at": "2026-12-10T08:31:31.895589+00:00"
-        },
-        {
-          "identity": "1140:2:10",
-          "at": "2026-12-10T08:31:39.687506+00:00"
-        },
-        {
-          "identity": "1140:2:12",
-          "at": "2026-12-10T08:32:05.057332+00:00"
+          "identity": "1140:3:3",
+          "at": "2026-12-10T08:47:04.560177+00:00"
         }
       ],
       "retry_after": "2026-12-10T08:42:05.057332+00:00"
