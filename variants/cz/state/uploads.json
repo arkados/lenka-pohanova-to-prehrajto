@@ -1552686,12 +1552686,6 @@
     },
     "1104:1:2": {
       "episode_key": "chuck:s1:e2",
-      "claim": {
-        "worker_id": "70a87ef3736e4a47b006a3e4c1b48eda-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T10:17:38.283192+00:00",
-        "lease_expires_at": "2026-12-10T16:17:38.283200+00:00"
-      },
       "source": {
         "source_id": "27727633",
         "source_url": "https://sdilej.cz/27727633/chuck-s01e02-cz.mkv",
@@ -1552716,22 +1552710,29 @@
         "display_name": "Chuck S01E02 Chuck Versus the Helicopter 1080p CZ Dabing",
         "prepared_at": "2026-12-10T10:18:01.857829+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31937438",
-        "size_bytes": 1909924168
-      },
-      "transfer_receipt": {
-        "target_video_id": "31937438",
-        "size_bytes": 1909924168,
-        "source_bytes_read": 1909924168,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31937438",
         "source_bytes_read": 1909924168,
         "elapsed_seconds": 116.993,
         "finished_at": "2026-12-10T10:20:46.549427+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31937438",
+          "size_bytes": 1909924168,
+          "source_bytes_read": 1909924168,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27727633",
+        "source_url": "https://sdilej.cz/27727633/chuck-s01e02-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31937438",
+        "display_name": "Chuck S01E02 Chuck Versus the Helicopter 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T10:20:56.281051+00:00"
       }
     },
     "1104:1:3": {
@@ -1552777,7 +1552778,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T10:20:46.549448+00:00",
+  "updated_at": "2026-12-10T10:20:56.281070+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
