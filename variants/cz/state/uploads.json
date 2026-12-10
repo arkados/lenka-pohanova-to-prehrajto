@@ -1575652,12 +1575652,6 @@
     },
     "1333:4:12": {
       "episode_key": "království zkažených:s4:e12",
-      "claim": {
-        "worker_id": "7f7d632c38914b27a7ecb86f84160632-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T21:45:14.986848+00:00",
-        "lease_expires_at": "2026-12-11T03:45:14.986862+00:00"
-      },
       "source": {
         "source_id": "32871989",
         "source_url": "https://sdilej.cz/32871989/animal-kingdom-s04e12-cz-dabing.mkv",
@@ -1575681,7 +1575675,18 @@
         },
         "display_name": "Animal Kingdom S04E12 Ghosts 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:45:23.305113+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871989:https://sdilej.cz/32871989/animal-kingdom-s04e12-cz-dabing.mkv",
+        "at": "2026-12-10T21:45:33.543068+00:00",
+        "retry_after": "2026-12-11T03:45:33.543068+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T21:45:33.543158+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1575689,7 +1575694,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:45:23.305140+00:00",
+  "updated_at": "2026-12-10T21:45:33.543166+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1577835,19 +1577840,19 @@
     "1333": {
       "recent_failures": [
         {
-          "identity": "1333:4:9",
-          "at": "2026-12-10T21:44:12.407023+00:00"
-        },
-        {
           "identity": "1333:4:10",
           "at": "2026-12-10T21:44:52.791513+00:00"
         },
         {
           "identity": "1333:4:11",
           "at": "2026-12-10T21:45:04.047656+00:00"
+        },
+        {
+          "identity": "1333:4:12",
+          "at": "2026-12-10T21:45:33.543068+00:00"
         }
       ],
-      "retry_after": "2026-12-10T21:55:04.047656+00:00"
+      "retry_after": "2026-12-10T21:55:33.543068+00:00"
     },
     "2451": {
       "recent_failures": [
