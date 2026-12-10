@@ -1532972,12 +1532972,6 @@
     },
     "1376:5:5": {
       "episode_key": "ray donovan:s5:e5",
-      "claim": {
-        "worker_id": "c92b2be4a69442a6a2227be1294c7944-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T00:40:55.058575+00:00",
-        "lease_expires_at": "2026-12-10T06:40:55.058612+00:00"
-      },
       "source": {
         "source_id": "30039399",
         "source_url": "https://sdilej.cz/30039399/ray-donovan-s05e05-1080p-cz-dabing.mkv",
@@ -1533001,7 +1532995,18 @@
         },
         "display_name": "Ray Donovan S05E05 Shabbos Goy 1080p CZ Dabing",
         "prepared_at": "2026-12-10T00:41:11.614857+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30039399:https://sdilej.cz/30039399/ray-donovan-s05e05-1080p-cz-dabing.mkv",
+        "at": "2026-12-10T00:41:29.819047+00:00",
+        "retry_after": "2026-12-10T06:41:29.819047+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T00:41:29.819104+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1533009,7 +1533014,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T00:41:19.209522+00:00",
+  "updated_at": "2026-12-10T00:41:29.819112+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1535100,12 +1535105,8 @@
     "1376": {
       "recent_failures": [
         {
-          "identity": "1376:3:7",
-          "at": "2026-12-10T00:03:37.930506+00:00"
-        },
-        {
-          "identity": "1376:3:9",
-          "at": "2026-12-10T00:04:58.485173+00:00"
+          "identity": "1376:5:5",
+          "at": "2026-12-10T00:41:29.819047+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:59:55.829314+00:00"
