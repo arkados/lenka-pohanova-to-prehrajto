@@ -1534336,12 +1534336,6 @@
     },
     "1376:7:6": {
       "episode_key": "ray donovan:s7:e6",
-      "claim": {
-        "worker_id": "d88bf20270e9462ba43f20a4c4e6f69a-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T01:30:42.925684+00:00",
-        "lease_expires_at": "2026-12-10T07:30:42.925698+00:00"
-      },
       "source": {
         "source_id": "32911437",
         "source_url": "https://sdilej.cz/32911437/ray-donovan-s07e06-cz-dabing.mkv",
@@ -1534365,7 +1534359,18 @@
         },
         "display_name": "Ray Donovan S07E06 Inside Guy 1080p CZ Dabing",
         "prepared_at": "2026-12-10T01:30:57.762249+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32911437:https://sdilej.cz/32911437/ray-donovan-s07e06-cz-dabing.mkv",
+        "at": "2026-12-10T01:31:12.668136+00:00",
+        "retry_after": "2026-12-10T07:31:12.668136+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T01:31:12.668193+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1534373,7 +1534378,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T01:31:04.973768+00:00",
+  "updated_at": "2026-12-10T01:31:12.668199+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1536464,8 +1536469,8 @@
     "1376": {
       "recent_failures": [
         {
-          "identity": "1376:7:2",
-          "at": "2026-12-10T01:23:09.726581+00:00"
+          "identity": "1376:7:6",
+          "at": "2026-12-10T01:31:12.668136+00:00"
         }
       ],
       "retry_after": "2026-12-09T23:59:55.829314+00:00"
