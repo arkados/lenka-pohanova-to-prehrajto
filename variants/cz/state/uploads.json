@@ -1552023,12 +1552023,6 @@
     },
     "1264:1:4": {
       "episode_key": "besa:s1:e4",
-      "claim": {
-        "worker_id": "b0df1da1daee4fb293a6ea63a76a49b3-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T09:57:08.592299+00:00",
-        "lease_expires_at": "2026-12-10T15:57:08.592307+00:00"
-      },
       "source": {
         "source_id": "23839824",
         "source_url": "https://sdilej.cz/23839824/besa-s01e04-cz-dabing.mp4",
@@ -1552053,22 +1552047,29 @@
         "display_name": "Besa S01E04 Pad 720p CZ Dabing",
         "prepared_at": "2026-12-10T09:57:22.643850+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31936986",
-        "size_bytes": 621283476
-      },
-      "transfer_receipt": {
-        "target_video_id": "31936986",
-        "size_bytes": 621283476,
-        "source_bytes_read": 621283476,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31936986",
         "source_bytes_read": 621283476,
         "elapsed_seconds": 27.83,
         "finished_at": "2026-12-10T09:58:45.690585+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31936986",
+          "size_bytes": 621283476,
+          "source_bytes_read": 621283476,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "23839824",
+        "source_url": "https://sdilej.cz/23839824/besa-s01e04-cz-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31936986",
+        "display_name": "Besa S01E04 Pad 720p CZ Dabing",
+        "uploaded_at": "2026-12-10T09:59:02.690976+00:00"
       }
     }
   },
@@ -1552077,7 +1552078,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T09:58:55.708147+00:00",
+  "updated_at": "2026-12-10T09:59:02.690993+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
