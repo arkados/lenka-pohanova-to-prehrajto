@@ -1573904,12 +1573904,6 @@
     },
     "1333:4:1": {
       "episode_key": "království zkažených:s4:e1",
-      "claim": {
-        "worker_id": "cd54029be3f84a4fbc04031c97d101ec-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T21:00:38.499305+00:00",
-        "lease_expires_at": "2026-12-11T03:00:38.499310+00:00"
-      },
       "source": {
         "source_id": "32871939",
         "source_url": "https://sdilej.cz/32871939/animal-kingdom-s04e01-cz-dabing.mkv",
@@ -1573933,7 +1573927,18 @@
         },
         "display_name": "Animal Kingdom S04E01 Janine 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:00:53.256236+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871939:https://sdilej.cz/32871939/animal-kingdom-s04e01-cz-dabing.mkv",
+        "at": "2026-12-10T21:01:01.128684+00:00",
+        "retry_after": "2026-12-11T03:01:01.128684+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T21:01:01.128998+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1573941,7 +1573946,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:00:53.256259+00:00",
+  "updated_at": "2026-12-10T21:01:01.129009+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1576089,9 +1576094,13 @@
         {
           "identity": "1333:3:11",
           "at": "2026-12-10T20:59:25.451281+00:00"
+        },
+        {
+          "identity": "1333:4:1",
+          "at": "2026-12-10T21:01:01.128684+00:00"
         }
       ],
-      "retry_after": "2026-12-10T20:27:42.731207+00:00"
+      "retry_after": "2026-12-10T21:11:01.128684+00:00"
     }
   }
 }
