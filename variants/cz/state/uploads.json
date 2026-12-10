@@ -1537239,12 +1537239,6 @@
     },
     "1182:3:11": {
       "episode_key": "veronica mars:s3:e11",
-      "claim": {
-        "worker_id": "5d38183e14224a52bef26514a6dd3b78-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T03:38:57.892404+00:00",
-        "lease_expires_at": "2026-12-10T09:38:57.892416+00:00"
-      },
       "source": {
         "source_id": "31034988",
         "source_url": "https://sdilej.cz/31034988/veronica-mars-s03e11-jak-chuda-holka-ke-stesti-prisla.mkv",
@@ -1537268,7 +1537262,18 @@
         },
         "display_name": "Veronica Mars S03E11 Poughkeepsie, Tramps and Thieves 1080p CZ Dabing",
         "prepared_at": "2026-12-10T03:39:15.348243+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31034988:https://sdilej.cz/31034988/veronica-mars-s03e11-jak-chuda-holka-ke-stesti-prisla.mkv",
+        "at": "2026-12-10T03:39:32.472613+00:00",
+        "retry_after": "2026-12-10T09:39:32.472613+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T03:39:32.472661+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1537276,7 +1537281,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T03:39:25.034496+00:00",
+  "updated_at": "2026-12-10T03:39:32.472668+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1539384,8 +1539389,8 @@
     "1182": {
       "recent_failures": [
         {
-          "identity": "1182:3:3",
-          "at": "2026-12-10T03:25:09.860836+00:00"
+          "identity": "1182:3:11",
+          "at": "2026-12-10T03:39:32.472613+00:00"
         }
       ]
     }
