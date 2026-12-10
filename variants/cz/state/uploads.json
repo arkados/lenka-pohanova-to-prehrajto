@@ -1573468,12 +1573468,6 @@
     },
     "1333:3:5": {
       "episode_key": "království zkažených:s3:e5",
-      "claim": {
-        "worker_id": "3e06f2e5f93d47629fe20b96849a45a6-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T20:48:06.850674+00:00",
-        "lease_expires_at": "2026-12-11T02:48:06.850684+00:00"
-      },
       "source": {
         "source_id": "32871912",
         "source_url": "https://sdilej.cz/32871912/animal-kingdom-s03e05-cz-dabing.mp4",
@@ -1573497,7 +1573491,18 @@
         },
         "display_name": "Animal Kingdom S03E05 Prey 1080p CZ Dabing",
         "prepared_at": "2026-12-10T20:48:14.355126+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871912:https://sdilej.cz/32871912/animal-kingdom-s03e05-cz-dabing.mp4",
+        "at": "2026-12-10T20:48:27.435577+00:00",
+        "retry_after": "2026-12-11T02:48:27.435577+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T20:48:27.435615+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1573505,7 +1573510,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T20:48:14.355145+00:00",
+  "updated_at": "2026-12-10T20:48:27.435620+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1575649,6 +1575654,10 @@
         {
           "identity": "1333:3:4",
           "at": "2026-12-10T20:47:24.646041+00:00"
+        },
+        {
+          "identity": "1333:3:5",
+          "at": "2026-12-10T20:48:27.435577+00:00"
         }
       ],
       "retry_after": "2026-12-10T20:27:42.731207+00:00"
