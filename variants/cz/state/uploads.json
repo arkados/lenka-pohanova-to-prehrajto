@@ -1574391,12 +1574391,6 @@
     },
     "1333:4:4": {
       "episode_key": "království zkažených:s4:e4",
-      "claim": {
-        "worker_id": "903cc0c9c4a54d9781e298ddb7526a5c-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T21:12:47.465010+00:00",
-        "lease_expires_at": "2026-12-11T03:12:47.465016+00:00"
-      },
       "source": {
         "source_id": "32871947",
         "source_url": "https://sdilej.cz/32871947/animal-kingdom-s04e04-cz-dabing.mkv",
@@ -1574420,7 +1574414,18 @@
         },
         "display_name": "Animal Kingdom S04E04 Tank 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:12:53.947662+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871947:https://sdilej.cz/32871947/animal-kingdom-s04e04-cz-dabing.mkv",
+        "at": "2026-12-10T21:13:02.103704+00:00",
+        "retry_after": "2026-12-11T03:13:02.103704+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T21:13:02.103780+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1574428,7 +1574433,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:12:53.947677+00:00",
+  "updated_at": "2026-12-10T21:13:02.103787+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1576576,9 +1576581,13 @@
         {
           "identity": "1333:4:3",
           "at": "2026-12-10T21:12:36.168759+00:00"
+        },
+        {
+          "identity": "1333:4:4",
+          "at": "2026-12-10T21:13:02.103704+00:00"
         }
       ],
-      "retry_after": "2026-12-10T21:11:01.128684+00:00"
+      "retry_after": "2026-12-10T21:23:02.103704+00:00"
     }
   }
 }
