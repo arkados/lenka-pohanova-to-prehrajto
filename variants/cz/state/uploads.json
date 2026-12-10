@@ -1536306,12 +1536306,6 @@
     },
     "1182:2:16": {
       "episode_key": "veronica mars:s2:e16",
-      "claim": {
-        "worker_id": "44ad1b8890d34a3b8e7b741f0e30cba0-worker-0",
-        "run_id": "48403199182",
-        "claimed_at": "2026-12-10T03:03:57.555898+00:00",
-        "lease_expires_at": "2026-12-10T09:03:57.555906+00:00"
-      },
       "source": {
         "source_id": "35118466",
         "source_url": "https://sdilej.cz/35118466/veronica-mars-s02e16-cz-dabing.avi",
@@ -1536335,7 +1536329,18 @@
         },
         "display_name": "Veronica Mars S02E16 The Rapes of Graff SD CZ Dabing",
         "prepared_at": "2026-12-10T03:04:05.301412+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35118466:https://sdilej.cz/35118466/veronica-mars-s02e16-cz-dabing.avi",
+        "at": "2026-12-10T03:04:15.423809+00:00",
+        "retry_after": "2026-12-10T09:04:15.423809+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T03:04:15.423858+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1536343,7 +1536348,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T03:04:05.301432+00:00",
+  "updated_at": "2026-12-10T03:04:15.423864+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1538457,6 +1538462,10 @@
         {
           "identity": "1182:2:13",
           "at": "2026-12-10T03:01:44.282775+00:00"
+        },
+        {
+          "identity": "1182:2:16",
+          "at": "2026-12-10T03:04:15.423809+00:00"
         }
       ]
     }
