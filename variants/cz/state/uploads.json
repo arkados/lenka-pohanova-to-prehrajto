@@ -1575243,12 +1575243,6 @@
     },
     "2451:1:7": {
       "episode_key": "farscape:s1:e7",
-      "claim": {
-        "worker_id": "e52f3be0aeca4a1389a142db166e7422-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T21:31:12.335447+00:00",
-        "lease_expires_at": "2026-12-11T03:31:12.335453+00:00"
-      },
       "source": {
         "source_id": "34887361",
         "source_url": "https://sdilej.cz/34887361/farscape-1999-s01e07-ztracena-lod-czdab.1080p.bluray.mkv",
@@ -1575273,22 +1575267,29 @@
         "display_name": "Farscape S01E07 I, E.T. 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:31:27.837217+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31954077",
-        "size_bytes": 446459626
-      },
-      "transfer_receipt": {
-        "target_video_id": "31954077",
-        "size_bytes": 446459626,
-        "source_bytes_read": 446459626,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31954077",
         "source_bytes_read": 446459626,
         "elapsed_seconds": 57.851,
         "finished_at": "2026-12-10T21:33:03.581298+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31954077",
+          "size_bytes": 446459626,
+          "source_bytes_read": 446459626,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34887361",
+        "source_url": "https://sdilej.cz/34887361/farscape-1999-s01e07-ztracena-lod-czdab.1080p.bluray.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31954077",
+        "display_name": "Farscape S01E07 I, E.T. 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T21:33:17.618463+00:00"
       }
     },
     "2451:1:8": {
@@ -1575334,7 +1575335,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:33:10.131966+00:00",
+  "updated_at": "2026-12-10T21:33:17.618480+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
