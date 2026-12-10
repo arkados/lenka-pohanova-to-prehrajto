@@ -1545579,12 +1545579,6 @@
     },
     "1140:1:1": {
       "episode_key": "fauda:s1:e1",
-      "claim": {
-        "worker_id": "ce1c2c364e404c418a24ce8203b3841a-worker-0",
-        "run_id": "48496010860",
-        "claimed_at": "2026-12-10T07:35:25.441679+00:00",
-        "lease_expires_at": "2026-12-10T13:35:25.441696+00:00"
-      },
       "source": {
         "source_id": "19535463",
         "source_url": "https://sdilej.cz/19535463/fauda-s01e01-czdab.mkv",
@@ -1545609,22 +1545603,29 @@
         "display_name": "f'vdh S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-10T07:35:40.171947+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31933968",
-        "size_bytes": 1025426498
-      },
-      "transfer_receipt": {
-        "target_video_id": "31933968",
-        "size_bytes": 1025426498,
-        "source_bytes_read": 1025426498,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31933968",
         "source_bytes_read": 1025426498,
         "elapsed_seconds": 67.045,
         "finished_at": "2026-12-10T07:37:35.397088+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31933968",
+          "size_bytes": 1025426498,
+          "source_bytes_read": 1025426498,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "19535463",
+        "source_url": "https://sdilej.cz/19535463/fauda-s01e01-czdab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31933968",
+        "display_name": "f'vdh S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-10T07:37:49.590111+00:00"
       }
     }
   },
@@ -1545633,7 +1545634,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T07:37:42.055313+00:00",
+  "updated_at": "2026-12-10T07:37:49.590129+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
