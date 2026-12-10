@@ -1575008,12 +1575008,6 @@
     },
     "1333:4:6": {
       "episode_key": "království zkažených:s4:e6",
-      "claim": {
-        "worker_id": "ca6f2532550f4966b463baa0fc9964d3-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T21:24:57.763593+00:00",
-        "lease_expires_at": "2026-12-11T03:24:57.763599+00:00"
-      },
       "source": {
         "source_id": "32871958",
         "source_url": "https://sdilej.cz/32871958/animal-kingdom-s04e06-cz-dabing.mkv",
@@ -1575037,7 +1575031,18 @@
         },
         "display_name": "Animal Kingdom S04E06 Into the Black 1080p CZ Dabing",
         "prepared_at": "2026-12-10T21:25:20.666809+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871958:https://sdilej.cz/32871958/animal-kingdom-s04e06-cz-dabing.mkv",
+        "at": "2026-12-10T21:25:43.580391+00:00",
+        "retry_after": "2026-12-11T03:25:43.580391+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T21:25:43.580482+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1575045,7 +1575050,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T21:25:35.145510+00:00",
+  "updated_at": "2026-12-10T21:25:43.580488+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1577197,9 +1577202,13 @@
         {
           "identity": "1333:4:7",
           "at": "2026-12-10T21:25:35.145461+00:00"
+        },
+        {
+          "identity": "1333:4:6",
+          "at": "2026-12-10T21:25:43.580391+00:00"
         }
       ],
-      "retry_after": "2026-12-10T21:23:02.103704+00:00"
+      "retry_after": "2026-12-10T21:35:43.580391+00:00"
     }
   }
 }
