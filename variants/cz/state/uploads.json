@@ -1579519,12 +1579519,6 @@
     },
     "1840:1:1": {
       "episode_key": "na doživotí:s1:e1",
-      "claim": {
-        "worker_id": "9b4557f6ccea435fb624d1aa98990bc4-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-10T23:35:30.952604+00:00",
-        "lease_expires_at": "2026-12-11T05:35:30.952612+00:00"
-      },
       "source": {
         "source_id": "34962062",
         "source_url": "https://sdilej.cz/34962062/na-dozivoti-life-s01e01-cz-dabing.avi",
@@ -1579548,7 +1579542,18 @@
         },
         "display_name": "Life S01E01 Pilot SD CZ Dabing",
         "prepared_at": "2026-12-10T23:35:51.973737+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34962062:https://sdilej.cz/34962062/na-dozivoti-life-s01e01-cz-dabing.avi",
+        "at": "2026-12-10T23:36:02.525145+00:00",
+        "retry_after": "2026-12-11T05:36:02.525145+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T23:36:02.525186+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1579556,7 +1579561,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T23:35:51.973762+00:00",
+  "updated_at": "2026-12-10T23:36:02.525192+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1581729,6 +1581734,14 @@
         {
           "identity": "2451:4:2",
           "at": "2026-12-10T23:08:19.452070+00:00"
+        }
+      ]
+    },
+    "1840": {
+      "recent_failures": [
+        {
+          "identity": "1840:1:1",
+          "at": "2026-12-10T23:36:02.525145+00:00"
         }
       ]
     }
