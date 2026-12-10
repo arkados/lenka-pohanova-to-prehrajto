@@ -1510942,6 +1510942,34 @@
       "prepared_target": {
         "target_video_id": "31952545",
         "size_bytes": 519799385
+      },
+      "transfer_failure": {
+        "target_video_id": "31952545",
+        "source_bytes_read": 519799385,
+        "size_bytes": 519799385,
+        "errors": [
+          {
+            "type": "HTTPError",
+            "http_status": 502,
+            "frames": [
+              {
+                "file": "transfer.py",
+                "function": "request",
+                "line": 101
+              },
+              {
+                "file": "transfer.py",
+                "function": "upload_post",
+                "line": 44
+              },
+              {
+                "file": "transfer.py",
+                "function": "validate_upload_response",
+                "line": 68
+              }
+            ]
+          }
+        ]
       }
     },
     "1278:2:3": {
@@ -1573043,7 +1573071,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T20:29:17.987522+00:00",
+  "updated_at": "2026-12-10T20:29:25.572100+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
