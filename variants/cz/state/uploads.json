@@ -1571739,12 +1571739,6 @@
     },
     "1333:1:4": {
       "episode_key": "království zkažených:s1:e4",
-      "claim": {
-        "worker_id": "5791434dca174be48c5a8ac0d196bc19-worker-0",
-        "run_id": "48611633043",
-        "claimed_at": "2026-12-10T19:30:27.975275+00:00",
-        "lease_expires_at": "2026-12-11T01:30:27.975283+00:00"
-      },
       "source": {
         "source_id": "32871659",
         "source_url": "https://sdilej.cz/32871659/animal-kingdom-s01e04-cz-dabing.mp4",
@@ -1571768,7 +1571762,18 @@
         },
         "display_name": "Animal Kingdom S01E04 Dead to Me 1080p CZ Dabing",
         "prepared_at": "2026-12-10T19:30:41.526815+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32871659:https://sdilej.cz/32871659/animal-kingdom-s01e04-cz-dabing.mp4",
+        "at": "2026-12-10T19:30:49.492973+00:00",
+        "retry_after": "2026-12-11T01:30:49.492973+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-10T19:30:49.493007+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1571776,7 +1571781,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T19:30:41.526840+00:00",
+  "updated_at": "2026-12-10T19:30:49.493012+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1573924,6 +1573929,14 @@
         {
           "identity": "1799:2:3",
           "at": "2026-12-10T13:50:11.984786+00:00"
+        }
+      ]
+    },
+    "1333": {
+      "recent_failures": [
+        {
+          "identity": "1333:1:4",
+          "at": "2026-12-10T19:30:49.492973+00:00"
         }
       ]
     }
