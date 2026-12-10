@@ -1560199,12 +1560199,6 @@
     },
     "132:3:11": {
       "episode_key": "frasier:s3:e11",
-      "claim": {
-        "worker_id": "52315eca002749e2b67eaaf40cfaeb30-worker-0",
-        "run_id": "48515871882",
-        "claimed_at": "2026-12-10T14:23:17.753861+00:00",
-        "lease_expires_at": "2026-12-10T20:23:17.753870+00:00"
-      },
       "source": {
         "source_id": "33651588",
         "source_url": "https://sdilej.cz/33651588/frasier-s03e11-czdab.mp4",
@@ -1560229,22 +1560223,29 @@
         "display_name": "Frasier S03E11 The Friend SD CZ Dabing",
         "prepared_at": "2026-12-10T14:23:34.114193+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31942490",
-        "size_bytes": 139859305
-      },
-      "transfer_receipt": {
-        "target_video_id": "31942490",
-        "size_bytes": 139859305,
-        "source_bytes_read": 139859305,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31942490",
         "source_bytes_read": 139859305,
         "elapsed_seconds": 30.367,
         "finished_at": "2026-12-10T14:25:02.641564+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31942490",
+          "size_bytes": 139859305,
+          "source_bytes_read": 139859305,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33651588",
+        "source_url": "https://sdilej.cz/33651588/frasier-s03e11-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31942490",
+        "display_name": "Frasier S03E11 The Friend SD CZ Dabing",
+        "uploaded_at": "2026-12-10T14:25:25.958181+00:00"
       }
     }
   },
@@ -1560253,7 +1560254,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-10T14:25:18.157671+00:00",
+  "updated_at": "2026-12-10T14:25:25.958196+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
