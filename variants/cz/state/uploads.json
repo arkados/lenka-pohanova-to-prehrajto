@@ -1630910,12 +1630910,6 @@
     },
     "7710:1:5": {
       "episode_key": "temný les:s1:e5",
-      "claim": {
-        "worker_id": "459d47a5141440c29d76cb55394da806-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T21:59:55.742468+00:00",
-        "lease_expires_at": "2026-12-12T03:59:55.742476+00:00"
-      },
       "source": {
         "source_id": "21855362",
         "source_url": "https://sdilej.cz/21855362/temny.les.01x05.1080i.hdtv.cz.mkv",
@@ -1630940,22 +1630934,29 @@
         "display_name": "Das Geheimnis des Totenwaldes S01E05 Das verbotene Zimmer 1080p CZ Dabing",
         "prepared_at": "2026-12-11T22:00:03.306110+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31994341",
-        "size_bytes": 717302114
-      },
-      "transfer_receipt": {
-        "target_video_id": "31994341",
-        "size_bytes": 717302114,
-        "source_bytes_read": 717302114,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31994341",
         "source_bytes_read": 717302114,
         "elapsed_seconds": 76.531,
         "finished_at": "2026-12-11T22:02:03.674738+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31994341",
+          "size_bytes": 717302114,
+          "source_bytes_read": 717302114,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "21855362",
+        "source_url": "https://sdilej.cz/21855362/temny.les.01x05.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31994341",
+        "display_name": "Das Geheimnis des Totenwaldes S01E05 Das verbotene Zimmer 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T22:02:12.742180+00:00"
       }
     },
     "7710:1:6": {
@@ -1631038,7 +1631039,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T22:02:03.674756+00:00",
+  "updated_at": "2026-12-11T22:02:12.742195+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
