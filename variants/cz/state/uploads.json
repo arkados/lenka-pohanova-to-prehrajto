@@ -1634864,12 +1634864,6 @@
     },
     "2521:1:4": {
       "episode_key": "moon knight:s1:e4",
-      "claim": {
-        "worker_id": "d51c144e460748f290a55771a8e2f6fe-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-11T23:37:15.505567+00:00",
-        "lease_expires_at": "2026-12-12T05:37:15.505575+00:00"
-      },
       "source": {
         "source_id": "35394847",
         "source_url": "https://sdilej.cz/35394847/moon-knight-s01e04-cz-dabing-2160p-uhd.mkv",
@@ -1634893,7 +1634887,18 @@
         },
         "display_name": "Moon Knight S01E04 The Tomb 4K CZ Dabing",
         "prepared_at": "2026-12-11T23:37:21.880521+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35394847:https://sdilej.cz/35394847/moon-knight-s01e04-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-11T23:37:28.704932+00:00",
+        "retry_after": "2026-12-12T05:37:28.704932+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T23:37:28.704987+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1634901,7 +1634906,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T23:37:21.880539+00:00",
+  "updated_at": "2026-12-11T23:37:28.704993+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1637212,8 +1637217,13 @@
         {
           "identity": "2521:1:3",
           "at": "2026-12-11T23:37:06.023844+00:00"
+        },
+        {
+          "identity": "2521:1:4",
+          "at": "2026-12-11T23:37:28.704932+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-11T23:47:28.704932+00:00"
     }
   }
 }
