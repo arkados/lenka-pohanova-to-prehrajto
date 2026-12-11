@@ -1613333,12 +1613333,6 @@
     },
     "1516:3:12": {
       "episode_key": "moje rodina:s3:e12",
-      "claim": {
-        "worker_id": "dd873f6463944b78b5e3b4c21edf4ad5-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T15:00:40.055056+00:00",
-        "lease_expires_at": "2026-12-11T21:00:40.055064+00:00"
-      },
       "source": {
         "source_id": "11581033",
         "source_url": "https://sdilej.cz/11581033/moje.rodina.03x12.1080i.hdtv.cz.mkv",
@@ -1613363,22 +1613357,29 @@
         "display_name": "My Family S03E12 Ghosts 1080p CZ Dabing",
         "prepared_at": "2026-12-11T15:00:59.098335+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31983861",
-        "size_bytes": 1210412701
-      },
-      "transfer_receipt": {
-        "target_video_id": "31983861",
-        "size_bytes": 1210412701,
-        "source_bytes_read": 1210412701,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31983861",
         "source_bytes_read": 1210412701,
         "elapsed_seconds": 50.916,
         "finished_at": "2026-12-11T15:02:42.673958+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31983861",
+          "size_bytes": 1210412701,
+          "source_bytes_read": 1210412701,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11581033",
+        "source_url": "https://sdilej.cz/11581033/moje.rodina.03x12.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31983861",
+        "display_name": "My Family S03E12 Ghosts 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T15:02:52.833584+00:00"
       }
     },
     "1516:3:13": {
@@ -1613424,7 +1613425,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T15:02:42.673981+00:00",
+  "updated_at": "2026-12-11T15:02:52.833603+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
