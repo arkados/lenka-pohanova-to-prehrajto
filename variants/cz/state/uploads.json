@@ -1611879,12 +1611879,6 @@
     },
     "5971:1:5": {
       "episode_key": "přední linie:s1:e5",
-      "claim": {
-        "worker_id": "bbf8917af33c459aa303635ae416732c-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:24:04.727740+00:00",
-        "lease_expires_at": "2026-12-11T20:24:04.727747+00:00"
-      },
       "source": {
         "source_id": "32606409",
         "source_url": "https://sdilej.cz/32606409/predni-linie-s01e05-cz-dabing-kota-112.mp4",
@@ -1611908,7 +1611902,18 @@
         },
         "display_name": "Frontlines - Kriegsschauplätze des Zweiten Weltkriegs S01E05 Hill 112 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:24:18.026708+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32606409:https://sdilej.cz/32606409/predni-linie-s01e05-cz-dabing-kota-112.mp4",
+        "at": "2026-12-11T14:24:27.147231+00:00",
+        "retry_after": "2026-12-11T20:24:27.147231+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T14:24:27.147335+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1611916,7 +1611921,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T14:24:18.026732+00:00",
+  "updated_at": "2026-12-11T14:24:27.147343+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1614150,19 +1614155,19 @@
     "5971": {
       "recent_failures": [
         {
-          "identity": "5971:1:2",
-          "at": "2026-12-11T14:22:32.558220+00:00"
-        },
-        {
           "identity": "5971:1:3",
           "at": "2026-12-11T14:23:45.935632+00:00"
         },
         {
           "identity": "5971:1:4",
           "at": "2026-12-11T14:23:55.710707+00:00"
+        },
+        {
+          "identity": "5971:1:5",
+          "at": "2026-12-11T14:24:27.147231+00:00"
         }
       ],
-      "retry_after": "2026-12-11T14:33:55.710707+00:00"
+      "retry_after": "2026-12-11T14:34:27.147231+00:00"
     }
   }
 }
