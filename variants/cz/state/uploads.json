@@ -1617300,12 +1617300,6 @@
     },
     "2569:4:4": {
       "episode_key": "balthazar:s4:e4",
-      "claim": {
-        "worker_id": "80d4dfe30b9747e585d096f1c6db2cc5-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T16:38:15.935299+00:00",
-        "lease_expires_at": "2026-12-11T22:38:15.935307+00:00"
-      },
       "source": {
         "source_id": "35013954",
         "source_url": "https://sdilej.cz/35013954/balthazar-s04e04-cz-dabing-1080p-full-hd.mkv",
@@ -1617329,7 +1617323,18 @@
         },
         "display_name": "Balthazar S04E04 Nature morte 1080p CZ Dabing",
         "prepared_at": "2026-12-11T16:38:42.160582+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35013954:https://sdilej.cz/35013954/balthazar-s04e04-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T16:39:04.761726+00:00",
+        "retry_after": "2026-12-11T22:39:04.761726+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T16:39:04.761802+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1617337,7 +1617342,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T16:38:57.250593+00:00",
+  "updated_at": "2026-12-11T16:39:04.761810+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1619574,19 +1619579,19 @@
     "2569": {
       "recent_failures": [
         {
-          "identity": "2569:4:1",
-          "at": "2026-12-11T16:36:38.541345+00:00"
-        },
-        {
           "identity": "2569:4:2",
           "at": "2026-12-11T16:37:39.451419+00:00"
         },
         {
           "identity": "2569:4:3",
           "at": "2026-12-11T16:38:57.250519+00:00"
+        },
+        {
+          "identity": "2569:4:4",
+          "at": "2026-12-11T16:39:04.761726+00:00"
         }
       ],
-      "retry_after": "2026-12-11T16:48:57.250519+00:00"
+      "retry_after": "2026-12-11T16:49:04.761726+00:00"
     },
     "5971": {
       "recent_failures": [
