@@ -1607116,12 +1607116,6 @@
     },
     "3330:1:9": {
       "episode_key": "špinavý byznys:s1:e9",
-      "claim": {
-        "worker_id": "20f523527a0f4317a3ab2c94c1036f5c-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T12:34:54.818096+00:00",
-        "lease_expires_at": "2026-12-11T18:34:54.818107+00:00"
-      },
       "source": {
         "source_id": "15136729",
         "source_url": "https://sdilej.cz/15136729/spinavy.byznys.01x09.1080i.h265.hdtv.cz.mkv",
@@ -1607146,22 +1607140,29 @@
         "display_name": "Bedrag S01E09 1080p CZ Dabing",
         "prepared_at": "2026-12-11T12:35:02.244141+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31980268",
-        "size_bytes": 674583154
-      },
-      "transfer_receipt": {
-        "target_video_id": "31980268",
-        "size_bytes": 674583154,
-        "source_bytes_read": 674583154,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31980268",
         "source_bytes_read": 674583154,
         "elapsed_seconds": 69.575,
         "finished_at": "2026-12-11T12:36:36.437746+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31980268",
+          "size_bytes": 674583154,
+          "source_bytes_read": 674583154,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "15136729",
+        "source_url": "https://sdilej.cz/15136729/spinavy.byznys.01x09.1080i.h265.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31980268",
+        "display_name": "Bedrag S01E09 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T12:36:44.136569+00:00"
       }
     }
   },
@@ -1607170,7 +1607171,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T12:36:36.437764+00:00",
+  "updated_at": "2026-12-11T12:36:44.136584+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
