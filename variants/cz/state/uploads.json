@@ -1617262,12 +1617262,6 @@
     },
     "2569:4:3": {
       "episode_key": "balthazar:s4:e3",
-      "claim": {
-        "worker_id": "ee73e7dac1d5440389e0f50e67e37ca2-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T16:38:09.022486+00:00",
-        "lease_expires_at": "2026-12-11T22:38:09.022491+00:00"
-      },
       "source": {
         "source_id": "35013939",
         "source_url": "https://sdilej.cz/35013939/balthazar-s04e03-cz-dabing-1080p-full-hd.mkv",
@@ -1617291,7 +1617285,18 @@
         },
         "display_name": "Balthazar S04E03 En apparence 1080p CZ Dabing",
         "prepared_at": "2026-12-11T16:38:32.693743+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35013939:https://sdilej.cz/35013939/balthazar-s04e03-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T16:38:57.250519+00:00",
+        "retry_after": "2026-12-11T22:38:57.250519+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T16:38:57.250587+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2569:4:4": {
       "episode_key": "balthazar:s4:e4",
@@ -1617332,7 +1617337,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T16:38:49.576198+00:00",
+  "updated_at": "2026-12-11T16:38:57.250593+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1619575,9 +1619580,13 @@
         {
           "identity": "2569:4:2",
           "at": "2026-12-11T16:37:39.451419+00:00"
+        },
+        {
+          "identity": "2569:4:3",
+          "at": "2026-12-11T16:38:57.250519+00:00"
         }
       ],
-      "retry_after": "2026-12-11T16:26:37.866667+00:00"
+      "retry_after": "2026-12-11T16:48:57.250519+00:00"
     },
     "5971": {
       "recent_failures": [
