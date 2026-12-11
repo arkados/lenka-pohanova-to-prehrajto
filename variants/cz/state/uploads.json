@@ -1594171,12 +1594171,6 @@
     },
     "69:1:3": {
       "episode_key": "daredevil: znovuzrození:s1:e3",
-      "claim": {
-        "worker_id": "1bfa19a3cdc347448ee784b85485ab07-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T06:18:38.393073+00:00",
-        "lease_expires_at": "2026-12-11T12:18:38.393084+00:00"
-      },
       "source": {
         "source_id": "32876063",
         "source_url": "https://sdilej.cz/32876063/daredevil-born-again-s01e03-cz-dabing-ultra-hd-2160p.mkv",
@@ -1594200,7 +1594194,18 @@
         },
         "display_name": "Daredevil: Born Again S01E03 The Hollow of His Hand 4K CZ Dabing",
         "prepared_at": "2026-12-11T06:18:54.028202+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32876063:https://sdilej.cz/32876063/daredevil-born-again-s01e03-cz-dabing-ultra-hd-2160p.mkv",
+        "at": "2026-12-11T06:19:16.829045+00:00",
+        "retry_after": "2026-12-11T12:19:16.829045+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T06:19:16.829088+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1594208,7 +1594213,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T06:19:09.983196+00:00",
+  "updated_at": "2026-12-11T06:19:16.829093+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1596410,6 +1596415,10 @@
         {
           "identity": "69:1:1",
           "at": "2026-12-11T06:17:55.704067+00:00"
+        },
+        {
+          "identity": "69:1:3",
+          "at": "2026-12-11T06:19:16.829045+00:00"
         }
       ]
     }
