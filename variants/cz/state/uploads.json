@@ -1608481,12 +1608481,6 @@
     },
     "2569:1:5": {
       "episode_key": "balthazar:s1:e5",
-      "claim": {
-        "worker_id": "d7f591e9f4414778b5436509ca383c5e-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T13:02:05.606124+00:00",
-        "lease_expires_at": "2026-12-11T19:02:05.606134+00:00"
-      },
       "source": {
         "source_id": "35009505",
         "source_url": "https://sdilej.cz/35009505/balthazar-s01e05-cz-dabing-1080p-full-hd.mkv",
@@ -1608510,7 +1608504,18 @@
         },
         "display_name": "Balthazar S01E05 La vie en miettes 1080p CZ Dabing",
         "prepared_at": "2026-12-11T13:02:12.916546+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009505:https://sdilej.cz/35009505/balthazar-s01e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T13:02:28.482714+00:00",
+        "retry_after": "2026-12-11T19:02:28.482714+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T13:02:28.482784+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1608518,7 +1608523,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T13:02:20.191695+00:00",
+  "updated_at": "2026-12-11T13:02:28.482789+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1610737,8 +1610742,13 @@
         {
           "identity": "2569:1:4",
           "at": "2026-12-11T13:01:52.828944+00:00"
+        },
+        {
+          "identity": "2569:1:5",
+          "at": "2026-12-11T13:02:28.482714+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-11T13:12:28.482714+00:00"
     }
   }
 }
