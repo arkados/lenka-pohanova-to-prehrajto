@@ -1624711,12 +1624711,6 @@
     },
     "373:1:5": {
       "episode_key": "mars:s1:e5",
-      "claim": {
-        "worker_id": "41967973a88f4da29b62c90796630c81-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T19:32:03.798633+00:00",
-        "lease_expires_at": "2026-12-12T01:32:03.798640+00:00"
-      },
       "source": {
         "source_id": "33381538",
         "source_url": "https://sdilej.cz/33381538/mars-2016-s01e05-cz-dabing.mkv",
@@ -1624740,7 +1624734,18 @@
         },
         "display_name": "Mars S01E05 Darkest Days 1080p CZ Dabing",
         "prepared_at": "2026-12-11T19:32:15.098194+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33381538:https://sdilej.cz/33381538/mars-2016-s01e05-cz-dabing.mkv",
+        "at": "2026-12-11T19:32:22.823746+00:00",
+        "retry_after": "2026-12-12T01:32:22.823746+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T19:32:22.823818+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1624748,7 +1624753,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T19:32:15.098219+00:00",
+  "updated_at": "2026-12-11T19:32:22.823824+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1627022,8 +1627027,13 @@
         {
           "identity": "373:1:4",
           "at": "2026-12-11T19:31:36.794738+00:00"
+        },
+        {
+          "identity": "373:1:5",
+          "at": "2026-12-11T19:32:22.823746+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-11T19:42:22.823746+00:00"
     }
   }
 }
