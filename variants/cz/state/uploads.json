@@ -1631471,12 +1631471,6 @@
     },
     "4552:1:8": {
       "episode_key": "provokatér:s1:e8",
-      "claim": {
-        "worker_id": "ae6cd9824cd0498eb08a3cef0f1e492f-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T22:11:59.877823+00:00",
-        "lease_expires_at": "2026-12-12T04:11:59.877838+00:00"
-      },
       "source": {
         "source_id": "13760603",
         "source_url": "https://sdilej.cz/13760603/provokater.01x08.1080i.hdtv.cz.mkv",
@@ -1631501,22 +1631495,29 @@
         "display_name": "Trigger S01E08 1080p CZ Dabing",
         "prepared_at": "2026-12-11T22:12:10.201306+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31994584",
-        "size_bytes": 3939405598
-      },
-      "transfer_receipt": {
-        "target_video_id": "31994584",
-        "size_bytes": 3939405598,
-        "source_bytes_read": 3939405598,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31994584",
         "source_bytes_read": 3939405598,
         "elapsed_seconds": 518.689,
         "finished_at": "2026-12-11T22:21:35.064761+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31994584",
+          "size_bytes": 3939405598,
+          "source_bytes_read": 3939405598,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "13760603",
+        "source_url": "https://sdilej.cz/13760603/provokater.01x08.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31994584",
+        "display_name": "Trigger S01E08 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T22:21:43.188272+00:00"
       }
     },
     "4552:1:9": {
@@ -1631803,7 +1631804,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T22:21:35.064781+00:00",
+  "updated_at": "2026-12-11T22:21:43.188285+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
