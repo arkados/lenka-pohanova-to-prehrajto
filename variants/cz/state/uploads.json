@@ -1616814,12 +1616814,6 @@
     },
     "2569:3:3": {
       "episode_key": "balthazar:s3:e3",
-      "claim": {
-        "worker_id": "569b33b6c61041faafd6ef6a484916b9-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T16:27:16.531307+00:00",
-        "lease_expires_at": "2026-12-11T22:27:16.531320+00:00"
-      },
       "source": {
         "source_id": "35009782",
         "source_url": "https://sdilej.cz/35009782/balthazar-s03e03-cz-dabing-1080p-full-hd.mkv",
@@ -1616843,7 +1616837,18 @@
         },
         "display_name": "Balthazar S03E03 Dos au mur 1080p CZ Dabing",
         "prepared_at": "2026-12-11T16:27:25.404762+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009782:https://sdilej.cz/35009782/balthazar-s03e03-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T16:27:34.691226+00:00",
+        "retry_after": "2026-12-11T22:27:34.691226+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T16:27:34.691321+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1616851,7 +1616856,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T16:27:25.404786+00:00",
+  "updated_at": "2026-12-11T16:27:34.691330+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1619088,16 +1619093,8 @@
     "2569": {
       "recent_failures": [
         {
-          "identity": "2569:2:9",
-          "at": "2026-12-11T16:15:59.320461+00:00"
-        },
-        {
-          "identity": "2569:2:8",
-          "at": "2026-12-11T16:16:08.777108+00:00"
-        },
-        {
-          "identity": "2569:2:10",
-          "at": "2026-12-11T16:16:37.866667+00:00"
+          "identity": "2569:3:3",
+          "at": "2026-12-11T16:27:34.691226+00:00"
         }
       ],
       "retry_after": "2026-12-11T16:26:37.866667+00:00"
