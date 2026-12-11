@@ -1581545,12 +1581545,6 @@
     },
     "1248:2:6": {
       "episode_key": "viktorie:s2:e6",
-      "claim": {
-        "worker_id": "ca2f711004fc48a58021e6ba9d7391ea-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-11T00:41:39.337526+00:00",
-        "lease_expires_at": "2026-12-11T06:41:39.337537+00:00"
-      },
       "source": {
         "source_id": "34086885",
         "source_url": "https://sdilej.cz/34086885/viktorie-s02e06-cz-dabing.mkv",
@@ -1581574,7 +1581568,18 @@
         },
         "display_name": "Victoria S02E06 Faith, Hope and Charity 1080p CZ Dabing",
         "prepared_at": "2026-12-11T00:41:57.479216+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34086885:https://sdilej.cz/34086885/viktorie-s02e06-cz-dabing.mkv",
+        "at": "2026-12-11T00:42:12.375480+00:00",
+        "retry_after": "2026-12-11T06:42:12.375480+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T00:42:12.375523+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1248:2:5": {
       "episode_key": "viktorie:s2:e5",
@@ -1581615,7 +1581620,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T00:42:05.302353+00:00",
+  "updated_at": "2026-12-11T00:42:12.375529+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1583783,8 +1583788,8 @@
     "1248": {
       "recent_failures": [
         {
-          "identity": "1248:1:4",
-          "at": "2026-12-11T00:29:47.998916+00:00"
+          "identity": "1248:2:6",
+          "at": "2026-12-11T00:42:12.375480+00:00"
         }
       ]
     }
