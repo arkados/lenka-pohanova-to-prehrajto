@@ -1600595,12 +1600595,6 @@
     },
     "2965:1:1": {
       "episode_key": "ultraviolet:s1:e1",
-      "claim": {
-        "worker_id": "173676ea300245b8869eae4fa160a469-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T09:40:07.713144+00:00",
-        "lease_expires_at": "2026-12-11T15:40:07.713151+00:00"
-      },
       "source": {
         "source_id": "34076984",
         "source_url": "https://sdilej.cz/34076984/ultraviolet-s01e01-720p-cz.mp4",
@@ -1600625,22 +1600619,29 @@
         "display_name": "Ultraviolet S01E01 Habeas Corpus 720p CZ Dabing",
         "prepared_at": "2026-12-11T09:40:18.791379+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31975283",
-        "size_bytes": 422990475
-      },
-      "transfer_receipt": {
-        "target_video_id": "31975283",
-        "size_bytes": 422990475,
-        "source_bytes_read": 422990475,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31975283",
         "source_bytes_read": 422990475,
         "elapsed_seconds": 32.687,
         "finished_at": "2026-12-11T09:41:27.182097+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31975283",
+          "size_bytes": 422990475,
+          "source_bytes_read": 422990475,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34076984",
+        "source_url": "https://sdilej.cz/34076984/ultraviolet-s01e01-720p-cz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31975283",
+        "display_name": "Ultraviolet S01E01 Habeas Corpus 720p CZ Dabing",
+        "uploaded_at": "2026-12-11T09:41:46.951325+00:00"
       }
     },
     "2965:1:2": {
@@ -1600699,7 +1600700,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T09:41:40.192481+00:00",
+  "updated_at": "2026-12-11T09:41:46.951363+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
