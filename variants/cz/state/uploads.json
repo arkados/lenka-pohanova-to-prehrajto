@@ -1613639,12 +1613639,6 @@
     },
     "1516:5:1": {
       "episode_key": "moje rodina:s5:e1",
-      "claim": {
-        "worker_id": "650086e0f78c494693c6039e552968f8-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T15:06:14.193505+00:00",
-        "lease_expires_at": "2026-12-11T21:06:14.193513+00:00"
-      },
       "source": {
         "source_id": "24977971",
         "source_url": "https://sdilej.cz/24977971/moje-rodina-05x01-mumie-se-vraci.mkv",
@@ -1613669,22 +1613663,29 @@
         "display_name": "My Family S05E01 The Mummy Returns 1080p CZ Dabing",
         "prepared_at": "2026-12-11T15:06:21.722785+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31983970",
-        "size_bytes": 1318899098
-      },
-      "transfer_receipt": {
-        "target_video_id": "31983970",
-        "size_bytes": 1318899098,
-        "source_bytes_read": 1318899098,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31983970",
         "source_bytes_read": 1318899098,
         "elapsed_seconds": 83.283,
         "finished_at": "2026-12-11T15:08:36.903713+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31983970",
+          "size_bytes": 1318899098,
+          "source_bytes_read": 1318899098,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "24977971",
+        "source_url": "https://sdilej.cz/24977971/moje-rodina-05x01-mumie-se-vraci.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31983970",
+        "display_name": "My Family S05E01 The Mummy Returns 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T15:09:01.517336+00:00"
       }
     },
     "1516:5:3": {
@@ -1613780,7 +1613781,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T15:08:53.789941+00:00",
+  "updated_at": "2026-12-11T15:09:01.517351+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
