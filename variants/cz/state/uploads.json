@@ -1599473,12 +1599473,6 @@
     },
     "2703:1:1": {
       "episode_key": "bedekr:s1:e1",
-      "claim": {
-        "worker_id": "2c5c608cb76d40e7ba9b6869c07dfc7a-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T09:13:23.339709+00:00",
-        "lease_expires_at": "2026-12-11T15:13:23.339717+00:00"
-      },
       "source": {
         "source_id": "29295979",
         "source_url": "https://sdilej.cz/29295979/bedekr-s01e01-nemecko-dokument-hd-cz-dabing.mkv",
@@ -1599503,22 +1599497,29 @@
         "display_name": "Bedekr S01E01 Drážďany 1080p CZ Dabing",
         "prepared_at": "2026-12-11T09:13:41.416300+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31974534",
-        "size_bytes": 1160312189
-      },
-      "transfer_receipt": {
-        "target_video_id": "31974534",
-        "size_bytes": 1160312189,
-        "source_bytes_read": 1160312189,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31974534",
         "source_bytes_read": 1160312189,
         "elapsed_seconds": 95.138,
         "finished_at": "2026-12-11T09:16:06.368406+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31974534",
+          "size_bytes": 1160312189,
+          "source_bytes_read": 1160312189,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29295979",
+        "source_url": "https://sdilej.cz/29295979/bedekr-s01e01-nemecko-dokument-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31974534",
+        "display_name": "Bedekr S01E01 Drážďany 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T09:16:19.913511+00:00"
       }
     },
     "2703:1:3": {
@@ -1599564,7 +1599565,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T09:16:13.034734+00:00",
+  "updated_at": "2026-12-11T09:16:19.913531+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
