@@ -1600085,12 +1600085,6 @@
     },
     "2703:3:2": {
       "episode_key": "bedekr:s3:e2",
-      "claim": {
-        "worker_id": "46a78a5e53f044b5a9d79159b197eeea-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T09:28:11.063820+00:00",
-        "lease_expires_at": "2026-12-11T15:28:11.063829+00:00"
-      },
       "source": {
         "source_id": "29296095",
         "source_url": "https://sdilej.cz/29296095/bedekr-s03e02-francie-dokument-hd-cz-dabing.mkv",
@@ -1600115,22 +1600109,29 @@
         "display_name": "Bedekr S03E02 Remeš a Champagne 720p CZ Dabing",
         "prepared_at": "2026-12-11T09:28:27.765178+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31974894",
-        "size_bytes": 622263329
-      },
-      "transfer_receipt": {
-        "target_video_id": "31974894",
-        "size_bytes": 622263329,
-        "source_bytes_read": 622263329,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31974894",
         "source_bytes_read": 622263329,
         "elapsed_seconds": 54.077,
         "finished_at": "2026-12-11T09:30:12.299612+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31974894",
+          "size_bytes": 622263329,
+          "source_bytes_read": 622263329,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29296095",
+        "source_url": "https://sdilej.cz/29296095/bedekr-s03e02-francie-dokument-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31974894",
+        "display_name": "Bedekr S03E02 Remeš a Champagne 720p CZ Dabing",
+        "uploaded_at": "2026-12-11T09:30:27.786546+00:00"
       }
     }
   },
@@ -1600139,7 +1600140,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T09:30:18.879330+00:00",
+  "updated_at": "2026-12-11T09:30:27.786571+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
