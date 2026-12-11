@@ -1611568,12 +1611568,6 @@
     },
     "7656:1:1": {
       "episode_key": "rédl:s1:e1",
-      "claim": {
-        "worker_id": "a46161d2788349958ef0a5fdc78b6820-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:07:18.708803+00:00",
-        "lease_expires_at": "2026-12-11T20:07:18.708817+00:00"
-      },
       "source": {
         "source_id": "27561097",
         "source_url": "https://sdilej.cz/27561097/redl-01x01-prokurator.mp4",
@@ -1611598,22 +1611592,29 @@
         "display_name": "Rédl S01E01 Prokurátor 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:07:28.290861+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31982517",
-        "size_bytes": 1407593555
-      },
-      "transfer_receipt": {
-        "target_video_id": "31982517",
-        "size_bytes": 1407593555,
-        "source_bytes_read": 1407593555,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31982517",
         "source_bytes_read": 1407593555,
         "elapsed_seconds": 113.259,
         "finished_at": "2026-12-11T14:09:48.274863+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31982517",
+          "size_bytes": 1407593555,
+          "source_bytes_read": 1407593555,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27561097",
+        "source_url": "https://sdilej.cz/27561097/redl-01x01-prokurator.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31982517",
+        "display_name": "Rédl S01E01 Prokurátor 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T14:09:56.589970+00:00"
       }
     }
   },
@@ -1611622,7 +1611623,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T14:09:48.274883+00:00",
+  "updated_at": "2026-12-11T14:09:56.589987+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
