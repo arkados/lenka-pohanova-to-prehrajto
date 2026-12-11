@@ -1592328,12 +1592328,6 @@
     },
     "1364:2:13": {
       "episode_key": "kačeří příběhy:s2:e13",
-      "claim": {
-        "worker_id": "f61002bcf7ad483ca17f61b45673696f-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T05:24:05.416647+00:00",
-        "lease_expires_at": "2026-12-11T11:24:05.416658+00:00"
-      },
       "source": {
         "source_id": "28205800",
         "source_url": "https://sdilej.cz/28205800/kaceri-pribehy-2017-s02e13.mkv",
@@ -1592357,7 +1592351,18 @@
         },
         "display_name": "DuckTales (2017) S02E13 Raiders of the Doomsday Vault! 720p CZ Dabing",
         "prepared_at": "2026-12-11T05:24:16.620770+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "28205800:https://sdilej.cz/28205800/kaceri-pribehy-2017-s02e13.mkv",
+        "at": "2026-12-11T05:24:45.491953+00:00",
+        "retry_after": "2026-12-11T11:24:45.491953+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T05:24:45.491998+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "1364:2:14": {
       "episode_key": "kačeří příběhy:s2:e14",
@@ -1592398,7 +1592403,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T05:24:32.114447+00:00",
+  "updated_at": "2026-12-11T05:24:45.492003+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1594596,6 +1594601,10 @@
         {
           "identity": "1364:2:12",
           "at": "2026-12-11T05:23:28.447485+00:00"
+        },
+        {
+          "identity": "1364:2:13",
+          "at": "2026-12-11T05:24:45.491953+00:00"
         }
       ]
     }
