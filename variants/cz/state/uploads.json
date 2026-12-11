@@ -1607181,12 +1607181,6 @@
     },
     "2671:1:1": {
       "episode_key": "gepard:s1:e1",
-      "claim": {
-        "worker_id": "901cde06317345aea6718a6ab049339c-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T12:37:00.302421+00:00",
-        "lease_expires_at": "2026-12-11T18:37:00.302430+00:00"
-      },
       "source": {
         "source_id": "30751267",
         "source_url": "https://sdilej.cz/30751267/gepard-s01e01-2025-cz-dabing.mp4",
@@ -1607211,22 +1607205,29 @@
         "display_name": "Il Gattopardo S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-11T12:37:07.362726+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31980317",
-        "size_bytes": 1134086852
-      },
-      "transfer_receipt": {
-        "target_video_id": "31980317",
-        "size_bytes": 1134086852,
-        "source_bytes_read": 1134086852,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31980317",
         "source_bytes_read": 1134086852,
         "elapsed_seconds": 97.764,
         "finished_at": "2026-12-11T12:39:23.239409+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31980317",
+          "size_bytes": 1134086852,
+          "source_bytes_read": 1134086852,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30751267",
+        "source_url": "https://sdilej.cz/30751267/gepard-s01e01-2025-cz-dabing.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31980317",
+        "display_name": "Il Gattopardo S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T12:39:30.540187+00:00"
       }
     },
     "2671:1:2": {
@@ -1607272,7 +1607273,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T12:39:23.239428+00:00",
+  "updated_at": "2026-12-11T12:39:30.540202+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
