@@ -1615845,12 +1615845,6 @@
     },
     "2569:2:5": {
       "episode_key": "balthazar:s2:e5",
-      "claim": {
-        "worker_id": "5307b8aabfb6485cbe12d338df8d22cb-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T16:01:27.444725+00:00",
-        "lease_expires_at": "2026-12-11T22:01:27.444734+00:00"
-      },
       "source": {
         "source_id": "35009634",
         "source_url": "https://sdilej.cz/35009634/balthazar-s02e05-cz-dabing-1080p-full-hd.mkv",
@@ -1615874,7 +1615868,18 @@
         },
         "display_name": "Balthazar S02E05 Face à la Mort 1080p CZ Dabing",
         "prepared_at": "2026-12-11T16:01:50.744129+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009634:https://sdilej.cz/35009634/balthazar-s02e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T16:02:07.740603+00:00",
+        "retry_after": "2026-12-11T22:02:07.740603+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T16:02:07.740948+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2569:2:7": {
       "episode_key": "balthazar:s2:e7",
@@ -1615915,7 +1615920,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T16:02:00.181163+00:00",
+  "updated_at": "2026-12-11T16:02:07.740960+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1618148,19 +1618153,19 @@
     "2569": {
       "recent_failures": [
         {
-          "identity": "2569:2:1",
-          "at": "2026-12-11T15:59:58.881731+00:00"
-        },
-        {
           "identity": "2569:2:2",
           "at": "2026-12-11T16:00:52.232007+00:00"
         },
         {
           "identity": "2569:2:3",
           "at": "2026-12-11T16:01:19.809074+00:00"
+        },
+        {
+          "identity": "2569:2:5",
+          "at": "2026-12-11T16:02:07.740603+00:00"
         }
       ],
-      "retry_after": "2026-12-11T16:11:19.809074+00:00"
+      "retry_after": "2026-12-11T16:12:07.740603+00:00"
     },
     "5971": {
       "recent_failures": [
