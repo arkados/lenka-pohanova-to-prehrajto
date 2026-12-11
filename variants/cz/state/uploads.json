@@ -1600173,12 +1600173,6 @@
     },
     "2703:3:4": {
       "episode_key": "bedekr:s3:e4",
-      "claim": {
-        "worker_id": "f1d202eeddb24cbf8717822e8f317cfe-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T09:31:19.549633+00:00",
-        "lease_expires_at": "2026-12-11T15:31:19.549639+00:00"
-      },
       "source": {
         "source_id": "29296098",
         "source_url": "https://sdilej.cz/29296098/bedekr-s03e04-francie-dokument-hd-cz-dabing.mkv",
@@ -1600203,22 +1600197,29 @@
         "display_name": "Bedekr S03E04 Údolí Loiry 720p CZ Dabing",
         "prepared_at": "2026-12-11T09:31:32.735951+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31974970",
-        "size_bytes": 638454058
-      },
-      "transfer_receipt": {
-        "target_video_id": "31974970",
-        "size_bytes": 638454058,
-        "source_bytes_read": 638454058,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31974970",
         "source_bytes_read": 638454058,
         "elapsed_seconds": 127.567,
         "finished_at": "2026-12-11T09:34:29.625117+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31974970",
+          "size_bytes": 638454058,
+          "source_bytes_read": 638454058,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29296098",
+        "source_url": "https://sdilej.cz/29296098/bedekr-s03e04-francie-dokument-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31974970",
+        "display_name": "Bedekr S03E04 Údolí Loiry 720p CZ Dabing",
+        "uploaded_at": "2026-12-11T09:34:42.785829+00:00"
       }
     },
     "2703:3:6": {
@@ -1600263,7 +1600264,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T09:34:36.340932+00:00",
+  "updated_at": "2026-12-11T09:34:42.785851+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
