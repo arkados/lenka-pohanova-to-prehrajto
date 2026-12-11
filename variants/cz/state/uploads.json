@@ -1625795,12 +1625795,6 @@
     },
     "653:2:2": {
       "episode_key": "zlato:s2:e2",
-      "claim": {
-        "worker_id": "af612a68f3814a1c9bc07c448d8987d1-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T19:55:12.954143+00:00",
-        "lease_expires_at": "2026-12-12T01:55:12.954149+00:00"
-      },
       "source": {
         "source_id": "32963316",
         "source_url": "https://sdilej.cz/32963316/the-gold-s02e02-cz-dabing.mkv",
@@ -1625824,7 +1625818,18 @@
         },
         "display_name": "The Gold S02E02 1080p CZ Dabing",
         "prepared_at": "2026-12-11T19:55:35.416066+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32963316:https://sdilej.cz/32963316/the-gold-s02e02-cz-dabing.mkv",
+        "at": "2026-12-11T19:55:57.855696+00:00",
+        "retry_after": "2026-12-12T01:55:57.855696+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T19:55:57.855766+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "653:2:3": {
       "episode_key": "zlato:s2:e3",
@@ -1625865,7 +1625870,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T19:55:50.855201+00:00",
+  "updated_at": "2026-12-11T19:55:57.855775+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1628138,9 +1628143,13 @@
         {
           "identity": "653:2:1",
           "at": "2026-12-11T19:55:50.855156+00:00"
+        },
+        {
+          "identity": "653:2:2",
+          "at": "2026-12-11T19:55:57.855696+00:00"
         }
       ],
-      "retry_after": "2026-12-11T18:04:55.284894+00:00"
+      "retry_after": "2026-12-11T20:05:57.855696+00:00"
     },
     "373": {
       "recent_failures": [
