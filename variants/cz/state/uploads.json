@@ -1611841,12 +1611841,6 @@
     },
     "5971:1:4": {
       "episode_key": "přední linie:s1:e4",
-      "claim": {
-        "worker_id": "ec1a917441b7463fbabd8f8befcbb8fe-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:23:22.505196+00:00",
-        "lease_expires_at": "2026-12-11T20:23:22.505202+00:00"
-      },
       "source": {
         "source_id": "32606374",
         "source_url": "https://sdilej.cz/32606374/predni-linie-s01e04-cz-dabing-monte-cassino.mp4",
@@ -1611870,7 +1611864,18 @@
         },
         "display_name": "Frontlines - Kriegsschauplätze des Zweiten Weltkriegs S01E04 Omaha 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:23:38.776167+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32606374:https://sdilej.cz/32606374/predni-linie-s01e04-cz-dabing-monte-cassino.mp4",
+        "at": "2026-12-11T14:23:55.710707+00:00",
+        "retry_after": "2026-12-11T20:23:55.710707+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T14:23:55.710937+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1611878,7 +1611883,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T14:23:45.935982+00:00",
+  "updated_at": "2026-12-11T14:23:55.710945+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1614112,19 +1614117,19 @@
     "5971": {
       "recent_failures": [
         {
-          "identity": "5971:1:1",
-          "at": "2026-12-11T14:22:19.042720+00:00"
-        },
-        {
           "identity": "5971:1:2",
           "at": "2026-12-11T14:22:32.558220+00:00"
         },
         {
           "identity": "5971:1:3",
           "at": "2026-12-11T14:23:45.935632+00:00"
+        },
+        {
+          "identity": "5971:1:4",
+          "at": "2026-12-11T14:23:55.710707+00:00"
         }
       ],
-      "retry_after": "2026-12-11T14:33:45.935632+00:00"
+      "retry_after": "2026-12-11T14:33:55.710707+00:00"
     }
   }
 }
