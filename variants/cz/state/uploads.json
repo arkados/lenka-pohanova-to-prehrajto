@@ -1608978,12 +1608978,6 @@
     },
     "2569:1:6": {
       "episode_key": "balthazar:s1:e6",
-      "claim": {
-        "worker_id": "aa01a308374a425d92091eb4ed110b52-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T13:12:31.387832+00:00",
-        "lease_expires_at": "2026-12-11T19:12:31.387841+00:00"
-      },
       "source": {
         "source_id": "35009540",
         "source_url": "https://sdilej.cz/35009540/balthazar-s01e06-cz-dabing-1080p-full-hd.mkv",
@@ -1609007,7 +1609001,18 @@
         },
         "display_name": "Balthazar S01E06 Les disparues 1080p CZ Dabing",
         "prepared_at": "2026-12-11T13:12:53.291090+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009540:https://sdilej.cz/35009540/balthazar-s01e06-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T13:13:16.263264+00:00",
+        "retry_after": "2026-12-11T19:13:16.263264+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T13:13:16.263311+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1609015,7 +1609020,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T13:13:06.812242+00:00",
+  "updated_at": "2026-12-11T13:13:16.263316+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1611228,16 +1611233,8 @@
     "2569": {
       "recent_failures": [
         {
-          "identity": "2569:1:1",
-          "at": "2026-12-11T13:00:57.434658+00:00"
-        },
-        {
-          "identity": "2569:1:4",
-          "at": "2026-12-11T13:01:52.828944+00:00"
-        },
-        {
-          "identity": "2569:1:5",
-          "at": "2026-12-11T13:02:28.482714+00:00"
+          "identity": "2569:1:6",
+          "at": "2026-12-11T13:13:16.263264+00:00"
         }
       ],
       "retry_after": "2026-12-11T13:12:28.482714+00:00"
