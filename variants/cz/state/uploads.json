@@ -1617800,12 +1617800,6 @@
     },
     "2569:4:8": {
       "episode_key": "balthazar:s4:e8",
-      "claim": {
-        "worker_id": "e36d9974ceec4c709c3a83e21a8f1d5c-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T16:51:25.468063+00:00",
-        "lease_expires_at": "2026-12-11T22:51:25.468073+00:00"
-      },
       "source": {
         "source_id": "35013999",
         "source_url": "https://sdilej.cz/35013999/balthazar-s04e08-cz-dabing-1080p-full-hd.mkv",
@@ -1617829,7 +1617823,18 @@
         },
         "display_name": "Balthazar S04E08 Si ce n'est toi 1080p CZ Dabing",
         "prepared_at": "2026-12-11T16:51:34.347049+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35013999:https://sdilej.cz/35013999/balthazar-s04e08-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T16:51:44.660914+00:00",
+        "retry_after": "2026-12-11T22:51:44.660914+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T16:51:44.660986+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1617837,7 +1617842,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T16:51:34.347076+00:00",
+  "updated_at": "2026-12-11T16:51:44.660993+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1620080,9 +1620085,13 @@
         {
           "identity": "2569:4:7",
           "at": "2026-12-11T16:51:16.471396+00:00"
+        },
+        {
+          "identity": "2569:4:8",
+          "at": "2026-12-11T16:51:44.660914+00:00"
         }
       ],
-      "retry_after": "2026-12-11T16:49:04.761726+00:00"
+      "retry_after": "2026-12-11T17:01:44.660914+00:00"
     },
     "5971": {
       "recent_failures": [
