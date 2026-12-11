@@ -1608430,12 +1608430,6 @@
     },
     "2569:1:4": {
       "episode_key": "balthazar:s1:e4",
-      "claim": {
-        "worker_id": "b729f33dc47746b18bd600ab05cd3723-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T13:01:22.460598+00:00",
-        "lease_expires_at": "2026-12-11T19:01:22.460606+00:00"
-      },
       "source": {
         "source_id": "35009471",
         "source_url": "https://sdilej.cz/35009471/balthazar-s01e04-cz-dabing-1080p-full-hd.mkv",
@@ -1608459,7 +1608453,18 @@
         },
         "display_name": "Balthazar S01E04 Les âmes soeurs 1080p CZ Dabing",
         "prepared_at": "2026-12-11T13:01:38.965828+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009471:https://sdilej.cz/35009471/balthazar-s01e04-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T13:01:52.828944+00:00",
+        "retry_after": "2026-12-11T19:01:52.828944+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T13:01:52.828981+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1608467,7 +1608472,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T13:01:46.008452+00:00",
+  "updated_at": "2026-12-11T13:01:52.828986+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1610682,6 +1610687,10 @@
         {
           "identity": "2569:1:1",
           "at": "2026-12-11T13:00:57.434658+00:00"
+        },
+        {
+          "identity": "2569:1:4",
+          "at": "2026-12-11T13:01:52.828944+00:00"
         }
       ]
     }
