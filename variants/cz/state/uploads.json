@@ -1606583,12 +1606583,6 @@
     },
     "4305:1:2": {
       "episode_key": "v moci hvězd:s1:e2",
-      "claim": {
-        "worker_id": "5afaa00aa2234ab2be1dc918970d3edc-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T12:23:02.385382+00:00",
-        "lease_expires_at": "2026-12-11T18:23:02.385393+00:00"
-      },
       "source": {
         "source_id": "20969759",
         "source_url": "https://sdilej.cz/20969759/v-moci-hvezd-starstruck-s01e02-hd-5.1-cz-dabing.mkv",
@@ -1606613,22 +1606607,29 @@
         "display_name": "Starstruck S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-11T12:23:17.182134+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31979977",
-        "size_bytes": 1398150559
-      },
-      "transfer_receipt": {
-        "target_video_id": "31979977",
-        "size_bytes": 1398150559,
-        "source_bytes_read": 1398150559,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31979977",
         "source_bytes_read": 1398150559,
         "elapsed_seconds": 124.13,
         "finished_at": "2026-12-11T12:26:11.167262+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31979977",
+          "size_bytes": 1398150559,
+          "source_bytes_read": 1398150559,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "20969759",
+        "source_url": "https://sdilej.cz/20969759/v-moci-hvezd-starstruck-s01e02-hd-5.1-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31979977",
+        "display_name": "Starstruck S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T12:26:20.273976+00:00"
       }
     },
     "8108:1:1": {
@@ -1606711,7 +1606712,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T12:26:11.167281+00:00",
+  "updated_at": "2026-12-11T12:26:20.273991+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
