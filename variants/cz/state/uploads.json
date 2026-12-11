@@ -1580220,12 +1580220,6 @@
     },
     "1840:2:4": {
       "episode_key": "na doživotí:s2:e4",
-      "claim": {
-        "worker_id": "b85c0eb8fff44b06891644e90c4cf5bd-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-11T00:00:10.420382+00:00",
-        "lease_expires_at": "2026-12-11T06:00:10.420395+00:00"
-      },
       "source": {
         "source_id": "34962118",
         "source_url": "https://sdilej.cz/34962118/na-dozivoti-life-s02e04-cz-dabing.avi",
@@ -1580249,7 +1580243,18 @@
         },
         "display_name": "Life S02E04 Not for Nothing SD CZ Dabing",
         "prepared_at": "2026-12-11T00:00:27.095926+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34962118:https://sdilej.cz/34962118/na-dozivoti-life-s02e04-cz-dabing.avi",
+        "at": "2026-12-11T00:00:36.076423+00:00",
+        "retry_after": "2026-12-11T06:00:36.076423+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T00:00:36.076474+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1580257,7 +1580262,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T00:00:27.095957+00:00",
+  "updated_at": "2026-12-11T00:00:36.076480+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1582440,16 +1582445,8 @@
     "1840": {
       "recent_failures": [
         {
-          "identity": "1840:1:9",
-          "at": "2026-12-10T23:47:09.459779+00:00"
-        },
-        {
-          "identity": "1840:2:1",
-          "at": "2026-12-10T23:47:36.872930+00:00"
-        },
-        {
-          "identity": "1840:2:2",
-          "at": "2026-12-10T23:48:03.295350+00:00"
+          "identity": "1840:2:4",
+          "at": "2026-12-11T00:00:36.076423+00:00"
         }
       ],
       "retry_after": "2026-12-10T23:58:03.295350+00:00"
