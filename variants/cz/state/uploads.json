@@ -1625241,12 +1625241,6 @@
     },
     "373:2:2": {
       "episode_key": "mars:s2:e2",
-      "claim": {
-        "worker_id": "3455512dae554d7b8d694403c6e5d738-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T19:45:11.572669+00:00",
-        "lease_expires_at": "2026-12-12T01:45:11.572676+00:00"
-      },
       "source": {
         "source_id": "34143541",
         "source_url": "https://sdilej.cz/34143541/mars-2018-s02e02-cz-dabing.mkv",
@@ -1625270,7 +1625264,18 @@
         },
         "display_name": "Mars S02E02 Worlds Apart 1080p CZ Dabing",
         "prepared_at": "2026-12-11T19:45:21.714022+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34143541:https://sdilej.cz/34143541/mars-2018-s02e02-cz-dabing.mkv",
+        "at": "2026-12-11T19:45:46.907097+00:00",
+        "retry_after": "2026-12-12T01:45:46.907097+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T19:45:46.907145+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "373:2:3": {
       "episode_key": "mars:s2:e3",
@@ -1625311,7 +1625316,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T19:45:37.583684+00:00",
+  "updated_at": "2026-12-11T19:45:46.907150+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1627587,16 +1627592,8 @@
     "373": {
       "recent_failures": [
         {
-          "identity": "373:1:5",
-          "at": "2026-12-11T19:32:22.823746+00:00"
-        },
-        {
-          "identity": "373:1:6",
-          "at": "2026-12-11T19:33:01.974399+00:00"
-        },
-        {
-          "identity": "373:2:1",
-          "at": "2026-12-11T19:33:22.656740+00:00"
+          "identity": "373:2:2",
+          "at": "2026-12-11T19:45:46.907097+00:00"
         }
       ],
       "retry_after": "2026-12-11T19:43:22.656740+00:00"
