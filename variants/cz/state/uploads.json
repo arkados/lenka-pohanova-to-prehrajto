@@ -1615717,12 +1615717,6 @@
     },
     "2569:2:1": {
       "episode_key": "balthazar:s2:e1",
-      "claim": {
-        "worker_id": "49d88b0ab6944848858de3752a26e567-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T15:59:24.090385+00:00",
-        "lease_expires_at": "2026-12-11T21:59:24.090394+00:00"
-      },
       "source": {
         "source_id": "35009570",
         "source_url": "https://sdilej.cz/35009570/balthazar-s02e01-cz-dabing-1080p-full-hd.mkv",
@@ -1615746,7 +1615740,18 @@
         },
         "display_name": "Balthazar S02E01 Marche funèbre 1080p CZ Dabing",
         "prepared_at": "2026-12-11T15:59:41.024649+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009570:https://sdilej.cz/35009570/balthazar-s02e01-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T15:59:58.881731+00:00",
+        "retry_after": "2026-12-11T21:59:58.881731+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T15:59:58.881783+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1615754,7 +1615759,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T15:59:50.523076+00:00",
+  "updated_at": "2026-12-11T15:59:58.881790+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1617987,8 +1617992,8 @@
     "2569": {
       "recent_failures": [
         {
-          "identity": "2569:1:6",
-          "at": "2026-12-11T13:13:16.263264+00:00"
+          "identity": "2569:2:1",
+          "at": "2026-12-11T15:59:58.881731+00:00"
         }
       ],
       "retry_after": "2026-12-11T13:12:28.482714+00:00"
