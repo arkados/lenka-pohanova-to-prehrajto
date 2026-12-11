@@ -1600289,12 +1600289,6 @@
     },
     "2703:3:7": {
       "episode_key": "bedekr:s3:e7",
-      "claim": {
-        "worker_id": "5939690764c6418aa0af887855861fa1-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T09:35:12.455605+00:00",
-        "lease_expires_at": "2026-12-11T15:35:12.455610+00:00"
-      },
       "source": {
         "source_id": "29296102",
         "source_url": "https://sdilej.cz/29296102/bedekr-s03e07-francie-dokument-hd-cz-dabing.mkv",
@@ -1600319,22 +1600313,29 @@
         "display_name": "Bedekr S03E07 Avignon 720p CZ Dabing",
         "prepared_at": "2026-12-11T09:35:18.813535+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31975077",
-        "size_bytes": 627402117
-      },
-      "transfer_receipt": {
-        "target_video_id": "31975077",
-        "size_bytes": 627402117,
-        "source_bytes_read": 627402117,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31975077",
         "source_bytes_read": 627402117,
         "elapsed_seconds": 56.575,
         "finished_at": "2026-12-11T09:36:48.569115+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31975077",
+          "size_bytes": 627402117,
+          "source_bytes_read": 627402117,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29296102",
+        "source_url": "https://sdilej.cz/29296102/bedekr-s03e07-francie-dokument-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31975077",
+        "display_name": "Bedekr S03E07 Avignon 720p CZ Dabing",
+        "uploaded_at": "2026-12-11T09:37:01.861737+00:00"
       }
     },
     "2703:3:8": {
@@ -1600416,7 +1600417,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T09:36:54.999162+00:00",
+  "updated_at": "2026-12-11T09:37:01.861761+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
