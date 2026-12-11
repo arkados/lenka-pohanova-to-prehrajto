@@ -1593435,12 +1593435,6 @@
     },
     "5804:2:1": {
       "episode_key": "pád:s2:e1",
-      "claim": {
-        "worker_id": "3b042596de1445d5be0352f5801138a9-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T05:54:11.417675+00:00",
-        "lease_expires_at": "2026-12-11T11:54:11.417684+00:00"
-      },
       "source": {
         "source_id": "11038246",
         "source_url": "https://sdilej.cz/11038246/the-fall-s02e01-dvb-t-czdabing.avi",
@@ -1593465,22 +1593459,29 @@
         "display_name": "The Fall S02E01 Episode One SD CZ Dabing",
         "prepared_at": "2026-12-11T05:54:21.177365+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31968477",
-        "size_bytes": 501846016
-      },
-      "transfer_receipt": {
-        "target_video_id": "31968477",
-        "size_bytes": 501846016,
-        "source_bytes_read": 501846016,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31968477",
         "source_bytes_read": 501846016,
         "elapsed_seconds": 64.536,
         "finished_at": "2026-12-11T05:56:03.197166+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31968477",
+          "size_bytes": 501846016,
+          "source_bytes_read": 501846016,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11038246",
+        "source_url": "https://sdilej.cz/11038246/the-fall-s02e01-dvb-t-czdabing.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31968477",
+        "display_name": "The Fall S02E01 Episode One SD CZ Dabing",
+        "uploaded_at": "2026-12-11T05:56:12.967826+00:00"
       }
     },
     "5804:2:2": {
@@ -1593526,7 +1593527,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T05:56:03.197186+00:00",
+  "updated_at": "2026-12-11T05:56:12.967843+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
