@@ -1624787,12 +1624787,6 @@
     },
     "373:2:1": {
       "episode_key": "mars:s2:e1",
-      "claim": {
-        "worker_id": "f98d8b45b9824119b3c4123258f4bebd-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T19:32:39.418393+00:00",
-        "lease_expires_at": "2026-12-12T01:32:39.418399+00:00"
-      },
       "source": {
         "source_id": "34143498",
         "source_url": "https://sdilej.cz/34143498/mars-2018-s02e01-cz-dabing.mkv",
@@ -1624816,7 +1624810,18 @@
         },
         "display_name": "Mars S02E01 We Are Not Alone 1080p CZ Dabing",
         "prepared_at": "2026-12-11T19:32:55.230648+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34143498:https://sdilej.cz/34143498/mars-2018-s02e01-cz-dabing.mkv",
+        "at": "2026-12-11T19:33:22.656740+00:00",
+        "retry_after": "2026-12-12T01:33:22.656740+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T19:33:22.657995+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1624824,7 +1624829,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T19:33:01.974675+00:00",
+  "updated_at": "2026-12-11T19:33:22.658009+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1627092,19 +1627097,19 @@
     "373": {
       "recent_failures": [
         {
-          "identity": "373:1:4",
-          "at": "2026-12-11T19:31:36.794738+00:00"
-        },
-        {
           "identity": "373:1:5",
           "at": "2026-12-11T19:32:22.823746+00:00"
         },
         {
           "identity": "373:1:6",
           "at": "2026-12-11T19:33:01.974399+00:00"
+        },
+        {
+          "identity": "373:2:1",
+          "at": "2026-12-11T19:33:22.656740+00:00"
         }
       ],
-      "retry_after": "2026-12-11T19:43:01.974399+00:00"
+      "retry_after": "2026-12-11T19:43:22.656740+00:00"
     }
   }
 }
