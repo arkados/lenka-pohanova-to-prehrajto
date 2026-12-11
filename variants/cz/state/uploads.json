@@ -1608215,12 +1608215,6 @@
     },
     "5687:3:6": {
       "episode_key": "wataha:s3:e6",
-      "claim": {
-        "worker_id": "c1202a0a35bb4488a15cdd457536063e-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T12:57:33.952994+00:00",
-        "lease_expires_at": "2026-12-11T18:57:33.953001+00:00"
-      },
       "source": {
         "source_id": "29352976",
         "source_url": "https://sdilej.cz/29352976/wataha-s03e06.cz.webrip.1080p.10b.hevc.c4u.mkv",
@@ -1608245,22 +1608239,29 @@
         "display_name": "Wataha S03E06 1080p CZ Dabing",
         "prepared_at": "2026-12-11T12:57:42.852297+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31980783",
-        "size_bytes": 432013312
-      },
-      "transfer_receipt": {
-        "target_video_id": "31980783",
-        "size_bytes": 432013312,
-        "source_bytes_read": 432013312,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31980783",
         "source_bytes_read": 432013312,
         "elapsed_seconds": 38.108,
         "finished_at": "2026-12-11T12:59:08.848322+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31980783",
+          "size_bytes": 432013312,
+          "source_bytes_read": 432013312,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29352976",
+        "source_url": "https://sdilej.cz/29352976/wataha-s03e06.cz.webrip.1080p.10b.hevc.c4u.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31980783",
+        "display_name": "Wataha S03E06 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T12:59:23.626734+00:00"
       }
     },
     "2067:1:1": {
@@ -1608306,7 +1608307,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T12:59:16.032224+00:00",
+  "updated_at": "2026-12-11T12:59:23.626750+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
