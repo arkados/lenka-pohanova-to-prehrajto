@@ -1602097,12 +1602097,6 @@
     },
     "2123:1:3": {
       "episode_key": "vítejte na konci světa:s1:e3",
-      "claim": {
-        "worker_id": "dd85cd1c52604f32a64e2655244379d8-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T10:14:35.693854+00:00",
-        "lease_expires_at": "2026-12-11T16:14:35.693860+00:00"
-      },
       "source": {
         "source_id": "18078035",
         "source_url": "https://sdilej.cz/18078035/vitejte.na.konci.sveta.01x03.1080i.hevc.hdtv.cz.mkv",
@@ -1602127,22 +1602121,29 @@
         "display_name": "Velkommen til Utmark S01E03 Alt har sin pris 1080p CZ Dabing",
         "prepared_at": "2026-12-11T10:14:42.044798+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31976406",
-        "size_bytes": 471962183
-      },
-      "transfer_receipt": {
-        "target_video_id": "31976406",
-        "size_bytes": 471962183,
-        "source_bytes_read": 471962183,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31976406",
         "source_bytes_read": 471962183,
         "elapsed_seconds": 55.152,
         "finished_at": "2026-12-11T10:16:06.044708+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31976406",
+          "size_bytes": 471962183,
+          "source_bytes_read": 471962183,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "18078035",
+        "source_url": "https://sdilej.cz/18078035/vitejte.na.konci.sveta.01x03.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31976406",
+        "display_name": "Velkommen til Utmark S01E03 Alt har sin pris 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T10:16:13.945731+00:00"
       }
     }
   },
@@ -1602151,7 +1602152,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T10:16:06.044768+00:00",
+  "updated_at": "2026-12-11T10:16:13.945750+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
