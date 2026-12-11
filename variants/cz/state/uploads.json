@@ -1600646,12 +1600646,6 @@
     },
     "2965:1:2": {
       "episode_key": "ultraviolet:s1:e2",
-      "claim": {
-        "worker_id": "76d4761be73e484e8186c9762a35861d-worker-0",
-        "run_id": "48743031156",
-        "claimed_at": "2026-12-11T09:40:26.668435+00:00",
-        "lease_expires_at": "2026-12-11T15:40:26.668441+00:00"
-      },
       "source": {
         "source_id": "34076987",
         "source_url": "https://sdilej.cz/34076987/ultraviolet-s01e02-720p-cz.mp4",
@@ -1600676,22 +1600670,29 @@
         "display_name": "Ultraviolet S01E02 In Nomine Patris 720p CZ Dabing",
         "prepared_at": "2026-12-11T09:40:39.498604+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31975294",
-        "size_bytes": 326444745
-      },
-      "transfer_receipt": {
-        "target_video_id": "31975294",
-        "size_bytes": 326444745,
-        "source_bytes_read": 326444745,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31975294",
         "source_bytes_read": 326444745,
         "elapsed_seconds": 20.583,
         "finished_at": "2026-12-11T09:41:40.192454+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31975294",
+          "size_bytes": 326444745,
+          "source_bytes_read": 326444745,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34076987",
+        "source_url": "https://sdilej.cz/34076987/ultraviolet-s01e02-720p-cz.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31975294",
+        "display_name": "Ultraviolet S01E02 In Nomine Patris 720p CZ Dabing",
+        "uploaded_at": "2026-12-11T09:41:54.015265+00:00"
       }
     }
   },
@@ -1600700,7 +1600701,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T09:41:46.951363+00:00",
+  "updated_at": "2026-12-11T09:41:54.015284+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
