@@ -1605036,12 +1605036,6 @@
     },
     "1879:1:2": {
       "episode_key": "bez milosti:s1:e2",
-      "claim": {
-        "worker_id": "220893b2bdf441dda563bca9ce413b7c-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T11:53:20.903144+00:00",
-        "lease_expires_at": "2026-12-11T17:53:20.903153+00:00"
-      },
       "source": {
         "source_id": "31933399",
         "source_url": "https://sdilej.cz/31933399/bez-milosti-s01e02-cz-dabing-1080p-full-hd.mkv",
@@ -1605065,7 +1605059,18 @@
         },
         "display_name": "GwangJang S01E02 2Hwa 1080p CZ Dabing",
         "prepared_at": "2026-12-11T11:53:34.716685+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31933399:https://sdilej.cz/31933399/bez-milosti-s01e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T11:53:49.757352+00:00",
+        "retry_after": "2026-12-11T17:53:49.757352+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T11:53:49.757394+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1605073,7 +1605078,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T11:53:43.183071+00:00",
+  "updated_at": "2026-12-11T11:53:49.757401+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1607278,6 +1607283,14 @@
         }
       ],
       "retry_after": "2026-12-11T06:33:10.074597+00:00"
+    },
+    "1879": {
+      "recent_failures": [
+        {
+          "identity": "1879:1:2",
+          "at": "2026-12-11T11:53:49.757352+00:00"
+        }
+      ]
     }
   }
 }
