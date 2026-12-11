@@ -1611727,12 +1611727,6 @@
     },
     "5971:1:1": {
       "episode_key": "přední linie:s1:e1",
-      "claim": {
-        "worker_id": "6692f008ef13424cb10f5fdf0c16e2eb-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:21:39.522200+00:00",
-        "lease_expires_at": "2026-12-11T20:21:39.522209+00:00"
-      },
       "source": {
         "source_id": "32606264",
         "source_url": "https://sdilej.cz/32606264/predni-linie-s01e01-cz-dabing-omaha.mp4",
@@ -1611756,7 +1611750,18 @@
         },
         "display_name": "Frontlines - Kriegsschauplätze des Zweiten Weltkriegs S01E01 Midway 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:22:00.256955+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32606264:https://sdilej.cz/32606264/predni-linie-s01e01-cz-dabing-omaha.mp4",
+        "at": "2026-12-11T14:22:19.042720+00:00",
+        "retry_after": "2026-12-11T20:22:19.042720+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T14:22:19.042752+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "5971:1:2": {
       "episode_key": "přední linie:s1:e2",
@@ -1611797,7 +1611802,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T14:22:07.561166+00:00",
+  "updated_at": "2026-12-11T14:22:19.042757+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1614035,6 +1614040,14 @@
         }
       ],
       "retry_after": "2026-12-11T13:12:28.482714+00:00"
+    },
+    "5971": {
+      "recent_failures": [
+        {
+          "identity": "5971:1:1",
+          "at": "2026-12-11T14:22:19.042720+00:00"
+        }
+      ]
     }
   }
 }
