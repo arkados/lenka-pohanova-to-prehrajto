@@ -1627595,12 +1627595,6 @@
     },
     "1931:9:1": {
       "episode_key": "profil zločinu:s9:e1",
-      "claim": {
-        "worker_id": "6c89c494c59047ec85268385cfd83eb1-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T20:37:01.079062+00:00",
-        "lease_expires_at": "2026-12-12T02:37:01.079070+00:00"
-      },
       "source": {
         "source_id": "11717870",
         "source_url": "https://sdilej.cz/11717870/profil.zlocinu.09x01.1080i.hdtv.cz.mkv",
@@ -1627625,22 +1627619,29 @@
         "display_name": "Profilage S09E01 Nouveau départ (1) 1080p CZ Dabing",
         "prepared_at": "2026-12-11T20:37:16.732121+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31992214",
-        "size_bytes": 4397431678
-      },
-      "transfer_receipt": {
-        "target_video_id": "31992214",
-        "size_bytes": 4397431678,
-        "source_bytes_read": 4397431678,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31992214",
         "source_bytes_read": 4397431678,
         "elapsed_seconds": 433.515,
         "finished_at": "2026-12-11T20:45:17.659775+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31992214",
+          "size_bytes": 4397431678,
+          "source_bytes_read": 4397431678,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11717870",
+        "source_url": "https://sdilej.cz/11717870/profil.zlocinu.09x01.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31992214",
+        "display_name": "Profilage S09E01 Nouveau départ (1) 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T20:45:27.994574+00:00"
       }
     },
     "1931:9:3": {
@@ -1627737,7 +1627738,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T20:45:17.659794+00:00",
+  "updated_at": "2026-12-11T20:45:27.994597+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
