@@ -1593804,12 +1593804,6 @@
     },
     "5804:3:2": {
       "episode_key": "pád:s3:e2",
-      "claim": {
-        "worker_id": "c944962daea442bb87b693b07386e637-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T06:06:40.603945+00:00",
-        "lease_expires_at": "2026-12-11T12:06:40.603962+00:00"
-      },
       "source": {
         "source_id": "8761239",
         "source_url": "https://sdilej.cz/8761239/the-fall-03x02-brrip-cz.mkv",
@@ -1593834,22 +1593828,29 @@
         "display_name": "The Fall S03E02 Episode Two 720p CZ Dabing",
         "prepared_at": "2026-12-11T06:06:47.641895+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31968832",
-        "size_bytes": 428485967
-      },
-      "transfer_receipt": {
-        "target_video_id": "31968832",
-        "size_bytes": 428485967,
-        "source_bytes_read": 428485967,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31968832",
         "source_bytes_read": 428485967,
         "elapsed_seconds": 142.927,
         "finished_at": "2026-12-11T06:09:39.029954+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31968832",
+          "size_bytes": 428485967,
+          "source_bytes_read": 428485967,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "8761239",
+        "source_url": "https://sdilej.cz/8761239/the-fall-03x02-brrip-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31968832",
+        "display_name": "The Fall S03E02 Episode Two 720p CZ Dabing",
+        "uploaded_at": "2026-12-11T06:09:48.344122+00:00"
       }
     }
   },
@@ -1593858,7 +1593859,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T06:09:39.029977+00:00",
+  "updated_at": "2026-12-11T06:09:48.344139+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
