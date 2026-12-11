@@ -1615769,12 +1615769,6 @@
     },
     "2569:2:2": {
       "episode_key": "balthazar:s2:e2",
-      "claim": {
-        "worker_id": "0c0bdbb498bd4886aa6fb9abcace70f4-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T16:00:11.897573+00:00",
-        "lease_expires_at": "2026-12-11T22:00:11.897580+00:00"
-      },
       "source": {
         "source_id": "35009589",
         "source_url": "https://sdilej.cz/35009589/balthazar-s02e02-cz-dabing-1080p-full-hd.mkv",
@@ -1615798,7 +1615792,18 @@
         },
         "display_name": "Balthazar S02E02 Dernière demeure 1080p CZ Dabing",
         "prepared_at": "2026-12-11T16:00:22.214112+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35009589:https://sdilej.cz/35009589/balthazar-s02e02-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-11T16:00:52.232007+00:00",
+        "retry_after": "2026-12-11T22:00:52.232007+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T16:00:52.232063+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1615806,7 +1615811,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T16:00:45.214710+00:00",
+  "updated_at": "2026-12-11T16:00:52.232072+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1618041,6 +1618046,10 @@
         {
           "identity": "2569:2:1",
           "at": "2026-12-11T15:59:58.881731+00:00"
+        },
+        {
+          "identity": "2569:2:2",
+          "at": "2026-12-11T16:00:52.232007+00:00"
         }
       ],
       "retry_after": "2026-12-11T13:12:28.482714+00:00"
