@@ -1613180,12 +1613180,6 @@
     },
     "1516:3:5": {
       "episode_key": "moje rodina:s3:e5",
-      "claim": {
-        "worker_id": "3ce2c1e533c8453db038b85141afb3dd-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:58:01.046792+00:00",
-        "lease_expires_at": "2026-12-11T20:58:01.046818+00:00"
-      },
       "source": {
         "source_id": "11563343",
         "source_url": "https://sdilej.cz/11563343/moje.rodina.03x05.1080i.hdtv.cz.mkv",
@@ -1613210,22 +1613204,29 @@
         "display_name": "My Family S03E05 Imperfect Strangers 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:58:09.231800+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31983799",
-        "size_bytes": 1157358387
-      },
-      "transfer_receipt": {
-        "target_video_id": "31983799",
-        "size_bytes": 1157358387,
-        "source_bytes_read": 1157358387,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31983799",
         "source_bytes_read": 1157358387,
         "elapsed_seconds": 62.146,
         "finished_at": "2026-12-11T14:59:56.991148+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31983799",
+          "size_bytes": 1157358387,
+          "source_bytes_read": 1157358387,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11563343",
+        "source_url": "https://sdilej.cz/11563343/moje.rodina.03x05.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31983799",
+        "display_name": "My Family S03E05 Imperfect Strangers 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T15:00:19.466700+00:00"
       }
     },
     "1516:3:6": {
@@ -1613304,7 +1613305,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T15:00:11.738109+00:00",
+  "updated_at": "2026-12-11T15:00:19.466719+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
