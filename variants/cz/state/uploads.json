@@ -1625704,12 +1625704,6 @@
     },
     "653:1:6": {
       "episode_key": "zlato:s1:e6",
-      "claim": {
-        "worker_id": "996f127a5bd340c7a7852ec9ccd25f4b-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T19:54:00.087849+00:00",
-        "lease_expires_at": "2026-12-12T01:54:00.087857+00:00"
-      },
       "source": {
         "source_id": "32963289",
         "source_url": "https://sdilej.cz/32963289/the-gold-s01e06-cz-dabing.mkv",
@@ -1625733,7 +1625727,18 @@
         },
         "display_name": "The Gold S01E06 I'll Be Remembered 1080p CZ Dabing",
         "prepared_at": "2026-12-11T19:54:07.937571+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32963289:https://sdilej.cz/32963289/the-gold-s01e06-cz-dabing.mkv",
+        "at": "2026-12-11T19:54:25.615052+00:00",
+        "retry_after": "2026-12-12T01:54:25.615052+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T19:54:25.615092+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1625741,7 +1625746,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T19:54:16.046073+00:00",
+  "updated_at": "2026-12-11T19:54:25.615098+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1628008,8 +1628013,8 @@
     "653": {
       "recent_failures": [
         {
-          "identity": "653:1:5",
-          "at": "2026-12-11T18:08:29.225442+00:00"
+          "identity": "653:1:6",
+          "at": "2026-12-11T19:54:25.615052+00:00"
         }
       ],
       "retry_after": "2026-12-11T18:04:55.284894+00:00"
