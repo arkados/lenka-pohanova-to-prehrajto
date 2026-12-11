@@ -1634774,12 +1634774,6 @@
     },
     "2521:1:2": {
       "episode_key": "moon knight:s1:e2",
-      "claim": {
-        "worker_id": "ceaf0e3b2e54487fb15d5ffa4025f973-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-11T23:36:17.959144+00:00",
-        "lease_expires_at": "2026-12-12T05:36:17.959153+00:00"
-      },
       "source": {
         "source_id": "33925606",
         "source_url": "https://sdilej.cz/33925606/moon-knight-s01e02-cz-dabing-2160p-ultra-hd.mkv",
@@ -1634803,7 +1634797,18 @@
         },
         "display_name": "Moon Knight S01E02 Summon the Suit 4K CZ Dabing",
         "prepared_at": "2026-12-11T23:36:23.993326+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33925606:https://sdilej.cz/33925606/moon-knight-s01e02-cz-dabing-2160p-ultra-hd.mkv",
+        "at": "2026-12-11T23:36:30.707098+00:00",
+        "retry_after": "2026-12-12T05:36:30.707098+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T23:36:30.707132+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1634811,7 +1634816,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T23:36:23.993342+00:00",
+  "updated_at": "2026-12-11T23:36:30.707135+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1637110,6 +1637115,14 @@
         {
           "identity": "1798:2:2",
           "at": "2026-12-11T23:04:59.351864+00:00"
+        }
+      ]
+    },
+    "2521": {
+      "recent_failures": [
+        {
+          "identity": "2521:1:2",
+          "at": "2026-12-11T23:36:30.707098+00:00"
         }
       ]
     }
