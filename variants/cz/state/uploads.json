@@ -1580272,12 +1580272,6 @@
     },
     "1840:2:5": {
       "episode_key": "na doživotí:s2:e5",
-      "claim": {
-        "worker_id": "738def3b51aa4534bfa5eff18e117acb-worker-0",
-        "run_id": "48652896406",
-        "claimed_at": "2026-12-11T00:00:51.036649+00:00",
-        "lease_expires_at": "2026-12-11T06:00:51.036658+00:00"
-      },
       "source": {
         "source_id": "34962122",
         "source_url": "https://sdilej.cz/34962122/na-dozivoti-life-s02e05-cz-dabing.avi",
@@ -1580301,7 +1580295,18 @@
         },
         "display_name": "Life S02E05 Crushed SD CZ Dabing",
         "prepared_at": "2026-12-11T00:01:10.036315+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34962122:https://sdilej.cz/34962122/na-dozivoti-life-s02e05-cz-dabing.avi",
+        "at": "2026-12-11T00:01:26.574819+00:00",
+        "retry_after": "2026-12-11T06:01:26.574819+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T00:01:26.574864+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1580309,7 +1580314,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T00:01:17.214144+00:00",
+  "updated_at": "2026-12-11T00:01:26.574871+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1582494,6 +1582499,10 @@
         {
           "identity": "1840:2:4",
           "at": "2026-12-11T00:00:36.076423+00:00"
+        },
+        {
+          "identity": "1840:2:5",
+          "at": "2026-12-11T00:01:26.574819+00:00"
         }
       ],
       "retry_after": "2026-12-10T23:58:03.295350+00:00"
