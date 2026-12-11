@@ -1611765,12 +1611765,6 @@
     },
     "5971:1:2": {
       "episode_key": "přední linie:s1:e2",
-      "claim": {
-        "worker_id": "3b233f05a3c14398abf8754239f31fee-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:21:48.414505+00:00",
-        "lease_expires_at": "2026-12-11T20:21:48.414512+00:00"
-      },
       "source": {
         "source_id": "32606273",
         "source_url": "https://sdilej.cz/32606273/predni-linie-s01e02-cz-dabing-bastogne.mp4",
@@ -1611794,7 +1611788,18 @@
         },
         "display_name": "Frontlines - Kriegsschauplätze des Zweiten Weltkriegs S01E02 Monte Cassino 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:22:07.561146+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32606273:https://sdilej.cz/32606273/predni-linie-s01e02-cz-dabing-bastogne.mp4",
+        "at": "2026-12-11T14:22:32.558220+00:00",
+        "retry_after": "2026-12-11T20:22:32.558220+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T14:22:32.558259+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1611802,7 +1611807,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T14:22:19.042757+00:00",
+  "updated_at": "2026-12-11T14:22:32.558263+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1614046,6 +1614051,10 @@
         {
           "identity": "5971:1:1",
           "at": "2026-12-11T14:22:19.042720+00:00"
+        },
+        {
+          "identity": "5971:1:2",
+          "at": "2026-12-11T14:22:32.558220+00:00"
         }
       ]
     }
