@@ -1605511,12 +1605511,6 @@
     },
     "1516:1:4": {
       "episode_key": "moje rodina:s1:e4",
-      "claim": {
-        "worker_id": "6c4a2295251a407f8572533e7bf0c0e2-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T12:01:43.967181+00:00",
-        "lease_expires_at": "2026-12-11T18:01:43.967187+00:00"
-      },
       "source": {
         "source_id": "24973139",
         "source_url": "https://sdilej.cz/24973139/moje-rodina-01x04-posledni-pokus.mkv",
@@ -1605541,22 +1605535,29 @@
         "display_name": "My Family S01E04 The Last Resort 1080p CZ Dabing",
         "prepared_at": "2026-12-11T12:01:51.786055+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31979452",
-        "size_bytes": 1274219160
-      },
-      "transfer_receipt": {
-        "target_video_id": "31979452",
-        "size_bytes": 1274219160,
-        "source_bytes_read": 1274219160,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31979452",
         "source_bytes_read": 1274219160,
         "elapsed_seconds": 130.076,
         "finished_at": "2026-12-11T12:04:43.939537+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31979452",
+          "size_bytes": 1274219160,
+          "source_bytes_read": 1274219160,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "24973139",
+        "source_url": "https://sdilej.cz/24973139/moje-rodina-01x04-posledni-pokus.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31979452",
+        "display_name": "My Family S01E04 The Last Resort 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T12:04:52.522164+00:00"
       }
     },
     "1516:1:5": {
@@ -1605653,7 +1605654,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T12:04:43.939557+00:00",
+  "updated_at": "2026-12-11T12:04:52.522182+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
