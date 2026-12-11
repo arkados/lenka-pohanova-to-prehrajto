@@ -1615322,12 +1615322,6 @@
     },
     "1516:9:8": {
       "episode_key": "moje rodina:s9:e8",
-      "claim": {
-        "worker_id": "dc3b4dd39ada47c3bc62a447927bebd9-worker-0",
-        "run_id": "48812087625",
-        "claimed_at": "2026-12-11T15:49:36.904181+00:00",
-        "lease_expires_at": "2026-12-11T21:49:36.904190+00:00"
-      },
       "source": {
         "source_id": "11724163",
         "source_url": "https://sdilej.cz/11724163/moje.rodina.09x08.1080i.hdtv.cz.mkv",
@@ -1615352,22 +1615346,29 @@
         "display_name": "My Family S09E08 The Guru 1080p CZ Dabing",
         "prepared_at": "2026-12-11T15:49:44.451043+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31985127",
-        "size_bytes": 1426738847
-      },
-      "transfer_receipt": {
-        "target_video_id": "31985127",
-        "size_bytes": 1426738847,
-        "source_bytes_read": 1426738847,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31985127",
         "source_bytes_read": 1426738847,
         "elapsed_seconds": 152.361,
         "finished_at": "2026-12-11T15:52:53.331127+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31985127",
+          "size_bytes": 1426738847,
+          "source_bytes_read": 1426738847,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11724163",
+        "source_url": "https://sdilej.cz/11724163/moje.rodina.09x08.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31985127",
+        "display_name": "My Family S09E08 The Guru 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T15:53:12.000151+00:00"
       }
     },
     "1516:9:9": {
@@ -1615413,7 +1615414,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T15:53:01.960228+00:00",
+  "updated_at": "2026-12-11T15:53:12.000166+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
