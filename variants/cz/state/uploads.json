@@ -1594278,12 +1594278,6 @@
     },
     "69:1:6": {
       "episode_key": "daredevil: znovuzrození:s1:e6",
-      "claim": {
-        "worker_id": "cf79f7c0d36547efa44ac2eae4d677b6-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T06:22:04.613689+00:00",
-        "lease_expires_at": "2026-12-11T12:22:04.613698+00:00"
-      },
       "source": {
         "source_id": "32876111",
         "source_url": "https://sdilej.cz/32876111/daredevil-born-again-s01e06-cz-dabing-ultra-hd-2160p.mkv",
@@ -1594307,7 +1594301,18 @@
         },
         "display_name": "Daredevil: Born Again S01E06 Excessive Force 4K CZ Dabing",
         "prepared_at": "2026-12-11T06:22:20.825113+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32876111:https://sdilej.cz/32876111/daredevil-born-again-s01e06-cz-dabing-ultra-hd-2160p.mkv",
+        "at": "2026-12-11T06:22:30.834768+00:00",
+        "retry_after": "2026-12-11T12:22:30.834768+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T06:22:30.834846+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1594315,7 +1594320,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T06:22:20.825139+00:00",
+  "updated_at": "2026-12-11T06:22:30.834853+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1596521,8 +1596526,13 @@
         {
           "identity": "69:1:3",
           "at": "2026-12-11T06:19:16.829045+00:00"
+        },
+        {
+          "identity": "69:1:6",
+          "at": "2026-12-11T06:22:30.834768+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-11T06:32:30.834768+00:00"
     }
   }
 }
