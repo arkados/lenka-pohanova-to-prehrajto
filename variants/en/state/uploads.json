@@ -4187,12 +4187,6 @@
     },
     "1879:1:5": {
       "episode_key": "bez milosti:s1:e5",
-      "claim": {
-        "worker_id": "7d31a7cb0d274efa9f95639e87e1da38-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T12:08:19.769680+00:00",
-        "lease_expires_at": "2026-12-11T18:08:19.769682+00:00"
-      },
       "source": {
         "source_id": "31324982",
         "source_url": "https://sdilej.cz/31324982/mercy.for.none.s01e05-cztit-v-obraze-1080p.mkv",
@@ -4222,22 +4216,29 @@
         "display_name": "GwangJang S01E05 5Hwa 1080p",
         "prepared_at": "2026-12-11T12:08:21.039898+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31979627",
-        "size_bytes": 2201535564
-      },
-      "transfer_receipt": {
-        "target_video_id": "31979627",
-        "size_bytes": 2201535564,
-        "source_bytes_read": 2201535564,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31979627",
         "source_bytes_read": 2201535564,
         "elapsed_seconds": 206.874,
         "finished_at": "2026-12-11T12:12:14.057351+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31979627",
+          "size_bytes": 2201535564,
+          "source_bytes_read": 2201535564,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "31324982",
+        "source_url": "https://sdilej.cz/31324982/mercy.for.none.s01e05-cztit-v-obraze-1080p.mkv",
+        "audio_language": "ko"
+      },
+      "upload": {
+        "target_video_id": "31979627",
+        "display_name": "GwangJang S01E05 5Hwa 1080p",
+        "uploaded_at": "2026-12-11T12:12:17.419338+00:00"
       }
     }
   },
@@ -4246,7 +4247,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T12:12:14.057372+00:00",
+  "updated_at": "2026-12-11T12:12:17.419359+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
