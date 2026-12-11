@@ -1594906,12 +1594906,6 @@
     },
     "69:2:2": {
       "episode_key": "daredevil: znovuzrození:s2:e2",
-      "claim": {
-        "worker_id": "1e725d0ba96a4294b7a7f4d5ffecf0ad-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T06:36:39.715689+00:00",
-        "lease_expires_at": "2026-12-11T12:36:39.715699+00:00"
-      },
       "source": {
         "source_id": "34182818",
         "source_url": "https://sdilej.cz/34182818/daredevil-znovuzrozeni-s02e02-cz-dabing-2160p-uhd.mkv",
@@ -1594935,7 +1594929,18 @@
         },
         "display_name": "Daredevil: Born Again S02E02 Shoot the Moon 4K CZ Dabing",
         "prepared_at": "2026-12-11T06:36:48.011168+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34182818:https://sdilej.cz/34182818/daredevil-znovuzrozeni-s02e02-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-11T06:36:56.425322+00:00",
+        "retry_after": "2026-12-11T12:36:56.425322+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T06:36:56.425368+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1594943,7 +1594948,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T06:36:48.011191+00:00",
+  "updated_at": "2026-12-11T06:36:56.425374+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1597145,6 +1597150,10 @@
         {
           "identity": "69:1:8",
           "at": "2026-12-11T06:34:17.436134+00:00"
+        },
+        {
+          "identity": "69:2:2",
+          "at": "2026-12-11T06:36:56.425322+00:00"
         }
       ],
       "retry_after": "2026-12-11T06:33:10.074597+00:00"
