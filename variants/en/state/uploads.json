@@ -4299,12 +4299,6 @@
     },
     "1226:1:2": {
       "episode_key": "rekrut:s1:e2",
-      "claim": {
-        "worker_id": "a16bd6b1edc64145860d2b8802f97a12-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T18:55:48.573489+00:00",
-        "lease_expires_at": "2026-12-12T00:55:48.573493+00:00"
-      },
       "source": {
         "source_id": "28537017",
         "source_url": "https://sdilej.cz/28537017/the.recruit.s01e02-cztit-v-obraze-1080p.mkv",
@@ -4334,22 +4328,29 @@
         "display_name": "The Recruit S01E02 N.L.T.S.Y.P. 1080p",
         "prepared_at": "2026-12-11T18:55:57.154165+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31989821",
-        "size_bytes": 969036449
-      },
-      "transfer_receipt": {
-        "target_video_id": "31989821",
-        "size_bytes": 969036449,
-        "source_bytes_read": 969036449,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31989821",
         "source_bytes_read": 969036449,
         "elapsed_seconds": 51.915,
         "finished_at": "2026-12-11T18:57:21.899249+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31989821",
+          "size_bytes": 969036449,
+          "source_bytes_read": 969036449,
+          "http_status": 201
+        },
+        "variant": "en",
+        "source_id": "28537017",
+        "source_url": "https://sdilej.cz/28537017/the.recruit.s01e02-cztit-v-obraze-1080p.mkv",
+        "audio_language": "en"
+      },
+      "upload": {
+        "target_video_id": "31989821",
+        "display_name": "The Recruit S01E02 N.L.T.S.Y.P. 1080p",
+        "uploaded_at": "2026-12-11T18:57:25.322388+00:00"
       }
     }
   },
@@ -4358,7 +4359,7 @@
     "variant": "en",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T18:57:21.899267+00:00",
+  "updated_at": "2026-12-11T18:57:25.322406+00:00",
   "source_outages": {
     "9685": {
       "recent_failures": [
