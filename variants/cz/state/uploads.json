@@ -1595676,12 +1595676,6 @@
     },
     "3695:9:4": {
       "episode_key": "zločiny z vřesovišť:s9:e4",
-      "claim": {
-        "worker_id": "c076e66c6fac4c96b779f5265c394852-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T07:04:41.427787+00:00",
-        "lease_expires_at": "2026-12-11T13:04:41.427797+00:00"
-      },
       "source": {
         "source_id": "34060626",
         "source_url": "https://sdilej.cz/34060626/zlociny-z-vresovist-s09e04-nocni-klub.mp4",
@@ -1595706,22 +1595700,29 @@
         "display_name": "Vera S09E04 The Seagull 1080p CZ Dabing",
         "prepared_at": "2026-12-11T07:04:57.194238+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31970537",
-        "size_bytes": 1119823842
-      },
-      "transfer_receipt": {
-        "target_video_id": "31970537",
-        "size_bytes": 1119823842,
-        "source_bytes_read": 1119823842,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31970537",
         "source_bytes_read": 1119823842,
         "elapsed_seconds": 117.221,
         "finished_at": "2026-12-11T07:07:46.157305+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31970537",
+          "size_bytes": 1119823842,
+          "source_bytes_read": 1119823842,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34060626",
+        "source_url": "https://sdilej.cz/34060626/zlociny-z-vresovist-s09e04-nocni-klub.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31970537",
+        "display_name": "Vera S09E04 The Seagull 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T07:07:55.575631+00:00"
       }
     }
   },
@@ -1595730,7 +1595731,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T07:07:46.157326+00:00",
+  "updated_at": "2026-12-11T07:07:55.575654+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
