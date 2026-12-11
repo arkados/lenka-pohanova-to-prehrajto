@@ -1633103,12 +1633103,6 @@
     },
     "297:1:3": {
       "episode_key": "kaos:s1:e3",
-      "claim": {
-        "worker_id": "cdd782f8489f41f3a15462726bd499a2-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-11T22:58:18.239796+00:00",
-        "lease_expires_at": "2026-12-12T04:58:18.239807+00:00"
-      },
       "source": {
         "source_id": "29591316",
         "source_url": "https://sdilej.cz/29591316/kaos.s01e03.1080p.hevc.x265-mgsta.czdab.mkv",
@@ -1633133,22 +1633127,29 @@
         "display_name": "KAOS S01E03 1080p CZ Dabing",
         "prepared_at": "2026-12-11T22:58:30.409568+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31995761",
-        "size_bytes": 502843747
-      },
-      "transfer_receipt": {
-        "target_video_id": "31995761",
-        "size_bytes": 502843747,
-        "source_bytes_read": 502843747,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31995761",
         "source_bytes_read": 502843747,
         "elapsed_seconds": 41.983,
         "finished_at": "2026-12-11T22:59:54.682437+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31995761",
+          "size_bytes": 502843747,
+          "source_bytes_read": 502843747,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29591316",
+        "source_url": "https://sdilej.cz/29591316/kaos.s01e03.1080p.hevc.x265-mgsta.czdab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31995761",
+        "display_name": "KAOS S01E03 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T23:00:13.906693+00:00"
       }
     },
     "297:1:4": {
@@ -1633227,7 +1633228,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T23:00:01.546961+00:00",
+  "updated_at": "2026-12-11T23:00:13.906714+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
