@@ -1611340,12 +1611340,6 @@
     },
     "3688:1:6": {
       "episode_key": "srdce:s1:e6",
-      "claim": {
-        "worker_id": "8a324b4c9c814d16a4d357bc1d383d85-worker-0",
-        "run_id": "48776297786",
-        "claimed_at": "2026-12-11T14:00:35.920235+00:00",
-        "lease_expires_at": "2026-12-11T20:00:35.920242+00:00"
-      },
       "source": {
         "source_id": "34792622",
         "source_url": "https://sdilej.cz/34792622/srdce-s01e06-006-2021-fhd-neoc-za-nceo-s-.mp4",
@@ -1611370,22 +1611364,29 @@
         "display_name": "Cuori S01E06 Porte girevoli 1080p CZ Dabing",
         "prepared_at": "2026-12-11T14:00:43.366402+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31982334",
-        "size_bytes": 1148999970
-      },
-      "transfer_receipt": {
-        "target_video_id": "31982334",
-        "size_bytes": 1148999970,
-        "source_bytes_read": 1148999970,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31982334",
         "source_bytes_read": 1148999970,
         "elapsed_seconds": 67.556,
         "finished_at": "2026-12-11T14:02:19.208412+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31982334",
+          "size_bytes": 1148999970,
+          "source_bytes_read": 1148999970,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34792622",
+        "source_url": "https://sdilej.cz/34792622/srdce-s01e06-006-2021-fhd-neoc-za-nceo-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31982334",
+        "display_name": "Cuori S01E06 Porte girevoli 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T14:02:42.065170+00:00"
       }
     }
   },
@@ -1611394,7 +1611395,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T14:02:33.977648+00:00",
+  "updated_at": "2026-12-11T14:02:42.065189+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
