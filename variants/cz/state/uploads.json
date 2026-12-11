@@ -1630794,12 +1630794,6 @@
     },
     "7710:1:3": {
       "episode_key": "temný les:s1:e3",
-      "claim": {
-        "worker_id": "1fb9153b0f3e4e25a2a4975eb41bc828-worker-0",
-        "run_id": "48851935026",
-        "claimed_at": "2026-12-11T21:56:31.405592+00:00",
-        "lease_expires_at": "2026-12-12T03:56:31.405597+00:00"
-      },
       "source": {
         "source_id": "21732859",
         "source_url": "https://sdilej.cz/21732859/temny.les.01x03.1080i.hdtv.cz.mkv",
@@ -1630824,22 +1630818,29 @@
         "display_name": "Das Geheimnis des Totenwaldes S01E03 Der Doppeldecker 1080p CZ Dabing",
         "prepared_at": "2026-12-11T21:56:47.304189+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31994266",
-        "size_bytes": 766682909
-      },
-      "transfer_receipt": {
-        "target_video_id": "31994266",
-        "size_bytes": 766682909,
-        "source_bytes_read": 766682909,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31994266",
         "source_bytes_read": 766682909,
         "elapsed_seconds": 48.621,
         "finished_at": "2026-12-11T21:58:17.251674+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31994266",
+          "size_bytes": 766682909,
+          "source_bytes_read": 766682909,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "21732859",
+        "source_url": "https://sdilej.cz/21732859/temny.les.01x03.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31994266",
+        "display_name": "Das Geheimnis des Totenwaldes S01E03 Der Doppeldecker 1080p CZ Dabing",
+        "uploaded_at": "2026-12-11T21:58:32.656093+00:00"
       }
     }
   },
@@ -1630848,7 +1630849,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T21:58:24.040504+00:00",
+  "updated_at": "2026-12-11T21:58:32.656108+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
