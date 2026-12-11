@@ -1594069,12 +1594069,6 @@
     },
     "69:1:1": {
       "episode_key": "daredevil: znovuzrození:s1:e1",
-      "claim": {
-        "worker_id": "582a0c52998546c3b178c174dc809d23-worker-0",
-        "run_id": "48705606877",
-        "claimed_at": "2026-12-11T06:17:14.895618+00:00",
-        "lease_expires_at": "2026-12-11T12:17:14.895626+00:00"
-      },
       "source": {
         "source_id": "32876016",
         "source_url": "https://sdilej.cz/32876016/daredevil-born-again-s01e01-cz-dabing-ultra-hd-2160p.mkv",
@@ -1594098,7 +1594092,18 @@
         },
         "display_name": "Daredevil: Born Again S01E01 Heaven's Half Hour 4K CZ Dabing",
         "prepared_at": "2026-12-11T06:17:24.462649+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32876016:https://sdilej.cz/32876016/daredevil-born-again-s01e01-cz-dabing-ultra-hd-2160p.mkv",
+        "at": "2026-12-11T06:17:55.704067+00:00",
+        "retry_after": "2026-12-11T12:17:55.704067+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-11T06:17:55.704106+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1594106,7 +1594111,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-11T06:17:48.917568+00:00",
+  "updated_at": "2026-12-11T06:17:55.704111+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1596300,6 +1596305,14 @@
         {
           "identity": "1364:2:13",
           "at": "2026-12-11T05:24:45.491953+00:00"
+        }
+      ]
+    },
+    "69": {
+      "recent_failures": [
+        {
+          "identity": "69:1:1",
+          "at": "2026-12-11T06:17:55.704067+00:00"
         }
       ]
     }
