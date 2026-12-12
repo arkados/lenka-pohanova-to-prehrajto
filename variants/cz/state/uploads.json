@@ -1649411,12 +1649411,6 @@
     },
     "1101:7:8": {
       "episode_key": "prolhané krásky:s7:e8",
-      "claim": {
-        "worker_id": "2ed900de347f41ffb763e2c696834796-worker-0",
-        "run_id": "48937242880",
-        "claimed_at": "2026-12-12T06:02:16.477752+00:00",
-        "lease_expires_at": "2026-12-12T12:02:16.477762+00:00"
-      },
       "source": {
         "source_id": "27674233",
         "source_url": "https://sdilej.cz/27674233/prolhane-krasky-s07e08-cz.mkv",
@@ -1649441,22 +1649435,29 @@
         "display_name": "Pretty Little Liars S07E08 Exes and OMGs 1080p CZ Dabing",
         "prepared_at": "2026-12-12T06:02:23.265499+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32010182",
-        "size_bytes": 424316996
-      },
-      "transfer_receipt": {
-        "target_video_id": "32010182",
-        "size_bytes": 424316996,
-        "source_bytes_read": 424316996,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32010182",
         "source_bytes_read": 424316996,
         "elapsed_seconds": 41.655,
         "finished_at": "2026-12-12T06:03:40.672935+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32010182",
+          "size_bytes": 424316996,
+          "source_bytes_read": 424316996,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27674233",
+        "source_url": "https://sdilej.cz/27674233/prolhane-krasky-s07e08-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32010182",
+        "display_name": "Pretty Little Liars S07E08 Exes and OMGs 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T06:03:55.208886+00:00"
       }
     },
     "1101:7:10": {
@@ -1649490,6 +1649491,9 @@
         },
         "display_name": "Pretty Little Liars S07E10 The DArkest Knight 1080p CZ Dabing",
         "prepared_at": "2026-12-12T06:03:34.283907+00:00"
+      },
+      "prepared_target": {
+        "creation_intent": true
       }
     },
     "1101:7:11": {
@@ -1649507,7 +1649511,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T06:03:48.224516+00:00",
+  "updated_at": "2026-12-12T06:03:55.208904+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
