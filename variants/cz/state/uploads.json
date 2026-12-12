@@ -1644829,12 +1644829,6 @@
     },
     "303:1:2": {
       "episode_key": "marianne:s1:e2",
-      "claim": {
-        "worker_id": "cd0253903e42431fa8a72d6f5eda3011-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T03:53:37.658422+00:00",
-        "lease_expires_at": "2026-12-12T09:53:37.658429+00:00"
-      },
       "source": {
         "source_id": "29239198",
         "source_url": "https://sdilej.cz/29239198/marianne-s01e02-cz-dabing.mkv",
@@ -1644859,22 +1644853,29 @@
         "display_name": "Marianne S01E02 C’est coutume ! 1080p CZ Dabing",
         "prepared_at": "2026-12-12T03:53:50.451492+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32006646",
-        "size_bytes": 648660483
-      },
-      "transfer_receipt": {
-        "target_video_id": "32006646",
-        "size_bytes": 648660483,
-        "source_bytes_read": 648660483,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32006646",
         "source_bytes_read": 648660483,
         "elapsed_seconds": 94.05,
         "finished_at": "2026-12-12T03:56:07.974688+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32006646",
+          "size_bytes": 648660483,
+          "source_bytes_read": 648660483,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29239198",
+        "source_url": "https://sdilej.cz/29239198/marianne-s01e02-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32006646",
+        "display_name": "Marianne S01E02 C’est coutume ! 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T03:56:21.181379+00:00"
       }
     }
   },
@@ -1644883,7 +1644884,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T03:56:15.176562+00:00",
+  "updated_at": "2026-12-12T03:56:21.181396+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
