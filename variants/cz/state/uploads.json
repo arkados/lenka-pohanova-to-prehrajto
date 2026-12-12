@@ -1659283,12 +1659283,6 @@
         }
       ],
       "episode_key": "jeho a její:s1:e3",
-      "claim": {
-        "worker_id": "52b745b27e0743d596f726955fc20382-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T12:15:27.991266+00:00",
-        "lease_expires_at": "2026-12-12T18:15:27.991273+00:00"
-      },
       "source": {
         "source_id": "32938062",
         "source_url": "https://sdilej.cz/32938062/jeho-a-jeji-s01e03-cz-dabing-his-and-hers-byst.mkv",
@@ -1659313,22 +1659307,29 @@
         "display_name": "HIS & HERS S01E03 1080p CZ Dabing",
         "prepared_at": "2026-12-12T12:15:34.466837+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32018509",
-        "size_bytes": 550381185
-      },
-      "transfer_receipt": {
-        "target_video_id": "32018509",
-        "size_bytes": 550381185,
-        "source_bytes_read": 550381185,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32018509",
         "source_bytes_read": 550381185,
         "elapsed_seconds": 49.709,
         "finished_at": "2026-12-12T12:17:01.110746+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32018509",
+          "size_bytes": 550381185,
+          "source_bytes_read": 550381185,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32938062",
+        "source_url": "https://sdilej.cz/32938062/jeho-a-jeji-s01e03-cz-dabing-his-and-hers-byst.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32018509",
+        "display_name": "HIS & HERS S01E03 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T12:17:14.579846+00:00"
       }
     },
     "1001:1:2": {
@@ -1660028,7 +1660029,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T12:17:08.491268+00:00",
+  "updated_at": "2026-12-12T12:17:14.579867+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
