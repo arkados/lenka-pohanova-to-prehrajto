@@ -1658260,12 +1658260,6 @@
     },
     "1810:1:12": {
       "episode_key": "selfie:s1:e12",
-      "claim": {
-        "worker_id": "96454d0b169c458c9626b984674ce76f-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:52:52.883590+00:00",
-        "lease_expires_at": "2026-12-12T15:52:52.883601+00:00"
-      },
       "source": {
         "source_id": "6406633",
         "source_url": "https://sdilej.cz/6406633/selfie.01x12.uvizli.v.bahne.dvb-t.cz.avi",
@@ -1658290,22 +1658284,29 @@
         "display_name": "Selfie S01E12 Stick in the Mud SD CZ Dabing",
         "prepared_at": "2026-12-12T09:53:00.344213+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32015446",
-        "size_bytes": 338114608
-      },
-      "transfer_receipt": {
-        "target_video_id": "32015446",
-        "size_bytes": 338114608,
-        "source_bytes_read": 338114608,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32015446",
         "source_bytes_read": 338114608,
         "elapsed_seconds": 39.461,
         "finished_at": "2026-12-12T09:54:16.549287+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32015446",
+          "size_bytes": 338114608,
+          "source_bytes_read": 338114608,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "6406633",
+        "source_url": "https://sdilej.cz/6406633/selfie.01x12.uvizli.v.bahne.dvb-t.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32015446",
+        "display_name": "Selfie S01E12 Stick in the Mud SD CZ Dabing",
+        "uploaded_at": "2026-12-12T09:54:43.517463+00:00"
       }
     },
     "3119:1:1": {
@@ -1658384,7 +1658385,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:54:37.006322+00:00",
+  "updated_at": "2026-12-12T09:54:43.517479+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
