@@ -1636748,12 +1636748,6 @@
     },
     "303:1:1": {
       "episode_key": "marianne:s1:e1",
-      "claim": {
-        "worker_id": "0a65fe21ad1e479781f493be33426f38-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-12T00:41:39.162010+00:00",
-        "lease_expires_at": "2026-12-12T06:41:39.162014+00:00"
-      },
       "source": {
         "source_id": "31841390",
         "source_url": "https://sdilej.cz/31841390/marianne-s01e01-cz-dabing-1080p-full-hd.mkv",
@@ -1636777,7 +1636771,18 @@
         },
         "display_name": "Marianne S01E01 Tu les rêves 1080p CZ Dabing",
         "prepared_at": "2026-12-12T00:41:51.449060+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31841390:https://sdilej.cz/31841390/marianne-s01e01-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-12T00:42:08.446354+00:00",
+        "retry_after": "2026-12-12T06:42:08.446354+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T00:42:08.446395+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2357:1:1": {
       "episode_key": "poslední základna:s1:e1",
@@ -1636818,7 +1636823,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T00:41:57.377574+00:00",
+  "updated_at": "2026-12-12T00:42:08.446400+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1639150,6 +1639155,14 @@
         {
           "identity": "2750:1:1",
           "at": "2026-12-12T00:21:29.419534+00:00"
+        }
+      ]
+    },
+    "303": {
+      "recent_failures": [
+        {
+          "identity": "303:1:1",
+          "at": "2026-12-12T00:42:08.446354+00:00"
         }
       ]
     }
