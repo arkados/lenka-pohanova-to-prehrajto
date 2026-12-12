@@ -1638457,12 +1638457,6 @@
     },
     "5753:1:1": {
       "episode_key": "král varšavy:s1:e1",
-      "claim": {
-        "worker_id": "a8dab768c5ce42d19f0045dfa33a56ae-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-12T01:47:48.890703+00:00",
-        "lease_expires_at": "2026-12-12T07:47:48.890711+00:00"
-      },
       "source": {
         "source_id": "22659155",
         "source_url": "https://sdilej.cz/22659155/kral-varsavy-s01e01-cz-dabing-720p.mp4",
@@ -1638487,22 +1638481,29 @@
         "display_name": "Król S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-12T01:47:54.592095+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32002470",
-        "size_bytes": 620512838
-      },
-      "transfer_receipt": {
-        "target_video_id": "32002470",
-        "size_bytes": 620512838,
-        "source_bytes_read": 620512838,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32002470",
         "source_bytes_read": 620512838,
         "elapsed_seconds": 120.967,
         "finished_at": "2026-12-12T01:50:17.239735+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32002470",
+          "size_bytes": 620512838,
+          "source_bytes_read": 620512838,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22659155",
+        "source_url": "https://sdilej.cz/22659155/kral-varsavy-s01e01-cz-dabing-720p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32002470",
+        "display_name": "Król S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T01:50:23.724615+00:00"
       }
     }
   },
@@ -1638511,7 +1638512,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T01:50:17.239750+00:00",
+  "updated_at": "2026-12-12T01:50:23.724629+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
