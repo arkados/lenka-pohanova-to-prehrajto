@@ -1646692,12 +1646692,6 @@
     },
     "3788:1:10": {
       "episode_key": "můj kluk na vyžádání:s1:e10",
-      "claim": {
-        "worker_id": "aa2f1f4fd1924579847c0486ab7d124c-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T04:45:11.751939+00:00",
-        "lease_expires_at": "2026-12-12T10:45:11.751948+00:00"
-      },
       "source": {
         "source_id": "33573113",
         "source_url": "https://sdilej.cz/33573113/muj-kluk-na-vyzadani-s01e10-cz-dabing-1080p.mkv",
@@ -1646721,7 +1646715,18 @@
         },
         "display_name": "WolGanNamChin S01E10 IToLog PyeongBeomHan MiLae 1080p CZ Dabing",
         "prepared_at": "2026-12-12T04:45:17.501706+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33573113:https://sdilej.cz/33573113/muj-kluk-na-vyzadani-s01e10-cz-dabing-1080p.mkv",
+        "at": "2026-12-12T04:45:24.257675+00:00",
+        "retry_after": "2026-12-12T10:45:24.257675+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T04:45:24.257727+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1646729,7 +1646734,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T04:45:17.501723+00:00",
+  "updated_at": "2026-12-12T04:45:24.257731+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1649075,6 +1649080,10 @@
         {
           "identity": "3788:1:9",
           "at": "2026-12-12T04:45:01.847829+00:00"
+        },
+        {
+          "identity": "3788:1:10",
+          "at": "2026-12-12T04:45:24.257675+00:00"
         }
       ]
     }
