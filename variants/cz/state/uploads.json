@@ -1645170,12 +1645170,6 @@
     },
     "303:1:4": {
       "episode_key": "marianne:s1:e4",
-      "claim": {
-        "worker_id": "365edcb06ba7483893083d4d0ae887fb-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T04:05:32.615924+00:00",
-        "lease_expires_at": "2026-12-12T10:05:32.615933+00:00"
-      },
       "source": {
         "source_id": "29239209",
         "source_url": "https://sdilej.cz/29239209/marianne-s01e04-cz-dabing.mkv",
@@ -1645200,22 +1645194,29 @@
         "display_name": "Marianne S01E04 C’est un beau moment 1080p CZ Dabing",
         "prepared_at": "2026-12-12T04:05:38.317249+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32007035",
-        "size_bytes": 621911694
-      },
-      "transfer_receipt": {
-        "target_video_id": "32007035",
-        "size_bytes": 621911694,
-        "source_bytes_read": 621911694,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32007035",
         "source_bytes_read": 621911694,
         "elapsed_seconds": 128.972,
         "finished_at": "2026-12-12T04:08:16.592316+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32007035",
+          "size_bytes": 621911694,
+          "source_bytes_read": 621911694,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29239209",
+        "source_url": "https://sdilej.cz/29239209/marianne-s01e04-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32007035",
+        "display_name": "Marianne S01E04 C’est un beau moment 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T04:08:31.304550+00:00"
       }
     }
   },
@@ -1645224,7 +1645225,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T04:08:24.364524+00:00",
+  "updated_at": "2026-12-12T04:08:31.304567+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
