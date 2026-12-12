@@ -1658510,12 +1658510,6 @@
     },
     "6203:1:2": {
       "episode_key": "strýček z jiného světa:s1:e2",
-      "claim": {
-        "worker_id": "2bb81119c7a14e3f83be0c6daa470847-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:56:59.776169+00:00",
-        "lease_expires_at": "2026-12-12T15:56:59.776178+00:00"
-      },
       "source": {
         "source_id": "35054950",
         "source_url": "https://sdilej.cz/35054950/uncle-from-another-world-s01e02-guardian-heroes-shoulda-been-number-one-.mp4",
@@ -1658539,7 +1658533,17 @@
         },
         "display_name": "isekai ojisan S01E02 1 kurai ( gaadianhiiroozu ) darooooo ! SD CZ Dabing",
         "prepared_at": "2026-12-12T09:57:16.579088+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35054950:https://sdilej.cz/35054950/uncle-from-another-world-s01e02-guardian-heroes-shoulda-been-number-one-.mp4",
+        "at": "2026-12-12T09:57:57.521745+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T09:57:57.521780+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2868:1:1": {
       "episode_key": "už nebudeme mlčet:s1:e1",
@@ -1658613,7 +1658617,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:57:51.038367+00:00",
+  "updated_at": "2026-12-12T09:57:57.521785+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1661029,6 +1661033,10 @@
         {
           "identity": "6203:1:1",
           "at": "2026-12-12T09:57:09.764205+00:00"
+        },
+        {
+          "identity": "6203:1:2",
+          "at": "2026-12-12T09:57:57.521745+00:00"
         }
       ]
     }
