@@ -1658732,12 +1658732,6 @@
     },
     "4670:1:1": {
       "episode_key": "leanne:s1:e1",
-      "claim": {
-        "worker_id": "cec488f4ce08452cbc4af2d4ce63215c-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:59:34.610209+00:00",
-        "lease_expires_at": "2026-12-12T15:59:34.610216+00:00"
-      },
       "source": {
         "source_id": "32607232",
         "source_url": "https://sdilej.cz/32607232/leanne-s01e01-a-ja-nejsem-dulezita-2025-1080p-cz.mkv",
@@ -1658761,7 +1658755,17 @@
         },
         "display_name": "Leanne S01E01 The Important Stuff 1080p CZ Dabing",
         "prepared_at": "2026-12-12T09:59:41.312732+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32607232:https://sdilej.cz/32607232/leanne-s01e01-a-ja-nejsem-dulezita-2025-1080p-cz.mkv",
+        "at": "2026-12-12T10:00:10.099918+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T10:00:10.099946+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "4670:1:2": {
       "episode_key": "leanne:s1:e2",
@@ -1658787,7 +1658791,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:59:57.846291+00:00",
+  "updated_at": "2026-12-12T10:00:10.099951+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1661226,6 +1661230,14 @@
         }
       ],
       "retry_after": "2026-12-12T10:09:24.432671+00:00"
+    },
+    "4670": {
+      "recent_failures": [
+        {
+          "identity": "4670:1:1",
+          "at": "2026-12-12T10:00:10.099918+00:00"
+        }
+      ]
     }
   }
 }
