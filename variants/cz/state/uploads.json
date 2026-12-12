@@ -1658209,12 +1658209,6 @@
     },
     "1810:1:9": {
       "episode_key": "selfie:s1:e9",
-      "claim": {
-        "worker_id": "523246db208d4856a3663fff6714fbff-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:50:55.494482+00:00",
-        "lease_expires_at": "2026-12-12T15:50:55.494491+00:00"
-      },
       "source": {
         "source_id": "6406609",
         "source_url": "https://sdilej.cz/6406609/selfie.01x09.dotahuj.dvb-t.cz.avi",
@@ -1658239,22 +1658233,29 @@
         "display_name": "Selfie S01E09 Follow Through SD CZ Dabing",
         "prepared_at": "2026-12-12T09:51:08.976947+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32015401",
-        "size_bytes": 337795650
-      },
-      "transfer_receipt": {
-        "target_video_id": "32015401",
-        "size_bytes": 337795650,
-        "source_bytes_read": 337795650,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32015401",
         "source_bytes_read": 337795650,
         "elapsed_seconds": 25.194,
         "finished_at": "2026-12-12T09:52:29.954112+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32015401",
+          "size_bytes": 337795650,
+          "source_bytes_read": 337795650,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "6406609",
+        "source_url": "https://sdilej.cz/6406609/selfie.01x09.dotahuj.dvb-t.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32015401",
+        "display_name": "Selfie S01E09 Follow Through SD CZ Dabing",
+        "uploaded_at": "2026-12-12T09:52:42.938653+00:00"
       }
     }
   },
@@ -1658263,7 +1658264,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:52:36.486661+00:00",
+  "updated_at": "2026-12-12T09:52:42.938672+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
