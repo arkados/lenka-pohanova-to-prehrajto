@@ -1658005,12 +1658005,6 @@
     },
     "1810:1:3": {
       "episode_key": "selfie:s1:e3",
-      "claim": {
-        "worker_id": "00f6f943cdbd49108b1deaefe6b0c345-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:47:47.455921+00:00",
-        "lease_expires_at": "2026-12-12T15:47:47.455927+00:00"
-      },
       "source": {
         "source_id": "6604926",
         "source_url": "https://sdilej.cz/6604926/selfie-01x03-dvb-s-cz-dab.avi",
@@ -1658035,22 +1658029,29 @@
         "display_name": "Selfie S01E03 A Little Yelp From My Friends SD CZ Dabing",
         "prepared_at": "2026-12-12T09:48:03.196427+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32015329",
-        "size_bytes": 192555220
-      },
-      "transfer_receipt": {
-        "target_video_id": "32015329",
-        "size_bytes": 192555220,
-        "source_bytes_read": 192555220,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32015329",
         "source_bytes_read": 192555220,
         "elapsed_seconds": 22.519,
         "finished_at": "2026-12-12T09:49:18.708693+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32015329",
+          "size_bytes": 192555220,
+          "source_bytes_read": 192555220,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "6604926",
+        "source_url": "https://sdilej.cz/6604926/selfie-01x03-dvb-s-cz-dab.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32015329",
+        "display_name": "Selfie S01E03 A Little Yelp From My Friends SD CZ Dabing",
+        "uploaded_at": "2026-12-12T09:49:37.992304+00:00"
       }
     },
     "1810:1:5": {
@@ -1658096,7 +1658097,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:49:25.142081+00:00",
+  "updated_at": "2026-12-12T09:49:37.992319+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
