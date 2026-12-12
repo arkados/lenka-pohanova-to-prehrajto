@@ -1651815,12 +1651815,6 @@
     },
     "939:1:10": {
       "episode_key": "twisted metal:s1:e10",
-      "claim": {
-        "worker_id": "427a2280323e4edbbb7a8cebfa6abbcb-worker-0",
-        "run_id": "48937242880",
-        "claimed_at": "2026-12-12T06:52:44.087143+00:00",
-        "lease_expires_at": "2026-12-12T12:52:44.087149+00:00"
-      },
       "source": {
         "source_id": "32582834",
         "source_url": "https://sdilej.cz/32582834/twisted-metal-s01e10-cz-dabing-ultra-hd-2160p.mkv",
@@ -1651844,7 +1651838,18 @@
         },
         "display_name": "Twisted Metal S01E10 SHNGRLA 4K CZ Dabing",
         "prepared_at": "2026-12-12T06:52:50.780291+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32582834:https://sdilej.cz/32582834/twisted-metal-s01e10-cz-dabing-ultra-hd-2160p.mkv",
+        "at": "2026-12-12T06:53:05.931682+00:00",
+        "retry_after": "2026-12-12T12:53:05.931682+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T06:53:05.931743+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1651852,7 +1651857,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T06:52:57.614536+00:00",
+  "updated_at": "2026-12-12T06:53:05.931748+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1654210,6 +1654215,10 @@
         {
           "identity": "939:1:9",
           "at": "2026-12-12T06:52:34.162646+00:00"
+        },
+        {
+          "identity": "939:1:10",
+          "at": "2026-12-12T06:53:05.931682+00:00"
         }
       ],
       "retry_after": "2026-12-12T06:46:36.680165+00:00"
