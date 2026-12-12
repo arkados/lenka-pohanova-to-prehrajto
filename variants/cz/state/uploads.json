@@ -1662321,12 +1662321,6 @@
     },
     "3846:1:1": {
       "episode_key": "rodina nindžů:s1:e1",
-      "claim": {
-        "worker_id": "80d4a52990b34af1b5898c326d3cb616-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:08:04.147433+00:00",
-        "lease_expires_at": "2026-12-12T19:08:04.147444+00:00"
-      },
       "source": {
         "source_id": "28111152",
         "source_url": "https://sdilej.cz/28111152/rodina-nindzu-s01e01-cz-dabing.mp4",
@@ -1662351,9 +1662345,16 @@
         "display_name": "shinobi no ie House of Ninjas S01E01 The Offer - shirei - 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:08:10.371354+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "28111152:https://sdilej.cz/28111152/rodina-nindzu-s01e01-cz-dabing.mp4",
+        "at": "2026-12-12T13:08:31.869782+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:08:31.869809+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1662361,7 +1662362,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:08:18.030893+00:00",
+  "updated_at": "2026-12-12T13:08:31.869813+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1664821,6 +1664822,14 @@
         }
       ],
       "retry_after": "2026-12-12T10:10:41.657504+00:00"
+    },
+    "3846": {
+      "recent_failures": [
+        {
+          "identity": "3846:1:1",
+          "at": "2026-12-12T13:08:31.869782+00:00"
+        }
+      ]
     }
   }
 }
