@@ -1636093,12 +1636093,6 @@
     },
     "2230:1:1": {
       "episode_key": "bažináč:s1:e1",
-      "claim": {
-        "worker_id": "01b05f18edea4584af71d76f31076e45-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-12T00:21:36.831546+00:00",
-        "lease_expires_at": "2026-12-12T06:21:36.831555+00:00"
-      },
       "source": {
         "source_id": "22324148",
         "source_url": "https://sdilej.cz/22324148/bazinac-s01e01-2019-cz-dabing.mkv",
@@ -1636123,22 +1636117,29 @@
         "display_name": "Swamp Thing S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-12T00:21:43.127361+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "31999181",
-        "size_bytes": 703190338
-      },
-      "transfer_receipt": {
-        "target_video_id": "31999181",
-        "size_bytes": 703190338,
-        "source_bytes_read": 703190338,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "31999181",
         "source_bytes_read": 703190338,
         "elapsed_seconds": 249.149,
         "finished_at": "2026-12-12T00:26:18.553382+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "31999181",
+          "size_bytes": 703190338,
+          "source_bytes_read": 703190338,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22324148",
+        "source_url": "https://sdilej.cz/22324148/bazinac-s01e01-2019-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "31999181",
+        "display_name": "Swamp Thing S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T00:26:25.915896+00:00"
       }
     },
     "2230:1:2": {
@@ -1636184,7 +1636185,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T00:26:18.553401+00:00",
+  "updated_at": "2026-12-12T00:26:25.915911+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
