@@ -1646654,12 +1646654,6 @@
     },
     "3788:1:9": {
       "episode_key": "můj kluk na vyžádání:s1:e9",
-      "claim": {
-        "worker_id": "253b73f92248493bb66113592bda55e0-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T04:44:49.101756+00:00",
-        "lease_expires_at": "2026-12-12T10:44:49.101763+00:00"
-      },
       "source": {
         "source_id": "33572248",
         "source_url": "https://sdilej.cz/33572248/muj-kluk-na-vyzadani-s01e09-cz-dabing-1080p.mkv",
@@ -1646683,7 +1646677,18 @@
         },
         "display_name": "WolGanNamChin S01E09 JohGeoNa Deo JohGeoNa 1080p CZ Dabing",
         "prepared_at": "2026-12-12T04:44:54.933077+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33572248:https://sdilej.cz/33572248/muj-kluk-na-vyzadani-s01e09-cz-dabing-1080p.mkv",
+        "at": "2026-12-12T04:45:01.847829+00:00",
+        "retry_after": "2026-12-12T10:45:01.847829+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T04:45:01.847863+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1646691,7 +1646696,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T04:44:54.933093+00:00",
+  "updated_at": "2026-12-12T04:45:01.847867+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1649029,6 +1649034,14 @@
         {
           "identity": "303:1:5",
           "at": "2026-12-12T04:09:33.406889+00:00"
+        }
+      ]
+    },
+    "3788": {
+      "recent_failures": [
+        {
+          "identity": "3788:1:9",
+          "at": "2026-12-12T04:45:01.847829+00:00"
         }
       ]
     }
