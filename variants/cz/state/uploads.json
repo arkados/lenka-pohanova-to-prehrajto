@@ -1658547,12 +1658547,6 @@
     },
     "2868:1:1": {
       "episode_key": "už nebudeme mlčet:s1:e1",
-      "claim": {
-        "worker_id": "ede024771da74882833acd4d8f0a78b7-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:57:28.158927+00:00",
-        "lease_expires_at": "2026-12-12T15:57:28.158932+00:00"
-      },
       "source": {
         "source_id": "29718058",
         "source_url": "https://sdilej.cz/29718058/raising-voices-uz-nebudeme-mlcet-s01e01-2024-cz-dabing-1080p.mp4",
@@ -1658576,7 +1658570,17 @@
         },
         "display_name": "Ni una más S01E01 Piloto 1080p CZ Dabing",
         "prepared_at": "2026-12-12T09:57:51.038348+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29718058:https://sdilej.cz/29718058/raising-voices-uz-nebudeme-mlcet-s01e01-2024-cz-dabing-1080p.mp4",
+        "at": "2026-12-12T09:58:13.253358+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T09:58:13.253400+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2868:1:2": {
       "episode_key": "už nebudeme mlčet:s1:e2",
@@ -1658621,7 +1658625,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:58:04.563219+00:00",
+  "updated_at": "2026-12-12T09:58:13.253405+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1661049,6 +1661053,10 @@
         {
           "identity": "2868:1:2",
           "at": "2026-12-12T09:58:04.563186+00:00"
+        },
+        {
+          "identity": "2868:1:1",
+          "at": "2026-12-12T09:58:13.253358+00:00"
         }
       ]
     }
