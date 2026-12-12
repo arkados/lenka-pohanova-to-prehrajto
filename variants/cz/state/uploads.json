@@ -1658422,12 +1658422,6 @@
     },
     "3119:1:13": {
       "episode_key": "vetřelci z hlubin:s1:e13",
-      "claim": {
-        "worker_id": "bb11f97b2b68478e822ef9e12e5fc266-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:55:25.219717+00:00",
-        "lease_expires_at": "2026-12-12T15:55:25.219723+00:00"
-      },
       "source": {
         "source_id": "29444728",
         "source_url": "https://sdilej.cz/29444728/vetrelci-z-hlubin-s01e13.mp4",
@@ -1658451,7 +1658445,17 @@
         },
         "display_name": "Surface S01E13 1080p CZ Dabing",
         "prepared_at": "2026-12-12T09:55:31.880313+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29444728:https://sdilej.cz/29444728/vetrelci-z-hlubin-s01e13.mp4",
+        "at": "2026-12-12T09:55:48.246354+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T09:55:48.246645+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1658459,7 +1658463,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:55:38.702934+00:00",
+  "updated_at": "2026-12-12T09:55:48.246655+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1660862,8 +1660866,13 @@
         {
           "identity": "3119:1:7",
           "at": "2026-12-12T09:55:38.702893+00:00"
+        },
+        {
+          "identity": "3119:1:13",
+          "at": "2026-12-12T09:55:48.246354+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-12T10:05:48.246354+00:00"
     }
   }
 }
