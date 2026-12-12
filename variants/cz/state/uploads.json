@@ -1650074,12 +1650074,6 @@
     },
     "1387:1:7": {
       "episode_key": "1899:s1:e7",
-      "claim": {
-        "worker_id": "c7e00500a9034b0c8a1a57d6525d148e-worker-0",
-        "run_id": "48937242880",
-        "claimed_at": "2026-12-12T06:13:59.036866+00:00",
-        "lease_expires_at": "2026-12-12T12:13:59.036873+00:00"
-      },
       "source": {
         "source_id": "34819456",
         "source_url": "https://sdilej.cz/34819456/1899-s01e07-1080p-10bit-webrip-6ch-x265-hevc-cz-dabing.mkv",
@@ -1650104,22 +1650098,29 @@
         "display_name": "1899 S01E07 Der Sturm 1080p CZ Dabing",
         "prepared_at": "2026-12-12T06:14:07.697117+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32010446",
-        "size_bytes": 522093526
-      },
-      "transfer_receipt": {
-        "target_video_id": "32010446",
-        "size_bytes": 522093526,
-        "source_bytes_read": 522093526,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32010446",
         "source_bytes_read": 522093526,
         "elapsed_seconds": 106.284,
         "finished_at": "2026-12-12T06:16:54.656446+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32010446",
+          "size_bytes": 522093526,
+          "source_bytes_read": 522093526,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34819456",
+        "source_url": "https://sdilej.cz/34819456/1899-s01e07-1080p-10bit-webrip-6ch-x265-hevc-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32010446",
+        "display_name": "1899 S01E07 Der Sturm 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T06:17:20.500376+00:00"
       }
     },
     "1387:1:8": {
@@ -1650216,7 +1650217,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T06:17:07.261564+00:00",
+  "updated_at": "2026-12-12T06:17:20.500392+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
