@@ -1644361,12 +1644361,6 @@
     },
     "1800:1:6": {
       "episode_key": "ztraceni ve vesmíru:s1:e6",
-      "claim": {
-        "worker_id": "2027ab37d32d4be0993b174a057714ef-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T03:44:42.029101+00:00",
-        "lease_expires_at": "2026-12-12T09:44:42.029108+00:00"
-      },
       "source": {
         "source_id": "35413944",
         "source_url": "https://sdilej.cz/35413944/lost-in-space-s01e06-cz-dabing-2160p-uhd.mkv",
@@ -1644390,7 +1644384,18 @@
         },
         "display_name": "Lost in Space S01E06 Eulogy 4K CZ Dabing",
         "prepared_at": "2026-12-12T03:44:54.176465+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35413944:https://sdilej.cz/35413944/lost-in-space-s01e06-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-12T03:45:01.347664+00:00",
+        "retry_after": "2026-12-12T09:45:01.347664+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T03:45:01.347703+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1644398,7 +1644403,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T03:44:54.176492+00:00",
+  "updated_at": "2026-12-12T03:45:01.347707+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1646708,16 +1646713,8 @@
     "1800": {
       "recent_failures": [
         {
-          "identity": "1800:1:3",
-          "at": "2026-12-12T03:33:18.097205+00:00"
-        },
-        {
-          "identity": "1800:1:4",
-          "at": "2026-12-12T03:33:37.107354+00:00"
-        },
-        {
-          "identity": "1800:1:5",
-          "at": "2026-12-12T03:34:02.643393+00:00"
+          "identity": "1800:1:6",
+          "at": "2026-12-12T03:45:01.347664+00:00"
         }
       ],
       "retry_after": "2026-12-12T03:44:02.643393+00:00"
