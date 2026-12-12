@@ -1636055,12 +1636055,6 @@
     },
     "2750:1:1": {
       "episode_key": "milé dítě:s1:e1",
-      "claim": {
-        "worker_id": "c4131fb61d4d477284d52bf915bcbc17-worker-0",
-        "run_id": "48872898719",
-        "claimed_at": "2026-12-12T00:20:56.576128+00:00",
-        "lease_expires_at": "2026-12-12T06:20:56.576137+00:00"
-      },
       "source": {
         "source_id": "33505234",
         "source_url": "https://sdilej.cz/33505234/mile-dite-s01e01-cz-dabing.mp4",
@@ -1636084,7 +1636078,18 @@
         },
         "display_name": "Liebes Kind S01E01 Hannah 1080p CZ Dabing",
         "prepared_at": "2026-12-12T00:21:17.765116+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33505234:https://sdilej.cz/33505234/mile-dite-s01e01-cz-dabing.mp4",
+        "at": "2026-12-12T00:21:29.419534+00:00",
+        "retry_after": "2026-12-12T06:21:29.419534+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T00:21:29.419567+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1636092,7 +1636097,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T00:21:23.830938+00:00",
+  "updated_at": "2026-12-12T00:21:29.419571+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1638416,6 +1638421,14 @@
         {
           "identity": "1800:1:1",
           "at": "2026-12-12T00:08:05.692313+00:00"
+        }
+      ]
+    },
+    "2750": {
+      "recent_failures": [
+        {
+          "identity": "2750:1:1",
+          "at": "2026-12-12T00:21:29.419534+00:00"
         }
       ]
     }
