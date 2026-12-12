@@ -1645221,12 +1645221,6 @@
     },
     "303:1:5": {
       "episode_key": "marianne:s1:e5",
-      "claim": {
-        "worker_id": "e4d887be84c44331af175a78717f21cc-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T04:09:08.782647+00:00",
-        "lease_expires_at": "2026-12-12T10:09:08.782655+00:00"
-      },
       "source": {
         "source_id": "31841443",
         "source_url": "https://sdilej.cz/31841443/marianne-s01e05-cz-dabing-1080p-full-hd.mkv",
@@ -1645250,7 +1645244,18 @@
         },
         "display_name": "Marianne S01E05 Tu l’as laissée… 1080p CZ Dabing",
         "prepared_at": "2026-12-12T04:09:22.219640+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31841443:https://sdilej.cz/31841443/marianne-s01e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-12T04:09:33.406889+00:00",
+        "retry_after": "2026-12-12T10:09:33.406889+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T04:09:33.406925+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1645258,7 +1645263,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T04:09:27.954039+00:00",
+  "updated_at": "2026-12-12T04:09:33.406929+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1647590,8 +1647595,8 @@
     "303": {
       "recent_failures": [
         {
-          "identity": "303:1:1",
-          "at": "2026-12-12T00:42:08.446354+00:00"
+          "identity": "303:1:5",
+          "at": "2026-12-12T04:09:33.406889+00:00"
         }
       ]
     }
