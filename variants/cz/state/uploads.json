@@ -1663084,12 +1663084,6 @@
     },
     "4314:1:3": {
       "episode_key": "veselé vánice:s1:e3",
-      "claim": {
-        "worker_id": "9752f1d8a092435f88b136417748c5b6-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:18:17.797331+00:00",
-        "lease_expires_at": "2026-12-12T19:18:17.797338+00:00"
-      },
       "source": {
         "source_id": "24337824",
         "source_url": "https://sdilej.cz/24337824/vesele-vanice-s01e03-norsko-2022-cz-dabing.mkv",
@@ -1663113,7 +1663107,17 @@
         },
         "display_name": "Julestorm S01E03 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:18:25.758027+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "24337824:https://sdilej.cz/24337824/vesele-vanice-s01e03-norsko-2022-cz-dabing.mkv",
+        "at": "2026-12-12T13:18:38.944229+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:18:38.954480+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1663121,7 +1663125,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:18:31.662303+00:00",
+  "updated_at": "2026-12-12T13:18:38.954499+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1665675,8 +1665679,13 @@
         {
           "identity": "4314:1:2",
           "at": "2026-12-12T13:18:31.662266+00:00"
+        },
+        {
+          "identity": "4314:1:3",
+          "at": "2026-12-12T13:18:38.944229+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-12T13:28:38.944229+00:00"
     }
   }
 }
