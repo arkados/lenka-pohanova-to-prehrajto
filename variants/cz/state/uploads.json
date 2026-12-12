@@ -1657060,12 +1657060,6 @@
     },
     "1077:1:20": {
       "episode_key": "s.w.a.t.:s1:e20",
-      "claim": {
-        "worker_id": "d9527896b4a7437a82f5045d20943737-worker-0",
-        "run_id": "48956268892",
-        "claimed_at": "2026-12-12T09:25:54.379256+00:00",
-        "lease_expires_at": "2026-12-12T15:25:54.379264+00:00"
-      },
       "source": {
         "source_id": "32921744",
         "source_url": "https://sdilej.cz/32921744/s.w.a.t.-2017-s01e20-1080p-cz-vendetta.mkv",
@@ -1657089,7 +1657083,17 @@
         },
         "display_name": "S.W.A.T. S01E20 Vendetta 1080p CZ Dabing",
         "prepared_at": "2026-12-12T09:26:09.491072+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32921744:https://sdilej.cz/32921744/s.w.a.t.-2017-s01e20-1080p-cz-vendetta.mkv",
+        "at": "2026-12-12T09:26:55.457002+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T09:26:55.457037+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "316:1:2": {
       "episode_key": "cross:s1:e2",
@@ -1657163,7 +1657167,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:26:48.416466+00:00",
+  "updated_at": "2026-12-12T09:26:55.457043+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1659538,6 +1659542,10 @@
         {
           "identity": "1077:1:18",
           "at": "2026-12-12T09:24:34.498577+00:00"
+        },
+        {
+          "identity": "1077:1:20",
+          "at": "2026-12-12T09:26:55.457002+00:00"
         }
       ]
     }
