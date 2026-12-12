@@ -1658769,12 +1658769,6 @@
     },
     "4670:1:2": {
       "episode_key": "leanne:s1:e2",
-      "claim": {
-        "worker_id": "41366555d35845ff850ac77c06655dff-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:59:49.400745+00:00",
-        "lease_expires_at": "2026-12-12T15:59:49.400750+00:00"
-      },
       "source": {
         "source_id": "32607236",
         "source_url": "https://sdilej.cz/32607236/leanne-s01e02-lecive-kouzlo-rodiny-2025-1080p-cz.mkv",
@@ -1658798,7 +1658792,17 @@
         },
         "display_name": "Leanne S01E02 The Healing Magic of Family 1080p CZ Dabing",
         "prepared_at": "2026-12-12T10:00:26.135268+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32607236:https://sdilej.cz/32607236/leanne-s01e02-lecive-kouzlo-rodiny-2025-1080p-cz.mkv",
+        "at": "2026-12-12T10:00:41.657504+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T10:00:41.657560+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "4670:1:3": {
       "episode_key": "leanne:s1:e3",
@@ -1658843,7 +1658847,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T10:00:33.813650+00:00",
+  "updated_at": "2026-12-12T10:00:41.657565+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1661292,8 +1661296,13 @@
         {
           "identity": "4670:1:3",
           "at": "2026-12-12T10:00:33.813608+00:00"
+        },
+        {
+          "identity": "4670:1:2",
+          "at": "2026-12-12T10:00:41.657504+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-12T10:10:41.657504+00:00"
     }
   }
 }
