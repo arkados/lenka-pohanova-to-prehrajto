@@ -1662715,12 +1662715,6 @@
     },
     "4689:1:1": {
       "episode_key": "genera+ion:s1:e1",
-      "claim": {
-        "worker_id": "5537d22c9cdb429db90f73603ee72640-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:14:25.426415+00:00",
-        "lease_expires_at": "2026-12-12T19:14:25.426422+00:00"
-      },
       "source": {
         "source_id": "32455032",
         "source_url": "https://sdilej.cz/32455032/genera-ion-s01e01-cz-dabing-1080p.mp4",
@@ -1662744,7 +1662738,17 @@
         },
         "display_name": "Genera+ion S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:14:37.517154+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32455032:https://sdilej.cz/32455032/genera-ion-s01e01-cz-dabing-1080p.mp4",
+        "at": "2026-12-12T13:14:56.964424+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:14:56.964454+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "4689:1:2": {
       "episode_key": "genera+ion:s1:e2",
@@ -1662785,7 +1662789,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:14:50.968908+00:00",
+  "updated_at": "2026-12-12T13:14:56.964458+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1665295,6 +1665299,14 @@
         }
       ],
       "retry_after": "2026-12-12T13:24:50.968836+00:00"
+    },
+    "4689": {
+      "recent_failures": [
+        {
+          "identity": "4689:1:1",
+          "at": "2026-12-12T13:14:56.964424+00:00"
+        }
+      ]
     }
   }
 }
