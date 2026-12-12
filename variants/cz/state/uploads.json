@@ -1651442,12 +1651442,6 @@
     },
     "1293:1:4": {
       "episode_key": "knihovníci:s1:e4",
-      "claim": {
-        "worker_id": "21f95bdcf7e549b6bcd0222562e2c846-worker-0",
-        "run_id": "48937242880",
-        "claimed_at": "2026-12-12T06:41:22.018355+00:00",
-        "lease_expires_at": "2026-12-12T12:41:22.018360+00:00"
-      },
       "source": {
         "source_id": "32902424",
         "source_url": "https://sdilej.cz/32902424/knihovnici-s01e04-cz-dabing-1080p.mkv",
@@ -1651471,7 +1651465,18 @@
         },
         "display_name": "The Librarians S01E04 And Santa's Midnight Run 1080p CZ Dabing",
         "prepared_at": "2026-12-12T06:41:35.377105+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32902424:https://sdilej.cz/32902424/knihovnici-s01e04-cz-dabing-1080p.mkv",
+        "at": "2026-12-12T06:41:50.737292+00:00",
+        "retry_after": "2026-12-12T12:41:50.737292+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T06:41:50.737327+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1651479,7 +1651484,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T06:41:42.913220+00:00",
+  "updated_at": "2026-12-12T06:41:50.737332+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1653848,6 +1653853,14 @@
         }
       ],
       "retry_after": "2026-12-12T06:46:36.680165+00:00"
+    },
+    "1293": {
+      "recent_failures": [
+        {
+          "identity": "1293:1:4",
+          "at": "2026-12-12T06:41:50.737292+00:00"
+        }
+      ]
     }
   }
 }
