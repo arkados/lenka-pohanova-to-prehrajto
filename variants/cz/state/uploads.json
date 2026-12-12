@@ -1662863,12 +1662863,6 @@
     },
     "4689:1:9": {
       "episode_key": "genera+ion:s1:e9",
-      "claim": {
-        "worker_id": "a0a4361cfbdd4964a704cfae40a2215c-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:15:48.659835+00:00",
-        "lease_expires_at": "2026-12-12T19:15:48.659845+00:00"
-      },
       "source": {
         "source_id": "32455114",
         "source_url": "https://sdilej.cz/32455114/genera-ion-s01e09-cz-dabing-1080p.mp4",
@@ -1662892,7 +1662886,17 @@
         },
         "display_name": "Genera+ion S01E09 Deepfake 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:15:56.755131+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32455114:https://sdilej.cz/32455114/genera-ion-s01e09-cz-dabing-1080p.mp4",
+        "at": "2026-12-12T13:16:10.153645+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:16:10.158821+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1662900,7 +1662904,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:16:03.062209+00:00",
+  "updated_at": "2026-12-12T13:16:10.158832+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1665414,19 +1665418,19 @@
     "4689": {
       "recent_failures": [
         {
-          "identity": "4689:1:2",
-          "at": "2026-12-12T13:15:05.428714+00:00"
-        },
-        {
           "identity": "4689:1:8",
           "at": "2026-12-12T13:15:42.369565+00:00"
         },
         {
           "identity": "4689:1:4",
           "at": "2026-12-12T13:16:03.062130+00:00"
+        },
+        {
+          "identity": "4689:1:9",
+          "at": "2026-12-12T13:16:10.153645+00:00"
         }
       ],
-      "retry_after": "2026-12-12T13:26:03.062130+00:00"
+      "retry_after": "2026-12-12T13:26:10.153645+00:00"
     }
   }
 }
