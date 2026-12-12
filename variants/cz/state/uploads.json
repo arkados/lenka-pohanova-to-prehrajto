@@ -1643749,12 +1643749,6 @@
     },
     "1800:1:5": {
       "episode_key": "ztraceni ve vesmíru:s1:e5",
-      "claim": {
-        "worker_id": "335355e44e8445d380243b49d189c08a-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T03:33:42.954125+00:00",
-        "lease_expires_at": "2026-12-12T09:33:42.954135+00:00"
-      },
       "source": {
         "source_id": "35413819",
         "source_url": "https://sdilej.cz/35413819/lost-in-space-s01e05-cz-dabing-2160p-uhd.mkv",
@@ -1643778,7 +1643772,18 @@
         },
         "display_name": "Lost in Space S01E05 Transmission 4K CZ Dabing",
         "prepared_at": "2026-12-12T03:33:50.748914+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35413819:https://sdilej.cz/35413819/lost-in-space-s01e05-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-12T03:34:02.643393+00:00",
+        "retry_after": "2026-12-12T09:34:02.643393+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T03:34:02.643465+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1643786,7 +1643791,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T03:33:56.780160+00:00",
+  "updated_at": "2026-12-12T03:34:02.643470+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1646096,19 +1646101,19 @@
     "1800": {
       "recent_failures": [
         {
-          "identity": "1800:1:2",
-          "at": "2026-12-12T03:32:55.258603+00:00"
-        },
-        {
           "identity": "1800:1:3",
           "at": "2026-12-12T03:33:18.097205+00:00"
         },
         {
           "identity": "1800:1:4",
           "at": "2026-12-12T03:33:37.107354+00:00"
+        },
+        {
+          "identity": "1800:1:5",
+          "at": "2026-12-12T03:34:02.643393+00:00"
         }
       ],
-      "retry_after": "2026-12-12T03:43:37.107354+00:00"
+      "retry_after": "2026-12-12T03:44:02.643393+00:00"
     },
     "2750": {
       "recent_failures": [
