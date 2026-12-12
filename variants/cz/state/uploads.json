@@ -1651258,12 +1651258,6 @@
     },
     "939:1:6": {
       "episode_key": "twisted metal:s1:e6",
-      "claim": {
-        "worker_id": "02a22579a3fb4c8da169bc0199841118-worker-0",
-        "run_id": "48937242880",
-        "claimed_at": "2026-12-12T06:36:08.449115+00:00",
-        "lease_expires_at": "2026-12-12T12:36:08.449122+00:00"
-      },
       "source": {
         "source_id": "32582605",
         "source_url": "https://sdilej.cz/32582605/twisted-metal-s01e06-cz-dabing-ultra-hd-2160p.mkv",
@@ -1651287,7 +1651281,18 @@
         },
         "display_name": "Twisted Metal S01E06 DRVTHRU 4K CZ Dabing",
         "prepared_at": "2026-12-12T06:36:22.567908+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32582605:https://sdilej.cz/32582605/twisted-metal-s01e06-cz-dabing-ultra-hd-2160p.mkv",
+        "at": "2026-12-12T06:36:36.680165+00:00",
+        "retry_after": "2026-12-12T12:36:36.680165+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T06:36:36.680445+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1651295,7 +1651300,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T06:36:30.263762+00:00",
+  "updated_at": "2026-12-12T06:36:36.680453+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1653657,8 +1653662,13 @@
         {
           "identity": "939:1:5",
           "at": "2026-12-12T06:35:57.545849+00:00"
+        },
+        {
+          "identity": "939:1:6",
+          "at": "2026-12-12T06:36:36.680165+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-12T06:46:36.680165+00:00"
     }
   }
 }
