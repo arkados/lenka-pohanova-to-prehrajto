@@ -1662358,12 +1662358,6 @@
     },
     "4931:1:1": {
       "episode_key": "horká hlava:s1:e1",
-      "claim": {
-        "worker_id": "7f79b86c5c3d40e79e36b5f04148652e-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:08:43.318880+00:00",
-        "lease_expires_at": "2026-12-12T19:08:43.318892+00:00"
-      },
       "source": {
         "source_id": "25808948",
         "source_url": "https://sdilej.cz/25808948/horka-hlava-s01e01-galanthus-byzantinus.mkv",
@@ -1662387,7 +1662381,17 @@
         },
         "display_name": "Sıcak Kafa S01E01 Galanthus Byzantinus 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:08:49.526880+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "25808948:https://sdilej.cz/25808948/horka-hlava-s01e01-galanthus-byzantinus.mkv",
+        "at": "2026-12-12T13:09:03.520130+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:09:03.520158+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1662395,7 +1662399,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:08:49.526897+00:00",
+  "updated_at": "2026-12-12T13:09:03.520162+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1664861,6 +1664865,14 @@
         {
           "identity": "3846:1:1",
           "at": "2026-12-12T13:08:31.869782+00:00"
+        }
+      ]
+    },
+    "4931": {
+      "recent_failures": [
+        {
+          "identity": "4931:1:1",
+          "at": "2026-12-12T13:09:03.520130+00:00"
         }
       ]
     }
