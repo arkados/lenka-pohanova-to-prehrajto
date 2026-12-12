@@ -1644960,12 +1644960,6 @@
     },
     "2750:1:6": {
       "episode_key": "milé dítě:s1:e6",
-      "claim": {
-        "worker_id": "8a46e8a7f5d44731abea76457de26f0f-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T03:57:43.869179+00:00",
-        "lease_expires_at": "2026-12-12T09:57:43.869187+00:00"
-      },
       "source": {
         "source_id": "33505318",
         "source_url": "https://sdilej.cz/33505318/mile-dite-s01e06-cz-dabing.mp4",
@@ -1644989,7 +1644983,18 @@
         },
         "display_name": "Liebes Kind S01E06 Für Lena 1080p CZ Dabing",
         "prepared_at": "2026-12-12T03:57:49.835966+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33505318:https://sdilej.cz/33505318/mile-dite-s01e06-cz-dabing.mp4",
+        "at": "2026-12-12T03:57:57.028250+00:00",
+        "retry_after": "2026-12-12T09:57:57.028250+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T03:57:57.028289+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1644997,7 +1645002,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T03:57:49.835983+00:00",
+  "updated_at": "2026-12-12T03:57:57.028294+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1647318,6 +1647323,10 @@
         {
           "identity": "2750:1:5",
           "at": "2026-12-12T03:57:33.088812+00:00"
+        },
+        {
+          "identity": "2750:1:6",
+          "at": "2026-12-12T03:57:57.028250+00:00"
         }
       ],
       "retry_after": "2026-12-12T03:53:44.100205+00:00"
