@@ -1658802,12 +1658802,6 @@
     },
     "4670:1:3": {
       "episode_key": "leanne:s1:e3",
-      "claim": {
-        "worker_id": "c1a9c4996e10438db35db0a6027e1e09-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:59:57.846276+00:00",
-        "lease_expires_at": "2026-12-12T15:59:57.846283+00:00"
-      },
       "source": {
         "source_id": "32607239",
         "source_url": "https://sdilej.cz/32607239/leanne-s01e03-jo-knoxville-2025-1080p-cz.mkv",
@@ -1658831,7 +1658825,17 @@
         },
         "display_name": "Leanne S01E03 Oh, Knoxville 1080p CZ Dabing",
         "prepared_at": "2026-12-12T10:00:18.059876+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32607239:https://sdilej.cz/32607239/leanne-s01e03-jo-knoxville-2025-1080p-cz.mkv",
+        "at": "2026-12-12T10:00:33.813608+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T10:00:33.813644+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1658839,7 +1658843,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T10:00:26.135288+00:00",
+  "updated_at": "2026-12-12T10:00:33.813650+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1661284,6 +1661288,10 @@
         {
           "identity": "4670:1:1",
           "at": "2026-12-12T10:00:10.099918+00:00"
+        },
+        {
+          "identity": "4670:1:3",
+          "at": "2026-12-12T10:00:33.813608+00:00"
         }
       ]
     }
