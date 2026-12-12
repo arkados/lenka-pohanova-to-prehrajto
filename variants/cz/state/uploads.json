@@ -1658473,12 +1658473,6 @@
     },
     "6203:1:1": {
       "episode_key": "strýček z jiného světa:s1:e1",
-      "claim": {
-        "worker_id": "dbb02b117a7f430e93d49648d891fe57-worker-0",
-        "run_id": "48957890517",
-        "claimed_at": "2026-12-12T09:56:30.136517+00:00",
-        "lease_expires_at": "2026-12-12T15:56:30.136522+00:00"
-      },
       "source": {
         "source_id": "35054946",
         "source_url": "https://sdilej.cz/35054946/uncle-from-another-world-s01e01-i-m-finally-back-from-the-fantasy-world-of-granbahamal-after-17-long-years-.mp4",
@@ -1658502,7 +1658496,17 @@
         },
         "display_name": "isekai ojisan S01E01 isekai guranbahamaru ni 1 7 nen itagayouyaku kaetsu tekita , zo SD CZ Dabing",
         "prepared_at": "2026-12-12T09:56:45.100132+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35054946:https://sdilej.cz/35054946/uncle-from-another-world-s01e01-i-m-finally-back-from-the-fantasy-world-of-granbahamal-after-17-long-years-.mp4",
+        "at": "2026-12-12T09:57:09.764205+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T09:57:09.764237+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "6203:1:2": {
       "episode_key": "strýček z jiného světa:s1:e2",
@@ -1658519,7 +1658523,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T09:56:59.776185+00:00",
+  "updated_at": "2026-12-12T09:57:09.764243+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1660929,6 +1660933,14 @@
         }
       ],
       "retry_after": "2026-12-12T10:05:48.246354+00:00"
+    },
+    "6203": {
+      "recent_failures": [
+        {
+          "identity": "6203:1:1",
+          "at": "2026-12-12T09:57:09.764205+00:00"
+        }
+      ]
     }
   }
 }
