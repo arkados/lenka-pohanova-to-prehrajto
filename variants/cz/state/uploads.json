@@ -1662284,12 +1662284,6 @@
     },
     "1614:1:1": {
       "episode_key": "kojak:s1:e1",
-      "claim": {
-        "worker_id": "af07c11c80b84b7d94fca72fd2836761-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:06:49.563336+00:00",
-        "lease_expires_at": "2026-12-12T19:06:49.563345+00:00"
-      },
       "source": {
         "source_id": "35335002",
         "source_url": "https://sdilej.cz/35335002/kojak-s01e01-v-oblezeni-strachu.mkv",
@@ -1662314,22 +1662308,29 @@
         "display_name": "Kojak S01E01 Siege of Terror 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:07:02.147045+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32019714",
-        "size_bytes": 1113524911
-      },
-      "transfer_receipt": {
-        "target_video_id": "32019714",
-        "size_bytes": 1113524911,
-        "source_bytes_read": 1113524911,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32019714",
         "source_bytes_read": 1113524911,
         "elapsed_seconds": 187.495,
         "finished_at": "2026-12-12T13:10:44.367718+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32019714",
+          "size_bytes": 1113524911,
+          "source_bytes_read": 1113524911,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "35335002",
+        "source_url": "https://sdilej.cz/35335002/kojak-s01e01-v-oblezeni-strachu.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32019714",
+        "display_name": "Kojak S01E01 Siege of Terror 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T13:10:52.745873+00:00"
       }
     },
     "3846:1:1": {
@@ -1662523,7 +1662524,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:10:44.367740+00:00",
+  "updated_at": "2026-12-12T13:10:52.745894+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
