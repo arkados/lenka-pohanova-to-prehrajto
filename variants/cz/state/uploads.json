@@ -1652202,12 +1652202,6 @@
     },
     "4214:1:4": {
       "episode_key": "trosečnice:s1:e4",
-      "claim": {
-        "worker_id": "03706c2e193d4ddf88ea212212f5136c-worker-0",
-        "run_id": "48937242880",
-        "claimed_at": "2026-12-12T07:02:55.394132+00:00",
-        "lease_expires_at": "2026-12-12T13:02:55.394138+00:00"
-      },
       "source": {
         "source_id": "30984748",
         "source_url": "https://sdilej.cz/30984748/trosecnice-2020-s01e04-cz-dab-1080p.mkv",
@@ -1652232,22 +1652226,29 @@
         "display_name": "The Wilds S01E04 Day Six 1080p CZ Dabing",
         "prepared_at": "2026-12-12T07:03:10.855881+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32011690",
-        "size_bytes": 1989297675
-      },
-      "transfer_receipt": {
-        "target_video_id": "32011690",
-        "size_bytes": 1989297675,
-        "source_bytes_read": 1989297675,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32011690",
         "source_bytes_read": 1989297675,
         "elapsed_seconds": 406.032,
         "finished_at": "2026-12-12T07:10:40.885990+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32011690",
+          "size_bytes": 1989297675,
+          "source_bytes_read": 1989297675,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30984748",
+        "source_url": "https://sdilej.cz/30984748/trosecnice-2020-s01e04-cz-dab-1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32011690",
+        "display_name": "The Wilds S01E04 Day Six 1080p CZ Dabing",
+        "uploaded_at": "2026-12-12T07:10:54.552235+00:00"
       }
     }
   },
@@ -1652256,7 +1652257,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T07:10:47.346252+00:00",
+  "updated_at": "2026-12-12T07:10:54.552250+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
