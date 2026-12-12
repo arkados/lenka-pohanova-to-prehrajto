@@ -1643622,12 +1643622,6 @@
     },
     "1800:1:2": {
       "episode_key": "ztraceni ve vesmíru:s1:e2",
-      "claim": {
-        "worker_id": "770b001a58e840f0a1c835155069d1cb-worker-0",
-        "run_id": "48916695573",
-        "claimed_at": "2026-12-12T03:32:26.139249+00:00",
-        "lease_expires_at": "2026-12-12T09:32:26.139253+00:00"
-      },
       "source": {
         "source_id": "35413279",
         "source_url": "https://sdilej.cz/35413279/lost-in-space-s01e02-cz-dabing-2160p-uhd.mkv",
@@ -1643651,7 +1643645,18 @@
         },
         "display_name": "Lost in Space S01E02 Diamonds in the Sky 4K CZ Dabing",
         "prepared_at": "2026-12-12T03:32:38.311974+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35413279:https://sdilej.cz/35413279/lost-in-space-s01e02-cz-dabing-2160p-uhd.mkv",
+        "at": "2026-12-12T03:32:55.258603+00:00",
+        "retry_after": "2026-12-12T09:32:55.258603+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T03:32:55.258643+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1643659,7 +1643664,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T03:32:44.124038+00:00",
+  "updated_at": "2026-12-12T03:32:55.258648+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1645969,8 +1645974,8 @@
     "1800": {
       "recent_failures": [
         {
-          "identity": "1800:1:1",
-          "at": "2026-12-12T00:08:05.692313+00:00"
+          "identity": "1800:1:2",
+          "at": "2026-12-12T03:32:55.258603+00:00"
         }
       ]
     },
