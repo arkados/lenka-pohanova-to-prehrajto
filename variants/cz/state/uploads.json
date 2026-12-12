@@ -1662566,12 +1662566,6 @@
     },
     "5831:1:2": {
       "episode_key": "poslední noc v tremoru:s1:e2",
-      "claim": {
-        "worker_id": "3c23aa54a2f542cf8fdd66d4c102fb60-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:12:44.735409+00:00",
-        "lease_expires_at": "2026-12-12T19:12:44.735422+00:00"
-      },
       "source": {
         "source_id": "29919617",
         "source_url": "https://sdilej.cz/29919617/posledni-noc-v-tremoru-s01e02-2024-cz-dabing.mp4",
@@ -1662595,7 +1662589,17 @@
         },
         "display_name": "La última noche en Tremor S01E02 Blanchard 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:12:51.066002+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29919617:https://sdilej.cz/29919617/posledni-noc-v-tremoru-s01e02-2024-cz-dabing.mp4",
+        "at": "2026-12-12T13:13:12.549520+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:13:12.549563+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1662603,7 +1662607,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:13:05.036105+00:00",
+  "updated_at": "2026-12-12T13:13:12.549568+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1665102,6 +1665106,10 @@
         {
           "identity": "5831:1:1",
           "at": "2026-12-12T13:12:58.716746+00:00"
+        },
+        {
+          "identity": "5831:1:2",
+          "at": "2026-12-12T13:13:12.549520+00:00"
         }
       ]
     }
