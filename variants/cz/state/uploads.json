@@ -1662395,12 +1662395,6 @@
     },
     "1040:1:1": {
       "episode_key": "námořník ve válce:s1:e1",
-      "claim": {
-        "worker_id": "16efd3879b684a7997cf14c6fa98f4a1-worker-0",
-        "run_id": "48970383404",
-        "claimed_at": "2026-12-12T13:09:15.018175+00:00",
-        "lease_expires_at": "2026-12-12T19:09:15.018188+00:00"
-      },
       "source": {
         "source_id": "25687323",
         "source_url": "https://sdilej.cz/25687323/namornik-ve-valce-war-sailor-s01e01-hd-5.1-cz-dabing.mkv",
@@ -1662424,7 +1662418,17 @@
         },
         "display_name": "Krigsseileren S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-12T13:09:21.429123+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "25687323:https://sdilej.cz/25687323/namornik-ve-valce-war-sailor-s01e01-hd-5.1-cz-dabing.mkv",
+        "at": "2026-12-12T13:09:34.594326+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-12T13:09:34.594354+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1662432,7 +1662436,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-12T13:09:21.429140+00:00",
+  "updated_at": "2026-12-12T13:09:34.594359+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1664906,6 +1664910,14 @@
         {
           "identity": "4931:1:1",
           "at": "2026-12-12T13:09:03.520130+00:00"
+        }
+      ]
+    },
+    "1040": {
+      "recent_failures": [
+        {
+          "identity": "1040:1:1",
+          "at": "2026-12-12T13:09:34.594326+00:00"
         }
       ]
     }
