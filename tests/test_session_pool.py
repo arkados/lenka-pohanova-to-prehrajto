@@ -108,3 +108,21 @@ def test_bootstrap_logs_each_account_in_once(tmp_path, monkeypatch):
     assert session_pool.bootstrap(pool_for(tmp_path, calls)) == 0
     assert session_pool.bootstrap(pool_for(tmp_path, calls)) == 0
     assert len(calls) == 3
+
+
+def test_every_sdilej_workflow_restores_logs_in_once_and_saves_the_sessions():
+    from pathlib import Path
+
+    import yaml
+
+    directory = Path(__file__).parents[1] / ".github/workflows"
+    for name in ("upload", "prepare", "repair", "diagnose"):
+        steps = yaml.safe_load((directory / f"{name}.yml").read_text())["jobs"]
+        steps = next(iter(steps.values()))["steps"]
+        uses = [step.get("uses", "") for step in steps]
+        assert any(item.startswith("actions/cache/restore") for item in uses), name
+        assert any(item.startswith("actions/cache/save") for item in uses), name
+        assert any(step.get("run") == "python -m lenka_sync.session_pool" for step in steps), name
+        for step in steps:
+            if "uses" in step:
+                assert "secrets." not in str(step.get("env", {})), name

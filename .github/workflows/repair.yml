@@ -47,10 +47,14 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-      - name: Saved logins of the Sdilej accounts
-        uses: ./.github/actions/source-session
+      - name: Restore encrypted Sdilej sessions
+        id: sdilej-sessions
+        uses: actions/cache/restore@v4
         with:
-          cache-key: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          path: ${{ runner.temp }}/sdilej-sessions
+          key: lenka-sdilej-sessions-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lenka-sdilej-sessions-v1-
+      - name: Log in only the Sdilej accounts without a saved session
         env:
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
@@ -66,6 +70,15 @@ jobs:
           SDILEJ_6_PASSWORD: ${{ secrets.SDILEJ_6_PASSWORD }}
           SDILEJ_7_EMAIL: ${{ secrets.SDILEJ_7_EMAIL }}
           SDILEJ_7_PASSWORD: ${{ secrets.SDILEJ_7_PASSWORD }}
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_DIR: ${{ runner.temp }}/sdilej-sessions
+        run: python -m lenka_sync.session_pool
+      - name: Save the encrypted Sdilej sessions immediately
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/sdilej-sessions
+          key: ${{ steps.sdilej-sessions.outputs.cache-primary-key }}
       - name: Find replacements without blocking uploads
         env:
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
