@@ -1663616,12 +1663616,6 @@
     },
     "3232:1:3": {
       "episode_key": "na vlámských polích:s1:e3",
-      "claim": {
-        "worker_id": "eda542f62760408e8eaacdb8b0a64ad6-worker-0",
-        "run_id": "49673668014",
-        "claimed_at": "2026-12-15T23:49:16.997338+00:00",
-        "lease_expires_at": "2026-12-16T05:49:16.997345+00:00"
-      },
       "source": {
         "source_id": "9844509",
         "source_url": "https://sdilej.cz/9844509/na.vlamskych.polich.01x03.dvb-c.cz.avi",
@@ -1663646,22 +1663640,29 @@
         "display_name": "In Vlaamse velden S01E03 Oktober - december 1914 SD CZ Dabing",
         "prepared_at": "2026-12-15T23:49:32.676806+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32133831",
-        "size_bytes": 763018498
-      },
-      "transfer_receipt": {
-        "target_video_id": "32133831",
-        "size_bytes": 763018498,
-        "source_bytes_read": 763018498,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32133831",
         "source_bytes_read": 763018498,
         "elapsed_seconds": 55.606,
         "finished_at": "2026-12-15T23:51:04.051418+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32133831",
+          "size_bytes": 763018498,
+          "source_bytes_read": 763018498,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "9844509",
+        "source_url": "https://sdilej.cz/9844509/na.vlamskych.polich.01x03.dvb-c.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32133831",
+        "display_name": "In Vlaamse velden S01E03 Oktober - december 1914 SD CZ Dabing",
+        "uploaded_at": "2026-12-15T23:51:11.551299+00:00"
       }
     }
   },
@@ -1663670,7 +1663671,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-15T23:51:04.051436+00:00",
+  "updated_at": "2026-12-15T23:51:11.551314+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
