@@ -17,7 +17,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: lenka-source-preparation
+  group: lenka-sdilej-source
   cancel-in-progress: false
 jobs:
   prepare:
@@ -64,8 +64,54 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: lenka-sync titles --limit 200 --runtime-minutes 20 --persist-git-state
+      - name: Restore encrypted Sdilej sessions
+        id: sdilej-sessions
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/sdilej-sessions
+          key: lenka-sdilej-sessions-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lenka-sdilej-sessions-v1-
+      - name: Log in only the Sdilej accounts without a saved session
+        env:
+          SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
+          SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          SDILEJ_2_EMAIL: ${{ secrets.SDILEJ_2_EMAIL }}
+          SDILEJ_2_PASSWORD: ${{ secrets.SDILEJ_2_PASSWORD }}
+          SDILEJ_3_EMAIL: ${{ secrets.SDILEJ_3_EMAIL }}
+          SDILEJ_3_PASSWORD: ${{ secrets.SDILEJ_3_PASSWORD }}
+          SDILEJ_4_EMAIL: ${{ secrets.SDILEJ_4_EMAIL }}
+          SDILEJ_4_PASSWORD: ${{ secrets.SDILEJ_4_PASSWORD }}
+          SDILEJ_5_EMAIL: ${{ secrets.SDILEJ_5_EMAIL }}
+          SDILEJ_5_PASSWORD: ${{ secrets.SDILEJ_5_PASSWORD }}
+          SDILEJ_6_EMAIL: ${{ secrets.SDILEJ_6_EMAIL }}
+          SDILEJ_6_PASSWORD: ${{ secrets.SDILEJ_6_PASSWORD }}
+          SDILEJ_7_EMAIL: ${{ secrets.SDILEJ_7_EMAIL }}
+          SDILEJ_7_PASSWORD: ${{ secrets.SDILEJ_7_PASSWORD }}
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_DIR: ${{ runner.temp }}/sdilej-sessions
+        run: python -m lenka_sync.session_pool
+      - name: Save the encrypted Sdilej sessions immediately
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/sdilej-sessions
+          key: ${{ steps.sdilej-sessions.outputs.cache-primary-key }}
       - name: Discover English versions of imported episodes
         env:
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          SDILEJ_2_EMAIL: ${{ secrets.SDILEJ_2_EMAIL }}
+          SDILEJ_2_PASSWORD: ${{ secrets.SDILEJ_2_PASSWORD }}
+          SDILEJ_3_EMAIL: ${{ secrets.SDILEJ_3_EMAIL }}
+          SDILEJ_3_PASSWORD: ${{ secrets.SDILEJ_3_PASSWORD }}
+          SDILEJ_4_EMAIL: ${{ secrets.SDILEJ_4_EMAIL }}
+          SDILEJ_4_PASSWORD: ${{ secrets.SDILEJ_4_PASSWORD }}
+          SDILEJ_5_EMAIL: ${{ secrets.SDILEJ_5_EMAIL }}
+          SDILEJ_5_PASSWORD: ${{ secrets.SDILEJ_5_PASSWORD }}
+          SDILEJ_6_EMAIL: ${{ secrets.SDILEJ_6_EMAIL }}
+          SDILEJ_6_PASSWORD: ${{ secrets.SDILEJ_6_PASSWORD }}
+          SDILEJ_7_EMAIL: ${{ secrets.SDILEJ_7_EMAIL }}
+          SDILEJ_7_PASSWORD: ${{ secrets.SDILEJ_7_PASSWORD }}
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_DIR: ${{ runner.temp }}/sdilej-sessions
         run: lenka-sync prepare --limit "$LIMIT" --runtime-minutes "$RUNTIME_MINUTES" --persist-git-state
