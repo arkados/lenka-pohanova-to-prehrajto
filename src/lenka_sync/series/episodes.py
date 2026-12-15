@@ -23,7 +23,6 @@ from lenka_sync.media.ranking import language_tier
 from lenka_sync.media.sdilej import (
     BASE_URL,
     SdilejError,
-    login,
     parse_search_html,
     probe_media,
     slugify,
