@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import re
 import json
 import hashlib
@@ -33,7 +34,7 @@ from .language_hints import audio_language_hint
 from .source_detail import parse_detail_html, resolve_original, sampled_content_fingerprint
 from .quality import quality_acceptable, rank_candidates, resolution_label, resolution_rank, SLOVAK_POLICY
 from .numbering import mapped_episode_title
-from .auth import login_with_retry
+from lenka_sync.session_pool import SessionPool, accounts_from_env, default_directory
 from .source_cache import media_key, stable_url, search_url
 from .audio_pipeline import PipelinedLanguageDetector
 from .search_health import SearchHealth, SearchUnavailable, request_limit_notice
@@ -205,9 +206,12 @@ class EpisodeSourceProvider:
 
     def fork_worker(self):
         """Independent cookies/connections, shared evidence and bounded audio CPU."""
-        session = requests.Session()
-        session.headers.update(self.session.headers)
-        session.cookies.update(self.session.cookies)
+        if hasattr(self.session, "fork"):
+            session = self.session.fork()
+        else:
+            session = requests.Session()
+            session.headers.update(self.session.headers)
+            session.cookies.update(self.session.cookies)
         return type(self)(session, detector=self.detector, cache=self.cache,
                           request_gate=self.request_gate, audio_lock=self.audio_lock,
                           request_gap_seconds=self.request_gap_seconds,
@@ -219,8 +223,12 @@ class EpisodeSourceProvider:
     def authenticated(cls, email: str, password: str, **kwargs) -> "EpisodeSourceProvider":
         if kwargs.get('search_circuit') is not None:
             kwargs['search_circuit'].wait()
+        # Every request of the provider goes out under the next saved Sdilej login.
+        pool = SessionPool(default_directory(), accounts_from_env() or [(email, password)],
+                           key=os.environ.get("SDILEJ_SESSION_CACHE_KEY"))
+
         def factory():
-            return login_with_retry(login, email, password)
+            return pool.session()
 
         return cls(factory(), session_factory=factory, **kwargs)
 

@@ -16,10 +16,43 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install .
+      - name: Saved logins of the Sdilej accounts
+        uses: ./.github/actions/source-session
+        with:
+          cache-key: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+        env:
+          SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
+          SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          SDILEJ_2_EMAIL: ${{ secrets.SDILEJ_2_EMAIL }}
+          SDILEJ_2_PASSWORD: ${{ secrets.SDILEJ_2_PASSWORD }}
+          SDILEJ_3_EMAIL: ${{ secrets.SDILEJ_3_EMAIL }}
+          SDILEJ_3_PASSWORD: ${{ secrets.SDILEJ_3_PASSWORD }}
+          SDILEJ_4_EMAIL: ${{ secrets.SDILEJ_4_EMAIL }}
+          SDILEJ_4_PASSWORD: ${{ secrets.SDILEJ_4_PASSWORD }}
+          SDILEJ_5_EMAIL: ${{ secrets.SDILEJ_5_EMAIL }}
+          SDILEJ_5_PASSWORD: ${{ secrets.SDILEJ_5_PASSWORD }}
+          SDILEJ_6_EMAIL: ${{ secrets.SDILEJ_6_EMAIL }}
+          SDILEJ_6_PASSWORD: ${{ secrets.SDILEJ_6_PASSWORD }}
+          SDILEJ_7_EMAIL: ${{ secrets.SDILEJ_7_EMAIL }}
+          SDILEJ_7_PASSWORD: ${{ secrets.SDILEJ_7_PASSWORD }}
       - name: Measure the original source without allocating a target video
         env:
           SDILEJ_EMAIL: ${{ secrets.SDILEJ_EMAIL }}
           SDILEJ_PASSWORD: ${{ secrets.SDILEJ_PASSWORD }}
+          SDILEJ_2_EMAIL: ${{ secrets.SDILEJ_2_EMAIL }}
+          SDILEJ_2_PASSWORD: ${{ secrets.SDILEJ_2_PASSWORD }}
+          SDILEJ_3_EMAIL: ${{ secrets.SDILEJ_3_EMAIL }}
+          SDILEJ_3_PASSWORD: ${{ secrets.SDILEJ_3_PASSWORD }}
+          SDILEJ_4_EMAIL: ${{ secrets.SDILEJ_4_EMAIL }}
+          SDILEJ_4_PASSWORD: ${{ secrets.SDILEJ_4_PASSWORD }}
+          SDILEJ_5_EMAIL: ${{ secrets.SDILEJ_5_EMAIL }}
+          SDILEJ_5_PASSWORD: ${{ secrets.SDILEJ_5_PASSWORD }}
+          SDILEJ_6_EMAIL: ${{ secrets.SDILEJ_6_EMAIL }}
+          SDILEJ_6_PASSWORD: ${{ secrets.SDILEJ_6_PASSWORD }}
+          SDILEJ_7_EMAIL: ${{ secrets.SDILEJ_7_EMAIL }}
+          SDILEJ_7_PASSWORD: ${{ secrets.SDILEJ_7_PASSWORD }}
+          SDILEJ_SESSION_CACHE_KEY: ${{ secrets.SDILEJ_SESSION_CACHE_KEY }}
+          SDILEJ_SESSION_DIR: ${{ runner.temp }}/sdilej-sessions
         run: |
           python - <<'PY'
           import json
