@@ -1670154,12 +1670154,6 @@
     },
     "1007:1:1": {
       "episode_key": "mír v marseille:s1:e1",
-      "claim": {
-        "worker_id": "2e6e727f31034e318fb9ed7e7c2dd32e-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:03:10.775117+00:00",
-        "lease_expires_at": "2026-12-16T09:03:10.775125+00:00"
-      },
       "source": {
         "source_id": "32588655",
         "source_url": "https://sdilej.cz/32588655/mir-v-marseille-s01e01-2023-1080p-cz-dab.mkv",
@@ -1670184,22 +1670178,29 @@
         "display_name": "Pax Massilia S01E01 Les Cramés 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:03:29.814135+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32137813",
-        "size_bytes": 954760670
-      },
-      "transfer_receipt": {
-        "target_video_id": "32137813",
-        "size_bytes": 954760670,
-        "source_bytes_read": 954760670,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32137813",
         "source_bytes_read": 954760670,
         "elapsed_seconds": 52.241,
         "finished_at": "2026-12-16T03:05:03.447255+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32137813",
+          "size_bytes": 954760670,
+          "source_bytes_read": 954760670,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32588655",
+        "source_url": "https://sdilej.cz/32588655/mir-v-marseille-s01e01-2023-1080p-cz-dab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32137813",
+        "display_name": "Pax Massilia S01E01 Les Cramés 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T03:05:12.544762+00:00"
       }
     },
     "4100:1:1": {
@@ -1670245,7 +1670246,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:05:03.447277+00:00",
+  "updated_at": "2026-12-16T03:05:12.544783+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
