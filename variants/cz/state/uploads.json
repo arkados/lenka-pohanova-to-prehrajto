@@ -1676218,12 +1676218,6 @@
     },
     "3855:1:8": {
       "episode_key": "nesmrtelný:s1:e8",
-      "claim": {
-        "worker_id": "1ecbf7c22b5d4f1b8aa1116ff0b62a68-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T04:58:23.049097+00:00",
-        "lease_expires_at": "2026-12-16T10:58:23.049106+00:00"
-      },
       "source": {
         "source_id": "33975106",
         "source_url": "https://sdilej.cz/33975106/nesmrtelny-s01e08-zamceny-2022-krimi-thriller-czdab.mkv",
@@ -1676248,22 +1676242,29 @@
         "display_name": "El inmortal S01E08 Encerrados 1080p CZ Dabing",
         "prepared_at": "2026-12-16T04:58:38.518524+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139430",
-        "size_bytes": 2110587445
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139430",
-        "size_bytes": 2110587445,
-        "source_bytes_read": 2110587445,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139430",
         "source_bytes_read": 2110587445,
         "elapsed_seconds": 215.691,
         "finished_at": "2026-12-16T05:02:46.664010+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139430",
+          "size_bytes": 2110587445,
+          "source_bytes_read": 2110587445,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33975106",
+        "source_url": "https://sdilej.cz/33975106/nesmrtelny-s01e08-zamceny-2022-krimi-thriller-czdab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139430",
+        "display_name": "El inmortal S01E08 Encerrados 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T05:02:55.608014+00:00"
       }
     }
   },
@@ -1676272,7 +1676273,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T05:02:46.664032+00:00",
+  "updated_at": "2026-12-16T05:02:55.608028+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
