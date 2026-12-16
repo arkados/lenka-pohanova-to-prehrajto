@@ -1679035,12 +1679035,6 @@
     },
     "5400:1:5": {
       "episode_key": "tbh:s1:e5",
-      "claim": {
-        "worker_id": "da29b59bf64242d4b41d037097e13d46-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T06:55:44.545536+00:00",
-        "lease_expires_at": "2026-12-16T12:55:44.545547+00:00"
-      },
       "source": {
         "source_id": "20330085",
         "source_url": "https://sdilej.cz/20330085/tbh-s01e5-hd-cz-dabing-.mkv",
@@ -1679065,22 +1679059,29 @@
         "display_name": "TBH S01E05 TBH jsme v tom spolu 1080p CZ Dabing",
         "prepared_at": "2026-12-16T06:56:07.407162+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32140916",
-        "size_bytes": 543882745
-      },
-      "transfer_receipt": {
-        "target_video_id": "32140916",
-        "size_bytes": 543882745,
-        "source_bytes_read": 543882745,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32140916",
         "source_bytes_read": 543882745,
         "elapsed_seconds": 33.04,
         "finished_at": "2026-12-16T06:57:19.229393+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32140916",
+          "size_bytes": 543882745,
+          "source_bytes_read": 543882745,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "20330085",
+        "source_url": "https://sdilej.cz/20330085/tbh-s01e5-hd-cz-dabing-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32140916",
+        "display_name": "TBH S01E05 TBH jsme v tom spolu 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T06:57:27.293055+00:00"
       }
     }
   },
@@ -1679089,7 +1679090,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T06:57:19.229411+00:00",
+  "updated_at": "2026-12-16T06:57:27.293071+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
