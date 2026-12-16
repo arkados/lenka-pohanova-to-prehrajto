@@ -1697415,12 +1697415,6 @@
     },
     "1900:1:3": {
       "episode_key": "před vraždou:s1:e3",
-      "claim": {
-        "worker_id": "4df5e53e0ea64188955a22be6cd8dd74-worker-0",
-        "run_id": "49857477584",
-        "claimed_at": "2026-12-16T17:29:20.739659+00:00",
-        "lease_expires_at": "2026-12-16T23:29:20.739665+00:00"
-      },
       "source": {
         "source_id": "23599099",
         "source_url": "https://sdilej.cz/23599099/pred-vrazdou-s01e03-3.-dil.mkv",
@@ -1697445,22 +1697439,29 @@
         "display_name": "Inside Man S01E03 1080p CZ Dabing",
         "prepared_at": "2026-12-16T17:29:35.489198+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32160006",
-        "size_bytes": 937879136
-      },
-      "transfer_receipt": {
-        "target_video_id": "32160006",
-        "size_bytes": 937879136,
-        "source_bytes_read": 937879136,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32160006",
         "source_bytes_read": 937879136,
         "elapsed_seconds": 171.474,
         "finished_at": "2026-12-16T17:33:05.095350+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32160006",
+          "size_bytes": 937879136,
+          "source_bytes_read": 937879136,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "23599099",
+        "source_url": "https://sdilej.cz/23599099/pred-vrazdou-s01e03-3.-dil.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32160006",
+        "display_name": "Inside Man S01E03 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T17:33:20.188841+00:00"
       }
     }
   },
@@ -1697469,7 +1697470,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T17:33:13.209392+00:00",
+  "updated_at": "2026-12-16T17:33:20.188857+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
