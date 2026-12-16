@@ -1676896,12 +1676896,6 @@
     },
     "3616:1:1": {
       "episode_key": "premiér:s1:e1",
-      "claim": {
-        "worker_id": "ea1b783192c24d99aa141fb81c347b43-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T05:18:03.591344+00:00",
-        "lease_expires_at": "2026-12-16T11:18:03.591350+00:00"
-      },
       "source": {
         "source_id": "26686495",
         "source_url": "https://sdilej.cz/26686495/premier-the-minister-s01e01-hd-cz-dabing.mkv",
@@ -1676926,22 +1676920,29 @@
         "display_name": "Ráðherrann S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T05:18:19.091585+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139672",
-        "size_bytes": 2274994905
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139672",
-        "size_bytes": 2274994905,
-        "source_bytes_read": 2274994905,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139672",
         "source_bytes_read": 2274994905,
         "elapsed_seconds": 239.149,
         "finished_at": "2026-12-16T05:23:01.815981+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139672",
+          "size_bytes": 2274994905,
+          "source_bytes_read": 2274994905,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26686495",
+        "source_url": "https://sdilej.cz/26686495/premier-the-minister-s01e01-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139672",
+        "display_name": "Ráðherrann S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T05:23:16.654578+00:00"
       }
     },
     "3804:1:1": {
@@ -1677052,7 +1677053,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T05:23:09.182699+00:00",
+  "updated_at": "2026-12-16T05:23:16.654594+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
