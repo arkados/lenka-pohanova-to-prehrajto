@@ -1676437,12 +1676437,6 @@
     },
     "3822:1:2": {
       "episode_key": "případ prostý:s1:e2",
-      "claim": {
-        "worker_id": "6fb097a42f4148fd94b18d334b9acfce-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T05:05:08.373909+00:00",
-        "lease_expires_at": "2026-12-16T11:05:08.373915+00:00"
-      },
       "source": {
         "source_id": "32044484",
         "source_url": "https://sdilej.cz/32044484/pripad-prosty-s01e02-2024-.mkv",
@@ -1676467,22 +1676461,29 @@
         "display_name": "Prosta sprawa S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-16T05:05:23.977695+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139514",
-        "size_bytes": 849458730
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139514",
-        "size_bytes": 849458730,
-        "source_bytes_read": 849458730,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139514",
         "source_bytes_read": 849458730,
         "elapsed_seconds": 152.96,
         "finished_at": "2026-12-16T05:08:26.442480+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139514",
+          "size_bytes": 849458730,
+          "source_bytes_read": 849458730,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32044484",
+        "source_url": "https://sdilej.cz/32044484/pripad-prosty-s01e02-2024-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139514",
+        "display_name": "Prosta sprawa S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T05:08:34.059904+00:00"
       }
     },
     "3822:1:3": {
@@ -1676565,7 +1676566,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T05:08:26.442499+00:00",
+  "updated_at": "2026-12-16T05:08:34.059921+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
