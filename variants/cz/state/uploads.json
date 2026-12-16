@@ -1687780,12 +1687780,6 @@
     },
     "2719:1:2": {
       "episode_key": "mary & george:s1:e2",
-      "claim": {
-        "worker_id": "a9098d3167ee4063b7dbaa1f38f348ec-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T12:36:04.673136+00:00",
-        "lease_expires_at": "2026-12-16T18:36:04.673142+00:00"
-      },
       "source": {
         "source_id": "33182031",
         "source_url": "https://sdilej.cz/33182031/mary-george-s01e02-cz-dabing-1080p.mkv",
@@ -1687809,7 +1687803,18 @@
         },
         "display_name": "Mary & George S01E02 The Hunt 1080p CZ Dabing",
         "prepared_at": "2026-12-16T12:36:19.854706+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33182031:https://sdilej.cz/33182031/mary-george-s01e02-cz-dabing-1080p.mkv",
+        "at": "2026-12-16T12:36:29.386786+00:00",
+        "retry_after": "2026-12-16T18:36:29.386786+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T12:36:29.386824+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1687817,7 +1687822,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T12:36:19.854725+00:00",
+  "updated_at": "2026-12-16T12:36:29.386829+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1690496,6 +1690501,10 @@
         {
           "identity": "2719:1:1",
           "at": "2026-12-16T12:35:45.310493+00:00"
+        },
+        {
+          "identity": "2719:1:2",
+          "at": "2026-12-16T12:36:29.386786+00:00"
         }
       ]
     }
