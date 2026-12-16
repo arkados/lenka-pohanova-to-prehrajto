@@ -1704617,12 +1704617,6 @@
     },
     "452:6:3": {
       "episode_key": "můj přítel monk:s6:e3",
-      "claim": {
-        "worker_id": "df6cbb11de564b9585004cd556e94d72-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-16T22:55:28.681025+00:00",
-        "lease_expires_at": "2026-12-17T04:55:28.681033+00:00"
-      },
       "source": {
         "source_id": "33673100",
         "source_url": "https://sdilej.cz/33673100/monk-s06e03-czdab.mp4",
@@ -1704646,7 +1704640,18 @@
         },
         "display_name": "Monk S06E03 Mr. Monk and the Naked Man SD CZ Dabing",
         "prepared_at": "2026-12-16T22:55:44.025175+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33673100:https://sdilej.cz/33673100/monk-s06e03-czdab.mp4",
+        "at": "2026-12-16T22:55:58.197636+00:00",
+        "retry_after": "2026-12-17T04:55:58.197636+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T22:55:58.197678+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "452:6:4": {
       "episode_key": "můj přítel monk:s6:e4",
@@ -1704687,7 +1704692,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T22:55:51.234564+00:00",
+  "updated_at": "2026-12-16T22:55:58.197701+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1707388,6 +1707393,10 @@
         {
           "identity": "452:6:2",
           "at": "2026-12-16T22:54:45.232481+00:00"
+        },
+        {
+          "identity": "452:6:3",
+          "at": "2026-12-16T22:55:58.197636+00:00"
         }
       ],
       "retry_after": "2026-12-16T20:37:09.627039+00:00"
