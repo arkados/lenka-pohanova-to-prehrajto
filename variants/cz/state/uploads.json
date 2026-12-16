@@ -1669288,12 +1669288,6 @@
     },
     "599:1:7": {
       "episode_key": "obžalovaní:s1:e7",
-      "claim": {
-        "worker_id": "82e1875ae0514d488820b2b554e1fbe4-worker-0",
-        "run_id": "49673668014",
-        "claimed_at": "2026-12-16T02:46:32.728610+00:00",
-        "lease_expires_at": "2026-12-16T08:46:32.728616+00:00"
-      },
       "source": {
         "source_id": "35391309",
         "source_url": "https://sdilej.cz/35391309/obzalovani-s01e07-cz-dabing.mkv",
@@ -1669317,7 +1669311,18 @@
         },
         "display_name": "Accused S01E07 Brenda's Story 1080p CZ Dabing",
         "prepared_at": "2026-12-16T02:46:40.673990+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35391309:https://sdilej.cz/35391309/obzalovani-s01e07-cz-dabing.mkv",
+        "at": "2026-12-16T02:46:54.769455+00:00",
+        "retry_after": "2026-12-16T08:46:54.769455+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T02:46:54.769498+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1669325,7 +1669330,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T02:46:40.674011+00:00",
+  "updated_at": "2026-12-16T02:46:54.769503+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1671902,16 +1671907,8 @@
     "599": {
       "recent_failures": [
         {
-          "identity": "599:1:4",
-          "at": "2026-12-16T02:33:19.456069+00:00"
-        },
-        {
-          "identity": "599:1:5",
-          "at": "2026-12-16T02:33:49.419159+00:00"
-        },
-        {
-          "identity": "599:1:6",
-          "at": "2026-12-16T02:34:29.450231+00:00"
+          "identity": "599:1:7",
+          "at": "2026-12-16T02:46:54.769455+00:00"
         }
       ],
       "retry_after": "2026-12-16T02:44:29.450231+00:00"
