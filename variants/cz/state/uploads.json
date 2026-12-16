@@ -1701556,12 +1701556,6 @@
     },
     "299:1:4": {
       "episode_key": "manhunt:s1:e4",
-      "claim": {
-        "worker_id": "009c336765564b4c9bdd9e5166245245-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T20:25:01.816687+00:00",
-        "lease_expires_at": "2026-12-17T02:25:01.816695+00:00"
-      },
       "source": {
         "source_id": "30261598",
         "source_url": "https://sdilej.cz/30261598/manhunt.s01e04.cz.tvrip.avi",
@@ -1701585,7 +1701579,17 @@
         },
         "display_name": "Manhunt S01E04 Publish or Perish SD CZ Dabing",
         "prepared_at": "2026-12-16T20:25:16.823936+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30261598:https://sdilej.cz/30261598/manhunt.s01e04.cz.tvrip.avi",
+        "at": "2026-12-16T20:25:48.630211+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T20:25:48.630242+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1701593,7 +1701597,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T20:25:41.075736+00:00",
+  "updated_at": "2026-12-16T20:25:48.630247+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1704413,6 +1704417,14 @@
         {
           "identity": "1977:1:1",
           "at": "2026-12-16T20:18:38.125389+00:00"
+        }
+      ]
+    },
+    "299": {
+      "recent_failures": [
+        {
+          "identity": "299:1:4",
+          "at": "2026-12-16T20:25:48.630211+00:00"
         }
       ]
     }
