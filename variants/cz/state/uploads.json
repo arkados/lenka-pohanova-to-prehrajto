@@ -1696815,12 +1696815,6 @@
     },
     "1176:1:6": {
       "episode_key": "helix:s1:e6",
-      "claim": {
-        "worker_id": "44dd68df58954a1383fb8099c6f8f6df-worker-0",
-        "run_id": "49772468389",
-        "claimed_at": "2026-12-16T17:07:47.219607+00:00",
-        "lease_expires_at": "2026-12-16T23:07:47.219613+00:00"
-      },
       "source": {
         "source_id": "6080185",
         "source_url": "https://sdilej.cz/6080185/helix.s01e06.1080p-cz-dabing.mkv",
@@ -1696845,22 +1696839,29 @@
         "display_name": "Helix S01E06 Aniqatiga 1080p CZ Dabing",
         "prepared_at": "2026-12-16T17:08:00.028987+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32159240",
-        "size_bytes": 1699460091
-      },
-      "transfer_receipt": {
-        "target_video_id": "32159240",
-        "size_bytes": 1699460091,
-        "source_bytes_read": 1699460091,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32159240",
         "source_bytes_read": 1699460091,
         "elapsed_seconds": 128.126,
         "finished_at": "2026-12-16T17:10:56.099866+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32159240",
+          "size_bytes": 1699460091,
+          "source_bytes_read": 1699460091,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "6080185",
+        "source_url": "https://sdilej.cz/6080185/helix.s01e06.1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32159240",
+        "display_name": "Helix S01E06 Aniqatiga 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T17:11:16.951101+00:00"
       }
     },
     "1176:1:7": {
@@ -1696902,7 +1696903,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T17:11:10.157463+00:00",
+  "updated_at": "2026-12-16T17:11:16.951111+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
