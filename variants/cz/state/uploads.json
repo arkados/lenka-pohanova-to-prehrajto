@@ -1700596,28 +1700596,29 @@
           "error": "SourceUnavailable"
         }
       ],
-      "claim": {
-        "worker_id": "bfba7ceae8544d4aa8ad69af8eb3341e-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T20:56:16.073672+00:00",
-        "lease_expires_at": "2026-12-17T02:56:16.073676+00:00"
-      },
-      "prepared_target": {
-        "target_video_id": "32167091",
-        "size_bytes": 1241279638
-      },
-      "transfer_receipt": {
-        "target_video_id": "32167091",
-        "size_bytes": 1241279638,
-        "source_bytes_read": 1241279638,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32167091",
         "source_bytes_read": 1241279638,
         "elapsed_seconds": 123.817,
         "finished_at": "2026-12-16T20:59:09.548173+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32167091",
+          "size_bytes": 1241279638,
+          "source_bytes_read": 1241279638,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29436254",
+        "source_url": "https://sdilej.cz/29436254/muj-pritel-monk-s02e01.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32167091",
+        "display_name": "Monk S02E01 Mr. Monk Goes Back to School 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T20:59:19.790548+00:00"
       }
     },
     "452:2:3": {
@@ -1702169,7 +1702170,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T20:59:09.548195+00:00",
+  "updated_at": "2026-12-16T20:59:19.790565+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
