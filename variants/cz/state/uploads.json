@@ -1701385,12 +1701385,6 @@
     },
     "1977:1:1": {
       "episode_key": "džine, něco si přej:s1:e1",
-      "claim": {
-        "worker_id": "b9895e1cb9fe4c969da5e55dc4e25b28-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T20:18:06.517124+00:00",
-        "lease_expires_at": "2026-12-17T02:18:06.517130+00:00"
-      },
       "source": {
         "source_id": "32008729",
         "source_url": "https://sdilej.cz/32008729/dzine-neco-si-prej-s01e01-2025-1080p-cz-dabing.mp4",
@@ -1701414,7 +1701408,17 @@
         },
         "display_name": "Da ILuEoJilJiNi S01E01 1Hwa 1080p CZ Dabing",
         "prepared_at": "2026-12-16T20:18:15.249252+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32008729:https://sdilej.cz/32008729/dzine-neco-si-prej-s01e01-2025-1080p-cz-dabing.mp4",
+        "at": "2026-12-16T20:18:38.125389+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T20:18:38.125415+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1701422,7 +1701426,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T20:18:29.725142+00:00",
+  "updated_at": "2026-12-16T20:18:38.125419+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1704242,6 +1704246,14 @@
         {
           "identity": "973:1:7",
           "at": "2026-12-16T20:12:14.339284+00:00"
+        }
+      ]
+    },
+    "1977": {
+      "recent_failures": [
+        {
+          "identity": "1977:1:1",
+          "at": "2026-12-16T20:18:38.125389+00:00"
         }
       ]
     }
