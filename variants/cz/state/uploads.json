@@ -1678611,12 +1678611,6 @@
     },
     "2244:1:2": {
       "episode_key": "božena:s1:e2",
-      "claim": {
-        "worker_id": "cd30731f72f144c2a83c3295eec032ee-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T06:33:20.239947+00:00",
-        "lease_expires_at": "2026-12-16T12:33:20.239958+00:00"
-      },
       "source": {
         "source_id": "16339088",
         "source_url": "https://sdilej.cz/16339088/bozena.s01e02.2021.1080i.hdtv.h264.dd5.1.cz.mkv",
@@ -1678641,22 +1678635,29 @@
         "display_name": "Božena S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-16T06:33:28.450800+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32140611",
-        "size_bytes": 1920687775
-      },
-      "transfer_receipt": {
-        "target_video_id": "32140611",
-        "size_bytes": 1920687775,
-        "source_bytes_read": 1920687775,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32140611",
         "source_bytes_read": 1920687775,
         "elapsed_seconds": 471.418,
         "finished_at": "2026-12-16T06:42:52.082492+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32140611",
+          "size_bytes": 1920687775,
+          "source_bytes_read": 1920687775,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "16339088",
+        "source_url": "https://sdilej.cz/16339088/bozena.s01e02.2021.1080i.hdtv.h264.dd5.1.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32140611",
+        "display_name": "Božena S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T06:43:06.966341+00:00"
       }
     }
   },
@@ -1678665,7 +1678666,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T06:42:59.180263+00:00",
+  "updated_at": "2026-12-16T06:43:06.966366+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
