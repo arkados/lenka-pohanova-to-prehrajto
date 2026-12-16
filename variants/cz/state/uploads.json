@@ -1683108,12 +1683108,6 @@
     },
     "1565:1:1": {
       "episode_key": "emily in paris:s1:e1",
-      "claim": {
-        "worker_id": "70e4f8114b634958a51000b7fb0d2f18-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T09:49:14.514285+00:00",
-        "lease_expires_at": "2026-12-16T15:49:14.514299+00:00"
-      },
       "source": {
         "source_id": "29575299",
         "source_url": "https://sdilej.cz/29575299/emily-in-paris-s01e01-1080p-cz-dabing.mkv",
@@ -1683138,22 +1683132,29 @@
         "display_name": "Emily in Paris S01E01 Emily in Paris 1080p CZ Dabing",
         "prepared_at": "2026-12-16T09:49:22.408128+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32145863",
-        "size_bytes": 591239547
-      },
-      "transfer_receipt": {
-        "target_video_id": "32145863",
-        "size_bytes": 591239547,
-        "source_bytes_read": 591239547,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32145863",
         "source_bytes_read": 591239547,
         "elapsed_seconds": 140.475,
         "finished_at": "2026-12-16T09:52:14.113883+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32145863",
+          "size_bytes": 591239547,
+          "source_bytes_read": 591239547,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29575299",
+        "source_url": "https://sdilej.cz/29575299/emily-in-paris-s01e01-1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32145863",
+        "display_name": "Emily in Paris S01E01 Emily in Paris 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T09:52:22.357281+00:00"
       }
     },
     "1565:1:2": {
@@ -1683199,7 +1683200,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T09:52:14.113901+00:00",
+  "updated_at": "2026-12-16T09:52:22.357298+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
