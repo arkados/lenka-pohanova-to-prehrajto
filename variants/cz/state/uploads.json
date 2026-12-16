@@ -1688373,12 +1688373,6 @@
     },
     "1990:1:1": {
       "episode_key": "next:s1:e1",
-      "claim": {
-        "worker_id": "71a453a80550478f933bb0d9106fa211-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T12:51:23.152622+00:00",
-        "lease_expires_at": "2026-12-16T18:51:23.152630+00:00"
-      },
       "source": {
         "source_id": "18283966",
         "source_url": "https://sdilej.cz/18283966/next.2020.s01e01.file.1.1080p.10bit.webrip.x265.hevc-psa.-cz-dab.mkv",
@@ -1688403,22 +1688397,29 @@
         "display_name": "NEXT S01E01 FILE #1 1080p CZ Dabing",
         "prepared_at": "2026-12-16T12:51:37.198093+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32151456",
-        "size_bytes": 432969499
-      },
-      "transfer_receipt": {
-        "target_video_id": "32151456",
-        "size_bytes": 432969499,
-        "source_bytes_read": 432969499,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32151456",
         "source_bytes_read": 432969499,
         "elapsed_seconds": 45.76,
         "finished_at": "2026-12-16T12:52:53.273016+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32151456",
+          "size_bytes": 432969499,
+          "source_bytes_read": 432969499,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "18283966",
+        "source_url": "https://sdilej.cz/18283966/next.2020.s01e01.file.1.1080p.10bit.webrip.x265.hevc-psa.-cz-dab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32151456",
+        "display_name": "NEXT S01E01 FILE #1 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T12:53:00.707564+00:00"
       }
     }
   },
@@ -1688427,7 +1688428,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T12:52:53.273035+00:00",
+  "updated_at": "2026-12-16T12:53:00.707580+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
