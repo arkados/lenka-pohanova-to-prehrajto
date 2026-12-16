@@ -1675224,12 +1675224,6 @@
     },
     "1869:2:13": {
       "episode_key": "rapl:s2:e13",
-      "claim": {
-        "worker_id": "893d7976dff846e496e5bf68d2100ffb-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T04:35:13.788679+00:00",
-        "lease_expires_at": "2026-12-16T10:35:13.788686+00:00"
-      },
       "source": {
         "source_id": "34625425",
         "source_url": "https://sdilej.cz/34625425/rapl-s02e13-dobro-dosli-2019-cz.1080p.mkv",
@@ -1675254,22 +1675248,29 @@
         "display_name": "Rapl S02E13 Dobro došli! 1080p CZ Dabing",
         "prepared_at": "2026-12-16T04:35:21.192555+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139100",
-        "size_bytes": 872144771
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139100",
-        "size_bytes": 872144771,
-        "source_bytes_read": 872144771,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139100",
         "source_bytes_read": 872144771,
         "elapsed_seconds": 51.108,
         "finished_at": "2026-12-16T04:36:45.998954+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139100",
+          "size_bytes": 872144771,
+          "source_bytes_read": 872144771,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34625425",
+        "source_url": "https://sdilej.cz/34625425/rapl-s02e13-dobro-dosli-2019-cz.1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139100",
+        "display_name": "Rapl S02E13 Dobro došli! 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T04:37:01.787597+00:00"
       }
     }
   },
@@ -1675278,7 +1675279,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T04:36:55.153598+00:00",
+  "updated_at": "2026-12-16T04:37:01.787613+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
