@@ -1676539,12 +1676539,6 @@
     },
     "3822:1:4": {
       "episode_key": "případ prostý:s1:e4",
-      "claim": {
-        "worker_id": "f95e1b904b664292a4ea580874d0da77-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T05:07:31.293435+00:00",
-        "lease_expires_at": "2026-12-16T11:07:31.293444+00:00"
-      },
       "source": {
         "source_id": "32044494",
         "source_url": "https://sdilej.cz/32044494/pripad-prosty-s01e04-2024-.mkv",
@@ -1676569,22 +1676563,29 @@
         "display_name": "Prosta sprawa S01E04 1080p CZ Dabing",
         "prepared_at": "2026-12-16T05:07:38.416174+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139553",
-        "size_bytes": 830885148
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139553",
-        "size_bytes": 830885148,
-        "source_bytes_read": 830885148,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139553",
         "source_bytes_read": 830885148,
         "elapsed_seconds": 87.415,
         "finished_at": "2026-12-16T05:09:44.731977+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139553",
+          "size_bytes": 830885148,
+          "source_bytes_read": 830885148,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32044494",
+        "source_url": "https://sdilej.cz/32044494/pripad-prosty-s01e04-2024-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139553",
+        "display_name": "Prosta sprawa S01E04 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T05:09:52.448266+00:00"
       }
     }
   },
@@ -1676593,7 +1676594,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T05:09:44.732000+00:00",
+  "updated_at": "2026-12-16T05:09:52.448280+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
