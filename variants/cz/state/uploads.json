@@ -1682392,12 +1682392,6 @@
     },
     "1488:1:12": {
       "episode_key": "autobazar monte karlo:s1:e12",
-      "claim": {
-        "worker_id": "b75d2e9f6bba4c6d8ca5e75d2753f493-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T09:02:44.141455+00:00",
-        "lease_expires_at": "2026-12-16T15:02:44.141471+00:00"
-      },
       "source": {
         "source_id": "32215881",
         "source_url": "https://sdilej.cz/32215881/autobazar-monte-karlo-01x12-svatba.mkv",
@@ -1682422,22 +1682416,29 @@
         "display_name": "Autobazar Monte Karlo S01E12 Svatba 1080p CZ Dabing",
         "prepared_at": "2026-12-16T09:03:14.925426+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32144069",
-        "size_bytes": 131956687
-      },
-      "transfer_receipt": {
-        "target_video_id": "32144069",
-        "size_bytes": 131956687,
-        "source_bytes_read": 131956687,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32144069",
         "source_bytes_read": 131956687,
         "elapsed_seconds": 18.672,
         "finished_at": "2026-12-16T09:04:26.912989+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32144069",
+          "size_bytes": 131956687,
+          "source_bytes_read": 131956687,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32215881",
+        "source_url": "https://sdilej.cz/32215881/autobazar-monte-karlo-01x12-svatba.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32144069",
+        "display_name": "Autobazar Monte Karlo S01E12 Svatba 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T09:04:49.556262+00:00"
       }
     },
     "3366:1:1": {
@@ -1682483,7 +1682484,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T09:04:41.597575+00:00",
+  "updated_at": "2026-12-16T09:04:49.556279+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
