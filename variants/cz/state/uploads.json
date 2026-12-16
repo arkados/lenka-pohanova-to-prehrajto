@@ -1688223,12 +1688223,6 @@
     },
     "2719:1:6": {
       "episode_key": "mary & george:s1:e6",
-      "claim": {
-        "worker_id": "b28012cc98a34bafa01415f72a4cd201-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T12:49:34.842494+00:00",
-        "lease_expires_at": "2026-12-16T18:49:34.842502+00:00"
-      },
       "source": {
         "source_id": "33182725",
         "source_url": "https://sdilej.cz/33182725/mary-george-s01e06-cz-dabing-1080p.mkv",
@@ -1688252,7 +1688246,18 @@
         },
         "display_name": "Mary & George S01E06 The Queen Is Dead 1080p CZ Dabing",
         "prepared_at": "2026-12-16T12:49:42.696534+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33182725:https://sdilej.cz/33182725/mary-george-s01e06-cz-dabing-1080p.mkv",
+        "at": "2026-12-16T12:49:52.157175+00:00",
+        "retry_after": "2026-12-16T18:49:52.157175+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T12:49:52.157239+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1688260,7 +1688265,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T12:49:42.696562+00:00",
+  "updated_at": "2026-12-16T12:49:52.157243+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1690939,9 +1690944,13 @@
         {
           "identity": "2719:1:5",
           "at": "2026-12-16T12:49:17.969387+00:00"
+        },
+        {
+          "identity": "2719:1:6",
+          "at": "2026-12-16T12:49:52.157175+00:00"
         }
       ],
-      "retry_after": "2026-12-16T12:46:57.160607+00:00"
+      "retry_after": "2026-12-16T12:59:52.157175+00:00"
     }
   }
 }
