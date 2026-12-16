@@ -1696758,12 +1696758,6 @@
     },
     "1176:1:4": {
       "episode_key": "helix:s1:e4",
-      "claim": {
-        "worker_id": "4fb6da8d75fa4aeab19bce32e06d4769-worker-0",
-        "run_id": "49772468389",
-        "claimed_at": "2026-12-16T17:07:41.051032+00:00",
-        "lease_expires_at": "2026-12-16T23:07:41.051040+00:00"
-      },
       "source": {
         "source_id": "6034318",
         "source_url": "https://sdilej.cz/6034318/helix.s01e04.1080p-cz-dabing.mkv",
@@ -1696788,22 +1696782,29 @@
         "display_name": "Helix S01E04 Single Strand 1080p CZ Dabing",
         "prepared_at": "2026-12-16T17:08:07.446689+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32159245",
-        "size_bytes": 1740107894
-      },
-      "transfer_receipt": {
-        "target_video_id": "32159245",
-        "size_bytes": 1740107894,
-        "source_bytes_read": 1740107894,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32159245",
         "source_bytes_read": 1740107894,
         "elapsed_seconds": 90.816,
         "finished_at": "2026-12-16T17:10:15.806510+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32159245",
+          "size_bytes": 1740107894,
+          "source_bytes_read": 1740107894,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "6034318",
+        "source_url": "https://sdilej.cz/6034318/helix.s01e04.1080p-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32159245",
+        "display_name": "Helix S01E04 Single Strand 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T17:10:28.533111+00:00"
       }
     },
     "1176:1:6": {
@@ -1696849,7 +1696850,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T17:10:22.067759+00:00",
+  "updated_at": "2026-12-16T17:10:28.533126+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
