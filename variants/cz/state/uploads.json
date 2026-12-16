@@ -1697628,12 +1697628,6 @@
     },
     "1185:1:1": {
       "episode_key": "terra nova:s1:e1",
-      "claim": {
-        "worker_id": "c498e388576a4c87bf083569b4f41052-worker-0",
-        "run_id": "49857477584",
-        "claimed_at": "2026-12-16T17:50:33.700761+00:00",
-        "lease_expires_at": "2026-12-16T23:50:33.700765+00:00"
-      },
       "source": {
         "source_id": "33675801",
         "source_url": "https://sdilej.cz/33675801/terra-nova-s01e01-cz-dabing-1080p.mkv",
@@ -1697657,7 +1697651,18 @@
         },
         "display_name": "Terra Nova S01E01 Genesis 1080p CZ Dabing",
         "prepared_at": "2026-12-16T17:50:48.469669+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33675801:https://sdilej.cz/33675801/terra-nova-s01e01-cz-dabing-1080p.mkv",
+        "at": "2026-12-16T17:51:02.959479+00:00",
+        "retry_after": "2026-12-16T23:51:02.959479+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T17:51:02.959522+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1697665,7 +1697670,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T17:50:55.384484+00:00",
+  "updated_at": "2026-12-16T17:51:02.959526+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1700361,6 +1700366,10 @@
         {
           "identity": "1185:1:2",
           "at": "2026-12-16T17:50:55.384449+00:00"
+        },
+        {
+          "identity": "1185:1:1",
+          "at": "2026-12-16T17:51:02.959479+00:00"
         }
       ]
     }
