@@ -1701601,12 +1701601,6 @@
     },
     "452:2:9": {
       "episode_key": "můj přítel monk:s2:e9",
-      "claim": {
-        "worker_id": "a7fb5b941a3349ccb6d4c14258006a6f-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T20:26:23.108910+00:00",
-        "lease_expires_at": "2026-12-17T02:26:23.108916+00:00"
-      },
       "source": {
         "source_id": "29436425",
         "source_url": "https://sdilej.cz/29436425/muj-pritel-monk-s02e09.mkv",
@@ -1701630,7 +1701624,17 @@
         },
         "display_name": "Monk S02E09 Mr. Monk and the 12th Man 1080p CZ Dabing",
         "prepared_at": "2026-12-16T20:26:37.522972+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29436425:https://sdilej.cz/29436425/muj-pritel-monk-s02e09.mkv",
+        "at": "2026-12-16T20:27:01.409312+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T20:27:01.409362+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1701638,7 +1701642,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T20:26:53.492826+00:00",
+  "updated_at": "2026-12-16T20:27:01.409368+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1704367,9 +1704371,13 @@
         {
           "identity": "452:2:2",
           "at": "2026-12-16T20:26:53.492781+00:00"
+        },
+        {
+          "identity": "452:2:9",
+          "at": "2026-12-16T20:27:01.409312+00:00"
         }
       ],
-      "retry_after": "2026-12-16T20:24:56.209318+00:00"
+      "retry_after": "2026-12-16T20:37:01.409312+00:00"
     },
     "2286": {
       "recent_failures": [
