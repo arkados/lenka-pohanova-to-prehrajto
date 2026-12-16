@@ -1688184,12 +1688184,6 @@
     },
     "2719:1:5": {
       "episode_key": "mary & george:s1:e5",
-      "claim": {
-        "worker_id": "d735eb3c2ead45c0a4a10e246dca7e5b-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T12:48:54.204869+00:00",
-        "lease_expires_at": "2026-12-16T18:48:54.204874+00:00"
-      },
       "source": {
         "source_id": "33182543",
         "source_url": "https://sdilej.cz/33182543/mary-george-s01e05-cz-dabing-1080p.mkv",
@@ -1688213,7 +1688207,18 @@
         },
         "display_name": "Mary & George S01E05 The Golden City 1080p CZ Dabing",
         "prepared_at": "2026-12-16T12:49:03.038306+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33182543:https://sdilej.cz/33182543/mary-george-s01e05-cz-dabing-1080p.mkv",
+        "at": "2026-12-16T12:49:17.969387+00:00",
+        "retry_after": "2026-12-16T18:49:17.969387+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T12:49:17.969429+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1688221,7 +1688226,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T12:49:10.126032+00:00",
+  "updated_at": "2026-12-16T12:49:17.969433+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1690896,6 +1690901,10 @@
         {
           "identity": "2719:1:4",
           "at": "2026-12-16T12:48:47.198010+00:00"
+        },
+        {
+          "identity": "2719:1:5",
+          "at": "2026-12-16T12:49:17.969387+00:00"
         }
       ],
       "retry_after": "2026-12-16T12:46:57.160607+00:00"
