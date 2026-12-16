@@ -1692211,12 +1692211,6 @@
     },
     "4585:1:8": {
       "episode_key": "b.r.i.:s1:e8",
-      "claim": {
-        "worker_id": "2f6a6bf56a8943ddaab54f901ec02b3c-worker-0",
-        "run_id": "49772468389",
-        "claimed_at": "2026-12-16T15:14:46.073059+00:00",
-        "lease_expires_at": "2026-12-16T21:14:46.073070+00:00"
-      },
       "source": {
         "source_id": "34399205",
         "source_url": "https://sdilej.cz/34399205/b.r.i-s01e08-08-2023-cz-dab-1080p-epizoda-8.mkv",
@@ -1692242,22 +1692236,29 @@
         "display_name": "B.R.I S01E08 1080p CZ Dabing",
         "prepared_at": "2026-12-16T15:14:52.741621+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32155692",
-        "size_bytes": 2445873139
-      },
-      "transfer_receipt": {
-        "target_video_id": "32155692",
-        "size_bytes": 2445873139,
-        "source_bytes_read": 2445873139,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32155692",
         "source_bytes_read": 2445873139,
         "elapsed_seconds": 181.674,
         "finished_at": "2026-12-16T15:18:22.696046+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32155692",
+          "size_bytes": 2445873139,
+          "source_bytes_read": 2445873139,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34399205",
+        "source_url": "https://sdilej.cz/34399205/b.r.i-s01e08-08-2023-cz-dab-1080p-epizoda-8.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32155692",
+        "display_name": "B.R.I S01E08 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T15:18:31.493714+00:00"
       }
     },
     "2588:1:1": {
@@ -1692340,7 +1692341,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T15:18:22.696070+00:00",
+  "updated_at": "2026-12-16T15:18:31.493731+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
