@@ -1701017,12 +1701017,6 @@
     },
     "2083:1:1": {
       "episode_key": "senna:s1:e1",
-      "claim": {
-        "worker_id": "fcdb0fe6c14c4ecf92ccaf4f8948cfc4-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T20:09:35.205242+00:00",
-        "lease_expires_at": "2026-12-17T02:09:35.205248+00:00"
-      },
       "source": {
         "source_id": "31724434",
         "source_url": "https://sdilej.cz/31724434/senna-s01e01-povolani.mp4",
@@ -1701046,7 +1701040,17 @@
         },
         "display_name": "Senna S01E01 Vocação 1080p CZ Dabing",
         "prepared_at": "2026-12-16T20:09:57.249817+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31724434:https://sdilej.cz/31724434/senna-s01e01-povolani.mp4",
+        "at": "2026-12-16T20:10:15.658188+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T20:10:15.658222+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1701054,7 +1701058,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T20:10:07.475450+00:00",
+  "updated_at": "2026-12-16T20:10:15.658229+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1703845,6 +1703849,14 @@
         {
           "identity": "1865:1:1",
           "at": "2026-12-16T20:10:07.475417+00:00"
+        }
+      ]
+    },
+    "2083": {
+      "recent_failures": [
+        {
+          "identity": "2083:1:1",
+          "at": "2026-12-16T20:10:15.658188+00:00"
         }
       ]
     }
