@@ -1692109,12 +1692109,6 @@
     },
     "4585:1:6": {
       "episode_key": "b.r.i.:s1:e6",
-      "claim": {
-        "worker_id": "cd282cfe0cd948e89f08c1ba7cfcec65-worker-0",
-        "run_id": "49772468389",
-        "claimed_at": "2026-12-16T15:13:21.180702+00:00",
-        "lease_expires_at": "2026-12-16T21:13:21.180709+00:00"
-      },
       "source": {
         "source_id": "34679873",
         "source_url": "https://sdilej.cz/34679873/b.r.i.s01e06.1080p.web-dl.aac2.0.h.264.mkv",
@@ -1692139,22 +1692133,29 @@
         "display_name": "B.R.I S01E06 1080p CZ Dabing",
         "prepared_at": "2026-12-16T15:13:28.190502+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32155655",
-        "size_bytes": 2621310323
-      },
-      "transfer_receipt": {
-        "target_video_id": "32155655",
-        "size_bytes": 2621310323,
-        "source_bytes_read": 2621310323,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32155655",
         "source_bytes_read": 2621310323,
         "elapsed_seconds": 161.003,
         "finished_at": "2026-12-16T15:16:48.061665+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32155655",
+          "size_bytes": 2621310323,
+          "source_bytes_read": 2621310323,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34679873",
+        "source_url": "https://sdilej.cz/34679873/b.r.i.s01e06.1080p.web-dl.aac2.0.h.264.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32155655",
+        "display_name": "B.R.I S01E06 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T15:17:01.378262+00:00"
       }
     },
     "4585:1:7": {
@@ -1692251,7 +1692252,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T15:16:54.828600+00:00",
+  "updated_at": "2026-12-16T15:17:01.378280+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
