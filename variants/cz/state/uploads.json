@@ -1680547,12 +1680547,6 @@
     },
     "2703:8:6": {
       "episode_key": "bedekr:s8:e6",
-      "claim": {
-        "worker_id": "a2a20e0a6e2542fb850dd9ea9aea0079-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T08:07:31.946828+00:00",
-        "lease_expires_at": "2026-12-16T14:07:31.946842+00:00"
-      },
       "source": {
         "source_id": "29296280",
         "source_url": "https://sdilej.cz/29296280/bedekr-s08e06-chorvatsko-dokument-hd-cz-dabing.mkv",
@@ -1680577,22 +1680571,29 @@
         "display_name": "Bedekr S08E06 Split 1080p CZ Dabing",
         "prepared_at": "2026-12-16T08:07:39.661788+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32142577",
-        "size_bytes": 1173230971
-      },
-      "transfer_receipt": {
-        "target_video_id": "32142577",
-        "size_bytes": 1173230971,
-        "source_bytes_read": 1173230971,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32142577",
         "source_bytes_read": 1173230971,
         "elapsed_seconds": 229.127,
         "finished_at": "2026-12-16T08:11:57.656689+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32142577",
+          "size_bytes": 1173230971,
+          "source_bytes_read": 1173230971,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29296280",
+        "source_url": "https://sdilej.cz/29296280/bedekr-s08e06-chorvatsko-dokument-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32142577",
+        "display_name": "Bedekr S08E06 Split 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T08:12:06.011187+00:00"
       }
     }
   },
@@ -1680601,7 +1680602,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T08:11:57.656709+00:00",
+  "updated_at": "2026-12-16T08:12:06.011204+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
