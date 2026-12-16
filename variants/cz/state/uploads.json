@@ -1676742,12 +1676742,6 @@
     },
     "6157:1:1": {
       "episode_key": "santos dumont:s1:e1",
-      "claim": {
-        "worker_id": "9f3b1fa8e560433cbc9077a67ff06c6b-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T05:14:37.850723+00:00",
-        "lease_expires_at": "2026-12-16T11:14:37.850729+00:00"
-      },
       "source": {
         "source_id": "12883650",
         "source_url": "https://sdilej.cz/12883650/santos.dumont.01x01.hdtv.cz.avi",
@@ -1676772,22 +1676766,29 @@
         "display_name": "Santos Dumont S01E01 Le Petit Santos SD CZ Dabing",
         "prepared_at": "2026-12-16T05:14:45.162932+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139638",
-        "size_bytes": 636290502
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139638",
-        "size_bytes": 636290502,
-        "source_bytes_read": 636290502,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139638",
         "source_bytes_read": 636290502,
         "elapsed_seconds": 101.508,
         "finished_at": "2026-12-16T05:17:00.426556+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139638",
+          "size_bytes": 636290502,
+          "source_bytes_read": 636290502,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12883650",
+        "source_url": "https://sdilej.cz/12883650/santos.dumont.01x01.hdtv.cz.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139638",
+        "display_name": "Santos Dumont S01E01 Le Petit Santos SD CZ Dabing",
+        "uploaded_at": "2026-12-16T05:17:23.297155+00:00"
       }
     }
   },
@@ -1676796,7 +1676797,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T05:17:16.221106+00:00",
+  "updated_at": "2026-12-16T05:17:23.297171+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
