@@ -1670752,12 +1670752,6 @@
     },
     "5155:1:1": {
       "episode_key": "vzpomínka v mlze:s1:e1",
-      "claim": {
-        "worker_id": "6822190b8dff4c4ca98661eb1e251814-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:14:38.925732+00:00",
-        "lease_expires_at": "2026-12-16T09:14:38.925739+00:00"
-      },
       "source": {
         "source_id": "33479434",
         "source_url": "https://sdilej.cz/33479434/vzpominka-v-mlze-s01e01-cz-dabing-.mkv",
@@ -1670781,7 +1670775,18 @@
         },
         "display_name": "Informacja zwrotna S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:14:46.315133+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33479434:https://sdilej.cz/33479434/vzpominka-v-mlze-s01e01-cz-dabing-.mkv",
+        "at": "2026-12-16T03:15:08.585989+00:00",
+        "retry_after": "2026-12-16T09:15:08.585989+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T03:15:08.586028+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "5155:1:2": {
       "episode_key": "vzpomínka v mlze:s1:e2",
@@ -1670822,7 +1670827,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:15:00.855502+00:00",
+  "updated_at": "2026-12-16T03:15:08.586034+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1673404,6 +1673409,14 @@
         }
       ],
       "retry_after": "2026-12-16T03:01:24.025171+00:00"
+    },
+    "5155": {
+      "recent_failures": [
+        {
+          "identity": "5155:1:1",
+          "at": "2026-12-16T03:15:08.585989+00:00"
+        }
+      ]
     }
   }
 }
