@@ -1670065,12 +1670065,6 @@
     },
     "599:1:15": {
       "episode_key": "obžalovaní:s1:e15",
-      "claim": {
-        "worker_id": "93f1776afda54df89bbd8d475c50c08b-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:02:31.731220+00:00",
-        "lease_expires_at": "2026-12-16T09:02:31.731225+00:00"
-      },
       "source": {
         "source_id": "35391543",
         "source_url": "https://sdilej.cz/35391543/obzalovani-s01e15-cz-dabing.mkv",
@@ -1670094,7 +1670088,18 @@
         },
         "display_name": "Accused S01E15 Billy's Story 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:02:38.941546+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35391543:https://sdilej.cz/35391543/obzalovani-s01e15-cz-dabing.mkv",
+        "at": "2026-12-16T03:02:54.243914+00:00",
+        "retry_after": "2026-12-16T09:02:54.243914+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T03:02:54.243961+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "4165:1:9": {
       "episode_key": "starý pes, nové kousky:s1:e9",
@@ -1670111,7 +1670116,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:02:46.080484+00:00",
+  "updated_at": "2026-12-16T03:02:54.243966+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1672688,16 +1672693,8 @@
     "599": {
       "recent_failures": [
         {
-          "identity": "599:1:7",
-          "at": "2026-12-16T02:46:54.769455+00:00"
-        },
-        {
-          "identity": "599:1:8",
-          "at": "2026-12-16T02:47:39.454928+00:00"
-        },
-        {
-          "identity": "599:1:13",
-          "at": "2026-12-16T02:51:24.025171+00:00"
+          "identity": "599:1:15",
+          "at": "2026-12-16T03:02:54.243914+00:00"
         }
       ],
       "retry_after": "2026-12-16T03:01:24.025171+00:00"
