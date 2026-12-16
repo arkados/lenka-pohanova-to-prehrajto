@@ -1682596,12 +1682596,6 @@
     },
     "1288:1:1": {
       "episode_key": "glee:s1:e1",
-      "claim": {
-        "worker_id": "0e0b3a8858ae4ce2b2264c544504f272-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T09:09:35.484715+00:00",
-        "lease_expires_at": "2026-12-16T15:09:35.484728+00:00"
-      },
       "source": {
         "source_id": "32930695",
         "source_url": "https://sdilej.cz/32930695/glee-s01e01-1x1-cz-pilot-1080p-cz-en-dab.mkv",
@@ -1682626,22 +1682620,29 @@
         "display_name": "Glee S01E01 Pilot 1080p CZ Dabing",
         "prepared_at": "2026-12-16T09:09:51.714968+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32144356",
-        "size_bytes": 3174486873
-      },
-      "transfer_receipt": {
-        "target_video_id": "32144356",
-        "size_bytes": 3174486873,
-        "source_bytes_read": 3174486873,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32144356",
         "source_bytes_read": 3174486873,
         "elapsed_seconds": 617.465,
         "finished_at": "2026-12-16T09:21:13.331722+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32144356",
+          "size_bytes": 3174486873,
+          "source_bytes_read": 3174486873,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "32930695",
+        "source_url": "https://sdilej.cz/32930695/glee-s01e01-1x1-cz-pilot-1080p-cz-en-dab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32144356",
+        "display_name": "Glee S01E01 Pilot 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T09:21:23.900547+00:00"
       }
     },
     "1288:1:3": {
@@ -1682775,7 +1682776,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T09:21:13.331741+00:00",
+  "updated_at": "2026-12-16T09:21:23.900565+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
