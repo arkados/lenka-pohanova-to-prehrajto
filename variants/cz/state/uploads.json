@@ -1683844,12 +1683844,6 @@
     },
     "1061:1:5": {
       "episode_key": "plný dům:s1:e5",
-      "claim": {
-        "worker_id": "9802b785cf304c2fb962960ef1b83d7c-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T10:23:07.596622+00:00",
-        "lease_expires_at": "2026-12-16T16:23:07.596628+00:00"
-      },
       "source": {
         "source_id": "27567560",
         "source_url": "https://sdilej.cz/27567560/plny-dum-s01e05-cz.mkv",
@@ -1683874,22 +1683868,29 @@
         "display_name": "Full House S01E05 Sea Cruise 720p CZ Dabing",
         "prepared_at": "2026-12-16T10:23:22.248938+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32147169",
-        "size_bytes": 396404972
-      },
-      "transfer_receipt": {
-        "target_video_id": "32147169",
-        "size_bytes": 396404972,
-        "source_bytes_read": 396404972,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32147169",
         "source_bytes_read": 396404972,
         "elapsed_seconds": 27.546,
         "finished_at": "2026-12-16T10:24:20.788666+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32147169",
+          "size_bytes": 396404972,
+          "source_bytes_read": 396404972,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27567560",
+        "source_url": "https://sdilej.cz/27567560/plny-dum-s01e05-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32147169",
+        "display_name": "Full House S01E05 Sea Cruise 720p CZ Dabing",
+        "uploaded_at": "2026-12-16T10:24:28.406836+00:00"
       }
     }
   },
@@ -1683898,7 +1683899,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T10:24:20.788684+00:00",
+  "updated_at": "2026-12-16T10:24:28.406851+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
