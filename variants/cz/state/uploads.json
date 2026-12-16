@@ -1690959,12 +1690959,6 @@
     },
     "6312:1:1": {
       "episode_key": "nox:s1:e1",
-      "claim": {
-        "worker_id": "4417df15d2b245d79eee59ae4f15667a-worker-0",
-        "run_id": "49772468389",
-        "claimed_at": "2026-12-16T14:31:37.545304+00:00",
-        "lease_expires_at": "2026-12-16T20:31:37.545310+00:00"
-      },
       "source": {
         "source_id": "11804633",
         "source_url": "https://sdilej.cz/11804633/nox.01x01.1080i.hdtv.cz.mkv",
@@ -1690989,22 +1690983,29 @@
         "display_name": "Nox S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T14:31:45.207870+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32154470",
-        "size_bytes": 3511974987
-      },
-      "transfer_receipt": {
-        "target_video_id": "32154470",
-        "size_bytes": 3511974987,
-        "source_bytes_read": 3511974987,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32154470",
         "source_bytes_read": 3511974987,
         "elapsed_seconds": 503.846,
         "finished_at": "2026-12-16T14:41:02.072894+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32154470",
+          "size_bytes": 3511974987,
+          "source_bytes_read": 3511974987,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11804633",
+        "source_url": "https://sdilej.cz/11804633/nox.01x01.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32154470",
+        "display_name": "Nox S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T14:41:11.651173+00:00"
       }
     },
     "6312:1:2": {
@@ -1691087,7 +1691088,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T14:41:02.072914+00:00",
+  "updated_at": "2026-12-16T14:41:11.651187+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
