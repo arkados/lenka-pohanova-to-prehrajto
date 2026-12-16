@@ -1700655,12 +1700655,6 @@
     },
     "452:2:2": {
       "episode_key": "můj přítel monk:s2:e2",
-      "claim": {
-        "worker_id": "4e9830dea776440983940ab1aebf4403-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T20:00:55.392679+00:00",
-        "lease_expires_at": "2026-12-17T02:00:55.392684+00:00"
-      },
       "source": {
         "source_id": "29436274",
         "source_url": "https://sdilej.cz/29436274/muj-pritel-monk-s02e02.mkv",
@@ -1700685,9 +1700679,16 @@
         "display_name": "Monk S02E02 Mr. Monk Goes to Mexico 1080p CZ Dabing",
         "prepared_at": "2026-12-16T20:01:17.498781+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "29436274:https://sdilej.cz/29436274/muj-pritel-monk-s02e02.mkv",
+        "at": "2026-12-16T20:02:06.049444+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T20:02:06.049504+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1700695,7 +1700696,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T20:01:57.924364+00:00",
+  "updated_at": "2026-12-16T20:02:06.049509+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1703424,8 +1703425,13 @@
         {
           "identity": "452:2:3",
           "at": "2026-12-16T20:01:57.924323+00:00"
+        },
+        {
+          "identity": "452:2:2",
+          "at": "2026-12-16T20:02:06.049444+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-16T20:12:06.049444+00:00"
     }
   }
 }
