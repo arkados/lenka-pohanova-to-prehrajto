@@ -1678845,12 +1678845,6 @@
     },
     "5400:1:1": {
       "episode_key": "tbh:s1:e1",
-      "claim": {
-        "worker_id": "a7db445a25b94dedaefcc707b76d0fa9-worker-0",
-        "run_id": "49735425674",
-        "claimed_at": "2026-12-16T06:52:33.357604+00:00",
-        "lease_expires_at": "2026-12-16T12:52:33.357618+00:00"
-      },
       "source": {
         "source_id": "20329880",
         "source_url": "https://sdilej.cz/20329880/tbh-s01e1-hd-cz-dabing-.mkv",
@@ -1678875,22 +1678869,29 @@
         "display_name": "TBH S01E01 TBH Žiješ jenom jednou 1080p CZ Dabing",
         "prepared_at": "2026-12-16T06:52:48.866698+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32140873",
-        "size_bytes": 508051977
-      },
-      "transfer_receipt": {
-        "target_video_id": "32140873",
-        "size_bytes": 508051977,
-        "source_bytes_read": 508051977,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32140873",
         "source_bytes_read": 508051977,
         "elapsed_seconds": 51.72,
         "finished_at": "2026-12-16T06:54:22.141498+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32140873",
+          "size_bytes": 508051977,
+          "source_bytes_read": 508051977,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "20329880",
+        "source_url": "https://sdilej.cz/20329880/tbh-s01e1-hd-cz-dabing-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32140873",
+        "display_name": "TBH S01E01 TBH Žiješ jenom jednou 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T06:54:30.324087+00:00"
       }
     },
     "5400:1:2": {
@@ -1678936,7 +1678937,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T06:54:22.141516+00:00",
+  "updated_at": "2026-12-16T06:54:30.324103+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
