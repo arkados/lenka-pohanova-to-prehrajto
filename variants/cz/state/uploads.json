@@ -1669326,12 +1669326,6 @@
     },
     "599:1:8": {
       "episode_key": "obžalovaní:s1:e8",
-      "claim": {
-        "worker_id": "1b3dad8b871f4da1be4be5e296a3e44f-worker-0",
-        "run_id": "49673668014",
-        "claimed_at": "2026-12-16T02:47:05.859601+00:00",
-        "lease_expires_at": "2026-12-16T08:47:05.859608+00:00"
-      },
       "source": {
         "source_id": "35391330",
         "source_url": "https://sdilej.cz/35391330/obzalovani-s01e08-cz-dabing.mkv",
@@ -1669355,7 +1669349,18 @@
         },
         "display_name": "Accused S01E08 Laura's Story 1080p CZ Dabing",
         "prepared_at": "2026-12-16T02:47:21.779125+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35391330:https://sdilej.cz/35391330/obzalovani-s01e08-cz-dabing.mkv",
+        "at": "2026-12-16T02:47:39.454928+00:00",
+        "retry_after": "2026-12-16T08:47:39.454928+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T02:47:39.454966+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "599:1:9": {
       "episode_key": "obžalovaní:s1:e9",
@@ -1669396,7 +1669401,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T02:47:29.140924+00:00",
+  "updated_at": "2026-12-16T02:47:39.454970+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1671975,6 +1671980,10 @@
         {
           "identity": "599:1:7",
           "at": "2026-12-16T02:46:54.769455+00:00"
+        },
+        {
+          "identity": "599:1:8",
+          "at": "2026-12-16T02:47:39.454928+00:00"
         }
       ],
       "retry_after": "2026-12-16T02:44:29.450231+00:00"
