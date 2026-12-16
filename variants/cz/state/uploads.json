@@ -1672943,12 +1672943,6 @@
     },
     "6439:1:2": {
       "episode_key": "covington cross:s1:e2",
-      "claim": {
-        "worker_id": "2d1218656352471ca1be363520e54cb2-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:54:59.904463+00:00",
-        "lease_expires_at": "2026-12-16T09:54:59.904471+00:00"
-      },
       "source": {
         "source_id": "35396047",
         "source_url": "https://sdilej.cz/35396047/covington-cross-1992-s01e02-en-cz-dabing-vhs-rip.avi",
@@ -1672972,7 +1672966,18 @@
         },
         "display_name": "Covington Cross S01E02 Armus Returns SD CZ Dabing",
         "prepared_at": "2026-12-16T03:55:08.380746+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35396047:https://sdilej.cz/35396047/covington-cross-1992-s01e02-en-cz-dabing-vhs-rip.avi",
+        "at": "2026-12-16T03:55:16.161983+00:00",
+        "retry_after": "2026-12-16T09:55:16.161983+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T03:55:16.162018+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1672980,7 +1672985,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:55:08.380770+00:00",
+  "updated_at": "2026-12-16T03:55:16.162023+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1675585,6 +1675590,10 @@
         {
           "identity": "6439:1:1",
           "at": "2026-12-16T03:54:49.109853+00:00"
+        },
+        {
+          "identity": "6439:1:2",
+          "at": "2026-12-16T03:55:16.161983+00:00"
         }
       ]
     }
