@@ -1671059,12 +1671059,6 @@
     },
     "6145:1:2": {
       "episode_key": "věřte mi:s1:e2",
-      "claim": {
-        "worker_id": "f0f51d5af5db4c37a39ab17f99529a60-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:19:25.428113+00:00",
-        "lease_expires_at": "2026-12-16T09:19:25.428117+00:00"
-      },
       "source": {
         "source_id": "12407169",
         "source_url": "https://sdilej.cz/12407169/verte.mi.01x02.1080i.hdtv.cz.mkv",
@@ -1671089,22 +1671083,29 @@
         "display_name": "Trust Me S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:19:39.002828+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32138077",
-        "size_bytes": 3844940658
-      },
-      "transfer_receipt": {
-        "target_video_id": "32138077",
-        "size_bytes": 3844940658,
-        "source_bytes_read": 3844940658,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32138077",
         "source_bytes_read": 3844940658,
         "elapsed_seconds": 218.66,
         "finished_at": "2026-12-16T03:24:18.334436+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32138077",
+          "size_bytes": 3844940658,
+          "source_bytes_read": 3844940658,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "12407169",
+        "source_url": "https://sdilej.cz/12407169/verte.mi.01x02.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32138077",
+        "display_name": "Trust Me S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T03:24:26.712767+00:00"
       }
     },
     "6145:1:3": {
@@ -1671303,7 +1671304,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:24:18.334458+00:00",
+  "updated_at": "2026-12-16T03:24:26.712782+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
