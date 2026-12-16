@@ -1665973,12 +1665973,6 @@
     },
     "4742:1:1": {
       "episode_key": "molo:s1:e1",
-      "claim": {
-        "worker_id": "5612916aa40d40e1a0591deb526e19a9-worker-0",
-        "run_id": "49673668014",
-        "claimed_at": "2026-12-16T01:15:16.923992+00:00",
-        "lease_expires_at": "2026-12-16T07:15:16.923995+00:00"
-      },
       "source": {
         "source_id": "11307201",
         "source_url": "https://sdilej.cz/11307201/molo.01x01.1080i.hdtv.cz.mkv",
@@ -1666003,22 +1665997,29 @@
         "display_name": "El embarcadero S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T01:15:24.535643+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32136042",
-        "size_bytes": 3482285731
-      },
-      "transfer_receipt": {
-        "target_video_id": "32136042",
-        "size_bytes": 3482285731,
-        "source_bytes_read": 3482285731,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32136042",
         "source_bytes_read": 3482285731,
         "elapsed_seconds": 394.154,
         "finished_at": "2026-12-16T01:22:37.627836+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32136042",
+          "size_bytes": 3482285731,
+          "source_bytes_read": 3482285731,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "11307201",
+        "source_url": "https://sdilej.cz/11307201/molo.01x01.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32136042",
+        "display_name": "El embarcadero S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T01:22:45.210480+00:00"
       }
     },
     "4742:1:2": {
@@ -1666152,7 +1666153,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T01:22:37.627854+00:00",
+  "updated_at": "2026-12-16T01:22:45.210499+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
