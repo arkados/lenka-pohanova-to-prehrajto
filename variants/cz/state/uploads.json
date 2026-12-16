@@ -1693402,12 +1693402,6 @@
     },
     "3543:1:1": {
       "episode_key": "joan:s1:e1",
-      "claim": {
-        "worker_id": "9318552d142d422ea7dee9df6b90ce73-worker-0",
-        "run_id": "49772468389",
-        "claimed_at": "2026-12-16T15:51:19.181315+00:00",
-        "lease_expires_at": "2026-12-16T21:51:19.181322+00:00"
-      },
       "source": {
         "source_id": "29945280",
         "source_url": "https://sdilej.cz/29945280/joan-s01e01-cz.mkv",
@@ -1693432,22 +1693426,29 @@
         "display_name": "Joan S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T15:51:25.731435+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32156792",
-        "size_bytes": 1116207687
-      },
-      "transfer_receipt": {
-        "target_video_id": "32156792",
-        "size_bytes": 1116207687,
-        "source_bytes_read": 1116207687,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32156792",
         "source_bytes_read": 1116207687,
         "elapsed_seconds": 68.91,
         "finished_at": "2026-12-16T15:53:12.849517+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32156792",
+          "size_bytes": 1116207687,
+          "source_bytes_read": 1116207687,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29945280",
+        "source_url": "https://sdilej.cz/29945280/joan-s01e01-cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32156792",
+        "display_name": "Joan S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T15:53:26.996471+00:00"
       }
     },
     "5124:1:1": {
@@ -1693530,7 +1693531,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T15:53:19.170795+00:00",
+  "updated_at": "2026-12-16T15:53:26.996487+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
