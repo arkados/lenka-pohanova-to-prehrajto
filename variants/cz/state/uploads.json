@@ -1670804,12 +1670804,6 @@
     },
     "5155:1:2": {
       "episode_key": "vzpomínka v mlze:s1:e2",
-      "claim": {
-        "worker_id": "100dbdba14194e178491b4bfe1d3aec9-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:14:54.215703+00:00",
-        "lease_expires_at": "2026-12-16T09:14:54.215709+00:00"
-      },
       "source": {
         "source_id": "27321763",
         "source_url": "https://sdilej.cz/27321763/vzpominka-v-mlze-s01e02-2-dil-1080p.mp4",
@@ -1670834,22 +1670828,29 @@
         "display_name": "Informacja zwrotna S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:15:00.855485+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32137990",
-        "size_bytes": 853379718
-      },
-      "transfer_receipt": {
-        "target_video_id": "32137990",
-        "size_bytes": 853379718,
-        "source_bytes_read": 853379718,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32137990",
         "source_bytes_read": 853379718,
         "elapsed_seconds": 44.369,
         "finished_at": "2026-12-16T03:16:32.991535+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32137990",
+          "size_bytes": 853379718,
+          "source_bytes_read": 853379718,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "27321763",
+        "source_url": "https://sdilej.cz/27321763/vzpominka-v-mlze-s01e02-2-dil-1080p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32137990",
+        "display_name": "Informacja zwrotna S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T03:16:48.165106+00:00"
       }
     },
     "5155:1:3": {
@@ -1670931,7 +1670932,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:16:40.315611+00:00",
+  "updated_at": "2026-12-16T03:16:48.165121+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
