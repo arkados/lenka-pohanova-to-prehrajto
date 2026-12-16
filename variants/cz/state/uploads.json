@@ -1664206,12 +1664206,6 @@
     },
     "4689:1:11": {
       "episode_key": "genera+ion:s1:e11",
-      "claim": {
-        "worker_id": "c92ebc3ced384d639cdd390910ea9c21-worker-0",
-        "run_id": "49673668014",
-        "claimed_at": "2026-12-16T00:19:24.677224+00:00",
-        "lease_expires_at": "2026-12-16T06:19:24.677232+00:00"
-      },
       "source": {
         "source_id": "32455131",
         "source_url": "https://sdilej.cz/32455131/genera-ion-s01e11-cz-dabing-1080p.mp4",
@@ -1664235,7 +1664229,18 @@
         },
         "display_name": "Genera+ion S01E11 Absolute Zero 1080p CZ Dabing",
         "prepared_at": "2026-12-16T00:19:35.240610+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32455131:https://sdilej.cz/32455131/genera-ion-s01e11-cz-dabing-1080p.mp4",
+        "at": "2026-12-16T00:20:00.866900+00:00",
+        "retry_after": "2026-12-16T06:20:00.866900+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T00:20:00.866939+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1664243,7 +1664248,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T00:19:53.371893+00:00",
+  "updated_at": "2026-12-16T00:20:00.866944+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1666771,6 +1666776,10 @@
         {
           "identity": "4689:1:9",
           "at": "2026-12-16T00:19:17.522979+00:00"
+        },
+        {
+          "identity": "4689:1:11",
+          "at": "2026-12-16T00:20:00.866900+00:00"
         }
       ],
       "retry_after": "2026-12-16T00:18:36.739591+00:00"
