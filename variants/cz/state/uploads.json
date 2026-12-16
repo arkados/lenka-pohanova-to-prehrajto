@@ -1670358,12 +1670358,6 @@
     },
     "2297:1:1": {
       "episode_key": "romulus:s1:e1",
-      "claim": {
-        "worker_id": "500787f966ff4fa8b51d7e5564d8732f-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:07:31.157372+00:00",
-        "lease_expires_at": "2026-12-16T09:07:31.157379+00:00"
-      },
       "source": {
         "source_id": "30955695",
         "source_url": "https://sdilej.cz/30955695/romulus-2020-s01e01-cz-dab1080p.mkv",
@@ -1670388,22 +1670382,29 @@
         "display_name": "Romulus S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:07:38.304444+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32137853",
-        "size_bytes": 762632540
-      },
-      "transfer_receipt": {
-        "target_video_id": "32137853",
-        "size_bytes": 762632540,
-        "source_bytes_read": 762632540,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32137853",
         "source_bytes_read": 762632540,
         "elapsed_seconds": 50.576,
         "finished_at": "2026-12-16T03:09:11.509548+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32137853",
+          "size_bytes": 762632540,
+          "source_bytes_read": 762632540,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30955695",
+        "source_url": "https://sdilej.cz/30955695/romulus-2020-s01e01-cz-dab1080p.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32137853",
+        "display_name": "Romulus S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T03:09:34.983893+00:00"
       }
     },
     "2297:1:2": {
@@ -1670448,7 +1670449,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:09:26.843107+00:00",
+  "updated_at": "2026-12-16T03:09:34.983909+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
