@@ -1686617,12 +1686617,6 @@
     },
     "2150:1:1": {
       "episode_key": "ransom canyon:s1:e1",
-      "claim": {
-        "worker_id": "629f03e43c624fc7bd74d8a386d35b8e-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T11:54:16.466219+00:00",
-        "lease_expires_at": "2026-12-16T17:54:16.466230+00:00"
-      },
       "source": {
         "source_id": "30968125",
         "source_url": "https://sdilej.cz/30968125/ransom-canyon-s01e01-2025-1080p-cz-dab-serial.mkv",
@@ -1686646,7 +1686640,18 @@
         },
         "display_name": "Ransom Canyon S01E01 Don't Let Me Fall 1080p CZ Dabing",
         "prepared_at": "2026-12-16T11:54:32.440070+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30968125:https://sdilej.cz/30968125/ransom-canyon-s01e01-2025-1080p-cz-dab-serial.mkv",
+        "at": "2026-12-16T11:54:47.826142+00:00",
+        "retry_after": "2026-12-16T17:54:47.826142+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T11:54:47.826179+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1686654,7 +1686659,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T11:54:40.186680+00:00",
+  "updated_at": "2026-12-16T11:54:47.826184+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1689312,6 +1689317,14 @@
         {
           "identity": "6794:1:7",
           "at": "2026-12-16T11:14:31.921825+00:00"
+        }
+      ]
+    },
+    "2150": {
+      "recent_failures": [
+        {
+          "identity": "2150:1:1",
+          "at": "2026-12-16T11:54:47.826142+00:00"
         }
       ]
     }
