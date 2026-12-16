@@ -1670409,12 +1670409,6 @@
     },
     "2297:1:2": {
       "episode_key": "romulus:s1:e2",
-      "claim": {
-        "worker_id": "ad2eb475c3124cbe84d3b351f6993ec2-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:08:48.779835+00:00",
-        "lease_expires_at": "2026-12-16T09:08:48.779841+00:00"
-      },
       "source": {
         "source_id": "22730544",
         "source_url": "https://sdilej.cz/22730544/romulus.s01e02.1080p.cz.mkv",
@@ -1670439,22 +1670433,29 @@
         "display_name": "Romulus S01E02 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:09:03.116912+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32137885",
-        "size_bytes": 619112480
-      },
-      "transfer_receipt": {
-        "target_video_id": "32137885",
-        "size_bytes": 619112480,
-        "source_bytes_read": 619112480,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32137885",
         "source_bytes_read": 619112480,
         "elapsed_seconds": 30.812,
         "finished_at": "2026-12-16T03:10:29.871935+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32137885",
+          "size_bytes": 619112480,
+          "source_bytes_read": 619112480,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "22730544",
+        "source_url": "https://sdilej.cz/22730544/romulus.s01e02.1080p.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32137885",
+        "display_name": "Romulus S01E02 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T03:10:53.966208+00:00"
       }
     },
     "2297:1:3": {
@@ -1670536,7 +1670537,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:10:46.131351+00:00",
+  "updated_at": "2026-12-16T03:10:53.966222+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
