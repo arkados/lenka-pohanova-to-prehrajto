@@ -1672295,12 +1672295,6 @@
     },
     "4523:1:4": {
       "episode_key": "mrtvý úhel:s1:e4",
-      "claim": {
-        "worker_id": "a0eebe18fa8b41a1ac841fbdbed4d27e-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:42:44.311703+00:00",
-        "lease_expires_at": "2026-12-16T09:42:44.311710+00:00"
-      },
       "source": {
         "source_id": "31990474",
         "source_url": "https://sdilej.cz/31990474/mrtvy-uhel-s01e04-cz-dabing-1080p-full-hd.mkv",
@@ -1672324,7 +1672318,18 @@
         },
         "display_name": "La Promesse S01E04 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:43:01.548591+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31990474:https://sdilej.cz/31990474/mrtvy-uhel-s01e04-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-16T03:43:15.391237+00:00",
+        "retry_after": "2026-12-16T09:43:15.391237+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T03:43:15.391342+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "4523:1:5": {
       "episode_key": "mrtvý úhel:s1:e5",
@@ -1672365,7 +1672370,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:43:08.629947+00:00",
+  "updated_at": "2026-12-16T03:43:15.391348+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1674959,19 +1674964,19 @@
     "4523": {
       "recent_failures": [
         {
-          "identity": "4523:1:1",
-          "at": "2026-12-16T03:41:33.354753+00:00"
-        },
-        {
           "identity": "4523:1:2",
           "at": "2026-12-16T03:42:10.302152+00:00"
         },
         {
           "identity": "4523:1:3",
           "at": "2026-12-16T03:42:37.285777+00:00"
+        },
+        {
+          "identity": "4523:1:4",
+          "at": "2026-12-16T03:43:15.391237+00:00"
         }
       ],
-      "retry_after": "2026-12-16T03:52:37.285777+00:00"
+      "retry_after": "2026-12-16T03:53:15.391237+00:00"
     }
   }
 }
