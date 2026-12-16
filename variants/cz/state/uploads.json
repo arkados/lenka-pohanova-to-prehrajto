@@ -1674867,12 +1674867,6 @@
     },
     "4174:1:1": {
       "episode_key": "ângela diniz: zavražděná a odsouzená:s1:e1",
-      "claim": {
-        "worker_id": "cc4523f637cb4efb85f882b9062eb582-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T04:27:49.870604+00:00",
-        "lease_expires_at": "2026-12-16T10:27:49.870611+00:00"
-      },
       "source": {
         "source_id": "32598466",
         "source_url": "https://sdilej.cz/32598466/angela-diniz-zavrazdena-a-odsouzena-s01e01-cz-dabing-1080p-full-hd.mkv",
@@ -1674896,7 +1674890,18 @@
         },
         "display_name": "Ângela Diniz: Assassinada e Condenada S01E01 I - Quero me Separar 720p CZ Dabing",
         "prepared_at": "2026-12-16T04:27:57.382466+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32598466:https://sdilej.cz/32598466/angela-diniz-zavrazdena-a-odsouzena-s01e01-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-16T04:28:05.177469+00:00",
+        "retry_after": "2026-12-16T10:28:05.177469+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T04:28:05.177501+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1674904,7 +1674909,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T04:27:57.382484+00:00",
+  "updated_at": "2026-12-16T04:28:05.177505+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1677516,6 +1677521,14 @@
         }
       ],
       "retry_after": "2026-12-16T04:06:18.199525+00:00"
+    },
+    "4174": {
+      "recent_failures": [
+        {
+          "identity": "4174:1:1",
+          "at": "2026-12-16T04:28:05.177469+00:00"
+        }
+      ]
     }
   }
 }
