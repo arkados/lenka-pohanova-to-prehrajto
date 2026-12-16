@@ -1704579,12 +1704579,6 @@
     },
     "452:6:2": {
       "episode_key": "můj přítel monk:s6:e2",
-      "claim": {
-        "worker_id": "e009cc99f98e42e1b34089f13ddeacb0-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-16T22:53:59.230415+00:00",
-        "lease_expires_at": "2026-12-17T04:53:59.230419+00:00"
-      },
       "source": {
         "source_id": "33673099",
         "source_url": "https://sdilej.cz/33673099/monk-s06e02-czdab.mp4",
@@ -1704608,7 +1704602,18 @@
         },
         "display_name": "Monk S06E02 Mr. Monk and the Rapper SD CZ Dabing",
         "prepared_at": "2026-12-16T22:54:21.167167+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33673099:https://sdilej.cz/33673099/monk-s06e02-czdab.mp4",
+        "at": "2026-12-16T22:54:45.232481+00:00",
+        "retry_after": "2026-12-17T04:54:45.232481+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T22:54:45.232527+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1704616,7 +1704621,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T22:54:36.390385+00:00",
+  "updated_at": "2026-12-16T22:54:45.232534+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1707315,8 +1707320,8 @@
     "452": {
       "recent_failures": [
         {
-          "identity": "452:5:2",
-          "at": "2026-12-16T22:43:07.251819+00:00"
+          "identity": "452:6:2",
+          "at": "2026-12-16T22:54:45.232481+00:00"
         }
       ],
       "retry_after": "2026-12-16T20:37:09.627039+00:00"
