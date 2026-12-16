@@ -1672333,12 +1672333,6 @@
     },
     "4523:1:5": {
       "episode_key": "mrtvý úhel:s1:e5",
-      "claim": {
-        "worker_id": "c4801aaadcf041fd83ec6103be52d096-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T03:42:52.378141+00:00",
-        "lease_expires_at": "2026-12-16T09:42:52.378148+00:00"
-      },
       "source": {
         "source_id": "31990557",
         "source_url": "https://sdilej.cz/31990557/mrtvy-uhel-s01e05-cz-dabing-1080p-full-hd.mkv",
@@ -1672362,7 +1672356,18 @@
         },
         "display_name": "La Promesse S01E05 1080p CZ Dabing",
         "prepared_at": "2026-12-16T03:43:08.629926+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "31990557:https://sdilej.cz/31990557/mrtvy-uhel-s01e05-cz-dabing-1080p-full-hd.mkv",
+        "at": "2026-12-16T03:43:23.803396+00:00",
+        "retry_after": "2026-12-16T09:43:23.803396+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T03:43:23.803464+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1672370,7 +1672375,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T03:43:15.391348+00:00",
+  "updated_at": "2026-12-16T03:43:23.803468+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1674964,19 +1674969,19 @@
     "4523": {
       "recent_failures": [
         {
-          "identity": "4523:1:2",
-          "at": "2026-12-16T03:42:10.302152+00:00"
-        },
-        {
           "identity": "4523:1:3",
           "at": "2026-12-16T03:42:37.285777+00:00"
         },
         {
           "identity": "4523:1:4",
           "at": "2026-12-16T03:43:15.391237+00:00"
+        },
+        {
+          "identity": "4523:1:5",
+          "at": "2026-12-16T03:43:23.803396+00:00"
         }
       ],
-      "retry_after": "2026-12-16T03:53:15.391237+00:00"
+      "retry_after": "2026-12-16T03:53:23.803396+00:00"
     }
   }
 }
