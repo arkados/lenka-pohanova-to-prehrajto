@@ -1685675,12 +1685675,6 @@
     },
     "6794:1:6": {
       "episode_key": "ostrov lhářů:s1:e6",
-      "claim": {
-        "worker_id": "a12827b24a744c50a56513e674035728-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T11:13:31.360619+00:00",
-        "lease_expires_at": "2026-12-16T17:13:31.360637+00:00"
-      },
       "source": {
         "source_id": "32136683",
         "source_url": "https://sdilej.cz/32136683/ostrov-lharu-s01e06-cz-dabing-1080p-full-hd.mp4",
@@ -1685704,7 +1685698,18 @@
         },
         "display_name": "We Were Liars S01E06 When Lies Gives You Lemons 1080p CZ Dabing",
         "prepared_at": "2026-12-16T11:13:47.821184+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32136683:https://sdilej.cz/32136683/ostrov-lharu-s01e06-cz-dabing-1080p-full-hd.mp4",
+        "at": "2026-12-16T11:13:58.291178+00:00",
+        "retry_after": "2026-12-16T17:13:58.291178+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T11:13:58.291216+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1685712,7 +1685717,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T11:13:47.821206+00:00",
+  "updated_at": "2026-12-16T11:13:58.291221+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1688362,6 +1688367,14 @@
         {
           "identity": "432:1:2",
           "at": "2026-12-16T10:40:21.649391+00:00"
+        }
+      ]
+    },
+    "6794": {
+      "recent_failures": [
+        {
+          "identity": "6794:1:6",
+          "at": "2026-12-16T11:13:58.291178+00:00"
         }
       ]
     }
