@@ -1668495,12 +1668495,6 @@
     },
     "599:1:1": {
       "episode_key": "obžalovaní:s1:e1",
-      "claim": {
-        "worker_id": "65849b6347f44a95bed3f4547687cbf7-worker-0",
-        "run_id": "49673668014",
-        "claimed_at": "2026-12-16T02:30:21.313841+00:00",
-        "lease_expires_at": "2026-12-16T08:30:21.313848+00:00"
-      },
       "source": {
         "source_id": "35391175",
         "source_url": "https://sdilej.cz/35391175/obzalovani-s01e01-cz-dabing.mkv",
@@ -1668524,7 +1668518,18 @@
         },
         "display_name": "Accused S01E01 Scott's Story 1080p CZ Dabing",
         "prepared_at": "2026-12-16T02:30:28.499680+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "35391175:https://sdilej.cz/35391175/obzalovani-s01e01-cz-dabing.mkv",
+        "at": "2026-12-16T02:30:37.592744+00:00",
+        "retry_after": "2026-12-16T08:30:37.592744+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T02:30:37.592776+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1668532,7 +1668537,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T02:30:28.499714+00:00",
+  "updated_at": "2026-12-16T02:30:37.592781+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1671103,6 +1671108,14 @@
         {
           "identity": "44:1:1",
           "at": "2026-12-16T00:59:10.383477+00:00"
+        }
+      ]
+    },
+    "599": {
+      "recent_failures": [
+        {
+          "identity": "599:1:1",
+          "at": "2026-12-16T02:30:37.592744+00:00"
         }
       ]
     }
