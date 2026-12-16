@@ -1687117,12 +1687117,6 @@
     },
     "2150:1:8": {
       "episode_key": "ransom canyon:s1:e8",
-      "claim": {
-        "worker_id": "2d31a41f744b469f8dfcfc56939e544e-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T12:11:36.851433+00:00",
-        "lease_expires_at": "2026-12-16T18:11:36.851449+00:00"
-      },
       "source": {
         "source_id": "30968156",
         "source_url": "https://sdilej.cz/30968156/ransom-canyon-s01e08-2025-1080p-cz-dab-serial.mkv",
@@ -1687146,7 +1687140,18 @@
         },
         "display_name": "Ransom Canyon S01E08 The Bad Seed 1080p CZ Dabing",
         "prepared_at": "2026-12-16T12:11:55.674835+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30968156:https://sdilej.cz/30968156/ransom-canyon-s01e08-2025-1080p-cz-dab-serial.mkv",
+        "at": "2026-12-16T12:12:11.953114+00:00",
+        "retry_after": "2026-12-16T18:12:11.953114+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T12:12:11.953162+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "2150:1:7": {
       "episode_key": "ransom canyon:s1:e7",
@@ -1687187,7 +1687192,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T12:12:03.554870+00:00",
+  "updated_at": "2026-12-16T12:12:11.953168+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1689855,16 +1689860,8 @@
     "2150": {
       "recent_failures": [
         {
-          "identity": "2150:1:1",
-          "at": "2026-12-16T11:54:47.826142+00:00"
-        },
-        {
-          "identity": "2150:1:4",
-          "at": "2026-12-16T11:57:32.056128+00:00"
-        },
-        {
-          "identity": "2150:1:5",
-          "at": "2026-12-16T11:59:25.818512+00:00"
+          "identity": "2150:1:8",
+          "at": "2026-12-16T12:12:11.953114+00:00"
         }
       ],
       "retry_after": "2026-12-16T12:09:25.818512+00:00"
