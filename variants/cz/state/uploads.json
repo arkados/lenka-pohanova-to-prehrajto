@@ -1675058,12 +1675058,6 @@
     },
     "360:1:5": {
       "episode_key": "kafka:s1:e5",
-      "claim": {
-        "worker_id": "33faf6f9968e4d3cac3bd634dcaf661d-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T04:30:44.873547+00:00",
-        "lease_expires_at": "2026-12-16T10:30:44.873555+00:00"
-      },
       "source": {
         "source_id": "29259682",
         "source_url": "https://sdilej.cz/29259682/kafka-s01e05-hd-cz-dabing.mkv",
@@ -1675088,22 +1675082,29 @@
         "display_name": "Kafka S01E05 Milena 1080p CZ Dabing",
         "prepared_at": "2026-12-16T04:30:51.762393+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32139063",
-        "size_bytes": 1985120478
-      },
-      "transfer_receipt": {
-        "target_video_id": "32139063",
-        "size_bytes": 1985120478,
-        "source_bytes_read": 1985120478,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32139063",
         "source_bytes_read": 1985120478,
         "elapsed_seconds": 159.218,
         "finished_at": "2026-12-16T04:33:58.451319+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32139063",
+          "size_bytes": 1985120478,
+          "source_bytes_read": 1985120478,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29259682",
+        "source_url": "https://sdilej.cz/29259682/kafka-s01e05-hd-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32139063",
+        "display_name": "Kafka S01E05 Milena 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T04:34:13.717681+00:00"
       }
     },
     "7656:1:2": {
@@ -1675149,7 +1675150,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T04:34:07.018750+00:00",
+  "updated_at": "2026-12-16T04:34:13.717697+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
