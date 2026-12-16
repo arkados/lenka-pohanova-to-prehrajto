@@ -1684613,12 +1684613,6 @@
     },
     "432:1:2": {
       "episode_key": "dracula:s1:e2",
-      "claim": {
-        "worker_id": "dc99271909c847c6acfc2f11db427f4e-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T10:40:01.464387+00:00",
-        "lease_expires_at": "2026-12-16T16:40:01.464402+00:00"
-      },
       "source": {
         "source_id": "34234855",
         "source_url": "https://sdilej.cz/34234855/dracula-s01e02-cz-dabing.mp4",
@@ -1684642,7 +1684636,18 @@
         },
         "display_name": "Dracula (2020) S01E02 Blood Vessel 1080p CZ Dabing",
         "prepared_at": "2026-12-16T10:40:08.974994+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34234855:https://sdilej.cz/34234855/dracula-s01e02-cz-dabing.mp4",
+        "at": "2026-12-16T10:40:21.649391+00:00",
+        "retry_after": "2026-12-16T16:40:21.649391+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T10:40:21.649424+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1684650,7 +1684655,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T10:40:08.975013+00:00",
+  "updated_at": "2026-12-16T10:40:21.649429+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1687284,6 +1687289,14 @@
         {
           "identity": "932:2:1",
           "at": "2026-12-16T05:03:22.456999+00:00"
+        }
+      ]
+    },
+    "432": {
+      "recent_failures": [
+        {
+          "identity": "432:1:2",
+          "at": "2026-12-16T10:40:21.649391+00:00"
         }
       ]
     }
