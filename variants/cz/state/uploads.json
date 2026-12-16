@@ -1704013,12 +1704013,6 @@
     },
     "452:5:2": {
       "episode_key": "můj přítel monk:s5:e2",
-      "claim": {
-        "worker_id": "a9fbe8c8436a4214a737ad877b83aac8-worker-0",
-        "run_id": "49882035917",
-        "claimed_at": "2026-12-16T22:42:13.749463+00:00",
-        "lease_expires_at": "2026-12-17T04:42:13.749473+00:00"
-      },
       "source": {
         "source_id": "33159279",
         "source_url": "https://sdilej.cz/33159279/muj-pritel-monk-s05e02-cz-dabing.avi",
@@ -1704042,7 +1704036,18 @@
         },
         "display_name": "Monk S05E02 Mr. Monk and the Garbage Strike SD CZ Dabing",
         "prepared_at": "2026-12-16T22:42:44.341020+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33159279:https://sdilej.cz/33159279/muj-pritel-monk-s05e02-cz-dabing.avi",
+        "at": "2026-12-16T22:43:07.251819+00:00",
+        "retry_after": "2026-12-17T04:43:07.251819+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T22:43:07.251866+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "452:5:3": {
       "episode_key": "můj přítel monk:s5:e3",
@@ -1704086,7 +1704091,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T22:43:00.229446+00:00",
+  "updated_at": "2026-12-16T22:43:07.251871+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1706785,16 +1706790,8 @@
     "452": {
       "recent_failures": [
         {
-          "identity": "452:2:2",
-          "at": "2026-12-16T20:26:53.492781+00:00"
-        },
-        {
-          "identity": "452:2:9",
-          "at": "2026-12-16T20:27:01.409312+00:00"
-        },
-        {
-          "identity": "452:2:3",
-          "at": "2026-12-16T20:27:09.627039+00:00"
+          "identity": "452:5:2",
+          "at": "2026-12-16T22:43:07.251819+00:00"
         }
       ],
       "retry_after": "2026-12-16T20:37:09.627039+00:00"
