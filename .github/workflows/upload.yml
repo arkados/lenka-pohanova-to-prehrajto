@@ -11,7 +11,7 @@ on:
         default: 3
       workers:
         type: number
-        default: 3
+        default: 1
       variant:
         type: choice
         options: [all, cz, en, en_plain]
@@ -31,7 +31,7 @@ jobs:
     env:
       MODE: ${{ inputs.mode || 'continuous' }}
       LIMIT: ${{ inputs.limit || '3' }}
-      WORKERS: ${{ inputs.workers || '3' }}
+      WORKERS: ${{ inputs.workers || '1' }}
       VARIANT: ${{ inputs.variant || 'all' }}
     steps:
       - uses: actions/checkout@v4

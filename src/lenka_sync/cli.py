@@ -23,7 +23,7 @@ def parser():
     result.add_argument("--root", type=Path, default=Path.cwd())
     result.add_argument("--upstream", type=Path)
     result.add_argument("--limit", type=int, default=10)
-    result.add_argument("--workers", type=int, default=3)
+    result.add_argument("--workers", type=int, default=1)
     result.add_argument("--variant", choices=["all", *VARIANTS], default="all")
     result.add_argument("--runtime-minutes", type=int, default=40)
     result.add_argument("--persist-git-state", action="store_true")

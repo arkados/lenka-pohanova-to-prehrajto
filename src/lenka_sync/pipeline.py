@@ -185,7 +185,7 @@ def prepare(root, *, limit=50, runtime_minutes=40, persist=False, discovery=None
     return dict(checked=checked, selected={variant: len(values) for variant, values in selected.items()})
 
 
-def upload(root, *, workers=3, limit=3, runtime_minutes=240, continuous=False, persist=False, variant="all"):
+def upload(root, *, workers=1, limit=3, runtime_minutes=240, continuous=False, persist=False, variant="all"):
     selected_variants = VARIANTS if variant == "all" else (variant,)
     creds = credentials()
     lock = threading.RLock()

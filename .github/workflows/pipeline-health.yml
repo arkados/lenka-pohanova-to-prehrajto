@@ -47,7 +47,7 @@ jobs:
             exit 0
           fi
           echo "No active upload run; resuming the continuous uploader"
-          gh workflow run upload.yml --repo "$GITHUB_REPOSITORY" -f mode=continuous -f limit=3 -f workers=3 -f variant=all
+          gh workflow run upload.yml --repo "$GITHUB_REPOSITORY" -f mode=continuous -f limit=3 -f workers=1 -f variant=all
 
       - name: Resume source producers after a missed hourly start
         if: ${{ !cancelled() }}
