@@ -47,3 +47,16 @@ def test_workflow_secrets_are_available_only_to_service_operations():
             for step in job["steps"]:
                 if "uses" in step or "pip install" in step.get("run", ""):
                     assert "secrets." not in str(step.get("env", {})), path.name
+
+
+def test_uploads_run_one_transfer_at_a_time_by_default():
+    root = Path(__file__).parents[1]
+    directory = root / ".github/workflows"
+    upload = yaml.safe_load((directory / "upload.yml").read_text())
+    assert upload[True]["workflow_dispatch"]["inputs"]["workers"]["default"] == 1
+    assert "inputs.workers || '1'" in upload["jobs"]["upload"]["env"]["WORKERS"]
+    health = (directory / "pipeline-health.yml").read_text()
+    assert "upload.yml" in health and "-f workers=1 " in health
+    assert "workers=3" not in health
+    from lenka_sync.cli import parser
+    assert parser().parse_args(["upload"]).workers == 1
