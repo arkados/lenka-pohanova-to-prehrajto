@@ -1687818,12 +1687818,6 @@
     },
     "2719:1:3": {
       "episode_key": "mary & george:s1:e3",
-      "claim": {
-        "worker_id": "2ed3c3803b4f485eb2e5836175b239c6-worker-0",
-        "run_id": "49771705348",
-        "claimed_at": "2026-12-16T12:36:40.592218+00:00",
-        "lease_expires_at": "2026-12-16T18:36:40.592229+00:00"
-      },
       "source": {
         "source_id": "33182209",
         "source_url": "https://sdilej.cz/33182209/mary-george-s01e03-cz-dabing-1080p.mkv",
@@ -1687847,7 +1687841,18 @@
         },
         "display_name": "Mary & George S01E03 Not So Much As Love As by Awe 1080p CZ Dabing",
         "prepared_at": "2026-12-16T12:36:48.133821+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33182209:https://sdilej.cz/33182209/mary-george-s01e03-cz-dabing-1080p.mkv",
+        "at": "2026-12-16T12:36:57.160607+00:00",
+        "retry_after": "2026-12-16T18:36:57.160607+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-16T12:36:57.160674+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1687855,7 +1687860,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T12:36:48.133837+00:00",
+  "updated_at": "2026-12-16T12:36:57.160679+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1690538,8 +1690543,13 @@
         {
           "identity": "2719:1:2",
           "at": "2026-12-16T12:36:29.386786+00:00"
+        },
+        {
+          "identity": "2719:1:3",
+          "at": "2026-12-16T12:36:57.160607+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-16T12:46:57.160607+00:00"
     }
   }
 }
