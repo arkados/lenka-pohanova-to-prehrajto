@@ -1677532,12 +1677532,6 @@
     },
     "2954:1:1": {
       "episode_key": "šoférka:s1:e1",
-      "claim": {
-        "worker_id": "b7d385e14a684379a6fdd833c3cf0cca-worker-0",
-        "run_id": "49705955612",
-        "claimed_at": "2026-12-16T05:49:07.853533+00:00",
-        "lease_expires_at": "2026-12-16T11:49:07.853539+00:00"
-      },
       "source": {
         "source_id": "34792653",
         "source_url": "https://sdilej.cz/34792653/soferka-s01e01-001-2024-fhd-o-dvou-sestrach-s-.mp4",
@@ -1677562,22 +1677556,29 @@
         "display_name": "Pereviznitsya S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-16T05:49:22.925579+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32140018",
-        "size_bytes": 632374751
-      },
-      "transfer_receipt": {
-        "target_video_id": "32140018",
-        "size_bytes": 632374751,
-        "source_bytes_read": 632374751,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32140018",
         "source_bytes_read": 632374751,
         "elapsed_seconds": 46.833,
         "finished_at": "2026-12-16T05:50:42.888919+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32140018",
+          "size_bytes": 632374751,
+          "source_bytes_read": 632374751,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34792653",
+        "source_url": "https://sdilej.cz/34792653/soferka-s01e01-001-2024-fhd-o-dvou-sestrach-s-.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32140018",
+        "display_name": "Pereviznitsya S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-16T05:50:50.245099+00:00"
       }
     }
   },
@@ -1677586,7 +1677587,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-16T05:50:42.888938+00:00",
+  "updated_at": "2026-12-16T05:50:50.245120+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
