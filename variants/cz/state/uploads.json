@@ -1711629,12 +1711629,6 @@
     },
     "24:1:6": {
       "episode_key": "power:s1:e6",
-      "claim": {
-        "worker_id": "cee04580ca894e98891843ac8d02311d-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T04:02:23.728470+00:00",
-        "lease_expires_at": "2026-12-17T10:02:23.728474+00:00"
-      },
       "source": {
         "source_id": "33530445",
         "source_url": "https://sdilej.cz/33530445/power.2014.s01e06.mkv",
@@ -1711659,22 +1711653,29 @@
         "display_name": "Power S01E06 Who You With? 1080p CZ Dabing",
         "prepared_at": "2026-12-17T04:02:32.725739+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32181575",
-        "size_bytes": 1000290567
-      },
-      "transfer_receipt": {
-        "target_video_id": "32181575",
-        "size_bytes": 1000290567,
-        "source_bytes_read": 1000290567,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32181575",
         "source_bytes_read": 1000290567,
         "elapsed_seconds": 55.329,
         "finished_at": "2026-12-17T04:03:56.253598+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32181575",
+          "size_bytes": 1000290567,
+          "source_bytes_read": 1000290567,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33530445",
+        "source_url": "https://sdilej.cz/33530445/power.2014.s01e06.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32181575",
+        "display_name": "Power S01E06 Who You With? 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T04:04:04.132976+00:00"
       }
     }
   },
@@ -1711683,7 +1711684,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T04:03:56.253619+00:00",
+  "updated_at": "2026-12-17T04:04:04.132991+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
