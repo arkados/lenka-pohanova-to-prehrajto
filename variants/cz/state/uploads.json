@@ -1708899,12 +1708899,6 @@
     },
     "579:1:7": {
       "episode_key": "goliáš:s1:e7",
-      "claim": {
-        "worker_id": "1fbc38ac0e0a4a95a3f9cd88b2815635-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-17T01:49:48.935542+00:00",
-        "lease_expires_at": "2026-12-17T07:49:48.935550+00:00"
-      },
       "source": {
         "source_id": "34117972",
         "source_url": "https://sdilej.cz/34117972/golias-s01e07-cz-dabing.mkv",
@@ -1708928,7 +1708922,18 @@
         },
         "display_name": "Goliath S01E07 Beauty and the Beast 1080p CZ Dabing",
         "prepared_at": "2026-12-17T01:50:04.711531+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34117972:https://sdilej.cz/34117972/golias-s01e07-cz-dabing.mkv",
+        "at": "2026-12-17T01:50:20.244132+00:00",
+        "retry_after": "2026-12-17T07:50:20.244132+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-17T01:50:20.244496+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1708936,7 +1708941,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T01:50:12.115758+00:00",
+  "updated_at": "2026-12-17T01:50:20.244506+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1711764,8 +1711769,13 @@
         {
           "identity": "579:1:5",
           "at": "2026-12-17T01:49:21.437864+00:00"
+        },
+        {
+          "identity": "579:1:7",
+          "at": "2026-12-17T01:50:20.244132+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-17T02:00:20.244132+00:00"
     }
   }
 }
