@@ -1708749,12 +1708749,6 @@
     },
     "579:1:4": {
       "episode_key": "goliáš:s1:e4",
-      "claim": {
-        "worker_id": "33730baa2e2c47a9a466a26c2c2153ea-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-17T01:48:11.836587+00:00",
-        "lease_expires_at": "2026-12-17T07:48:11.836595+00:00"
-      },
       "source": {
         "source_id": "34117906",
         "source_url": "https://sdilej.cz/34117906/golias-s01e04-cz-dabing.mkv",
@@ -1708778,7 +1708772,18 @@
         },
         "display_name": "Goliath S01E04 It's Donald 1080p CZ Dabing",
         "prepared_at": "2026-12-17T01:48:28.253998+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34117906:https://sdilej.cz/34117906/golias-s01e04-cz-dabing.mkv",
+        "at": "2026-12-17T01:48:42.207306+00:00",
+        "retry_after": "2026-12-17T07:48:42.207306+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-17T01:48:42.207342+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     },
     "579:1:3": {
       "episode_key": "goliáš:s1:e3",
@@ -1708819,7 +1708824,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T01:48:35.166587+00:00",
+  "updated_at": "2026-12-17T01:48:42.207347+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1711635,6 +1711640,14 @@
         {
           "identity": "299:1:4",
           "at": "2026-12-16T20:25:48.630211+00:00"
+        }
+      ]
+    },
+    "579": {
+      "recent_failures": [
+        {
+          "identity": "579:1:4",
+          "at": "2026-12-17T01:48:42.207306+00:00"
         }
       ]
     }
