@@ -1715844,12 +1715844,6 @@
     },
     "1026:1:1": {
       "episode_key": "peklo:s1:e1",
-      "claim": {
-        "worker_id": "c0b72072fce542d5b1cfd0969cbfa734-worker-0",
-        "run_id": "50010602947",
-        "claimed_at": "2026-12-17T11:09:08.597175+00:00",
-        "lease_expires_at": "2026-12-17T17:09:08.597183+00:00"
-      },
       "source": {
         "source_id": "33078798",
         "source_url": "https://sdilej.cz/33078798/hellbound.s01e01.mkv",
@@ -1715874,22 +1715868,29 @@
         "display_name": "JiOg S01E01 1Hwa 1080p CZ Dabing",
         "prepared_at": "2026-12-17T11:09:16.577537+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32194181",
-        "size_bytes": 1440173120
-      },
-      "transfer_receipt": {
-        "target_video_id": "32194181",
-        "size_bytes": 1440173120,
-        "source_bytes_read": 1440173120,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32194181",
         "source_bytes_read": 1440173120,
         "elapsed_seconds": 128.315,
         "finished_at": "2026-12-17T11:11:57.079729+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32194181",
+          "size_bytes": 1440173120,
+          "source_bytes_read": 1440173120,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33078798",
+        "source_url": "https://sdilej.cz/33078798/hellbound.s01e01.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32194181",
+        "display_name": "JiOg S01E01 1Hwa 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T11:12:05.153581+00:00"
       }
     }
   },
@@ -1715898,7 +1715899,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T11:11:57.079751+00:00",
+  "updated_at": "2026-12-17T11:12:05.153598+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
