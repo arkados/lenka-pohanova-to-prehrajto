@@ -1721578,12 +1721578,6 @@
     },
     "626:3:9": {
       "episode_key": "zelenáč:s3:e9",
-      "claim": {
-        "worker_id": "c460b29bd99747f3a5f1cd94f148049b-worker-0",
-        "run_id": "50093447208",
-        "claimed_at": "2026-12-17T19:01:08.015917+00:00",
-        "lease_expires_at": "2026-12-18T01:01:08.015924+00:00"
-      },
       "source": {
         "source_id": "29106451",
         "source_url": "https://sdilej.cz/29106451/zelenac-the-rookie-s03e09-hd-5.1-cz-dabing.mkv",
@@ -1721608,22 +1721602,29 @@
         "display_name": "The Rookie S03E09 Amber 1080p CZ Dabing",
         "prepared_at": "2026-12-17T19:01:15.572720+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32206510",
-        "size_bytes": 1850412323
-      },
-      "transfer_receipt": {
-        "target_video_id": "32206510",
-        "size_bytes": 1850412323,
-        "source_bytes_read": 1850412323,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32206510",
         "source_bytes_read": 1850412323,
         "elapsed_seconds": 218.005,
         "finished_at": "2026-12-17T19:05:25.421383+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32206510",
+          "size_bytes": 1850412323,
+          "source_bytes_read": 1850412323,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29106451",
+        "source_url": "https://sdilej.cz/29106451/zelenac-the-rookie-s03e09-hd-5.1-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32206510",
+        "display_name": "The Rookie S03E09 Amber 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T19:05:33.576321+00:00"
       }
     }
   },
@@ -1721632,7 +1721633,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T19:05:25.421402+00:00",
+  "updated_at": "2026-12-17T19:05:33.576340+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
