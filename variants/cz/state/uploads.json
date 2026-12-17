@@ -1707627,12 +1707627,6 @@
     },
     "2240:2:1": {
       "episode_key": "veliká:s2:e1",
-      "claim": {
-        "worker_id": "7dbe5b20a7fb4de8aeb6b693b4f5aef2-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-17T00:59:37.553409+00:00",
-        "lease_expires_at": "2026-12-17T06:59:37.553416+00:00"
-      },
       "source": {
         "source_id": "23145307",
         "source_url": "https://sdilej.cz/23145307/velika.s02e01.cz-dabing.mkv",
@@ -1707657,22 +1707651,29 @@
         "display_name": "The Great S02E01 Heads It's Me 1080p CZ Dabing",
         "prepared_at": "2026-12-17T00:59:44.715166+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32175539",
-        "size_bytes": 1494267977
-      },
-      "transfer_receipt": {
-        "target_video_id": "32175539",
-        "size_bytes": 1494267977,
-        "source_bytes_read": 1494267977,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32175539",
         "source_bytes_read": 1494267977,
         "elapsed_seconds": 534.874,
         "finished_at": "2026-12-17T01:09:28.860756+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32175539",
+          "size_bytes": 1494267977,
+          "source_bytes_read": 1494267977,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "23145307",
+        "source_url": "https://sdilej.cz/23145307/velika.s02e01.cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32175539",
+        "display_name": "The Great S02E01 Heads It's Me 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T01:09:37.940524+00:00"
       }
     },
     "2240:2:2": {
@@ -1707769,7 +1707770,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T01:09:28.860776+00:00",
+  "updated_at": "2026-12-17T01:09:37.940539+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
