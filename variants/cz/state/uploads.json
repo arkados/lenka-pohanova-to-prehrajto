@@ -1708971,12 +1708971,6 @@
     },
     "4183:1:1": {
       "episode_key": "bedna:s1:e1",
-      "claim": {
-        "worker_id": "2bc5a19c7f0f4b509a519db546508723-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-17T01:54:00.942575+00:00",
-        "lease_expires_at": "2026-12-17T07:54:00.942581+00:00"
-      },
       "source": {
         "source_id": "34616878",
         "source_url": "https://sdilej.cz/34616878/bedna-s01e01-07-1993-cz-dabing-720p-fhd-silena-zena-v-podkrovi-1.-cast.mp4",
@@ -1709001,22 +1708995,29 @@
         "display_name": "Cracker S01E01 The Mad Woman in the Attic (1) 720p CZ Dabing",
         "prepared_at": "2026-12-17T01:54:09.914353+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32177330",
-        "size_bytes": 750042624
-      },
-      "transfer_receipt": {
-        "target_video_id": "32177330",
-        "size_bytes": 750042624,
-        "source_bytes_read": 750042624,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32177330",
         "source_bytes_read": 750042624,
         "elapsed_seconds": 68.689,
         "finished_at": "2026-12-17T01:56:08.939876+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32177330",
+          "size_bytes": 750042624,
+          "source_bytes_read": 750042624,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34616878",
+        "source_url": "https://sdilej.cz/34616878/bedna-s01e01-07-1993-cz-dabing-720p-fhd-silena-zena-v-podkrovi-1.-cast.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32177330",
+        "display_name": "Cracker S01E01 The Mad Woman in the Attic (1) 720p CZ Dabing",
+        "uploaded_at": "2026-12-17T01:56:23.665202+00:00"
       }
     }
   },
@@ -1709025,7 +1709026,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T01:56:16.599259+00:00",
+  "updated_at": "2026-12-17T01:56:23.665217+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
