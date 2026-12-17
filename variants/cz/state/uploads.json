@@ -1718973,12 +1718973,6 @@
     },
     "402:1:1": {
       "episode_key": "pod tlakem:s1:e1",
-      "claim": {
-        "worker_id": "d7dbf05037184fd580280659cacc6307-worker-0",
-        "run_id": "50057340469",
-        "claimed_at": "2026-12-17T14:58:55.785994+00:00",
-        "lease_expires_at": "2026-12-17T20:58:55.786003+00:00"
-      },
       "source": {
         "source_id": "31645802",
         "source_url": "https://sdilej.cz/31645802/pod-tlakem-hostage-s01e01-2025-cz-dabing-1080p.mp4",
@@ -1719003,22 +1718997,29 @@
         "display_name": "Hostage S01E01 1080p CZ Dabing",
         "prepared_at": "2026-12-17T14:59:02.784152+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32199518",
-        "size_bytes": 822247119
-      },
-      "transfer_receipt": {
-        "target_video_id": "32199518",
-        "size_bytes": 822247119,
-        "source_bytes_read": 822247119,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32199518",
         "source_bytes_read": 822247119,
         "elapsed_seconds": 41.748,
         "finished_at": "2026-12-17T15:00:16.976790+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32199518",
+          "size_bytes": 822247119,
+          "source_bytes_read": 822247119,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31645802",
+        "source_url": "https://sdilej.cz/31645802/pod-tlakem-hostage-s01e01-2025-cz-dabing-1080p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32199518",
+        "display_name": "Hostage S01E01 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T15:00:26.536932+00:00"
       }
     }
   },
@@ -1719027,7 +1719028,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T15:00:16.976812+00:00",
+  "updated_at": "2026-12-17T15:00:26.536953+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
