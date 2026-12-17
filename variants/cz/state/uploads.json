@@ -1711221,12 +1711221,6 @@
     },
     "4183:3:7": {
       "episode_key": "bedna:s3:e7",
-      "claim": {
-        "worker_id": "df7215fdaf0b4cd3bddc27e155cd76ee-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T03:33:13.688988+00:00",
-        "lease_expires_at": "2026-12-17T09:33:13.688993+00:00"
-      },
       "source": {
         "source_id": "34617476",
         "source_url": "https://sdilej.cz/34617476/bedna-s03e07-07-1995-cz-dabing-720p-fhd-prava-romance-2.-cast.mp4",
@@ -1711251,22 +1711245,29 @@
         "display_name": "Cracker S03E07 True Romance (2) 720p CZ Dabing",
         "prepared_at": "2026-12-17T03:33:20.941744+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32180507",
-        "size_bytes": 751866373
-      },
-      "transfer_receipt": {
-        "target_video_id": "32180507",
-        "size_bytes": 751866373,
-        "source_bytes_read": 751866373,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32180507",
         "source_bytes_read": 751866373,
         "elapsed_seconds": 40.658,
         "finished_at": "2026-12-17T03:34:30.710450+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32180507",
+          "size_bytes": 751866373,
+          "source_bytes_read": 751866373,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34617476",
+        "source_url": "https://sdilej.cz/34617476/bedna-s03e07-07-1995-cz-dabing-720p-fhd-prava-romance-2.-cast.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32180507",
+        "display_name": "Cracker S03E07 True Romance (2) 720p CZ Dabing",
+        "uploaded_at": "2026-12-17T03:34:39.402388+00:00"
       }
     }
   },
@@ -1711275,7 +1711276,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T03:34:30.710474+00:00",
+  "updated_at": "2026-12-17T03:34:39.402404+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
