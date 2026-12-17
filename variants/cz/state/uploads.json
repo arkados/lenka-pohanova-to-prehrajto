@@ -1717273,12 +1717273,6 @@
     },
     "2131:1:1": {
       "episode_key": "lapeni v síti:s1:e1",
-      "claim": {
-        "worker_id": "5812b983583a4f54bc0d24fba9397401-worker-0",
-        "run_id": "50057340469",
-        "claimed_at": "2026-12-17T13:39:27.617337+00:00",
-        "lease_expires_at": "2026-12-17T19:39:27.617346+00:00"
-      },
       "source": {
         "source_id": "30905991",
         "source_url": "https://sdilej.cz/30905991/lapeni-v-siti.caught-s01e01-2025-1080p-cz-dab.mkv",
@@ -1717302,7 +1717296,18 @@
         },
         "display_name": "Atrapados S01E01 Vivimos en la oscuridad 1080p CZ Dabing",
         "prepared_at": "2026-12-17T13:39:33.883120+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30905991:https://sdilej.cz/30905991/lapeni-v-siti.caught-s01e01-2025-1080p-cz-dab.mkv",
+        "at": "2026-12-17T13:39:41.876985+00:00",
+        "retry_after": "2026-12-17T19:39:41.876985+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-17T13:39:41.877020+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1717310,7 +1717315,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T13:39:33.883138+00:00",
+  "updated_at": "2026-12-17T13:39:41.877024+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1720133,6 +1720138,14 @@
         }
       ],
       "retry_after": "2026-12-17T08:38:23.964931+00:00"
+    },
+    "2131": {
+      "recent_failures": [
+        {
+          "identity": "2131:1:1",
+          "at": "2026-12-17T13:39:41.876985+00:00"
+        }
+      ]
     }
   }
 }
