@@ -1712865,12 +1712865,6 @@
     },
     "24:4:3": {
       "episode_key": "power:s4:e3",
-      "claim": {
-        "worker_id": "f6aa714f00be4e3882e865c2e331abb3-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T05:17:20.516238+00:00",
-        "lease_expires_at": "2026-12-17T11:17:20.516244+00:00"
-      },
       "source": {
         "source_id": "33530845",
         "source_url": "https://sdilej.cz/33530845/power.2014.s04e03.mkv",
@@ -1712895,22 +1712889,29 @@
         "display_name": "Power S04E03 The Kind of Man You Are 1080p CZ Dabing",
         "prepared_at": "2026-12-17T05:17:28.655945+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32184002",
-        "size_bytes": 922801148
-      },
-      "transfer_receipt": {
-        "target_video_id": "32184002",
-        "size_bytes": 922801148,
-        "source_bytes_read": 922801148,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32184002",
         "source_bytes_read": 922801148,
         "elapsed_seconds": 135.628,
         "finished_at": "2026-12-17T05:20:14.082909+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32184002",
+          "size_bytes": 922801148,
+          "source_bytes_read": 922801148,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33530845",
+        "source_url": "https://sdilej.cz/33530845/power.2014.s04e03.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32184002",
+        "display_name": "Power S04E03 The Kind of Man You Are 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T05:20:22.940112+00:00"
       }
     }
   },
@@ -1712919,7 +1712920,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T05:20:14.082929+00:00",
+  "updated_at": "2026-12-17T05:20:22.940128+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
