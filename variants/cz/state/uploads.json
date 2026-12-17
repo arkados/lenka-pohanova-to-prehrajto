@@ -1713120,12 +1713120,6 @@
     },
     "24:4:8": {
       "episode_key": "power:s4:e8",
-      "claim": {
-        "worker_id": "e8cfa83d48614e1487f49684065c952f-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T05:33:17.629289+00:00",
-        "lease_expires_at": "2026-12-17T11:33:17.629295+00:00"
-      },
       "source": {
         "source_id": "33530937",
         "source_url": "https://sdilej.cz/33530937/power.2014.s04e08.mkv",
@@ -1713150,22 +1713144,29 @@
         "display_name": "Power S04E08 It's Done 1080p CZ Dabing",
         "prepared_at": "2026-12-17T05:33:25.156973+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32184480",
-        "size_bytes": 870639106
-      },
-      "transfer_receipt": {
-        "target_video_id": "32184480",
-        "size_bytes": 870639106,
-        "source_bytes_read": 870639106,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32184480",
         "source_bytes_read": 870639106,
         "elapsed_seconds": 113.74,
         "finished_at": "2026-12-17T05:35:47.218293+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32184480",
+          "size_bytes": 870639106,
+          "source_bytes_read": 870639106,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33530937",
+        "source_url": "https://sdilej.cz/33530937/power.2014.s04e08.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32184480",
+        "display_name": "Power S04E08 It's Done 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T05:35:56.425353+00:00"
       }
     }
   },
@@ -1713174,7 +1713175,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T05:35:47.218336+00:00",
+  "updated_at": "2026-12-17T05:35:56.425369+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
