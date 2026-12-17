@@ -1717362,12 +1717362,6 @@
     },
     "2133:1:2": {
       "episode_key": "nezvěstní:s1:e2",
-      "claim": {
-        "worker_id": "8a93b3641555458eaea9d190a2258698-worker-0",
-        "run_id": "50057340469",
-        "claimed_at": "2026-12-17T13:46:06.923638+00:00",
-        "lease_expires_at": "2026-12-17T19:46:06.923648+00:00"
-      },
       "source": {
         "source_id": "16498034",
         "source_url": "https://sdilej.cz/16498034/nezvestni.01x02.1080i.hevc.hdtv.cz.mkv",
@@ -1717392,22 +1717386,29 @@
         "display_name": "The Missing S01E02 Pray for Me 1080p CZ Dabing",
         "prepared_at": "2026-12-17T13:46:13.227947+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32198007",
-        "size_bytes": 727061976
-      },
-      "transfer_receipt": {
-        "target_video_id": "32198007",
-        "size_bytes": 727061976,
-        "source_bytes_read": 727061976,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32198007",
         "source_bytes_read": 727061976,
         "elapsed_seconds": 48.412,
         "finished_at": "2026-12-17T13:47:27.746810+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32198007",
+          "size_bytes": 727061976,
+          "source_bytes_read": 727061976,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "16498034",
+        "source_url": "https://sdilej.cz/16498034/nezvestni.01x02.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32198007",
+        "display_name": "The Missing S01E02 Pray for Me 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T13:47:34.807406+00:00"
       }
     }
   },
@@ -1717416,7 +1717417,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T13:47:27.746831+00:00",
+  "updated_at": "2026-12-17T13:47:34.807426+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
