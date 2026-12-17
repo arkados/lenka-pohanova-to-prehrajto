@@ -1713183,12 +1713183,6 @@
     },
     "24:4:9": {
       "episode_key": "power:s4:e9",
-      "claim": {
-        "worker_id": "b49514ff394d49408bf59a0cf514ff61-worker-0",
-        "run_id": "49986853482",
-        "claimed_at": "2026-12-17T05:57:54.056827+00:00",
-        "lease_expires_at": "2026-12-17T11:57:54.056834+00:00"
-      },
       "source": {
         "source_id": "33530951",
         "source_url": "https://sdilej.cz/33530951/power.2014.s04e09.mkv",
@@ -1713213,22 +1713207,29 @@
         "display_name": "Power S04E09 That Ain't Me 1080p CZ Dabing",
         "prepared_at": "2026-12-17T05:58:01.193819+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32185201",
-        "size_bytes": 727377739
-      },
-      "transfer_receipt": {
-        "target_video_id": "32185201",
-        "size_bytes": 727377739,
-        "source_bytes_read": 727377739,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32185201",
         "source_bytes_read": 727377739,
         "elapsed_seconds": 31.15,
         "finished_at": "2026-12-17T05:59:00.384461+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32185201",
+          "size_bytes": 727377739,
+          "source_bytes_read": 727377739,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33530951",
+        "source_url": "https://sdilej.cz/33530951/power.2014.s04e09.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32185201",
+        "display_name": "Power S04E09 That Ain't Me 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T05:59:08.548400+00:00"
       }
     }
   },
@@ -1713237,7 +1713238,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T05:59:00.384482+00:00",
+  "updated_at": "2026-12-17T05:59:08.548416+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
