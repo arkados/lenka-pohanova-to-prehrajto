@@ -1710915,12 +1710915,6 @@
     },
     "4183:3:1": {
       "episode_key": "bedna:s3:e1",
-      "claim": {
-        "worker_id": "bbc1f597cd5e45a3b0506893dffcadbd-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T03:15:16.032330+00:00",
-        "lease_expires_at": "2026-12-17T09:15:16.032336+00:00"
-      },
       "source": {
         "source_id": "34617433",
         "source_url": "https://sdilej.cz/34617433/bedna-s03e01-07-1995-cz-dabing-720p-fhd-bratrska-laska-1.-cast.mp4",
@@ -1710945,22 +1710939,29 @@
         "display_name": "Cracker S03E01 Brotherly Love (1) 720p CZ Dabing",
         "prepared_at": "2026-12-17T03:15:23.747031+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32179915",
-        "size_bytes": 759588844
-      },
-      "transfer_receipt": {
-        "target_video_id": "32179915",
-        "size_bytes": 759588844,
-        "source_bytes_read": 759588844,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32179915",
         "source_bytes_read": 759588844,
         "elapsed_seconds": 39.954,
         "finished_at": "2026-12-17T03:16:31.982582+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32179915",
+          "size_bytes": 759588844,
+          "source_bytes_read": 759588844,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34617433",
+        "source_url": "https://sdilej.cz/34617433/bedna-s03e01-07-1995-cz-dabing-720p-fhd-bratrska-laska-1.-cast.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32179915",
+        "display_name": "Cracker S03E01 Brotherly Love (1) 720p CZ Dabing",
+        "uploaded_at": "2026-12-17T03:16:39.276242+00:00"
       }
     }
   },
@@ -1710969,7 +1710970,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T03:16:31.982599+00:00",
+  "updated_at": "2026-12-17T03:16:39.276255+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
