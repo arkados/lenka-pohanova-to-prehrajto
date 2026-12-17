@@ -1721374,12 +1721374,6 @@
     },
     "626:3:5": {
       "episode_key": "zelenáč:s3:e5",
-      "claim": {
-        "worker_id": "112c0d5e1213450ba7ff5538ffe656e6-worker-0",
-        "run_id": "50093447208",
-        "claimed_at": "2026-12-17T18:44:11.538659+00:00",
-        "lease_expires_at": "2026-12-18T00:44:11.538670+00:00"
-      },
       "source": {
         "source_id": "28349177",
         "source_url": "https://sdilej.cz/28349177/zelenac-s03e05-lockdown.mkv",
@@ -1721404,22 +1721398,29 @@
         "display_name": "The Rookie S03E05 Lockdown 1080p CZ Dabing",
         "prepared_at": "2026-12-17T18:44:19.839022+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32206051",
-        "size_bytes": 493973110
-      },
-      "transfer_receipt": {
-        "target_video_id": "32206051",
-        "size_bytes": 493973110,
-        "source_bytes_read": 493973110,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32206051",
         "source_bytes_read": 493973110,
         "elapsed_seconds": 22.449,
         "finished_at": "2026-12-17T18:45:11.884668+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32206051",
+          "size_bytes": 493973110,
+          "source_bytes_read": 493973110,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28349177",
+        "source_url": "https://sdilej.cz/28349177/zelenac-s03e05-lockdown.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32206051",
+        "display_name": "The Rookie S03E05 Lockdown 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T18:45:19.442963+00:00"
       }
     }
   },
@@ -1721428,7 +1721429,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T18:45:11.884706+00:00",
+  "updated_at": "2026-12-17T18:45:19.442982+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
