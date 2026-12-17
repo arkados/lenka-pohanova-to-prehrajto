@@ -1715322,12 +1715322,6 @@
     },
     "4373:1:1": {
       "episode_key": "daisy jones & the six:s1:e1",
-      "claim": {
-        "worker_id": "6ff82253e7e54728987b33be94a3c9f2-worker-0",
-        "run_id": "49986853482",
-        "claimed_at": "2026-12-17T09:19:43.885040+00:00",
-        "lease_expires_at": "2026-12-17T15:19:43.885049+00:00"
-      },
       "source": {
         "source_id": "28247121",
         "source_url": "https://sdilej.cz/28247121/daisy-jones-and-the-six-s01e01-cz-dab-720p.mp4",
@@ -1715352,22 +1715346,29 @@
         "display_name": "Daisy Jones & the Six S01E01 Track 1: Come and Get It 720p CZ Dabing",
         "prepared_at": "2026-12-17T09:19:51.770894+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32190968",
-        "size_bytes": 731031019
-      },
-      "transfer_receipt": {
-        "target_video_id": "32190968",
-        "size_bytes": 731031019,
-        "source_bytes_read": 731031019,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32190968",
         "source_bytes_read": 731031019,
         "elapsed_seconds": 61.025,
         "finished_at": "2026-12-17T09:21:21.783784+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32190968",
+          "size_bytes": 731031019,
+          "source_bytes_read": 731031019,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28247121",
+        "source_url": "https://sdilej.cz/28247121/daisy-jones-and-the-six-s01e01-cz-dab-720p.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32190968",
+        "display_name": "Daisy Jones & the Six S01E01 Track 1: Come and Get It 720p CZ Dabing",
+        "uploaded_at": "2026-12-17T09:21:30.606193+00:00"
       }
     }
   },
@@ -1715376,7 +1715377,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T09:21:21.783805+00:00",
+  "updated_at": "2026-12-17T09:21:30.606209+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
