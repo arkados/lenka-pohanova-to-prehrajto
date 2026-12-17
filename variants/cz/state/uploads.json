@@ -1712292,12 +1712292,6 @@
     },
     "24:3:2": {
       "episode_key": "power:s3:e2",
-      "claim": {
-        "worker_id": "719674170669431fb6649e123a0a71be-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T04:42:45.800831+00:00",
-        "lease_expires_at": "2026-12-17T10:42:45.800836+00:00"
-      },
       "source": {
         "source_id": "33530634",
         "source_url": "https://sdilej.cz/33530634/power.2014.s03e02.mkv",
@@ -1712322,22 +1712316,29 @@
         "display_name": "Power S03E02 It's Never Over 1080p CZ Dabing",
         "prepared_at": "2026-12-17T04:42:54.230192+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32182812",
-        "size_bytes": 764607850
-      },
-      "transfer_receipt": {
-        "target_video_id": "32182812",
-        "size_bytes": 764607850,
-        "source_bytes_read": 764607850,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32182812",
         "source_bytes_read": 764607850,
         "elapsed_seconds": 56.524,
         "finished_at": "2026-12-17T04:44:19.984227+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32182812",
+          "size_bytes": 764607850,
+          "source_bytes_read": 764607850,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33530634",
+        "source_url": "https://sdilej.cz/33530634/power.2014.s03e02.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32182812",
+        "display_name": "Power S03E02 It's Never Over 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T04:44:27.349098+00:00"
       }
     }
   },
@@ -1712346,7 +1712347,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T04:44:19.984247+00:00",
+  "updated_at": "2026-12-17T04:44:27.349125+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
