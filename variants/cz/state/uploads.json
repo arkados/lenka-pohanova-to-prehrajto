@@ -1718086,12 +1718086,6 @@
     },
     "6735:3:1": {
       "episode_key": "daria:s3:e1",
-      "claim": {
-        "worker_id": "10759ffe2cf34f9ca32b17ab33d69d6b-worker-0",
-        "run_id": "50057340469",
-        "claimed_at": "2026-12-17T14:20:57.416158+00:00",
-        "lease_expires_at": "2026-12-17T20:20:57.416166+00:00"
-      },
       "source": {
         "source_id": "26722083",
         "source_url": "https://sdilej.cz/26722083/daria-s3e01-ohledy-na-pohledy-czdub-.mpg",
@@ -1718116,22 +1718110,29 @@
         "display_name": "Daria S03E01 \"Daria!\" - The Musical SD CZ Dabing",
         "prepared_at": "2026-12-17T14:21:04.303840+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32198730",
-        "size_bytes": 228204544
-      },
-      "transfer_receipt": {
-        "target_video_id": "32198730",
-        "size_bytes": 228204544,
-        "source_bytes_read": 228204544,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32198730",
         "source_bytes_read": 228204544,
         "elapsed_seconds": 16.905,
         "finished_at": "2026-12-17T14:21:46.712371+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32198730",
+          "size_bytes": 228204544,
+          "source_bytes_read": 228204544,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26722083",
+        "source_url": "https://sdilej.cz/26722083/daria-s3e01-ohledy-na-pohledy-czdub-.mpg",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32198730",
+        "display_name": "Daria S03E01 \"Daria!\" - The Musical SD CZ Dabing",
+        "uploaded_at": "2026-12-17T14:21:54.702108+00:00"
       }
     }
   },
@@ -1718140,7 +1718141,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T14:21:46.712392+00:00",
+  "updated_at": "2026-12-17T14:21:54.702127+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
