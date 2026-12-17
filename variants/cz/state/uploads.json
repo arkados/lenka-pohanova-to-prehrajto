@@ -1716048,12 +1716048,6 @@
     },
     "4377:1:1": {
       "episode_key": "beckham:s1:e1",
-      "claim": {
-        "worker_id": "13b24f768e744acf9cca28250a650b58-worker-0",
-        "run_id": "50010602947",
-        "claimed_at": "2026-12-17T11:32:37.115860+00:00",
-        "lease_expires_at": "2026-12-17T17:32:37.115865+00:00"
-      },
       "source": {
         "source_id": "26940562",
         "source_url": "https://sdilej.cz/26940562/beckham-s01e01.cz.en.audio.mkv",
@@ -1716078,22 +1716072,29 @@
         "display_name": "Beckham S01E01 The Kick 1080p CZ Dabing",
         "prepared_at": "2026-12-17T11:32:45.219832+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32194824",
-        "size_bytes": 3125096775
-      },
-      "transfer_receipt": {
-        "target_video_id": "32194824",
-        "size_bytes": 3125096775,
-        "source_bytes_read": 3125096775,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32194824",
         "source_bytes_read": 3125096775,
         "elapsed_seconds": 250.792,
         "finished_at": "2026-12-17T11:37:25.431330+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32194824",
+          "size_bytes": 3125096775,
+          "source_bytes_read": 3125096775,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26940562",
+        "source_url": "https://sdilej.cz/26940562/beckham-s01e01.cz.en.audio.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32194824",
+        "display_name": "Beckham S01E01 The Kick 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T11:37:36.166322+00:00"
       }
     }
   },
@@ -1716102,7 +1716103,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T11:37:25.431351+00:00",
+  "updated_at": "2026-12-17T11:37:36.166342+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
