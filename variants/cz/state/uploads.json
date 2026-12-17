@@ -1712190,12 +1712190,6 @@
     },
     "24:2:10": {
       "episode_key": "power:s2:e10",
-      "claim": {
-        "worker_id": "456dc04ebd7f432bbd275c59037e65f2-worker-0",
-        "run_id": "49950507492",
-        "claimed_at": "2026-12-17T04:36:16.000120+00:00",
-        "lease_expires_at": "2026-12-17T10:36:16.000126+00:00"
-      },
       "source": {
         "source_id": "33530608",
         "source_url": "https://sdilej.cz/33530608/power.2014.s02e10.mkv",
@@ -1712220,22 +1712214,29 @@
         "display_name": "Power S02E10 Ghost Is Dead 1080p CZ Dabing",
         "prepared_at": "2026-12-17T04:36:23.354367+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32182615",
-        "size_bytes": 858594504
-      },
-      "transfer_receipt": {
-        "target_video_id": "32182615",
-        "size_bytes": 858594504,
-        "source_bytes_read": 858594504,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32182615",
         "source_bytes_read": 858594504,
         "elapsed_seconds": 42.316,
         "finished_at": "2026-12-17T04:37:34.465557+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32182615",
+          "size_bytes": 858594504,
+          "source_bytes_read": 858594504,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33530608",
+        "source_url": "https://sdilej.cz/33530608/power.2014.s02e10.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32182615",
+        "display_name": "Power S02E10 Ghost Is Dead 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T04:37:42.439951+00:00"
       }
     }
   },
@@ -1712244,7 +1712245,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T04:37:34.465576+00:00",
+  "updated_at": "2026-12-17T04:37:42.439968+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
