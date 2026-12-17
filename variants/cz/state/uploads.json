@@ -1709498,12 +1709498,6 @@
     },
     "579:2:6": {
       "episode_key": "goliáš:s2:e6",
-      "claim": {
-        "worker_id": "b5b9f64ded434978a80cb73b4a0a4612-worker-0",
-        "run_id": "49890643363",
-        "claimed_at": "2026-12-17T02:08:40.582507+00:00",
-        "lease_expires_at": "2026-12-17T08:08:40.582514+00:00"
-      },
       "source": {
         "source_id": "34118107",
         "source_url": "https://sdilej.cz/34118107/golias-s02e06-cz-dabing.mkv",
@@ -1709527,7 +1709521,18 @@
         },
         "display_name": "Goliath S02E06 Two Cinderellas 1080p CZ Dabing",
         "prepared_at": "2026-12-17T02:08:47.932288+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34118107:https://sdilej.cz/34118107/golias-s02e06-cz-dabing.mkv",
+        "at": "2026-12-17T02:09:03.388522+00:00",
+        "retry_after": "2026-12-17T08:09:03.388522+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-17T02:09:03.388564+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1709535,7 +1709540,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T02:08:55.120131+00:00",
+  "updated_at": "2026-12-17T02:09:03.388569+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1712367,6 +1712372,10 @@
         {
           "identity": "579:2:4",
           "at": "2026-12-17T02:05:52.487732+00:00"
+        },
+        {
+          "identity": "579:2:6",
+          "at": "2026-12-17T02:09:03.388522+00:00"
         }
       ],
       "retry_after": "2026-12-17T02:00:20.244132+00:00"
