@@ -1723660,12 +1723660,6 @@
     },
     "626:5:14": {
       "episode_key": "zelenáč:s5:e14",
-      "claim": {
-        "worker_id": "429f7ffd65374b20b57400dadd8b59ed-worker-0",
-        "run_id": "50144046293",
-        "claimed_at": "2026-12-17T21:46:23.087276+00:00",
-        "lease_expires_at": "2026-12-18T03:46:23.087281+00:00"
-      },
       "source": {
         "source_id": "34950867",
         "source_url": "https://sdilej.cz/34950867/zelenac-s05e14-cz-dabing-1080p.mkv",
@@ -1723689,7 +1723683,18 @@
         },
         "display_name": "The Rookie S05E14 Death Sentence 1080p CZ Dabing",
         "prepared_at": "2026-12-17T21:46:29.886017+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34950867:https://sdilej.cz/34950867/zelenac-s05e14-cz-dabing-1080p.mkv",
+        "at": "2026-12-17T21:46:37.821139+00:00",
+        "retry_after": "2026-12-18T03:46:37.821139+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-17T21:46:37.821178+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1723697,7 +1723702,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T21:46:29.886032+00:00",
+  "updated_at": "2026-12-17T21:46:37.821182+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1726528,8 +1726533,8 @@
     "626": {
       "recent_failures": [
         {
-          "identity": "626:4:22",
-          "at": "2026-12-17T20:55:19.504456+00:00"
+          "identity": "626:5:14",
+          "at": "2026-12-17T21:46:37.821139+00:00"
         }
       ]
     }
