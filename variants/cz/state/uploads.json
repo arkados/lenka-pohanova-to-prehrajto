@@ -1717311,12 +1717311,6 @@
     },
     "2133:1:1": {
       "episode_key": "nezvěstní:s1:e1",
-      "claim": {
-        "worker_id": "fc1dd9f693424d6197be78fc32cb4604-worker-0",
-        "run_id": "50057340469",
-        "claimed_at": "2026-12-17T13:39:52.100796+00:00",
-        "lease_expires_at": "2026-12-17T19:39:52.100803+00:00"
-      },
       "source": {
         "source_id": "16498022",
         "source_url": "https://sdilej.cz/16498022/nezvestni.01x01.1080i.hevc.hdtv.cz.mkv",
@@ -1717341,22 +1717335,29 @@
         "display_name": "The Missing S01E01 Eden 1080p CZ Dabing",
         "prepared_at": "2026-12-17T13:39:58.521510+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32197885",
-        "size_bytes": 718238276
-      },
-      "transfer_receipt": {
-        "target_video_id": "32197885",
-        "size_bytes": 718238276,
-        "source_bytes_read": 718238276,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32197885",
         "source_bytes_read": 718238276,
         "elapsed_seconds": 50.836,
         "finished_at": "2026-12-17T13:41:17.638427+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32197885",
+          "size_bytes": 718238276,
+          "source_bytes_read": 718238276,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "16498022",
+        "source_url": "https://sdilej.cz/16498022/nezvestni.01x01.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32197885",
+        "display_name": "The Missing S01E01 Eden 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T13:41:24.719115+00:00"
       }
     }
   },
@@ -1717365,7 +1717366,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T13:41:17.638447+00:00",
+  "updated_at": "2026-12-17T13:41:24.719135+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
