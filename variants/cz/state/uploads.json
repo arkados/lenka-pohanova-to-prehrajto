@@ -1724106,12 +1724106,6 @@
     },
     "626:6:1": {
       "episode_key": "zelenáč:s6:e1",
-      "claim": {
-        "worker_id": "bf92719ef2624e1aa3bcb8c75498e1bc-worker-0",
-        "run_id": "50144046293",
-        "claimed_at": "2026-12-17T22:16:44.362034+00:00",
-        "lease_expires_at": "2026-12-18T04:16:44.362040+00:00"
-      },
       "source": {
         "source_id": "29287249",
         "source_url": "https://sdilej.cz/29287249/zelenac-s06e01-cz-dab.mp4",
@@ -1724136,22 +1724130,29 @@
         "display_name": "The Rookie S06E01 Strike Back 1080p CZ Dabing",
         "prepared_at": "2026-12-17T22:16:51.982700+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32210981",
-        "size_bytes": 1023974014
-      },
-      "transfer_receipt": {
-        "target_video_id": "32210981",
-        "size_bytes": 1023974014,
-        "source_bytes_read": 1023974014,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32210981",
         "source_bytes_read": 1023974014,
         "elapsed_seconds": 42.395,
         "finished_at": "2026-12-17T22:18:04.606037+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32210981",
+          "size_bytes": 1023974014,
+          "source_bytes_read": 1023974014,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29287249",
+        "source_url": "https://sdilej.cz/29287249/zelenac-s06e01-cz-dab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32210981",
+        "display_name": "The Rookie S06E01 Strike Back 1080p CZ Dabing",
+        "uploaded_at": "2026-12-17T22:18:12.888416+00:00"
       }
     }
   },
@@ -1724160,7 +1724161,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-17T22:18:04.606058+00:00",
+  "updated_at": "2026-12-17T22:18:12.888430+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
