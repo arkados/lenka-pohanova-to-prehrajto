@@ -1725483,12 +1725483,6 @@
     },
     "626:7:18": {
       "episode_key": "zelenáč:s7:e18",
-      "claim": {
-        "worker_id": "d7765432211546aeb4f91357a1869c8b-worker-0",
-        "run_id": "50188148217",
-        "claimed_at": "2026-12-18T01:39:25.314050+00:00",
-        "lease_expires_at": "2026-12-18T07:39:25.314055+00:00"
-      },
       "source": {
         "source_id": "31872750",
         "source_url": "https://sdilej.cz/31872750/the.rookie.s07e18.the.good-.the.bad-.and.the.oscar.1080p.10bit.amzn.web-dl.ddp5.1.hevc-cz-dab.mkv",
@@ -1725513,22 +1725507,29 @@
         "display_name": "The Rookie S07E18 The Good, the Bad, and the Oscar 1080p CZ Dabing",
         "prepared_at": "2026-12-18T01:39:32.664480+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32215981",
-        "size_bytes": 1505191757
-      },
-      "transfer_receipt": {
-        "target_video_id": "32215981",
-        "size_bytes": 1505191757,
-        "source_bytes_read": 1505191757,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32215981",
         "source_bytes_read": 1505191757,
         "elapsed_seconds": 128.773,
         "finished_at": "2026-12-18T01:42:09.019277+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32215981",
+          "size_bytes": 1505191757,
+          "source_bytes_read": 1505191757,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "31872750",
+        "source_url": "https://sdilej.cz/31872750/the.rookie.s07e18.the.good-.the.bad-.and.the.oscar.1080p.10bit.amzn.web-dl.ddp5.1.hevc-cz-dab.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32215981",
+        "display_name": "The Rookie S07E18 The Good, the Bad, and the Oscar 1080p CZ Dabing",
+        "uploaded_at": "2026-12-18T01:42:16.461622+00:00"
       }
     }
   },
@@ -1725537,7 +1725538,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T01:42:09.019298+00:00",
+  "updated_at": "2026-12-18T01:42:16.461634+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
