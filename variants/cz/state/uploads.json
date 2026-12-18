@@ -1741306,12 +1741306,6 @@
     },
     "118:3:10": {
       "episode_key": "na zdraví:s3:e10",
-      "claim": {
-        "worker_id": "0cd8943633b94c40ad010e19c8235e8c-worker-0",
-        "run_id": "50366091847",
-        "claimed_at": "2026-12-18T21:20:10.955884+00:00",
-        "lease_expires_at": "2026-12-19T03:20:10.955888+00:00"
-      },
       "source": {
         "source_id": "29699427",
         "source_url": "https://sdilej.cz/29699427/cheers-s03e10.mkv",
@@ -1741336,22 +1741330,29 @@
         "display_name": "Cheers S03E10 Diane's Allergy 720p CZ Dabing",
         "prepared_at": "2026-12-18T21:20:18.966717+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32250263",
-        "size_bytes": 215458800
-      },
-      "transfer_receipt": {
-        "target_video_id": "32250263",
-        "size_bytes": 215458800,
-        "source_bytes_read": 215458800,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32250263",
         "source_bytes_read": 215458800,
         "elapsed_seconds": 182.444,
         "finished_at": "2026-12-18T21:23:53.061598+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32250263",
+          "size_bytes": 215458800,
+          "source_bytes_read": 215458800,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29699427",
+        "source_url": "https://sdilej.cz/29699427/cheers-s03e10.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32250263",
+        "display_name": "Cheers S03E10 Diane's Allergy 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T21:24:01.482662+00:00"
       }
     }
   },
@@ -1741360,7 +1741361,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T21:23:53.061621+00:00",
+  "updated_at": "2026-12-18T21:24:01.482680+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
