@@ -1727942,12 +1727942,6 @@
     },
     "600:1:5": {
       "episode_key": "cestovatelé:s1:e5",
-      "claim": {
-        "worker_id": "bb40d905c2c540ff86d006edaf62d870-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T04:54:39.244836+00:00",
-        "lease_expires_at": "2026-12-18T10:54:39.244842+00:00"
-      },
       "source": {
         "source_id": "34119299",
         "source_url": "https://sdilej.cz/34119299/travelers-s01e05-cz-dabing.mkv",
@@ -1727971,7 +1727965,18 @@
         },
         "display_name": "Travelers S01E05 Room 101 4K CZ Dabing",
         "prepared_at": "2026-12-18T04:54:45.889510+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119299:https://sdilej.cz/34119299/travelers-s01e05-cz-dabing.mkv",
+        "at": "2026-12-18T04:54:52.636260+00:00",
+        "retry_after": "2026-12-18T10:54:52.636260+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T04:54:52.636296+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1727979,7 +1727984,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T04:54:45.889526+00:00",
+  "updated_at": "2026-12-18T04:54:52.636299+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1730808,6 +1730813,10 @@
         {
           "identity": "600:1:4",
           "at": "2026-12-18T04:54:29.315974+00:00"
+        },
+        {
+          "identity": "600:1:5",
+          "at": "2026-12-18T04:54:52.636260+00:00"
         }
       ],
       "retry_after": "2026-12-18T04:53:50.225813+00:00"
