@@ -1728362,12 +1728362,6 @@
     },
     "600:1:8": {
       "episode_key": "cestovatelé:s1:e8",
-      "claim": {
-        "worker_id": "dd06ecf99deb48b0b34c0cbd5781ec3f-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:08:11.234117+00:00",
-        "lease_expires_at": "2026-12-18T11:08:11.234125+00:00"
-      },
       "source": {
         "source_id": "34119347",
         "source_url": "https://sdilej.cz/34119347/travelers-s01e08-cz-dabing.mkv",
@@ -1728391,7 +1728385,18 @@
         },
         "display_name": "Travelers S01E08 Donner 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:08:17.736240+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119347:https://sdilej.cz/34119347/travelers-s01e08-cz-dabing.mkv",
+        "at": "2026-12-18T05:08:25.177852+00:00",
+        "retry_after": "2026-12-18T11:08:25.177852+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:08:25.177885+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1728399,7 +1728404,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:08:17.736256+00:00",
+  "updated_at": "2026-12-18T05:08:25.177888+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1731232,6 +1731237,10 @@
         {
           "identity": "600:1:7",
           "at": "2026-12-18T05:08:00.483793+00:00"
+        },
+        {
+          "identity": "600:1:8",
+          "at": "2026-12-18T05:08:25.177852+00:00"
         }
       ],
       "retry_after": "2026-12-18T05:05:15.828038+00:00"
