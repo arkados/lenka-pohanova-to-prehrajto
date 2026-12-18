@@ -1741051,12 +1741051,6 @@
     },
     "118:3:5": {
       "episode_key": "na zdraví:s3:e5",
-      "claim": {
-        "worker_id": "e94694cd41634eeb80cb36cdc3377343-worker-0",
-        "run_id": "50351630417",
-        "claimed_at": "2026-12-18T21:03:26.768375+00:00",
-        "lease_expires_at": "2026-12-19T03:03:26.768382+00:00"
-      },
       "source": {
         "source_id": "29699421",
         "source_url": "https://sdilej.cz/29699421/cheers-s03e05.mkv",
@@ -1741081,22 +1741075,29 @@
         "display_name": "Cheers S03E05 Sam Turns the Other Cheek 720p CZ Dabing",
         "prepared_at": "2026-12-18T21:03:34.784716+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32249803",
-        "size_bytes": 198957527
-      },
-      "transfer_receipt": {
-        "target_video_id": "32249803",
-        "size_bytes": 198957527,
-        "source_bytes_read": 198957527,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32249803",
         "source_bytes_read": 198957527,
         "elapsed_seconds": 95.746,
         "finished_at": "2026-12-18T21:05:42.894894+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32249803",
+          "size_bytes": 198957527,
+          "source_bytes_read": 198957527,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29699421",
+        "source_url": "https://sdilej.cz/29699421/cheers-s03e05.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32249803",
+        "display_name": "Cheers S03E05 Sam Turns the Other Cheek 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T21:05:52.279633+00:00"
       }
     }
   },
@@ -1741105,7 +1741106,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T21:05:42.894913+00:00",
+  "updated_at": "2026-12-18T21:05:52.279650+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
