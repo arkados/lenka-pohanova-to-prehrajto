@@ -1729635,12 +1729635,6 @@
     },
     "600:2:5": {
       "episode_key": "cestovatelé:s2:e5",
-      "claim": {
-        "worker_id": "0b25480635cb443f80499b2a8f5a2952-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:48:57.394227+00:00",
-        "lease_expires_at": "2026-12-18T11:48:57.394234+00:00"
-      },
       "source": {
         "source_id": "34119486",
         "source_url": "https://sdilej.cz/34119486/travelers-s02e05-cz-dabing.mkv",
@@ -1729664,7 +1729658,18 @@
         },
         "display_name": "Travelers S02E05 Jenny 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:49:03.528302+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119486:https://sdilej.cz/34119486/travelers-s02e05-cz-dabing.mkv",
+        "at": "2026-12-18T05:49:10.614466+00:00",
+        "retry_after": "2026-12-18T11:49:10.614466+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:49:10.614500+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1729672,7 +1729677,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:49:03.528318+00:00",
+  "updated_at": "2026-12-18T05:49:10.614503+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1732515,16 +1732520,8 @@
     "600": {
       "recent_failures": [
         {
-          "identity": "600:2:2",
-          "at": "2026-12-18T05:37:00.143626+00:00"
-        },
-        {
-          "identity": "600:2:3",
-          "at": "2026-12-18T05:37:23.038299+00:00"
-        },
-        {
-          "identity": "600:2:4",
-          "at": "2026-12-18T05:37:51.392068+00:00"
+          "identity": "600:2:5",
+          "at": "2026-12-18T05:49:10.614466+00:00"
         }
       ],
       "retry_after": "2026-12-18T05:47:51.392068+00:00"
