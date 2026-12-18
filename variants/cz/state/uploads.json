@@ -1741000,12 +1741000,6 @@
     },
     "118:3:4": {
       "episode_key": "na zdraví:s3:e4",
-      "claim": {
-        "worker_id": "1fafcc73fd18403180368d531e9e5454-worker-0",
-        "run_id": "50351630417",
-        "claimed_at": "2026-12-18T21:01:59.449626+00:00",
-        "lease_expires_at": "2026-12-19T03:01:59.449632+00:00"
-      },
       "source": {
         "source_id": "29699419",
         "source_url": "https://sdilej.cz/29699419/cheers-s03e04.mkv",
@@ -1741030,22 +1741024,29 @@
         "display_name": "Cheers S03E04 Fairy Tales Can Come True 720p CZ Dabing",
         "prepared_at": "2026-12-18T21:02:07.022628+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32249770",
-        "size_bytes": 227089030
-      },
-      "transfer_receipt": {
-        "target_video_id": "32249770",
-        "size_bytes": 227089030,
-        "source_bytes_read": 227089030,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32249770",
         "source_bytes_read": 227089030,
         "elapsed_seconds": 29.095,
         "finished_at": "2026-12-18T21:03:05.212990+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32249770",
+          "size_bytes": 227089030,
+          "source_bytes_read": 227089030,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29699419",
+        "source_url": "https://sdilej.cz/29699419/cheers-s03e04.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32249770",
+        "display_name": "Cheers S03E04 Fairy Tales Can Come True 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T21:03:13.158352+00:00"
       }
     }
   },
@@ -1741054,7 +1741055,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T21:03:05.213011+00:00",
+  "updated_at": "2026-12-18T21:03:13.158376+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
