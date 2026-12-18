@@ -1729673,12 +1729673,6 @@
     },
     "600:2:6": {
       "episode_key": "cestovatelé:s2:e6",
-      "claim": {
-        "worker_id": "d558e54bb65b41e097c81755f931659c-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:49:20.394050+00:00",
-        "lease_expires_at": "2026-12-18T11:49:20.394056+00:00"
-      },
       "source": {
         "source_id": "34119498",
         "source_url": "https://sdilej.cz/34119498/travelers-s02e06-cz-dabing.mkv",
@@ -1729702,7 +1729696,18 @@
         },
         "display_name": "Travelers S02E06 U235 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:49:26.426446+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119498:https://sdilej.cz/34119498/travelers-s02e06-cz-dabing.mkv",
+        "at": "2026-12-18T05:49:33.273772+00:00",
+        "retry_after": "2026-12-18T11:49:33.273772+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:49:33.273801+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1729710,7 +1729715,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:49:26.426461+00:00",
+  "updated_at": "2026-12-18T05:49:33.273805+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1732555,6 +1732560,10 @@
         {
           "identity": "600:2:5",
           "at": "2026-12-18T05:49:10.614466+00:00"
+        },
+        {
+          "identity": "600:2:6",
+          "at": "2026-12-18T05:49:33.273772+00:00"
         }
       ],
       "retry_after": "2026-12-18T05:47:51.392068+00:00"
