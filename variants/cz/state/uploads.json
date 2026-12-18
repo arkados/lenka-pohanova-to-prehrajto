@@ -1740847,12 +1740847,6 @@
     },
     "118:3:1": {
       "episode_key": "na zdraví:s3:e1",
-      "claim": {
-        "worker_id": "578a7d88275442af88b847cb98c6cbdd-worker-0",
-        "run_id": "50351630417",
-        "claimed_at": "2026-12-18T20:51:01.215723+00:00",
-        "lease_expires_at": "2026-12-19T02:51:01.215728+00:00"
-      },
       "source": {
         "source_id": "29699414",
         "source_url": "https://sdilej.cz/29699414/cheers-s03e01.mkv",
@@ -1740877,22 +1740871,29 @@
         "display_name": "Cheers S03E01 Rebound (1) 720p CZ Dabing",
         "prepared_at": "2026-12-18T20:51:08.353912+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32249477",
-        "size_bytes": 203114185
-      },
-      "transfer_receipt": {
-        "target_video_id": "32249477",
-        "size_bytes": 203114185,
-        "source_bytes_read": 203114185,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32249477",
         "source_bytes_read": 203114185,
         "elapsed_seconds": 47.097,
         "finished_at": "2026-12-18T20:52:26.094244+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32249477",
+          "size_bytes": 203114185,
+          "source_bytes_read": 203114185,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29699414",
+        "source_url": "https://sdilej.cz/29699414/cheers-s03e01.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32249477",
+        "display_name": "Cheers S03E01 Rebound (1) 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T20:52:33.683857+00:00"
       }
     }
   },
@@ -1740901,7 +1740902,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T20:52:26.094264+00:00",
+  "updated_at": "2026-12-18T20:52:33.683870+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
