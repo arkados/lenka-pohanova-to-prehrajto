@@ -1727522,12 +1727522,6 @@
     },
     "600:1:2": {
       "episode_key": "cestovatelé:s1:e2",
-      "claim": {
-        "worker_id": "b9d31671c753415899dbacde45f0680e-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T04:43:12.054366+00:00",
-        "lease_expires_at": "2026-12-18T10:43:12.054372+00:00"
-      },
       "source": {
         "source_id": "34119249",
         "source_url": "https://sdilej.cz/34119249/travelers-s01e02-cz-dabing.mkv",
@@ -1727551,7 +1727545,18 @@
         },
         "display_name": "Travelers S01E02 Protocol 6 4K CZ Dabing",
         "prepared_at": "2026-12-18T04:43:17.979108+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119249:https://sdilej.cz/34119249/travelers-s01e02-cz-dabing.mkv",
+        "at": "2026-12-18T04:43:24.879447+00:00",
+        "retry_after": "2026-12-18T10:43:24.879447+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T04:43:24.879476+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1727559,7 +1727564,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T04:43:17.979120+00:00",
+  "updated_at": "2026-12-18T04:43:24.879480+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1730392,6 +1730397,10 @@
         {
           "identity": "600:1:1",
           "at": "2026-12-18T04:43:02.119263+00:00"
+        },
+        {
+          "identity": "600:1:2",
+          "at": "2026-12-18T04:43:24.879447+00:00"
         }
       ]
     }
