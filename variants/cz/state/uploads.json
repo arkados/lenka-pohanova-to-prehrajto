@@ -1728833,12 +1728833,6 @@
     },
     "600:1:12": {
       "episode_key": "cestovatelé:s1:e12",
-      "claim": {
-        "worker_id": "336f30fbcef3443d94386f7a744476c6-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:26:05.283536+00:00",
-        "lease_expires_at": "2026-12-18T11:26:05.283543+00:00"
-      },
       "source": {
         "source_id": "34119428",
         "source_url": "https://sdilej.cz/34119428/travelers-s01e12-cz-dabing.mkv",
@@ -1728862,7 +1728856,18 @@
         },
         "display_name": "Travelers S01E12 Grace 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:26:11.419271+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119428:https://sdilej.cz/34119428/travelers-s01e12-cz-dabing.mkv",
+        "at": "2026-12-18T05:26:18.906187+00:00",
+        "retry_after": "2026-12-18T11:26:18.906187+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:26:18.906223+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1728870,7 +1728875,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:26:11.419287+00:00",
+  "updated_at": "2026-12-18T05:26:18.906227+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1731715,6 +1731720,10 @@
         {
           "identity": "600:1:11",
           "at": "2026-12-18T05:25:54.863274+00:00"
+        },
+        {
+          "identity": "600:1:12",
+          "at": "2026-12-18T05:26:18.906187+00:00"
         }
       ],
       "retry_after": "2026-12-18T05:18:49.020609+00:00"
