@@ -1732189,12 +1732189,6 @@
     },
     "1056:4:6": {
       "episode_key": "chicago fire:s4:e6",
-      "claim": {
-        "worker_id": "a2b6950b8478479c9d897ef2fab54410-worker-0",
-        "run_id": "50241756889",
-        "claimed_at": "2026-12-18T08:59:18.505442+00:00",
-        "lease_expires_at": "2026-12-18T14:59:18.505449+00:00"
-      },
       "source": {
         "source_id": "30289355",
         "source_url": "https://sdilej.cz/30289355/chicago-fire-s04e06-czdab.mp4",
@@ -1732219,22 +1732213,29 @@
         "display_name": "Chicago Fire S04E06 2112 720p CZ Dabing",
         "prepared_at": "2026-12-18T08:59:24.560871+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32226262",
-        "size_bytes": 418125530
-      },
-      "transfer_receipt": {
-        "target_video_id": "32226262",
-        "size_bytes": 418125530,
-        "source_bytes_read": 418125530,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32226262",
         "source_bytes_read": 418125530,
         "elapsed_seconds": 27.491,
         "finished_at": "2026-12-18T09:00:21.604509+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32226262",
+          "size_bytes": 418125530,
+          "source_bytes_read": 418125530,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30289355",
+        "source_url": "https://sdilej.cz/30289355/chicago-fire-s04e06-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32226262",
+        "display_name": "Chicago Fire S04E06 2112 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T09:00:33.025551+00:00"
       }
     }
   },
@@ -1732243,7 +1732244,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T09:00:21.604531+00:00",
+  "updated_at": "2026-12-18T09:00:33.025570+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
