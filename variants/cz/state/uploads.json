@@ -1727802,12 +1727802,6 @@
     },
     "1056:1:5": {
       "episode_key": "chicago fire:s1:e5",
-      "claim": {
-        "worker_id": "28d75452ed3e415791fd11e3b323fec6-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T04:49:42.799159+00:00",
-        "lease_expires_at": "2026-12-18T10:49:42.799166+00:00"
-      },
       "source": {
         "source_id": "30289108",
         "source_url": "https://sdilej.cz/30289108/chicago-fire-s01e05-czdab.mp4",
@@ -1727832,22 +1727826,29 @@
         "display_name": "Chicago Fire S01E05 Hanging On 720p CZ Dabing",
         "prepared_at": "2026-12-18T04:49:48.730350+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32220629",
-        "size_bytes": 426049061
-      },
-      "transfer_receipt": {
-        "target_video_id": "32220629",
-        "size_bytes": 426049061,
-        "source_bytes_read": 426049061,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32220629",
         "source_bytes_read": 426049061,
         "elapsed_seconds": 33.343,
         "finished_at": "2026-12-18T04:50:46.920197+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32220629",
+          "size_bytes": 426049061,
+          "source_bytes_read": 426049061,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "30289108",
+        "source_url": "https://sdilej.cz/30289108/chicago-fire-s01e05-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32220629",
+        "display_name": "Chicago Fire S01E05 Hanging On 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T04:50:53.883420+00:00"
       }
     }
   },
@@ -1727856,7 +1727857,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T04:50:46.920216+00:00",
+  "updated_at": "2026-12-18T04:50:53.883437+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
