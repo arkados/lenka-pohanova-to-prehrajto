@@ -1727980,12 +1727980,6 @@
     },
     "600:1:6": {
       "episode_key": "cestovatelé:s1:e6",
-      "claim": {
-        "worker_id": "7f723b863e264d51845261c13fe6e520-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T04:55:02.574634+00:00",
-        "lease_expires_at": "2026-12-18T10:55:02.574642+00:00"
-      },
       "source": {
         "source_id": "34119312",
         "source_url": "https://sdilej.cz/34119312/travelers-s01e06-cz-dabing.mkv",
@@ -1728009,7 +1728003,18 @@
         },
         "display_name": "Travelers S01E06 Helios-685 4K CZ Dabing",
         "prepared_at": "2026-12-18T04:55:08.658300+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119312:https://sdilej.cz/34119312/travelers-s01e06-cz-dabing.mkv",
+        "at": "2026-12-18T04:55:15.828038+00:00",
+        "retry_after": "2026-12-18T10:55:15.828038+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T04:55:15.828088+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1728017,7 +1728022,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T04:55:08.658316+00:00",
+  "updated_at": "2026-12-18T04:55:15.828092+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1730850,9 +1730855,13 @@
         {
           "identity": "600:1:5",
           "at": "2026-12-18T04:54:52.636260+00:00"
+        },
+        {
+          "identity": "600:1:6",
+          "at": "2026-12-18T04:55:15.828038+00:00"
         }
       ],
-      "retry_after": "2026-12-18T04:53:50.225813+00:00"
+      "retry_after": "2026-12-18T05:05:15.828038+00:00"
     }
   }
 }
