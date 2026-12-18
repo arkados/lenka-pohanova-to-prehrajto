@@ -1742224,12 +1742224,6 @@
     },
     "118:4:3": {
       "episode_key": "na zdraví:s4:e3",
-      "claim": {
-        "worker_id": "9fd53735434c454cbf95d5d8de5d6337-worker-0",
-        "run_id": "50366091847",
-        "claimed_at": "2026-12-18T22:49:09.585453+00:00",
-        "lease_expires_at": "2026-12-19T04:49:09.585458+00:00"
-      },
       "source": {
         "source_id": "29699464",
         "source_url": "https://sdilej.cz/29699464/cheers-s04e03.mkv",
@@ -1742254,22 +1742248,29 @@
         "display_name": "Cheers S04E03 Someday My Prince Will Come 720p CZ Dabing",
         "prepared_at": "2026-12-18T22:49:17.340404+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32253090",
-        "size_bytes": 204602015
-      },
-      "transfer_receipt": {
-        "target_video_id": "32253090",
-        "size_bytes": 204602015,
-        "source_bytes_read": 204602015,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32253090",
         "source_bytes_read": 204602015,
         "elapsed_seconds": 22.101,
         "finished_at": "2026-12-18T22:50:09.343971+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32253090",
+          "size_bytes": 204602015,
+          "source_bytes_read": 204602015,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29699464",
+        "source_url": "https://sdilej.cz/29699464/cheers-s04e03.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32253090",
+        "display_name": "Cheers S04E03 Someday My Prince Will Come 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T22:50:17.821513+00:00"
       }
     }
   },
@@ -1742278,7 +1742279,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T22:50:09.343993+00:00",
+  "updated_at": "2026-12-18T22:50:17.821531+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
