@@ -1727484,12 +1727484,6 @@
     },
     "600:1:1": {
       "episode_key": "cestovatelé:s1:e1",
-      "claim": {
-        "worker_id": "0d65894a8f2e4523b3e7fb6c6955a8ef-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T04:42:48.670061+00:00",
-        "lease_expires_at": "2026-12-18T10:42:48.670067+00:00"
-      },
       "source": {
         "source_id": "34119227",
         "source_url": "https://sdilej.cz/34119227/travelers-s01e01-cz-dabing.mkv",
@@ -1727513,7 +1727507,18 @@
         },
         "display_name": "Travelers S01E01 Travelers 4K CZ Dabing",
         "prepared_at": "2026-12-18T04:42:54.843948+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119227:https://sdilej.cz/34119227/travelers-s01e01-cz-dabing.mkv",
+        "at": "2026-12-18T04:43:02.119263+00:00",
+        "retry_after": "2026-12-18T10:43:02.119263+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T04:43:02.119291+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1727521,7 +1727526,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T04:42:54.843965+00:00",
+  "updated_at": "2026-12-18T04:43:02.119294+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1730346,6 +1730351,14 @@
         {
           "identity": "626:5:14",
           "at": "2026-12-18T03:47:20.150402+00:00"
+        }
+      ]
+    },
+    "600": {
+      "recent_failures": [
+        {
+          "identity": "600:1:1",
+          "at": "2026-12-18T04:43:02.119263+00:00"
         }
       ]
     }
