@@ -1728871,12 +1728871,6 @@
     },
     "600:2:1": {
       "episode_key": "cestovatelé:s2:e1",
-      "claim": {
-        "worker_id": "75f0e18552d54cd0a94fa23cbc32f1da-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:26:29.182997+00:00",
-        "lease_expires_at": "2026-12-18T11:26:29.183004+00:00"
-      },
       "source": {
         "source_id": "34119438",
         "source_url": "https://sdilej.cz/34119438/travelers-s02e01-cz-dabing.mkv",
@@ -1728900,7 +1728894,18 @@
         },
         "display_name": "Travelers S02E01 Ave Machina 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:26:36.499977+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119438:https://sdilej.cz/34119438/travelers-s02e01-cz-dabing.mkv",
+        "at": "2026-12-18T05:26:44.271882+00:00",
+        "retry_after": "2026-12-18T11:26:44.271882+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:26:44.271947+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1728908,7 +1728913,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:26:36.499997+00:00",
+  "updated_at": "2026-12-18T05:26:44.271952+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1731757,9 +1731762,13 @@
         {
           "identity": "600:1:12",
           "at": "2026-12-18T05:26:18.906187+00:00"
+        },
+        {
+          "identity": "600:2:1",
+          "at": "2026-12-18T05:26:44.271882+00:00"
         }
       ],
-      "retry_after": "2026-12-18T05:18:49.020609+00:00"
+      "retry_after": "2026-12-18T05:36:44.271882+00:00"
     }
   }
 }
