@@ -1729215,12 +1729215,6 @@
     },
     "600:2:2": {
       "episode_key": "cestovatelé:s2:e2",
-      "claim": {
-        "worker_id": "2d1e7256ac1046a8a7cfef8cf95957e6-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:36:46.937743+00:00",
-        "lease_expires_at": "2026-12-18T11:36:46.937749+00:00"
-      },
       "source": {
         "source_id": "34119456",
         "source_url": "https://sdilej.cz/34119456/travelers-s02e02-cz-dabing.mkv",
@@ -1729244,7 +1729238,18 @@
         },
         "display_name": "Travelers S02E02 Protocol 4 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:36:52.721735+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119456:https://sdilej.cz/34119456/travelers-s02e02-cz-dabing.mkv",
+        "at": "2026-12-18T05:37:00.143626+00:00",
+        "retry_after": "2026-12-18T11:37:00.143626+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:37:00.143662+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1729252,7 +1729257,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:36:52.721750+00:00",
+  "updated_at": "2026-12-18T05:37:00.143665+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1732095,16 +1732100,8 @@
     "600": {
       "recent_failures": [
         {
-          "identity": "600:1:11",
-          "at": "2026-12-18T05:25:54.863274+00:00"
-        },
-        {
-          "identity": "600:1:12",
-          "at": "2026-12-18T05:26:18.906187+00:00"
-        },
-        {
-          "identity": "600:2:1",
-          "at": "2026-12-18T05:26:44.271882+00:00"
+          "identity": "600:2:2",
+          "at": "2026-12-18T05:37:00.143626+00:00"
         }
       ],
       "retry_after": "2026-12-18T05:36:44.271882+00:00"
