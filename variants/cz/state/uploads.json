@@ -1731163,12 +1731163,6 @@
     },
     "1056:3:9": {
       "episode_key": "chicago fire:s3:e9",
-      "claim": {
-        "worker_id": "7ea210ee0f5649fda140ae6d53070522-worker-0",
-        "run_id": "50241756889",
-        "claimed_at": "2026-12-18T07:29:16.345242+00:00",
-        "lease_expires_at": "2026-12-18T13:29:16.345255+00:00"
-      },
       "source": {
         "source_id": "34729372",
         "source_url": "https://sdilej.cz/34729372/chicago-fire-s03e09.avi",
@@ -1731193,22 +1731187,29 @@
         "display_name": "Chicago Fire S03E09 Arrest in Transit 720p CZ Dabing",
         "prepared_at": "2026-12-18T07:29:22.774414+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32224905",
-        "size_bytes": 426051820
-      },
-      "transfer_receipt": {
-        "target_video_id": "32224905",
-        "size_bytes": 426051820,
-        "source_bytes_read": 426051820,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32224905",
         "source_bytes_read": 426051820,
         "elapsed_seconds": 29.623,
         "finished_at": "2026-12-18T07:30:18.542310+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32224905",
+          "size_bytes": 426051820,
+          "source_bytes_read": 426051820,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34729372",
+        "source_url": "https://sdilej.cz/34729372/chicago-fire-s03e09.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32224905",
+        "display_name": "Chicago Fire S03E09 Arrest in Transit 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T07:30:25.392656+00:00"
       }
     }
   },
@@ -1731217,7 +1731218,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T07:30:18.542332+00:00",
+  "updated_at": "2026-12-18T07:30:25.392677+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
