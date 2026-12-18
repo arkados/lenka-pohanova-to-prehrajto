@@ -1730857,12 +1730857,6 @@
     },
     "1056:3:3": {
       "episode_key": "chicago fire:s3:e3",
-      "claim": {
-        "worker_id": "a8e5579d159a427cbc24c508df91ebb6-worker-0",
-        "run_id": "50241756889",
-        "claimed_at": "2026-12-18T07:15:09.031675+00:00",
-        "lease_expires_at": "2026-12-18T13:15:09.031682+00:00"
-      },
       "source": {
         "source_id": "34729379",
         "source_url": "https://sdilej.cz/34729379/chicago-fire-s03e03.avi",
@@ -1730887,22 +1730881,29 @@
         "display_name": "Chicago Fire S03E03 Just Drive the Truck 720p CZ Dabing",
         "prepared_at": "2026-12-18T07:15:15.557558+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32224490",
-        "size_bytes": 414584812
-      },
-      "transfer_receipt": {
-        "target_video_id": "32224490",
-        "size_bytes": 414584812,
-        "source_bytes_read": 414584812,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32224490",
         "source_bytes_read": 414584812,
         "elapsed_seconds": 31.96,
         "finished_at": "2026-12-18T07:16:13.082484+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32224490",
+          "size_bytes": 414584812,
+          "source_bytes_read": 414584812,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34729379",
+        "source_url": "https://sdilej.cz/34729379/chicago-fire-s03e03.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32224490",
+        "display_name": "Chicago Fire S03E03 Just Drive the Truck 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T07:16:19.735500+00:00"
       }
     }
   },
@@ -1730911,7 +1730912,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T07:16:13.082503+00:00",
+  "updated_at": "2026-12-18T07:16:19.735518+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
