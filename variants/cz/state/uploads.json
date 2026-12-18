@@ -1729253,12 +1729253,6 @@
     },
     "600:2:3": {
       "episode_key": "cestovatelé:s2:e3",
-      "claim": {
-        "worker_id": "8f3e2a937f0c4630815c4564bf46c9be-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:37:09.527607+00:00",
-        "lease_expires_at": "2026-12-18T11:37:09.527614+00:00"
-      },
       "source": {
         "source_id": "34119468",
         "source_url": "https://sdilej.cz/34119468/travelers-s02e03-cz-dabing.mkv",
@@ -1729282,7 +1729276,18 @@
         },
         "display_name": "Travelers S02E03 Jacob 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:37:15.771851+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119468:https://sdilej.cz/34119468/travelers-s02e03-cz-dabing.mkv",
+        "at": "2026-12-18T05:37:23.038299+00:00",
+        "retry_after": "2026-12-18T11:37:23.038299+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:37:23.038330+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1729290,7 +1729295,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:37:15.771867+00:00",
+  "updated_at": "2026-12-18T05:37:23.038334+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1732135,6 +1732140,10 @@
         {
           "identity": "600:2:2",
           "at": "2026-12-18T05:37:00.143626+00:00"
+        },
+        {
+          "identity": "600:2:3",
+          "at": "2026-12-18T05:37:23.038299+00:00"
         }
       ],
       "retry_after": "2026-12-18T05:36:44.271882+00:00"
