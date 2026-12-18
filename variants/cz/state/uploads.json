@@ -1731061,12 +1731061,6 @@
     },
     "1056:3:7": {
       "episode_key": "chicago fire:s3:e7",
-      "claim": {
-        "worker_id": "8bb0fa80f31346b2a150c8bddd497c98-worker-0",
-        "run_id": "50241756889",
-        "claimed_at": "2026-12-18T07:23:57.107896+00:00",
-        "lease_expires_at": "2026-12-18T13:23:57.107903+00:00"
-      },
       "source": {
         "source_id": "34729513",
         "source_url": "https://sdilej.cz/34729513/chicago-fire-s03e07.avi",
@@ -1731091,22 +1731085,29 @@
         "display_name": "Chicago Fire S03E07 Nobody Touches Anything (I) 720p CZ Dabing",
         "prepared_at": "2026-12-18T07:24:03.703291+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32224760",
-        "size_bytes": 421560046
-      },
-      "transfer_receipt": {
-        "target_video_id": "32224760",
-        "size_bytes": 421560046,
-        "source_bytes_read": 421560046,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32224760",
         "source_bytes_read": 421560046,
         "elapsed_seconds": 42.253,
         "finished_at": "2026-12-18T07:25:10.581294+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32224760",
+          "size_bytes": 421560046,
+          "source_bytes_read": 421560046,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34729513",
+        "source_url": "https://sdilej.cz/34729513/chicago-fire-s03e07.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32224760",
+        "display_name": "Chicago Fire S03E07 Nobody Touches Anything (I) 720p CZ Dabing",
+        "uploaded_at": "2026-12-18T07:25:18.143313+00:00"
       }
     }
   },
@@ -1731115,7 +1731116,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T07:25:10.581315+00:00",
+  "updated_at": "2026-12-18T07:25:18.143330+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
