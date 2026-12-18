@@ -1729711,12 +1729711,6 @@
     },
     "600:2:7": {
       "episode_key": "cestovatelé:s2:e7",
-      "claim": {
-        "worker_id": "180acd78e7ee40d29bc4192edd2f8c68-worker-0",
-        "run_id": "50194272495",
-        "claimed_at": "2026-12-18T05:49:43.554567+00:00",
-        "lease_expires_at": "2026-12-18T11:49:43.554575+00:00"
-      },
       "source": {
         "source_id": "34119512",
         "source_url": "https://sdilej.cz/34119512/travelers-s02e07-cz-dabing.mkv",
@@ -1729740,7 +1729734,18 @@
         },
         "display_name": "Travelers S02E07 17 Minutes 4K CZ Dabing",
         "prepared_at": "2026-12-18T05:49:49.742860+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34119512:https://sdilej.cz/34119512/travelers-s02e07-cz-dabing.mkv",
+        "at": "2026-12-18T05:49:56.720850+00:00",
+        "retry_after": "2026-12-18T11:49:56.720850+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-18T05:49:56.720898+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1729748,7 +1729753,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-18T05:49:49.742876+00:00",
+  "updated_at": "2026-12-18T05:49:56.720901+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1732597,9 +1732602,13 @@
         {
           "identity": "600:2:6",
           "at": "2026-12-18T05:49:33.273772+00:00"
+        },
+        {
+          "identity": "600:2:7",
+          "at": "2026-12-18T05:49:56.720850+00:00"
         }
       ],
-      "retry_after": "2026-12-18T05:47:51.392068+00:00"
+      "retry_after": "2026-12-18T05:59:56.720850+00:00"
     }
   }
 }
