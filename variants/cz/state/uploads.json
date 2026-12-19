@@ -1757235,12 +1757235,6 @@
     },
     "1327:4:5": {
       "episode_key": "goldbergovi:s4:e5",
-      "claim": {
-        "worker_id": "6adc8d9753924e78ae39abda03b8c89f-worker-0",
-        "run_id": "50546376694",
-        "claimed_at": "2026-12-19T23:03:29.307259+00:00",
-        "lease_expires_at": "2026-12-20T05:03:29.307264+00:00"
-      },
       "source": {
         "source_id": "33153269",
         "source_url": "https://sdilej.cz/33153269/goldbergovi-s04e05-24-2016-cz-dab-stefan-king.mkv",
@@ -1757265,22 +1757259,29 @@
         "display_name": "The Goldbergs S04E05 Stefan King 1080p CZ Dabing",
         "prepared_at": "2026-12-19T23:03:38.396041+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32283911",
-        "size_bytes": 749887531
-      },
-      "transfer_receipt": {
-        "target_video_id": "32283911",
-        "size_bytes": 749887531,
-        "source_bytes_read": 749887531,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32283911",
         "source_bytes_read": 749887531,
         "elapsed_seconds": 436.818,
         "finished_at": "2026-12-19T23:11:36.226617+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32283911",
+          "size_bytes": 749887531,
+          "source_bytes_read": 749887531,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33153269",
+        "source_url": "https://sdilej.cz/33153269/goldbergovi-s04e05-24-2016-cz-dab-stefan-king.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32283911",
+        "display_name": "The Goldbergs S04E05 Stefan King 1080p CZ Dabing",
+        "uploaded_at": "2026-12-19T23:11:44.512541+00:00"
       }
     }
   },
@@ -1757289,7 +1757290,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T23:11:36.226637+00:00",
+  "updated_at": "2026-12-19T23:11:44.512557+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
