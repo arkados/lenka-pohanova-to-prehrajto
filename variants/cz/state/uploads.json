@@ -1751536,12 +1751536,6 @@
     },
     "118:11:1": {
       "episode_key": "na zdraví:s11:e1",
-      "claim": {
-        "worker_id": "72c91b392e7d4e9aa56444d6a9fd63f0-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T07:17:03.580431+00:00",
-        "lease_expires_at": "2026-12-19T13:17:03.580439+00:00"
-      },
       "source": {
         "source_id": "33553010",
         "source_url": "https://sdilej.cz/33553010/na-zdravi-cheers-s11e01-cz-dabing.avi",
@@ -1751565,7 +1751559,18 @@
         },
         "display_name": "Cheers S11E01 The Little Match Girl SD CZ Dabing",
         "prepared_at": "2026-12-19T07:17:11.232651+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33553010:https://sdilej.cz/33553010/na-zdravi-cheers-s11e01-cz-dabing.avi",
+        "at": "2026-12-19T07:17:22.042708+00:00",
+        "retry_after": "2026-12-19T13:17:22.042708+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T07:17:22.042757+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1751573,7 +1751578,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T07:17:11.232667+00:00",
+  "updated_at": "2026-12-19T07:17:22.042763+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1754425,16 +1754430,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:10:20",
-          "at": "2026-12-19T05:57:50.882821+00:00"
-        },
-        {
-          "identity": "118:10:22",
-          "at": "2026-12-19T06:00:48.260511+00:00"
-        },
-        {
-          "identity": "118:10:23",
-          "at": "2026-12-19T06:01:18.819769+00:00"
+          "identity": "118:11:1",
+          "at": "2026-12-19T07:17:22.042708+00:00"
         }
       ],
       "retry_after": "2026-12-19T06:11:18.819769+00:00"
