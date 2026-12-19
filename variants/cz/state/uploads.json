@@ -1751358,12 +1751358,6 @@
     },
     "118:10:22": {
       "episode_key": "na zdraví:s10:e22",
-      "claim": {
-        "worker_id": "0a35e2e649d54fb2975f3993fcd1ed70-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T06:00:31.226973+00:00",
-        "lease_expires_at": "2026-12-19T12:00:31.226979+00:00"
-      },
       "source": {
         "source_id": "33552954",
         "source_url": "https://sdilej.cz/33552954/na-zdravi-cheers-s10e22-cz-dabing.avi",
@@ -1751387,7 +1751381,18 @@
         },
         "display_name": "Cheers S10E22 Rebecca's Lover… Not SD CZ Dabing",
         "prepared_at": "2026-12-19T06:00:38.726508+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552954:https://sdilej.cz/33552954/na-zdravi-cheers-s10e22-cz-dabing.avi",
+        "at": "2026-12-19T06:00:48.260511+00:00",
+        "retry_after": "2026-12-19T12:00:48.260511+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T06:00:48.260560+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1751395,7 +1751400,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T06:00:38.726524+00:00",
+  "updated_at": "2026-12-19T06:00:48.260565+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1754257,6 +1754262,10 @@
         {
           "identity": "118:10:20",
           "at": "2026-12-19T05:57:50.882821+00:00"
+        },
+        {
+          "identity": "118:10:22",
+          "at": "2026-12-19T06:00:48.260511+00:00"
         }
       ],
       "retry_after": "2026-12-19T04:57:13.328809+00:00"
