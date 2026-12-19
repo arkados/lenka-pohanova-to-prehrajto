@@ -1745998,12 +1745998,6 @@
     },
     "118:7:1": {
       "episode_key": "na zdraví:s7:e1",
-      "claim": {
-        "worker_id": "1a4f657d336e49e7a239d1d5b6855c17-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T02:11:25.835484+00:00",
-        "lease_expires_at": "2026-12-19T08:11:25.835493+00:00"
-      },
       "source": {
         "source_id": "33552113",
         "source_url": "https://sdilej.cz/33552113/na-zdravi-cheers-s07e01-cz-dabing.avi",
@@ -1746027,7 +1746021,18 @@
         },
         "display_name": "Cheers S07E01 How to Recede in Business SD CZ Dabing",
         "prepared_at": "2026-12-19T02:11:32.214001+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552113:https://sdilej.cz/33552113/na-zdravi-cheers-s07e01-cz-dabing.avi",
+        "at": "2026-12-19T02:11:41.165598+00:00",
+        "retry_after": "2026-12-19T08:11:41.165598+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T02:11:41.165631+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1746035,7 +1746040,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T02:11:32.214019+00:00",
+  "updated_at": "2026-12-19T02:11:41.165635+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1748879,6 +1748884,14 @@
         }
       ],
       "retry_after": "2026-12-19T01:36:47.368435+00:00"
+    },
+    "118": {
+      "recent_failures": [
+        {
+          "identity": "118:7:1",
+          "at": "2026-12-19T02:11:41.165598+00:00"
+        }
+      ]
     }
   }
 }
