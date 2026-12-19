@@ -1749041,12 +1749041,6 @@
     },
     "118:8:26": {
       "episode_key": "na zdraví:s8:e26",
-      "claim": {
-        "worker_id": "4f6238243401423f8cc371a21f757ff0-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T04:06:03.037859+00:00",
-        "lease_expires_at": "2026-12-19T10:06:03.037868+00:00"
-      },
       "source": {
         "source_id": "33552597",
         "source_url": "https://sdilej.cz/33552597/na-zdravi-cheers-s08e26-cz-dabing.avi",
@@ -1749070,7 +1749064,18 @@
         },
         "display_name": "Cheers S08E26 Cry Harder (2) SD CZ Dabing",
         "prepared_at": "2026-12-19T04:06:09.718247+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552597:https://sdilej.cz/33552597/na-zdravi-cheers-s08e26-cz-dabing.avi",
+        "at": "2026-12-19T04:06:16.777451+00:00",
+        "retry_after": "2026-12-19T10:06:16.777451+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:06:16.777496+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749078,7 +1749083,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:06:09.718269+00:00",
+  "updated_at": "2026-12-19T04:06:16.777501+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1751916,6 +1751921,10 @@
         {
           "identity": "118:8:23",
           "at": "2026-12-19T04:03:54.440456+00:00"
+        },
+        {
+          "identity": "118:8:26",
+          "at": "2026-12-19T04:06:16.777451+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
