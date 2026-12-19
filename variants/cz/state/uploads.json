@@ -1749308,12 +1749308,6 @@
     },
     "118:9:6": {
       "episode_key": "na zdraví:s9:e6",
-      "claim": {
-        "worker_id": "640121c4c2724575a93b711e9e897faf-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T04:21:08.328365+00:00",
-        "lease_expires_at": "2026-12-19T10:21:08.328373+00:00"
-      },
       "source": {
         "source_id": "33552645",
         "source_url": "https://sdilej.cz/33552645/na-zdravi-cheers-s09e06-cz-dabing.avi",
@@ -1749337,7 +1749331,18 @@
         },
         "display_name": "Cheers S09E06 Grease SD CZ Dabing",
         "prepared_at": "2026-12-19T04:21:16.032893+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552645:https://sdilej.cz/33552645/na-zdravi-cheers-s09e06-cz-dabing.avi",
+        "at": "2026-12-19T04:21:25.838282+00:00",
+        "retry_after": "2026-12-19T10:21:25.838282+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:21:25.838322+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749345,7 +1749350,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:21:16.032909+00:00",
+  "updated_at": "2026-12-19T04:21:25.838327+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752191,6 +1752196,10 @@
         {
           "identity": "118:9:4",
           "at": "2026-12-19T04:19:31.243917+00:00"
+        },
+        {
+          "identity": "118:9:6",
+          "at": "2026-12-19T04:21:25.838282+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
