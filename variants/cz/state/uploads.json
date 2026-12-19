@@ -1751943,12 +1751943,6 @@
     },
     "118:11:10": {
       "episode_key": "na zdraví:s11:e10",
-      "claim": {
-        "worker_id": "e5370e6334434b9498a8ddad4e3af2ae-worker-0",
-        "run_id": "50461425596",
-        "claimed_at": "2026-12-19T07:48:07.017482+00:00",
-        "lease_expires_at": "2026-12-19T13:48:07.017490+00:00"
-      },
       "source": {
         "source_id": "33553138",
         "source_url": "https://sdilej.cz/33553138/na-zdravi-cheers-s11e10-cz-dabing.avi",
@@ -1751972,7 +1751966,18 @@
         },
         "display_name": "Cheers S11E10 Daddy's Little Middle-Aged Girl SD CZ Dabing",
         "prepared_at": "2026-12-19T07:48:13.267741+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33553138:https://sdilej.cz/33553138/na-zdravi-cheers-s11e10-cz-dabing.avi",
+        "at": "2026-12-19T07:48:20.723303+00:00",
+        "retry_after": "2026-12-19T13:48:20.723303+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T07:48:20.723555+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1751980,7 +1751985,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T07:48:13.267759+00:00",
+  "updated_at": "2026-12-19T07:48:20.723562+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1754830,9 +1754835,13 @@
         {
           "identity": "118:11:9",
           "at": "2026-12-19T07:47:56.883979+00:00"
+        },
+        {
+          "identity": "118:11:10",
+          "at": "2026-12-19T07:48:20.723303+00:00"
         }
       ],
-      "retry_after": "2026-12-19T06:11:18.819769+00:00"
+      "retry_after": "2026-12-19T07:58:20.723303+00:00"
     }
   }
 }
