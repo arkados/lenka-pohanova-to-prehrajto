@@ -1754250,12 +1754250,6 @@
     },
     "1327:2:1": {
       "episode_key": "goldbergovi:s2:e1",
-      "claim": {
-        "worker_id": "6d0eb7833cec491eae3cf0b775851def-worker-0",
-        "run_id": "50504809413",
-        "claimed_at": "2026-12-19T17:26:46.415083+00:00",
-        "lease_expires_at": "2026-12-19T23:26:46.415094+00:00"
-      },
       "source": {
         "source_id": "19413361",
         "source_url": "https://sdilej.cz/19413361/goldbergovi.02x01.1080i.hevc.hdtv.cz.mkv",
@@ -1754280,22 +1754274,29 @@
         "display_name": "The Goldbergs S02E01 Love Is a Mix Tape 1080p CZ Dabing",
         "prepared_at": "2026-12-19T17:26:54.704135+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32278836",
-        "size_bytes": 256594192
-      },
-      "transfer_receipt": {
-        "target_video_id": "32278836",
-        "size_bytes": 256594192,
-        "source_bytes_read": 256594192,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32278836",
         "source_bytes_read": 256594192,
         "elapsed_seconds": 122.685,
         "finished_at": "2026-12-19T17:29:31.926953+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32278836",
+          "size_bytes": 256594192,
+          "source_bytes_read": 256594192,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "19413361",
+        "source_url": "https://sdilej.cz/19413361/goldbergovi.02x01.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32278836",
+        "display_name": "The Goldbergs S02E01 Love Is a Mix Tape 1080p CZ Dabing",
+        "uploaded_at": "2026-12-19T17:29:40.811356+00:00"
       }
     }
   },
@@ -1754304,7 +1754305,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T17:29:31.926970+00:00",
+  "updated_at": "2026-12-19T17:29:40.811374+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
