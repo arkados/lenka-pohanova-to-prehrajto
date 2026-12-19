@@ -1750046,12 +1750046,6 @@
     },
     "118:9:20": {
       "episode_key": "na zdraví:s9:e20",
-      "claim": {
-        "worker_id": "b3091defa675426cb09b15d50634fcf2-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T05:01:46.064052+00:00",
-        "lease_expires_at": "2026-12-19T11:01:46.064058+00:00"
-      },
       "source": {
         "source_id": "33552762",
         "source_url": "https://sdilej.cz/33552762/na-zdravi-cheers-s09e20-cz-dabing.avi",
@@ -1750075,7 +1750069,18 @@
         },
         "display_name": "Cheers S09E20 Cheers Has Chili SD CZ Dabing",
         "prepared_at": "2026-12-19T05:01:53.656930+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552762:https://sdilej.cz/33552762/na-zdravi-cheers-s09e20-cz-dabing.avi",
+        "at": "2026-12-19T05:02:03.323361+00:00",
+        "retry_after": "2026-12-19T11:02:03.323361+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T05:02:03.323408+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1750083,7 +1750088,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T05:01:53.656945+00:00",
+  "updated_at": "2026-12-19T05:02:03.323414+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752927,16 +1752932,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:9:16",
-          "at": "2026-12-19T04:43:59.112619+00:00"
-        },
-        {
-          "identity": "118:9:18",
-          "at": "2026-12-19T04:46:44.554131+00:00"
-        },
-        {
-          "identity": "118:9:19",
-          "at": "2026-12-19T04:47:13.328809+00:00"
+          "identity": "118:9:20",
+          "at": "2026-12-19T05:02:03.323361+00:00"
         }
       ],
       "retry_after": "2026-12-19T04:57:13.328809+00:00"
