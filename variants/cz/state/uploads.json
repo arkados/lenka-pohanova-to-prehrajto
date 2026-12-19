@@ -1749868,12 +1749868,6 @@
     },
     "118:9:18": {
       "episode_key": "na zdraví:s9:e18",
-      "claim": {
-        "worker_id": "41a9d035ddeb43eba3fab47fea7e46f7-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T04:46:28.043352+00:00",
-        "lease_expires_at": "2026-12-19T10:46:28.043357+00:00"
-      },
       "source": {
         "source_id": "33552743",
         "source_url": "https://sdilej.cz/33552743/na-zdravi-cheers-s09e18-cz-dabing.avi",
@@ -1749897,7 +1749891,18 @@
         },
         "display_name": "Cheers S09E18 Crash of the Titans SD CZ Dabing",
         "prepared_at": "2026-12-19T04:46:35.138765+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552743:https://sdilej.cz/33552743/na-zdravi-cheers-s09e18-cz-dabing.avi",
+        "at": "2026-12-19T04:46:44.554131+00:00",
+        "retry_after": "2026-12-19T10:46:44.554131+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:46:44.554170+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749905,7 +1749910,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:46:35.138780+00:00",
+  "updated_at": "2026-12-19T04:46:44.554176+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752747,6 +1752752,10 @@
         {
           "identity": "118:9:16",
           "at": "2026-12-19T04:43:59.112619+00:00"
+        },
+        {
+          "identity": "118:9:18",
+          "at": "2026-12-19T04:46:44.554131+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
