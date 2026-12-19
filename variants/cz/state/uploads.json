@@ -1749130,12 +1749130,6 @@
     },
     "118:9:2": {
       "episode_key": "na zdraví:s9:e2",
-      "claim": {
-        "worker_id": "f7a8f89a159d4a53bc8ef840d2647321-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T04:11:19.116331+00:00",
-        "lease_expires_at": "2026-12-19T10:11:19.116339+00:00"
-      },
       "source": {
         "source_id": "33552620",
         "source_url": "https://sdilej.cz/33552620/na-zdravi-cheers-s09e02-cz-dabing.avi",
@@ -1749159,7 +1749153,18 @@
         },
         "display_name": "Cheers S09E02 Cheers Fouls Out SD CZ Dabing",
         "prepared_at": "2026-12-19T04:11:25.526797+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552620:https://sdilej.cz/33552620/na-zdravi-cheers-s09e02-cz-dabing.avi",
+        "at": "2026-12-19T04:11:33.053898+00:00",
+        "retry_after": "2026-12-19T10:11:33.053898+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:11:33.053938+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749167,7 +1749172,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:11:25.526817+00:00",
+  "updated_at": "2026-12-19T04:11:33.053942+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752007,12 +1752012,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:8:23",
-          "at": "2026-12-19T04:03:54.440456+00:00"
-        },
-        {
-          "identity": "118:8:26",
-          "at": "2026-12-19T04:06:16.777451+00:00"
+          "identity": "118:9:2",
+          "at": "2026-12-19T04:11:33.053898+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
