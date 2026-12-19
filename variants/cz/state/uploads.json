@@ -1749219,12 +1749219,6 @@
     },
     "118:9:4": {
       "episode_key": "na zdraví:s9:e4",
-      "claim": {
-        "worker_id": "96207e8331314db184c72cef4128e5ef-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T04:19:11.559598+00:00",
-        "lease_expires_at": "2026-12-19T10:19:11.559618+00:00"
-      },
       "source": {
         "source_id": "33552631",
         "source_url": "https://sdilej.cz/33552631/na-zdravi-cheers-s09e04-cz-dabing.avi",
@@ -1749248,7 +1749242,18 @@
         },
         "display_name": "Cheers S09E04 Where Nobody Knows Your Name SD CZ Dabing",
         "prepared_at": "2026-12-19T04:19:20.798647+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552631:https://sdilej.cz/33552631/na-zdravi-cheers-s09e04-cz-dabing.avi",
+        "at": "2026-12-19T04:19:31.243917+00:00",
+        "retry_after": "2026-12-19T10:19:31.243917+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:19:31.243959+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749256,7 +1749261,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:19:20.798667+00:00",
+  "updated_at": "2026-12-19T04:19:31.243965+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752100,8 +1752105,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:9:2",
-          "at": "2026-12-19T04:11:33.053898+00:00"
+          "identity": "118:9:4",
+          "at": "2026-12-19T04:19:31.243917+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
