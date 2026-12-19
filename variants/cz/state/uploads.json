@@ -1746940,12 +1746940,6 @@
     },
     "118:7:14": {
       "episode_key": "na zdraví:s7:e14",
-      "claim": {
-        "worker_id": "d1fcf54d2cf4400db5e259d4797e4025-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T02:36:18.095031+00:00",
-        "lease_expires_at": "2026-12-19T08:36:18.095040+00:00"
-      },
       "source": {
         "source_id": "33552259",
         "source_url": "https://sdilej.cz/33552259/na-zdravi-cheers-s07e14-cz-dabing.avi",
@@ -1746969,7 +1746963,18 @@
         },
         "display_name": "Cheers S07E14 I Kid You Not SD CZ Dabing",
         "prepared_at": "2026-12-19T02:36:24.188374+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552259:https://sdilej.cz/33552259/na-zdravi-cheers-s07e14-cz-dabing.avi",
+        "at": "2026-12-19T02:36:31.707304+00:00",
+        "retry_after": "2026-12-19T08:36:31.707304+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T02:36:31.707367+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1746977,7 +1746982,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T02:36:24.188393+00:00",
+  "updated_at": "2026-12-19T02:36:31.707371+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1749839,9 +1749844,13 @@
         {
           "identity": "118:7:13",
           "at": "2026-12-19T02:36:07.175430+00:00"
+        },
+        {
+          "identity": "118:7:14",
+          "at": "2026-12-19T02:36:31.707304+00:00"
         }
       ],
-      "retry_after": "2026-12-19T02:23:24.659070+00:00"
+      "retry_after": "2026-12-19T02:46:31.707304+00:00"
     }
   }
 }
