@@ -1748901,12 +1748901,6 @@
     },
     "118:8:23": {
       "episode_key": "na zdraví:s8:e23",
-      "claim": {
-        "worker_id": "1590db7eeb4c4d748ce83ae7c1540c6e-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T04:03:40.927903+00:00",
-        "lease_expires_at": "2026-12-19T10:03:40.927911+00:00"
-      },
       "source": {
         "source_id": "33552564",
         "source_url": "https://sdilej.cz/33552564/na-zdravi-cheers-s08e23-cz-dabing.avi",
@@ -1748930,7 +1748924,18 @@
         },
         "display_name": "Cheers S08E23 The Ghost and Mrs. Lebec SD CZ Dabing",
         "prepared_at": "2026-12-19T04:03:47.179039+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552564:https://sdilej.cz/33552564/na-zdravi-cheers-s08e23-cz-dabing.avi",
+        "at": "2026-12-19T04:03:54.440456+00:00",
+        "retry_after": "2026-12-19T10:03:54.440456+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:03:54.440505+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1748938,7 +1748943,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:03:47.179057+00:00",
+  "updated_at": "2026-12-19T04:03:54.440509+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1751774,16 +1751779,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:8:16",
-          "at": "2026-12-19T03:45:15.669286+00:00"
-        },
-        {
-          "identity": "118:8:19",
-          "at": "2026-12-19T03:47:37.848099+00:00"
-        },
-        {
-          "identity": "118:8:20",
-          "at": "2026-12-19T03:48:35.686918+00:00"
+          "identity": "118:8:23",
+          "at": "2026-12-19T04:03:54.440456+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
