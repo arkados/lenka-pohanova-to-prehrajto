@@ -1749588,12 +1749588,6 @@
     },
     "118:9:12": {
       "episode_key": "na zdraví:s9:e12",
-      "claim": {
-        "worker_id": "e6018ffc964c43738e7fb34aace20c0e-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T04:35:48.650415+00:00",
-        "lease_expires_at": "2026-12-19T10:35:48.650422+00:00"
-      },
       "source": {
         "source_id": "33552693",
         "source_url": "https://sdilej.cz/33552693/na-zdravi-cheers-s09e12-cz-dabing.avi",
@@ -1749617,7 +1749611,18 @@
         },
         "display_name": "Cheers S09E12 Honor Thy Mother SD CZ Dabing",
         "prepared_at": "2026-12-19T04:35:56.308407+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552693:https://sdilej.cz/33552693/na-zdravi-cheers-s09e12-cz-dabing.avi",
+        "at": "2026-12-19T04:36:06.182332+00:00",
+        "retry_after": "2026-12-19T10:36:06.182332+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:36:06.182374+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749625,7 +1749630,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:35:56.308424+00:00",
+  "updated_at": "2026-12-19T04:36:06.182380+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752465,8 +1752470,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:9:9",
-          "at": "2026-12-19T04:30:17.118253+00:00"
+          "identity": "118:9:12",
+          "at": "2026-12-19T04:36:06.182332+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
