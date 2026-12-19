@@ -1747857,12 +1747857,6 @@
     },
     "118:8:8": {
       "episode_key": "na zdraví:s8:e8",
-      "claim": {
-        "worker_id": "9a2455620223417f87ef93aaff69f110-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T03:18:00.801628+00:00",
-        "lease_expires_at": "2026-12-19T09:18:00.801636+00:00"
-      },
       "source": {
         "source_id": "33552421",
         "source_url": "https://sdilej.cz/33552421/na-zdravi-cheers-s08e08-cz-dabing.avi",
@@ -1747886,7 +1747880,18 @@
         },
         "display_name": "Cheers S08E08 For Real Men Only SD CZ Dabing",
         "prepared_at": "2026-12-19T03:18:07.107330+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552421:https://sdilej.cz/33552421/na-zdravi-cheers-s08e08-cz-dabing.avi",
+        "at": "2026-12-19T03:18:14.206756+00:00",
+        "retry_after": "2026-12-19T09:18:14.206756+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T03:18:14.206803+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1747894,7 +1747899,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T03:18:07.107349+00:00",
+  "updated_at": "2026-12-19T03:18:14.206808+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1750738,12 +1750743,12 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:8:2",
-          "at": "2026-12-19T03:12:53.307559+00:00"
-        },
-        {
           "identity": "118:8:7",
           "at": "2026-12-19T03:17:50.217575+00:00"
+        },
+        {
+          "identity": "118:8:8",
+          "at": "2026-12-19T03:18:14.206756+00:00"
         }
       ],
       "retry_after": "2026-12-19T02:46:31.707304+00:00"
