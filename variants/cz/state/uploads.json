@@ -1751905,12 +1751905,6 @@
     },
     "118:11:9": {
       "episode_key": "na zdraví:s11:e9",
-      "claim": {
-        "worker_id": "17b0df4a03d74e26905fed7a9e8db629-worker-0",
-        "run_id": "50461425596",
-        "claimed_at": "2026-12-19T07:47:41.988980+00:00",
-        "lease_expires_at": "2026-12-19T13:47:41.988991+00:00"
-      },
       "source": {
         "source_id": "33553124",
         "source_url": "https://sdilej.cz/33553124/na-zdravi-cheers-s11e09-cz-dabing.avi",
@@ -1751934,7 +1751928,18 @@
         },
         "display_name": "Cheers S11E09 Feelings… Whoa, Whoa, Whoa SD CZ Dabing",
         "prepared_at": "2026-12-19T07:47:48.160465+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33553124:https://sdilej.cz/33553124/na-zdravi-cheers-s11e09-cz-dabing.avi",
+        "at": "2026-12-19T07:47:56.883979+00:00",
+        "retry_after": "2026-12-19T13:47:56.883979+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T07:47:56.884026+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1751942,7 +1751947,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T07:47:48.160482+00:00",
+  "updated_at": "2026-12-19T07:47:56.884031+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1754788,6 +1754793,10 @@
         {
           "identity": "118:11:8",
           "at": "2026-12-19T07:47:31.891878+00:00"
+        },
+        {
+          "identity": "118:11:9",
+          "at": "2026-12-19T07:47:56.883979+00:00"
         }
       ],
       "retry_after": "2026-12-19T06:11:18.819769+00:00"
