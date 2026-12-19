@@ -1752274,12 +1752274,6 @@
     },
     "118:11:15": {
       "episode_key": "na zdraví:s11:e15",
-      "claim": {
-        "worker_id": "292984225ac54b0ba21afb8c7c4fe873-worker-0",
-        "run_id": "50461425596",
-        "claimed_at": "2026-12-19T08:08:52.441590+00:00",
-        "lease_expires_at": "2026-12-19T14:08:52.441598+00:00"
-      },
       "source": {
         "source_id": "33553206",
         "source_url": "https://sdilej.cz/33553206/na-zdravi-cheers-s11e15-cz-dabing.avi",
@@ -1752303,7 +1752297,18 @@
         },
         "display_name": "Cheers S11E15 Loathe and Marriage SD CZ Dabing",
         "prepared_at": "2026-12-19T08:08:59.397640+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33553206:https://sdilej.cz/33553206/na-zdravi-cheers-s11e15-cz-dabing.avi",
+        "at": "2026-12-19T08:09:06.618632+00:00",
+        "retry_after": "2026-12-19T14:09:06.618632+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T08:09:06.618671+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1752311,7 +1752316,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T08:08:59.397658+00:00",
+  "updated_at": "2026-12-19T08:09:06.618675+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1755157,6 +1755162,10 @@
         {
           "identity": "118:11:11",
           "at": "2026-12-19T08:05:34.807707+00:00"
+        },
+        {
+          "identity": "118:11:15",
+          "at": "2026-12-19T08:09:06.618632+00:00"
         }
       ],
       "retry_after": "2026-12-19T07:58:20.723303+00:00"
