@@ -1748608,12 +1748608,6 @@
     },
     "118:8:20": {
       "episode_key": "na zdraví:s8:e20",
-      "claim": {
-        "worker_id": "d8c89b168dd84889b4f5e0799f03b65c-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T03:48:21.714375+00:00",
-        "lease_expires_at": "2026-12-19T09:48:21.714384+00:00"
-      },
       "source": {
         "source_id": "33552522",
         "source_url": "https://sdilej.cz/33552522/na-zdravi-cheers-s08e20-cz-dabing.avi",
@@ -1748637,7 +1748631,18 @@
         },
         "display_name": "Cheers S08E20 50-50 Carla SD CZ Dabing",
         "prepared_at": "2026-12-19T03:48:28.166408+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552522:https://sdilej.cz/33552522/na-zdravi-cheers-s08e20-cz-dabing.avi",
+        "at": "2026-12-19T03:48:35.686918+00:00",
+        "retry_after": "2026-12-19T09:48:35.686918+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T03:48:35.686987+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1748645,7 +1748650,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T03:48:28.166428+00:00",
+  "updated_at": "2026-12-19T03:48:35.686991+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1751499,9 +1751504,13 @@
         {
           "identity": "118:8:19",
           "at": "2026-12-19T03:47:37.848099+00:00"
+        },
+        {
+          "identity": "118:8:20",
+          "at": "2026-12-19T03:48:35.686918+00:00"
         }
       ],
-      "retry_after": "2026-12-19T03:28:37.891099+00:00"
+      "retry_after": "2026-12-19T03:58:35.686918+00:00"
     }
   }
 }
