@@ -1746711,12 +1746711,6 @@
     },
     "118:7:9": {
       "episode_key": "na zdraví:s7:e9",
-      "claim": {
-        "worker_id": "86c0343686214695a6aa53d63517bd3d-worker-0",
-        "run_id": "50405086056",
-        "claimed_at": "2026-12-19T02:32:25.525577+00:00",
-        "lease_expires_at": "2026-12-19T08:32:25.525585+00:00"
-      },
       "source": {
         "source_id": "33552208",
         "source_url": "https://sdilej.cz/33552208/na-zdravi-cheers-s07e09-cz-dabing.avi",
@@ -1746740,7 +1746734,18 @@
         },
         "display_name": "Cheers S07E09 Send in the Crane SD CZ Dabing",
         "prepared_at": "2026-12-19T02:32:35.380641+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552208:https://sdilej.cz/33552208/na-zdravi-cheers-s07e09-cz-dabing.avi",
+        "at": "2026-12-19T02:32:44.256882+00:00",
+        "retry_after": "2026-12-19T08:32:44.256882+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T02:32:44.256921+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1746748,7 +1746753,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T02:32:35.380658+00:00",
+  "updated_at": "2026-12-19T02:32:44.256925+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1749604,8 +1749609,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:7:5",
-          "at": "2026-12-19T02:27:21.306735+00:00"
+          "identity": "118:7:9",
+          "at": "2026-12-19T02:32:44.256882+00:00"
         }
       ],
       "retry_after": "2026-12-19T02:23:24.659070+00:00"
