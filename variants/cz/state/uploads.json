@@ -1750186,12 +1750186,6 @@
     },
     "118:9:23": {
       "episode_key": "na zdraví:s9:e23",
-      "claim": {
-        "worker_id": "886a2355930d44e6a79d335a3eb2a6ca-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T05:05:50.783134+00:00",
-        "lease_expires_at": "2026-12-19T11:05:50.783140+00:00"
-      },
       "source": {
         "source_id": "33552786",
         "source_url": "https://sdilej.cz/33552786/na-zdravi-cheers-s09e23-cz-dabing.avi",
@@ -1750215,7 +1750209,18 @@
         },
         "display_name": "Cheers S09E23 Rat Girl SD CZ Dabing",
         "prepared_at": "2026-12-19T05:05:58.416422+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552786:https://sdilej.cz/33552786/na-zdravi-cheers-s09e23-cz-dabing.avi",
+        "at": "2026-12-19T05:06:08.675303+00:00",
+        "retry_after": "2026-12-19T11:06:08.675303+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T05:06:08.675345+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1750223,7 +1750228,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T05:05:58.416439+00:00",
+  "updated_at": "2026-12-19T05:06:08.675351+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1753069,6 +1753074,10 @@
         {
           "identity": "118:9:20",
           "at": "2026-12-19T05:02:03.323361+00:00"
+        },
+        {
+          "identity": "118:9:23",
+          "at": "2026-12-19T05:06:08.675303+00:00"
         }
       ],
       "retry_after": "2026-12-19T04:57:13.328809+00:00"
