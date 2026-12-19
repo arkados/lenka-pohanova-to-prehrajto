@@ -1749779,12 +1749779,6 @@
     },
     "118:9:16": {
       "episode_key": "na zdraví:s9:e16",
-      "claim": {
-        "worker_id": "cc1bee7f2c1f4644bdb61d77b59a0d3f-worker-0",
-        "run_id": "50430405672",
-        "claimed_at": "2026-12-19T04:43:41.395301+00:00",
-        "lease_expires_at": "2026-12-19T10:43:41.395309+00:00"
-      },
       "source": {
         "source_id": "33552722",
         "source_url": "https://sdilej.cz/33552722/na-zdravi-cheers-s09e16-cz-dabing.avi",
@@ -1749808,7 +1749802,18 @@
         },
         "display_name": "Cheers S09E16 I'm Getting My Act Together and Sticking It in Your Face SD CZ Dabing",
         "prepared_at": "2026-12-19T04:43:49.410653+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33552722:https://sdilej.cz/33552722/na-zdravi-cheers-s09e16-cz-dabing.avi",
+        "at": "2026-12-19T04:43:59.112619+00:00",
+        "retry_after": "2026-12-19T10:43:59.112619+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T04:43:59.112662+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1749816,7 +1749821,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T04:43:49.410669+00:00",
+  "updated_at": "2026-12-19T04:43:59.112668+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1752648,8 +1752653,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:9:12",
-          "at": "2026-12-19T04:36:06.182332+00:00"
+          "identity": "118:9:16",
+          "at": "2026-12-19T04:43:59.112619+00:00"
         }
       ],
       "retry_after": "2026-12-19T03:58:35.686918+00:00"
