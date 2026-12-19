@@ -1757121,12 +1757121,6 @@
     },
     "1327:4:3": {
       "episode_key": "goldbergovi:s4:e3",
-      "claim": {
-        "worker_id": "c4973685f4984b0fa355d08989667f38-worker-0",
-        "run_id": "50546376694",
-        "claimed_at": "2026-12-19T22:52:31.157516+00:00",
-        "lease_expires_at": "2026-12-20T04:52:31.157522+00:00"
-      },
       "source": {
         "source_id": "26623224",
         "source_url": "https://sdilej.cz/26623224/goldbergovi.04x03.1080i.hevc.hdtv.cz.mkv",
@@ -1757151,22 +1757145,29 @@
         "display_name": "The Goldbergs S04E03 George! George Glass! 1080p CZ Dabing",
         "prepared_at": "2026-12-19T22:52:38.690472+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32283804",
-        "size_bytes": 256357882
-      },
-      "transfer_receipt": {
-        "target_video_id": "32283804",
-        "size_bytes": 256357882,
-        "source_bytes_read": 256357882,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32283804",
         "source_bytes_read": 256357882,
         "elapsed_seconds": 129.101,
         "finished_at": "2026-12-19T22:55:28.261417+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32283804",
+          "size_bytes": 256357882,
+          "source_bytes_read": 256357882,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26623224",
+        "source_url": "https://sdilej.cz/26623224/goldbergovi.04x03.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32283804",
+        "display_name": "The Goldbergs S04E03 George! George Glass! 1080p CZ Dabing",
+        "uploaded_at": "2026-12-19T22:55:36.417328+00:00"
       }
     }
   },
@@ -1757175,7 +1757176,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T22:55:28.261434+00:00",
+  "updated_at": "2026-12-19T22:55:36.417343+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
