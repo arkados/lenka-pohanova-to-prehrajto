@@ -1752083,12 +1752083,6 @@
     },
     "118:11:11": {
       "episode_key": "na zdraví:s11:e11",
-      "claim": {
-        "worker_id": "34fb7d3c1cad4b9ab1598338757a7c7d-worker-0",
-        "run_id": "50461425596",
-        "claimed_at": "2026-12-19T08:05:18.446858+00:00",
-        "lease_expires_at": "2026-12-19T14:05:18.446866+00:00"
-      },
       "source": {
         "source_id": "33553155",
         "source_url": "https://sdilej.cz/33553155/na-zdravi-cheers-s11e11-cz-dabing.avi",
@@ -1752112,7 +1752106,18 @@
         },
         "display_name": "Cheers S11E11 Love Me, Love My Car SD CZ Dabing",
         "prepared_at": "2026-12-19T08:05:25.459325+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33553155:https://sdilej.cz/33553155/na-zdravi-cheers-s11e11-cz-dabing.avi",
+        "at": "2026-12-19T08:05:34.807707+00:00",
+        "retry_after": "2026-12-19T14:05:34.807707+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T08:05:34.807754+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1752120,7 +1752125,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T08:05:25.459343+00:00",
+  "updated_at": "2026-12-19T08:05:34.807759+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1754964,16 +1754969,8 @@
     "118": {
       "recent_failures": [
         {
-          "identity": "118:11:8",
-          "at": "2026-12-19T07:47:31.891878+00:00"
-        },
-        {
-          "identity": "118:11:9",
-          "at": "2026-12-19T07:47:56.883979+00:00"
-        },
-        {
-          "identity": "118:11:10",
-          "at": "2026-12-19T07:48:20.723303+00:00"
+          "identity": "118:11:11",
+          "at": "2026-12-19T08:05:34.807707+00:00"
         }
       ],
       "retry_after": "2026-12-19T07:58:20.723303+00:00"
