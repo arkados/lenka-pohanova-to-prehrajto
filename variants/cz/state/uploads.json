@@ -1752312,12 +1752312,6 @@
     },
     "118:11:16": {
       "episode_key": "na zdraví:s11:e16",
-      "claim": {
-        "worker_id": "a0e519c45a654391bcc22859d660b90d-worker-0",
-        "run_id": "50461425596",
-        "claimed_at": "2026-12-19T08:09:17.549875+00:00",
-        "lease_expires_at": "2026-12-19T14:09:17.549883+00:00"
-      },
       "source": {
         "source_id": "33553220",
         "source_url": "https://sdilej.cz/33553220/na-zdravi-cheers-s11e16-cz-dabing.avi",
@@ -1752341,7 +1752335,18 @@
         },
         "display_name": "Cheers S11E16 Is There a Doctor in the Howe? (1) SD CZ Dabing",
         "prepared_at": "2026-12-19T08:09:24.336841+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33553220:https://sdilej.cz/33553220/na-zdravi-cheers-s11e16-cz-dabing.avi",
+        "at": "2026-12-19T08:09:32.136640+00:00",
+        "retry_after": "2026-12-19T14:09:32.136640+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-19T08:09:32.136716+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1752349,7 +1752354,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-19T08:09:24.336860+00:00",
+  "updated_at": "2026-12-19T08:09:32.136721+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1755199,9 +1755204,13 @@
         {
           "identity": "118:11:15",
           "at": "2026-12-19T08:09:06.618632+00:00"
+        },
+        {
+          "identity": "118:11:16",
+          "at": "2026-12-19T08:09:32.136640+00:00"
         }
       ],
-      "retry_after": "2026-12-19T07:58:20.723303+00:00"
+      "retry_after": "2026-12-19T08:19:32.136640+00:00"
     }
   }
 }
