@@ -1760524,12 +1760524,6 @@
     },
     "1327:8:9": {
       "episode_key": "goldbergovi:s8:e9",
-      "claim": {
-        "worker_id": "44c05e211a1d4f0fb5e75124c5e25f6a-worker-0",
-        "run_id": "50590946890",
-        "claimed_at": "2026-12-20T10:30:14.183373+00:00",
-        "lease_expires_at": "2026-12-20T16:30:14.183378+00:00"
-      },
       "source": {
         "source_id": "20945702",
         "source_url": "https://sdilej.cz/20945702/goldbergovi.08x09.1080i.hevc.hdtv.cz.mkv",
@@ -1760554,22 +1760548,29 @@
         "display_name": "The Goldbergs S08E09 Cocoon 1080p CZ Dabing",
         "prepared_at": "2026-12-20T10:30:21.467802+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32294602",
-        "size_bytes": 259908175
-      },
-      "transfer_receipt": {
-        "target_video_id": "32294602",
-        "size_bytes": 259908175,
-        "source_bytes_read": 259908175,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32294602",
         "source_bytes_read": 259908175,
         "elapsed_seconds": 19.607,
         "finished_at": "2026-12-20T10:31:22.341608+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32294602",
+          "size_bytes": 259908175,
+          "source_bytes_read": 259908175,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "20945702",
+        "source_url": "https://sdilej.cz/20945702/goldbergovi.08x09.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32294602",
+        "display_name": "The Goldbergs S08E09 Cocoon 1080p CZ Dabing",
+        "uploaded_at": "2026-12-20T10:31:30.311477+00:00"
       }
     }
   },
@@ -1760578,7 +1760579,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T10:31:22.341628+00:00",
+  "updated_at": "2026-12-20T10:31:30.311493+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
