@@ -1759088,12 +1759088,6 @@
     },
     "1327:6:1": {
       "episode_key": "goldbergovi:s6:e1",
-      "claim": {
-        "worker_id": "104f4e452ca1424cad74a640cdbfbb2f-worker-0",
-        "run_id": "50590307984",
-        "claimed_at": "2026-12-20T07:10:09.990323+00:00",
-        "lease_expires_at": "2026-12-20T13:10:09.990330+00:00"
-      },
       "source": {
         "source_id": "19415614",
         "source_url": "https://sdilej.cz/19415614/goldbergovi.06x01.1080i.hevc.hdtv.cz.mkv",
@@ -1759118,22 +1759112,29 @@
         "display_name": "The Goldbergs S06E01 Sixteen Candles 1080p CZ Dabing",
         "prepared_at": "2026-12-20T07:10:15.990118+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32289485",
-        "size_bytes": 259894520
-      },
-      "transfer_receipt": {
-        "target_video_id": "32289485",
-        "size_bytes": 259894520,
-        "source_bytes_read": 259894520,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32289485",
         "source_bytes_read": 259894520,
         "elapsed_seconds": 130.359,
         "finished_at": "2026-12-20T07:12:51.745452+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32289485",
+          "size_bytes": 259894520,
+          "source_bytes_read": 259894520,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "19415614",
+        "source_url": "https://sdilej.cz/19415614/goldbergovi.06x01.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32289485",
+        "display_name": "The Goldbergs S06E01 Sixteen Candles 1080p CZ Dabing",
+        "uploaded_at": "2026-12-20T07:12:58.561884+00:00"
       }
     }
   },
@@ -1759142,7 +1759143,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T07:12:51.745471+00:00",
+  "updated_at": "2026-12-20T07:12:58.561897+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
