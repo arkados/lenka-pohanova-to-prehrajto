@@ -1760422,12 +1760422,6 @@
     },
     "1327:8:4": {
       "episode_key": "goldbergovi:s8:e4",
-      "claim": {
-        "worker_id": "c3b7685f94c048c882bcccfcb76cd07c-worker-0",
-        "run_id": "50590946890",
-        "claimed_at": "2026-12-20T10:26:30.920879+00:00",
-        "lease_expires_at": "2026-12-20T16:26:30.920885+00:00"
-      },
       "source": {
         "source_id": "26623373",
         "source_url": "https://sdilej.cz/26623373/goldbergovi.08x04.1080i.hevc.hdtv.cz.mkv",
@@ -1760452,22 +1760446,29 @@
         "display_name": "The Goldbergs S08E04 Bill's Wedding 1080p CZ Dabing",
         "prepared_at": "2026-12-20T10:26:39.200969+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32294479",
-        "size_bytes": 254422348
-      },
-      "transfer_receipt": {
-        "target_video_id": "32294479",
-        "size_bytes": 254422348,
-        "source_bytes_read": 254422348,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32294479",
         "source_bytes_read": 254422348,
         "elapsed_seconds": 18.144,
         "finished_at": "2026-12-20T10:27:40.609843+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32294479",
+          "size_bytes": 254422348,
+          "source_bytes_read": 254422348,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "26623373",
+        "source_url": "https://sdilej.cz/26623373/goldbergovi.08x04.1080i.hevc.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32294479",
+        "display_name": "The Goldbergs S08E04 Bill's Wedding 1080p CZ Dabing",
+        "uploaded_at": "2026-12-20T10:27:48.640698+00:00"
       }
     }
   },
@@ -1760476,7 +1760477,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T10:27:40.609863+00:00",
+  "updated_at": "2026-12-20T10:27:48.640715+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
