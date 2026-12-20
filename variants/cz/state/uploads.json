@@ -1766186,12 +1766186,6 @@
     },
     "6277:1:2": {
       "episode_key": "merlin:s1:e2",
-      "claim": {
-        "worker_id": "73b75d69342046a6a056f14f131b67d2-worker-0",
-        "run_id": "50663048491",
-        "claimed_at": "2026-12-20T21:59:18.444355+00:00",
-        "lease_expires_at": "2026-12-21T03:59:18.444361+00:00"
-      },
       "source": {
         "source_id": "33978789",
         "source_url": "https://sdilej.cz/33978789/merlin-s01e02.mkv",
@@ -1766216,22 +1766210,29 @@
         "display_name": "Merlin S01E02 Valiant 720p CZ Dabing",
         "prepared_at": "2026-12-20T21:59:25.823971+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32311569",
-        "size_bytes": 2388373951
-      },
-      "transfer_receipt": {
-        "target_video_id": "32311569",
-        "size_bytes": 2388373951,
-        "source_bytes_read": 2388373951,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32311569",
         "source_bytes_read": 2388373951,
         "elapsed_seconds": 692.331,
         "finished_at": "2026-12-20T22:11:32.120986+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32311569",
+          "size_bytes": 2388373951,
+          "source_bytes_read": 2388373951,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33978789",
+        "source_url": "https://sdilej.cz/33978789/merlin-s01e02.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32311569",
+        "display_name": "Merlin S01E02 Valiant 720p CZ Dabing",
+        "uploaded_at": "2026-12-20T22:11:40.205609+00:00"
       }
     }
   },
@@ -1766240,7 +1766241,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T22:11:32.121007+00:00",
+  "updated_at": "2026-12-20T22:11:40.205626+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
