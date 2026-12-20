@@ -1760575,12 +1760575,6 @@
     },
     "1327:8:13": {
       "episode_key": "goldbergovi:s8:e13",
-      "claim": {
-        "worker_id": "74504c1e41954f6ab58dbc90d1c7a146-worker-0",
-        "run_id": "50590946890",
-        "claimed_at": "2026-12-20T10:49:17.535221+00:00",
-        "lease_expires_at": "2026-12-20T16:49:17.535227+00:00"
-      },
       "source": {
         "source_id": "20405551",
         "source_url": "https://sdilej.cz/20405551/goldbergovi.08x13.1080i.hdtv.cz.mkv",
@@ -1760605,22 +1760599,29 @@
         "display_name": "The Goldbergs S08E13 Mr. Ships Ahoy 1080p CZ Dabing",
         "prepared_at": "2026-12-20T10:49:25.282206+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32295258",
-        "size_bytes": 1284852456
-      },
-      "transfer_receipt": {
-        "target_video_id": "32295258",
-        "size_bytes": 1284852456,
-        "source_bytes_read": 1284852456,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32295258",
         "source_bytes_read": 1284852456,
         "elapsed_seconds": 410.932,
         "finished_at": "2026-12-20T10:56:46.609596+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32295258",
+          "size_bytes": 1284852456,
+          "source_bytes_read": 1284852456,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "20405551",
+        "source_url": "https://sdilej.cz/20405551/goldbergovi.08x13.1080i.hdtv.cz.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32295258",
+        "display_name": "The Goldbergs S08E13 Mr. Ships Ahoy 1080p CZ Dabing",
+        "uploaded_at": "2026-12-20T10:56:54.997994+00:00"
       }
     }
   },
@@ -1760629,7 +1760630,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T10:56:46.609615+00:00",
+  "updated_at": "2026-12-20T10:56:54.998009+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
