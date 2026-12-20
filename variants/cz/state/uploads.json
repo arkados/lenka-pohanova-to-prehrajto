@@ -1765574,12 +1765574,6 @@
     },
     "966:1:3": {
       "episode_key": "wandavision:s1:e3",
-      "claim": {
-        "worker_id": "78fc8ec84aee4199a1a8ee9ebd051e3a-worker-0",
-        "run_id": "50663048491",
-        "claimed_at": "2026-12-20T20:49:40.393971+00:00",
-        "lease_expires_at": "2026-12-21T02:49:40.393978+00:00"
-      },
       "source": {
         "source_id": "34910587",
         "source_url": "https://sdilej.cz/34910587/wandavision-s01e03-1080p-10bit-webrip-6ch-x265-cz-dabing.mkv",
@@ -1765604,22 +1765598,29 @@
         "display_name": "WandaVision S01E03 Now in Color 1080p CZ Dabing",
         "prepared_at": "2026-12-20T20:49:48.302680+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32309394",
-        "size_bytes": 356786768
-      },
-      "transfer_receipt": {
-        "target_video_id": "32309394",
-        "size_bytes": 356786768,
-        "source_bytes_read": 356786768,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32309394",
         "source_bytes_read": 356786768,
         "elapsed_seconds": 28.165,
         "finished_at": "2026-12-20T20:50:45.556900+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32309394",
+          "size_bytes": 356786768,
+          "source_bytes_read": 356786768,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34910587",
+        "source_url": "https://sdilej.cz/34910587/wandavision-s01e03-1080p-10bit-webrip-6ch-x265-cz-dabing.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32309394",
+        "display_name": "WandaVision S01E03 Now in Color 1080p CZ Dabing",
+        "uploaded_at": "2026-12-20T20:50:53.129689+00:00"
       }
     }
   },
@@ -1765628,7 +1765629,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T20:50:45.556922+00:00",
+  "updated_at": "2026-12-20T20:50:53.129704+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
