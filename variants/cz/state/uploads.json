@@ -1765982,12 +1765982,6 @@
     },
     "5410:1:2": {
       "episode_key": "arnold:s1:e2",
-      "claim": {
-        "worker_id": "2472969082b04b72b982b6df4ab70d7f-worker-0",
-        "run_id": "50663048491",
-        "claimed_at": "2026-12-20T21:20:24.249050+00:00",
-        "lease_expires_at": "2026-12-21T03:20:24.249054+00:00"
-      },
       "source": {
         "source_id": "29785866",
         "source_url": "https://sdilej.cz/29785866/arnold-1x2.mp4",
@@ -1766012,22 +1766006,29 @@
         "display_name": "Arnold S01E02 Part 2: Actor 1080p CZ Dabing",
         "prepared_at": "2026-12-20T21:20:31.636032+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32310188",
-        "size_bytes": 976095673
-      },
-      "transfer_receipt": {
-        "target_video_id": "32310188",
-        "size_bytes": 976095673,
-        "source_bytes_read": 976095673,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32310188",
         "source_bytes_read": 976095673,
         "elapsed_seconds": 72.881,
         "finished_at": "2026-12-20T21:22:16.061194+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32310188",
+          "size_bytes": 976095673,
+          "source_bytes_read": 976095673,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "29785866",
+        "source_url": "https://sdilej.cz/29785866/arnold-1x2.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32310188",
+        "display_name": "Arnold S01E02 Part 2: Actor 1080p CZ Dabing",
+        "uploaded_at": "2026-12-20T21:22:24.359213+00:00"
       }
     }
   },
@@ -1766036,7 +1766037,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-20T21:22:16.061212+00:00",
+  "updated_at": "2026-12-20T21:22:24.359230+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
