@@ -1770813,12 +1770813,6 @@
     },
     "1048:5:1": {
       "episode_key": "star trek: voyager:s5:e1",
-      "claim": {
-        "worker_id": "60db809faf5b49429cd42f9116c14a2a-worker-0",
-        "run_id": "50752386896",
-        "claimed_at": "2026-12-21T09:18:17.838373+00:00",
-        "lease_expires_at": "2026-12-21T15:18:17.838380+00:00"
-      },
       "source": {
         "source_id": "25114002",
         "source_url": "https://sdilej.cz/25114002/star-trek-voyager-5x01-noc.avi",
@@ -1770843,22 +1770837,29 @@
         "display_name": "Star Trek: Voyager S05E01 Night SD CZ Dabing",
         "prepared_at": "2026-12-21T09:18:25.086711+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32327870",
-        "size_bytes": 325564416
-      },
-      "transfer_receipt": {
-        "target_video_id": "32327870",
-        "size_bytes": 325564416,
-        "source_bytes_read": 325564416,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32327870",
         "source_bytes_read": 325564416,
         "elapsed_seconds": 14.849,
         "finished_at": "2026-12-21T09:19:08.742439+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32327870",
+          "size_bytes": 325564416,
+          "source_bytes_read": 325564416,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "25114002",
+        "source_url": "https://sdilej.cz/25114002/star-trek-voyager-5x01-noc.avi",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32327870",
+        "display_name": "Star Trek: Voyager S05E01 Night SD CZ Dabing",
+        "uploaded_at": "2026-12-21T09:19:16.383894+00:00"
       }
     }
   },
@@ -1770867,7 +1770868,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T09:19:08.742460+00:00",
+  "updated_at": "2026-12-21T09:19:16.383908+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
