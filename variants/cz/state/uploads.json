@@ -1766543,12 +1766543,6 @@
     },
     "6277:1:10": {
       "episode_key": "merlin:s1:e10",
-      "claim": {
-        "worker_id": "b9d0f33f9aa74af9a97c45d6531e594d-worker-0",
-        "run_id": "50688475650",
-        "claimed_at": "2026-12-21T00:03:44.061884+00:00",
-        "lease_expires_at": "2026-12-21T06:03:44.061897+00:00"
-      },
       "source": {
         "source_id": "33994240",
         "source_url": "https://sdilej.cz/33994240/merlin-s01e10-okamzik-pravdy-cz-h265-2008.mkv",
@@ -1766573,22 +1766567,29 @@
         "display_name": "Merlin S01E10 The Moment of Truth 1080p CZ Dabing",
         "prepared_at": "2026-12-21T00:03:51.270942+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32314631",
-        "size_bytes": 1682483344
-      },
-      "transfer_receipt": {
-        "target_video_id": "32314631",
-        "size_bytes": 1682483344,
-        "source_bytes_read": 1682483344,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32314631",
         "source_bytes_read": 1682483344,
         "elapsed_seconds": 128.545,
         "finished_at": "2026-12-21T00:06:40.349809+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32314631",
+          "size_bytes": 1682483344,
+          "source_bytes_read": 1682483344,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33994240",
+        "source_url": "https://sdilej.cz/33994240/merlin-s01e10-okamzik-pravdy-cz-h265-2008.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32314631",
+        "display_name": "Merlin S01E10 The Moment of Truth 1080p CZ Dabing",
+        "uploaded_at": "2026-12-21T00:06:48.578387+00:00"
       }
     }
   },
@@ -1766597,7 +1766598,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T00:06:40.349829+00:00",
+  "updated_at": "2026-12-21T00:06:48.578405+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
