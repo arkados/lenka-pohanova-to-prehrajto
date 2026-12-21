@@ -1770609,12 +1770609,6 @@
     },
     "1048:4:23": {
       "episode_key": "star trek: voyager:s4:e23",
-      "claim": {
-        "worker_id": "9a924a732b2141f89f11c0b76156c71f-worker-0",
-        "run_id": "50752386896",
-        "claimed_at": "2026-12-21T09:04:30.387837+00:00",
-        "lease_expires_at": "2026-12-21T15:04:30.387843+00:00"
-      },
       "source": {
         "source_id": "28922023",
         "source_url": "https://sdilej.cz/28922023/star-trek-voyager-s04e23-zivy-svedek.mkv",
@@ -1770639,22 +1770633,29 @@
         "display_name": "Star Trek: Voyager S04E23 Living Witness 1080p CZ Dabing",
         "prepared_at": "2026-12-21T09:04:38.444464+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32327514",
-        "size_bytes": 1004884553
-      },
-      "transfer_receipt": {
-        "target_video_id": "32327514",
-        "size_bytes": 1004884553,
-        "source_bytes_read": 1004884553,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32327514",
         "source_bytes_read": 1004884553,
         "elapsed_seconds": 87.238,
         "finished_at": "2026-12-21T09:06:39.893782+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32327514",
+          "size_bytes": 1004884553,
+          "source_bytes_read": 1004884553,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28922023",
+        "source_url": "https://sdilej.cz/28922023/star-trek-voyager-s04e23-zivy-svedek.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32327514",
+        "display_name": "Star Trek: Voyager S04E23 Living Witness 1080p CZ Dabing",
+        "uploaded_at": "2026-12-21T09:06:48.255812+00:00"
       }
     }
   },
@@ -1770663,7 +1770664,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T09:06:39.893802+00:00",
+  "updated_at": "2026-12-21T09:06:48.255828+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
