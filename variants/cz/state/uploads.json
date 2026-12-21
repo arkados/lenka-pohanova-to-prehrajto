@@ -1768325,12 +1768325,6 @@
     },
     "1048:3:2": {
       "episode_key": "star trek: voyager:s3:e2",
-      "claim": {
-        "worker_id": "908d437e613047afaa21157d84e7ec90-worker-0",
-        "run_id": "50725167987",
-        "claimed_at": "2026-12-21T05:01:29.017213+00:00",
-        "lease_expires_at": "2026-12-21T11:01:29.017221+00:00"
-      },
       "source": {
         "source_id": "28916025",
         "source_url": "https://sdilej.cz/28916025/star-trek-voyager-s03e02-vzpominka.mkv",
@@ -1768355,22 +1768349,29 @@
         "display_name": "Star Trek: Voyager S03E02 Flashback 1080p CZ Dabing",
         "prepared_at": "2026-12-21T05:01:36.366630+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32321416",
-        "size_bytes": 1002562065
-      },
-      "transfer_receipt": {
-        "target_video_id": "32321416",
-        "size_bytes": 1002562065,
-        "source_bytes_read": 1002562065,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32321416",
         "source_bytes_read": 1002562065,
         "elapsed_seconds": 72.802,
         "finished_at": "2026-12-21T05:03:15.762865+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32321416",
+          "size_bytes": 1002562065,
+          "source_bytes_read": 1002562065,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "28916025",
+        "source_url": "https://sdilej.cz/28916025/star-trek-voyager-s03e02-vzpominka.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32321416",
+        "display_name": "Star Trek: Voyager S03E02 Flashback 1080p CZ Dabing",
+        "uploaded_at": "2026-12-21T05:03:22.600066+00:00"
       }
     }
   },
@@ -1768379,7 +1768380,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T05:03:15.762887+00:00",
+  "updated_at": "2026-12-21T05:03:22.600084+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
