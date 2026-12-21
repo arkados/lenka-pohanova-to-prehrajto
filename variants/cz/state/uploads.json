@@ -1772120,12 +1772120,6 @@
     },
     "1048:5:22": {
       "episode_key": "star trek: voyager:s5:e22",
-      "claim": {
-        "worker_id": "1b120d24a2854a9689f3c636af731663-worker-0",
-        "run_id": "50824181493",
-        "claimed_at": "2026-12-21T15:44:26.777398+00:00",
-        "lease_expires_at": "2026-12-21T21:44:26.777404+00:00"
-      },
       "source": {
         "source_id": "33558086",
         "source_url": "https://sdilej.cz/33558086/star-trek-voyager-s05e22-czdab.mp4",
@@ -1772150,22 +1772144,29 @@
         "display_name": "Star Trek: Voyager S05E22 11:59 SD CZ Dabing",
         "prepared_at": "2026-12-21T15:44:34.496697+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32330763",
-        "size_bytes": 364259596
-      },
-      "transfer_receipt": {
-        "target_video_id": "32330763",
-        "size_bytes": 364259596,
-        "source_bytes_read": 364259596,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32330763",
         "source_bytes_read": 364259596,
         "elapsed_seconds": 273.104,
         "finished_at": "2026-12-21T15:49:49.862643+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32330763",
+          "size_bytes": 364259596,
+          "source_bytes_read": 364259596,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33558086",
+        "source_url": "https://sdilej.cz/33558086/star-trek-voyager-s05e22-czdab.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32330763",
+        "display_name": "Star Trek: Voyager S05E22 11:59 SD CZ Dabing",
+        "uploaded_at": "2026-12-21T15:49:58.697479+00:00"
       }
     }
   },
@@ -1772174,7 +1772175,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T15:49:49.862662+00:00",
+  "updated_at": "2026-12-21T15:49:58.697497+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
