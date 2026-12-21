@@ -1770303,12 +1770303,6 @@
     },
     "1232:1:2": {
       "episode_key": "marco polo:s1:e2",
-      "claim": {
-        "worker_id": "e417bd5aa14347b0a7ebcc69aafca48c-worker-0",
-        "run_id": "50752386896",
-        "claimed_at": "2026-12-21T08:19:42.725156+00:00",
-        "lease_expires_at": "2026-12-21T14:19:42.725162+00:00"
-      },
       "source": {
         "source_id": "15082415",
         "source_url": "https://sdilej.cz/15082415/marco-polo-s01e02-czdabing-1982-dobrodruzni-.mkv",
@@ -1770333,22 +1770327,29 @@
         "display_name": "Marco Polo S01E02 The Wolf and the Deer SD CZ Dabing",
         "prepared_at": "2026-12-21T08:19:49.853848+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32326387",
-        "size_bytes": 1123454511
-      },
-      "transfer_receipt": {
-        "target_video_id": "32326387",
-        "size_bytes": 1123454511,
-        "source_bytes_read": 1123454511,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32326387",
         "source_bytes_read": 1123454511,
         "elapsed_seconds": 113.938,
         "finished_at": "2026-12-21T08:22:22.559236+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32326387",
+          "size_bytes": 1123454511,
+          "source_bytes_read": 1123454511,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "15082415",
+        "source_url": "https://sdilej.cz/15082415/marco-polo-s01e02-czdabing-1982-dobrodruzni-.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32326387",
+        "display_name": "Marco Polo S01E02 The Wolf and the Deer SD CZ Dabing",
+        "uploaded_at": "2026-12-21T08:22:30.863565+00:00"
       }
     }
   },
@@ -1770357,7 +1770358,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T08:22:22.559256+00:00",
+  "updated_at": "2026-12-21T08:22:30.863585+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
