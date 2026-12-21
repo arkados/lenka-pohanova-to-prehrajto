@@ -1767459,12 +1767459,6 @@
     },
     "1048:2:3": {
       "episode_key": "star trek: voyager:s2:e3",
-      "claim": {
-        "worker_id": "4e81ae73e698435dbf21d98467126838-worker-0",
-        "run_id": "50688475650",
-        "claimed_at": "2026-12-21T02:10:40.410204+00:00",
-        "lease_expires_at": "2026-12-21T08:10:40.410216+00:00"
-      },
       "source": {
         "source_id": "33253853",
         "source_url": "https://sdilej.cz/33253853/star-trek-voyager-s02e03-cz-dabing-1080p.mkv",
@@ -1767488,7 +1767482,18 @@
         },
         "display_name": "Star Trek: Voyager S02E03 Projections 1080p CZ Dabing",
         "prepared_at": "2026-12-21T02:10:47.404208+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33253853:https://sdilej.cz/33253853/star-trek-voyager-s02e03-cz-dabing-1080p.mkv",
+        "at": "2026-12-21T02:10:56.359508+00:00",
+        "retry_after": "2026-12-21T08:10:56.359508+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-21T02:10:56.359549+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1767496,7 +1767501,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T02:10:47.404225+00:00",
+  "updated_at": "2026-12-21T02:10:56.359554+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1770413,8 +1770418,8 @@
     "1048": {
       "recent_failures": [
         {
-          "identity": "1048:2:2",
-          "at": "2026-12-21T01:35:44.661629+00:00"
+          "identity": "1048:2:3",
+          "at": "2026-12-21T02:10:56.359508+00:00"
         }
       ]
     }
