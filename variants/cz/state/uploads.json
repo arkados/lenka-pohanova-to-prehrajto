@@ -1770915,12 +1770915,6 @@
     },
     "1048:5:3": {
       "episode_key": "star trek: voyager:s5:e3",
-      "claim": {
-        "worker_id": "e174e3e2a09b4b6f92f35725a7ae1932-worker-0",
-        "run_id": "50752386896",
-        "claimed_at": "2026-12-21T09:24:45.857457+00:00",
-        "lease_expires_at": "2026-12-21T15:24:45.857465+00:00"
-      },
       "source": {
         "source_id": "8289127",
         "source_url": "https://sdilej.cz/8289127/star-trek-voyager-s05e03-czdab.avi",
@@ -1770944,7 +1770938,17 @@
         },
         "display_name": "Star Trek: Voyager S05E03 Extreme Risk SD CZ Dabing",
         "prepared_at": "2026-12-21T09:24:53.479642+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "8289127:https://sdilej.cz/8289127/star-trek-voyager-s05e03-czdab.avi",
+        "at": "2026-12-21T09:26:45.324243+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-21T09:26:45.324291+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1770952,7 +1770956,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T09:24:53.479658+00:00",
+  "updated_at": "2026-12-21T09:26:45.324296+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1773873,16 +1773877,8 @@
     "1048": {
       "recent_failures": [
         {
-          "identity": "1048:2:2",
-          "at": "2026-12-21T08:14:38.834877+00:00"
-        },
-        {
-          "identity": "1048:2:3",
-          "at": "2026-12-21T08:15:06.409667+00:00"
-        },
-        {
-          "identity": "1048:2:4",
-          "at": "2026-12-21T08:15:34.190191+00:00"
+          "identity": "1048:5:3",
+          "at": "2026-12-21T09:26:45.324243+00:00"
         }
       ],
       "retry_after": "2026-12-21T08:25:34.190191+00:00"
