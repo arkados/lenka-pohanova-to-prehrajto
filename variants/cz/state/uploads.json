@@ -1766492,12 +1766492,6 @@
     },
     "6277:1:9": {
       "episode_key": "merlin:s1:e9",
-      "claim": {
-        "worker_id": "5a0589bbad2e4546890037c8d4016427-worker-0",
-        "run_id": "50688475650",
-        "claimed_at": "2026-12-20T23:59:59.587868+00:00",
-        "lease_expires_at": "2026-12-21T05:59:59.587879+00:00"
-      },
       "source": {
         "source_id": "33993781",
         "source_url": "https://sdilej.cz/33993781/merlin-s01e09-excalibur-cz-h265-2008.mkv",
@@ -1766522,22 +1766516,29 @@
         "display_name": "Merlin S01E09 Excalibur 1080p CZ Dabing",
         "prepared_at": "2026-12-21T00:00:08.224812+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32314549",
-        "size_bytes": 1731244064
-      },
-      "transfer_receipt": {
-        "target_video_id": "32314549",
-        "size_bytes": 1731244064,
-        "source_bytes_read": 1731244064,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32314549",
         "source_bytes_read": 1731244064,
         "elapsed_seconds": 163.575,
         "finished_at": "2026-12-21T00:03:22.797111+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32314549",
+          "size_bytes": 1731244064,
+          "source_bytes_read": 1731244064,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33993781",
+        "source_url": "https://sdilej.cz/33993781/merlin-s01e09-excalibur-cz-h265-2008.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32314549",
+        "display_name": "Merlin S01E09 Excalibur 1080p CZ Dabing",
+        "uploaded_at": "2026-12-21T00:03:30.731110+00:00"
       }
     }
   },
@@ -1766546,7 +1766547,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T00:03:22.797132+00:00",
+  "updated_at": "2026-12-21T00:03:30.731127+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
