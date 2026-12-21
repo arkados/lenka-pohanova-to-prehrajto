@@ -1766747,12 +1766747,6 @@
     },
     "1048:1:1": {
       "episode_key": "star trek: voyager:s1:e1",
-      "claim": {
-        "worker_id": "8686995251194b4b935443daa28ac9a9-worker-0",
-        "run_id": "50688475650",
-        "claimed_at": "2026-12-21T00:25:49.216150+00:00",
-        "lease_expires_at": "2026-12-21T06:25:49.216165+00:00"
-      },
       "source": {
         "source_id": "33253723",
         "source_url": "https://sdilej.cz/33253723/star-trek-voyager-s01e01-e02-cz-dabing-1080p.mkv",
@@ -1766776,7 +1766770,18 @@
         },
         "display_name": "Star Trek: Voyager S01E01 Caretaker 1080p CZ Dabing",
         "prepared_at": "2026-12-21T00:25:56.209200+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33253723:https://sdilej.cz/33253723/star-trek-voyager-s01e01-e02-cz-dabing-1080p.mkv",
+        "at": "2026-12-21T00:26:06.423577+00:00",
+        "retry_after": "2026-12-21T06:26:06.423577+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-21T00:26:06.423618+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1766784,7 +1766789,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T00:25:56.209219+00:00",
+  "updated_at": "2026-12-21T00:26:06.423624+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1769695,6 +1769700,14 @@
         {
           "identity": "1327:2:20",
           "at": "2026-12-20T21:12:29.537000+00:00"
+        }
+      ]
+    },
+    "1048": {
+      "recent_failures": [
+        {
+          "identity": "1048:1:1",
+          "at": "2026-12-21T00:26:06.423577+00:00"
         }
       ]
     }
