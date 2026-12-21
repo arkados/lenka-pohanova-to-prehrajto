@@ -1766645,12 +1766645,6 @@
     },
     "6277:1:12": {
       "episode_key": "merlin:s1:e12",
-      "claim": {
-        "worker_id": "e851219aaf174b329c647b70d7cedd2f-worker-0",
-        "run_id": "50688475650",
-        "claimed_at": "2026-12-21T00:16:49.726239+00:00",
-        "lease_expires_at": "2026-12-21T06:16:49.726250+00:00"
-      },
       "source": {
         "source_id": "33994352",
         "source_url": "https://sdilej.cz/33994352/merlin-s01e12-smrt-krale-cz-h264-2008.mkv",
@@ -1766675,22 +1766669,29 @@
         "display_name": "Merlin S01E12 To Kill the King 1080p CZ Dabing",
         "prepared_at": "2026-12-21T00:16:57.006580+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32314930",
-        "size_bytes": 3332235330
-      },
-      "transfer_receipt": {
-        "target_video_id": "32314930",
-        "size_bytes": 3332235330,
-        "source_bytes_read": 3332235330,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32314930",
         "source_bytes_read": 3332235330,
         "elapsed_seconds": 242.663,
         "finished_at": "2026-12-21T00:21:40.872889+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32314930",
+          "size_bytes": 3332235330,
+          "source_bytes_read": 3332235330,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "33994352",
+        "source_url": "https://sdilej.cz/33994352/merlin-s01e12-smrt-krale-cz-h264-2008.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32314930",
+        "display_name": "Merlin S01E12 To Kill the King 1080p CZ Dabing",
+        "uploaded_at": "2026-12-21T00:21:49.313994+00:00"
       }
     }
   },
@@ -1766699,7 +1766700,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T00:21:40.872908+00:00",
+  "updated_at": "2026-12-21T00:21:49.314012+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
