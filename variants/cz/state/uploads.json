@@ -1766976,12 +1766976,6 @@
     },
     "1048:1:6": {
       "episode_key": "star trek: voyager:s1:e6",
-      "claim": {
-        "worker_id": "7f76630db8234cea8704e5f5e7870047-worker-0",
-        "run_id": "50688475650",
-        "claimed_at": "2026-12-21T00:45:31.797053+00:00",
-        "lease_expires_at": "2026-12-21T06:45:31.797066+00:00"
-      },
       "source": {
         "source_id": "33253790",
         "source_url": "https://sdilej.cz/33253790/star-trek-voyager-s01e06-cz-dabing-1080p.mkv",
@@ -1767005,7 +1766999,18 @@
         },
         "display_name": "Star Trek: Voyager S01E06 Eye of the Needle 1080p CZ Dabing",
         "prepared_at": "2026-12-21T00:45:39.165697+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33253790:https://sdilej.cz/33253790/star-trek-voyager-s01e06-cz-dabing-1080p.mkv",
+        "at": "2026-12-21T00:45:49.591154+00:00",
+        "retry_after": "2026-12-21T06:45:49.591154+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-21T00:45:49.591197+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1767013,7 +1767018,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-21T00:45:39.165725+00:00",
+  "updated_at": "2026-12-21T00:45:49.591202+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1769932,6 +1769937,10 @@
         {
           "identity": "1048:1:5",
           "at": "2026-12-21T00:45:20.192195+00:00"
+        },
+        {
+          "identity": "1048:1:6",
+          "at": "2026-12-21T00:45:49.591154+00:00"
         }
       ]
     }
