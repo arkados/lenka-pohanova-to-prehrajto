@@ -1776425,12 +1776425,6 @@
     },
     "1099:2:13": {
       "episode_key": "angel:s2:e13",
-      "claim": {
-        "worker_id": "6e023aa5edf54a7f84d04c5f36cba80b-worker-0",
-        "run_id": "51008181349",
-        "claimed_at": "2026-12-22T11:32:08.313314+00:00",
-        "lease_expires_at": "2026-12-22T17:32:08.313317+00:00"
-      },
       "source": {
         "source_id": "34330222",
         "source_url": "https://sdilej.cz/34330222/angel-02x13.mp4",
@@ -1776454,7 +1776448,17 @@
         },
         "display_name": "Angel S02E13 Happy Anniversary SD CZ Dabing",
         "prepared_at": "2026-12-22T11:32:15.201443+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34330222:https://sdilej.cz/34330222/angel-02x13.mp4",
+        "at": "2026-12-22T11:32:36.604697+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T11:32:36.604731+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1776462,7 +1776466,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T11:32:15.201459+00:00",
+  "updated_at": "2026-12-22T11:32:36.604735+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1779418,6 +1779422,10 @@
         {
           "identity": "1099:1:4",
           "at": "2026-12-22T11:30:56.041879+00:00"
+        },
+        {
+          "identity": "1099:2:13",
+          "at": "2026-12-22T11:32:36.604697+00:00"
         }
       ],
       "retry_after": "2026-12-22T09:49:20.973706+00:00"
