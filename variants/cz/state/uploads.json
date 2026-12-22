@@ -1781292,12 +1781292,6 @@
     },
     "1227:1:20": {
       "episode_key": "pohotovost:s1:e20",
-      "claim": {
-        "worker_id": "647eac25b9824f28936fe51e68767075-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-22T23:38:26.800402+00:00",
-        "lease_expires_at": "2026-12-23T05:38:26.800407+00:00"
-      },
       "source": {
         "source_id": "34039307",
         "source_url": "https://sdilej.cz/34039307/pohotovost.s01e20..1080p..cz..uplnek-o-sobotni-noci.mkv",
@@ -1781322,9 +1781316,16 @@
         "display_name": "ER S01E20 Full Moon, Saturday Night 1080p CZ Dabing",
         "prepared_at": "2026-12-22T23:38:33.041327+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "34039307:https://sdilej.cz/34039307/pohotovost.s01e20..1080p..cz..uplnek-o-sobotni-noci.mkv",
+        "at": "2026-12-22T23:39:02.506427+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T23:39:02.506487+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781332,7 +1781333,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T23:38:42.430082+00:00",
+  "updated_at": "2026-12-22T23:39:02.506493+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784301,8 +1784302,13 @@
         {
           "identity": "1227:1:19",
           "at": "2026-12-22T23:38:14.060074+00:00"
+        },
+        {
+          "identity": "1227:1:20",
+          "at": "2026-12-22T23:39:02.506427+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-22T23:49:02.506427+00:00"
     }
   }
 }
