@@ -1777681,12 +1777681,6 @@
     },
     "1099:3:13": {
       "episode_key": "angel:s3:e13",
-      "claim": {
-        "worker_id": "723fc4bf08134aebb03b32348ab9d1fc-worker-0",
-        "run_id": "51016430440",
-        "claimed_at": "2026-12-22T13:02:23.076782+00:00",
-        "lease_expires_at": "2026-12-22T19:02:23.076790+00:00"
-      },
       "source": {
         "source_id": "34330254",
         "source_url": "https://sdilej.cz/34330254/angel-03x13.mp4",
@@ -1777711,22 +1777705,29 @@
         "display_name": "Angel S03E13 Waiting in the Wings SD CZ Dabing",
         "prepared_at": "2026-12-22T13:02:29.817290+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32344851",
-        "size_bytes": 160967988
-      },
-      "transfer_receipt": {
-        "target_video_id": "32344851",
-        "size_bytes": 160967988,
-        "source_bytes_read": 160967988,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32344851",
         "source_bytes_read": 160967988,
         "elapsed_seconds": 14.255,
         "finished_at": "2026-12-22T13:03:13.321091+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32344851",
+          "size_bytes": 160967988,
+          "source_bytes_read": 160967988,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34330254",
+        "source_url": "https://sdilej.cz/34330254/angel-03x13.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32344851",
+        "display_name": "Angel S03E13 Waiting in the Wings SD CZ Dabing",
+        "uploaded_at": "2026-12-22T13:03:22.922868+00:00"
       }
     }
   },
@@ -1777735,7 +1777736,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T13:03:13.321113+00:00",
+  "updated_at": "2026-12-22T13:03:22.922883+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
