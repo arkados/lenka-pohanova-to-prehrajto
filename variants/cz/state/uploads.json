@@ -1780657,12 +1780657,6 @@
     },
     "1227:1:7": {
       "episode_key": "pohotovost:s1:e7",
-      "claim": {
-        "worker_id": "6e23a74b396a4e6aac175beaa3a017eb-worker-0",
-        "run_id": "51114721603",
-        "claimed_at": "2026-12-22T19:07:26.626933+00:00",
-        "lease_expires_at": "2026-12-23T01:07:26.626945+00:00"
-      },
       "source": {
         "source_id": "34039151",
         "source_url": "https://sdilej.cz/34039151/pohotovost.s01e07..1080p..cz..dalsi-skvely-den.mkv",
@@ -1780687,22 +1780681,29 @@
         "display_name": "ER S01E07 Another Perfect Day 1080p CZ Dabing",
         "prepared_at": "2026-12-22T19:07:35.295666+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32354083",
-        "size_bytes": 1445763981
-      },
-      "transfer_receipt": {
-        "target_video_id": "32354083",
-        "size_bytes": 1445763981,
-        "source_bytes_read": 1445763981,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32354083",
         "source_bytes_read": 1445763981,
         "elapsed_seconds": 192.73,
         "finished_at": "2026-12-22T19:11:24.209397+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32354083",
+          "size_bytes": 1445763981,
+          "source_bytes_read": 1445763981,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34039151",
+        "source_url": "https://sdilej.cz/34039151/pohotovost.s01e07..1080p..cz..dalsi-skvely-den.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32354083",
+        "display_name": "ER S01E07 Another Perfect Day 1080p CZ Dabing",
+        "uploaded_at": "2026-12-22T19:11:32.884364+00:00"
       }
     }
   },
@@ -1780711,7 +1780712,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T19:11:24.209417+00:00",
+  "updated_at": "2026-12-22T19:11:32.884384+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
