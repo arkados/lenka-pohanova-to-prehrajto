@@ -1776564,12 +1776564,6 @@
     },
     "1099:2:16": {
       "episode_key": "angel:s2:e16",
-      "claim": {
-        "worker_id": "29f219269a654e13af4a01e8af7a1fb8-worker-0",
-        "run_id": "51008181349",
-        "claimed_at": "2026-12-22T11:37:12.031730+00:00",
-        "lease_expires_at": "2026-12-22T17:37:12.031738+00:00"
-      },
       "source": {
         "source_id": "34330226",
         "source_url": "https://sdilej.cz/34330226/angel-02x16.mp4",
@@ -1776593,7 +1776587,17 @@
         },
         "display_name": "Angel S02E16 Epiphany SD CZ Dabing",
         "prepared_at": "2026-12-22T11:37:19.275333+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34330226:https://sdilej.cz/34330226/angel-02x16.mp4",
+        "at": "2026-12-22T11:37:39.292506+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T11:37:39.292541+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1776601,7 +1776605,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T11:37:19.275351+00:00",
+  "updated_at": "2026-12-22T11:37:39.292545+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1779555,12 +1779559,8 @@
     "1099": {
       "recent_failures": [
         {
-          "identity": "1099:1:4",
-          "at": "2026-12-22T11:30:56.041879+00:00"
-        },
-        {
-          "identity": "1099:2:13",
-          "at": "2026-12-22T11:32:36.604697+00:00"
+          "identity": "1099:2:16",
+          "at": "2026-12-22T11:37:39.292506+00:00"
         }
       ],
       "retry_after": "2026-12-22T09:49:20.973706+00:00"
