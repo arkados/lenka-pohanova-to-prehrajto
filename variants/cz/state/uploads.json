@@ -1781255,12 +1781255,6 @@
     },
     "1227:1:19": {
       "episode_key": "pohotovost:s1:e19",
-      "claim": {
-        "worker_id": "60312a8b4c9a46c59d87c7e7b59fc19d-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-22T23:37:47.691097+00:00",
-        "lease_expires_at": "2026-12-23T05:37:47.691105+00:00"
-      },
       "source": {
         "source_id": "34039296",
         "source_url": "https://sdilej.cz/34039296/pohotovost.s01e19..1080p..cz..laska-ztracena-pri-porodu.mkv",
@@ -1781284,7 +1781278,17 @@
         },
         "display_name": "ER S01E19 Love's Labor Lost 1080p CZ Dabing",
         "prepared_at": "2026-12-22T23:37:54.362220+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34039296:https://sdilej.cz/34039296/pohotovost.s01e19..1080p..cz..laska-ztracena-pri-porodu.mkv",
+        "at": "2026-12-22T23:38:14.060074+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T23:38:14.060111+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781292,7 +1781296,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T23:37:54.362239+00:00",
+  "updated_at": "2026-12-22T23:38:14.060116+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784257,6 +1784261,10 @@
         {
           "identity": "1227:1:18",
           "at": "2026-12-22T23:37:37.244825+00:00"
+        },
+        {
+          "identity": "1227:1:19",
+          "at": "2026-12-22T23:38:14.060074+00:00"
         }
       ]
     }
