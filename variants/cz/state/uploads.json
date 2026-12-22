@@ -1775199,12 +1775199,6 @@
     },
     "1048:7:24": {
       "episode_key": "star trek: voyager:s7:e24",
-      "claim": {
-        "worker_id": "74452f686036494abdf30ea62240c78d-worker-0",
-        "run_id": "51008181349",
-        "claimed_at": "2026-12-22T09:33:48.011431+00:00",
-        "lease_expires_at": "2026-12-22T15:33:48.011436+00:00"
-      },
       "source": {
         "source_id": "33558255",
         "source_url": "https://sdilej.cz/33558255/star-trek-voyager-s07e24-czdab.mp4",
@@ -1775228,7 +1775222,17 @@
         },
         "display_name": "Star Trek: Voyager S07E24 Endgame SD CZ Dabing",
         "prepared_at": "2026-12-22T09:33:54.746340+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33558255:https://sdilej.cz/33558255/star-trek-voyager-s07e24-czdab.mp4",
+        "at": "2026-12-22T09:34:16.467044+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T09:34:16.467081+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1775236,7 +1775240,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T09:33:54.746358+00:00",
+  "updated_at": "2026-12-22T09:34:16.467085+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1778157,12 +1778161,8 @@
     "1048": {
       "recent_failures": [
         {
-          "identity": "1048:7:17",
-          "at": "2026-12-22T09:21:55.210187+00:00"
-        },
-        {
-          "identity": "1048:7:20",
-          "at": "2026-12-22T09:25:42.804822+00:00"
+          "identity": "1048:7:24",
+          "at": "2026-12-22T09:34:16.467044+00:00"
         }
       ],
       "retry_after": "2026-12-22T09:20:18.412316+00:00"
