@@ -1777480,12 +1777480,6 @@
     },
     "1099:3:10": {
       "episode_key": "angel:s3:e10",
-      "claim": {
-        "worker_id": "a16277481e06494ca22ea0468e26d153-worker-0",
-        "run_id": "51016430440",
-        "claimed_at": "2026-12-22T12:41:22.878399+00:00",
-        "lease_expires_at": "2026-12-22T18:41:22.878407+00:00"
-      },
       "source": {
         "source_id": "34330249",
         "source_url": "https://sdilej.cz/34330249/angel-03x10.mp4",
@@ -1777510,22 +1777504,29 @@
         "display_name": "Angel S03E10 Dad SD CZ Dabing",
         "prepared_at": "2026-12-22T12:41:29.453616+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32344389",
-        "size_bytes": 167371352
-      },
-      "transfer_receipt": {
-        "target_video_id": "32344389",
-        "size_bytes": 167371352,
-        "source_bytes_read": 167371352,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32344389",
         "source_bytes_read": 167371352,
         "elapsed_seconds": 16.258,
         "finished_at": "2026-12-22T12:42:14.370663+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32344389",
+          "size_bytes": 167371352,
+          "source_bytes_read": 167371352,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34330249",
+        "source_url": "https://sdilej.cz/34330249/angel-03x10.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32344389",
+        "display_name": "Angel S03E10 Dad SD CZ Dabing",
+        "uploaded_at": "2026-12-22T12:42:22.418292+00:00"
       }
     }
   },
@@ -1777534,7 +1777535,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T12:42:14.370685+00:00",
+  "updated_at": "2026-12-22T12:42:22.418309+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
