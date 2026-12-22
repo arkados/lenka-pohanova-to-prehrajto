@@ -1780759,12 +1780759,6 @@
     },
     "1227:1:9": {
       "episode_key": "pohotovost:s1:e9",
-      "claim": {
-        "worker_id": "4f5c8a7446334d9ab4e59e27940f6e1c-worker-0",
-        "run_id": "51114721603",
-        "claimed_at": "2026-12-22T20:38:17.458683+00:00",
-        "lease_expires_at": "2026-12-23T02:38:17.458693+00:00"
-      },
       "source": {
         "source_id": "34039223",
         "source_url": "https://sdilej.cz/34039223/pohotovost.s01e09..1080p..cz..duverne.mkv",
@@ -1780789,22 +1780783,29 @@
         "display_name": "ER S01E09 ER Confidential 1080p CZ Dabing",
         "prepared_at": "2026-12-22T20:38:24.818534+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32356646",
-        "size_bytes": 1490285046
-      },
-      "transfer_receipt": {
-        "target_video_id": "32356646",
-        "size_bytes": 1490285046,
-        "source_bytes_read": 1490285046,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32356646",
         "source_bytes_read": 1490285046,
         "elapsed_seconds": 158.219,
         "finished_at": "2026-12-22T20:41:31.975598+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32356646",
+          "size_bytes": 1490285046,
+          "source_bytes_read": 1490285046,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34039223",
+        "source_url": "https://sdilej.cz/34039223/pohotovost.s01e09..1080p..cz..duverne.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32356646",
+        "display_name": "ER S01E09 ER Confidential 1080p CZ Dabing",
+        "uploaded_at": "2026-12-22T20:41:40.480423+00:00"
       }
     }
   },
@@ -1780813,7 +1780814,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T20:41:31.975618+00:00",
+  "updated_at": "2026-12-22T20:41:40.480441+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
