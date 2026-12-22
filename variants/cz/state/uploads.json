@@ -1781551,12 +1781551,6 @@
     },
     "1227:1:21": {
       "episode_key": "pohotovost:s1:e21",
-      "claim": {
-        "worker_id": "43bfd4c12e404835a85cc6c9b5ff8551-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-22T23:49:38.201942+00:00",
-        "lease_expires_at": "2026-12-23T05:49:38.201950+00:00"
-      },
       "source": {
         "source_id": "34039317",
         "source_url": "https://sdilej.cz/34039317/pohotovost.s01e21..1080p..cz..domecek-z-karet.mkv",
@@ -1781580,7 +1781574,17 @@
         },
         "display_name": "ER S01E21 House of Cards 1080p CZ Dabing",
         "prepared_at": "2026-12-22T23:49:44.876728+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34039317:https://sdilej.cz/34039317/pohotovost.s01e21..1080p..cz..domecek-z-karet.mkv",
+        "at": "2026-12-22T23:50:05.723868+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T23:50:05.723908+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781588,7 +1781592,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T23:49:44.876745+00:00",
+  "updated_at": "2026-12-22T23:50:05.723913+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784555,16 +1784559,8 @@
     "1227": {
       "recent_failures": [
         {
-          "identity": "1227:1:18",
-          "at": "2026-12-22T23:37:37.244825+00:00"
-        },
-        {
-          "identity": "1227:1:19",
-          "at": "2026-12-22T23:38:14.060074+00:00"
-        },
-        {
-          "identity": "1227:1:20",
-          "at": "2026-12-22T23:39:02.506427+00:00"
+          "identity": "1227:1:21",
+          "at": "2026-12-22T23:50:05.723868+00:00"
         }
       ],
       "retry_after": "2026-12-22T23:49:02.506427+00:00"
