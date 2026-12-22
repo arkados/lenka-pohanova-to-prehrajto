@@ -1781014,12 +1781014,6 @@
     },
     "1227:1:14": {
       "episode_key": "pohotovost:s1:e14",
-      "claim": {
-        "worker_id": "4b6e675f39314ce49b958b82285ef9c2-worker-0",
-        "run_id": "51114721603",
-        "claimed_at": "2026-12-22T22:05:43.863668+00:00",
-        "lease_expires_at": "2026-12-23T04:05:43.863680+00:00"
-      },
       "source": {
         "source_id": "34039260",
         "source_url": "https://sdilej.cz/34039260/pohotovost.s01e14..1080p..cz..dlouha-cesta-jednim-dnem.mkv",
@@ -1781044,22 +1781038,29 @@
         "display_name": "ER S01E14 Long Day's Journey 1080p CZ Dabing",
         "prepared_at": "2026-12-22T22:05:53.087392+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32359523",
-        "size_bytes": 1491107698
-      },
-      "transfer_receipt": {
-        "target_video_id": "32359523",
-        "size_bytes": 1491107698,
-        "source_bytes_read": 1491107698,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32359523",
         "source_bytes_read": 1491107698,
         "elapsed_seconds": 178.986,
         "finished_at": "2026-12-22T22:09:21.898026+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32359523",
+          "size_bytes": 1491107698,
+          "source_bytes_read": 1491107698,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34039260",
+        "source_url": "https://sdilej.cz/34039260/pohotovost.s01e14..1080p..cz..dlouha-cesta-jednim-dnem.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32359523",
+        "display_name": "ER S01E14 Long Day's Journey 1080p CZ Dabing",
+        "uploaded_at": "2026-12-22T22:09:30.199434+00:00"
       }
     }
   },
@@ -1781068,7 +1781069,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T22:09:21.898045+00:00",
+  "updated_at": "2026-12-22T22:09:30.199452+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
