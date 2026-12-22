@@ -1781218,12 +1781218,6 @@
     },
     "1227:1:18": {
       "episode_key": "pohotovost:s1:e18",
-      "claim": {
-        "worker_id": "cc3495afac714ce0b3e2c1ea002aa9b2-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-22T23:37:00.438634+00:00",
-        "lease_expires_at": "2026-12-23T05:37:00.438643+00:00"
-      },
       "source": {
         "source_id": "34039288",
         "source_url": "https://sdilej.cz/34039288/pohotovost.s01e18..1080p..cz..bezesna-noc-v-chicagu.mkv",
@@ -1781248,9 +1781242,16 @@
         "display_name": "ER S01E18 Sleepless in Chicago 1080p CZ Dabing",
         "prepared_at": "2026-12-22T23:37:07.450775+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "34039288:https://sdilej.cz/34039288/pohotovost.s01e18..1080p..cz..bezesna-noc-v-chicagu.mkv",
+        "at": "2026-12-22T23:37:37.244825+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-22T23:37:37.244851+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781258,7 +1781259,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T23:37:17.236446+00:00",
+  "updated_at": "2026-12-22T23:37:37.244856+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784217,6 +1784218,14 @@
         }
       ],
       "retry_after": "2026-12-22T20:10:55.816109+00:00"
+    },
+    "1227": {
+      "recent_failures": [
+        {
+          "identity": "1227:1:18",
+          "at": "2026-12-22T23:37:37.244825+00:00"
+        }
+      ]
     }
   }
 }
