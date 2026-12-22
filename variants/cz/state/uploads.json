@@ -1777378,12 +1777378,6 @@
     },
     "1099:3:8": {
       "episode_key": "angel:s3:e8",
-      "claim": {
-        "worker_id": "6fbbde1f6d2344e1b7cb26673aec6479-worker-0",
-        "run_id": "51016430440",
-        "claimed_at": "2026-12-22T12:38:50.438260+00:00",
-        "lease_expires_at": "2026-12-22T18:38:50.438268+00:00"
-      },
       "source": {
         "source_id": "34330246",
         "source_url": "https://sdilej.cz/34330246/angel-03x08.mp4",
@@ -1777408,22 +1777402,29 @@
         "display_name": "Angel S03E08 Quickening SD CZ Dabing",
         "prepared_at": "2026-12-22T12:38:57.285044+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32344307",
-        "size_bytes": 168290642
-      },
-      "transfer_receipt": {
-        "target_video_id": "32344307",
-        "size_bytes": 168290642,
-        "source_bytes_read": 168290642,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32344307",
         "source_bytes_read": 168290642,
         "elapsed_seconds": 13.014,
         "finished_at": "2026-12-22T12:39:38.390842+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32344307",
+          "size_bytes": 168290642,
+          "source_bytes_read": 168290642,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34330246",
+        "source_url": "https://sdilej.cz/34330246/angel-03x08.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32344307",
+        "display_name": "Angel S03E08 Quickening SD CZ Dabing",
+        "uploaded_at": "2026-12-22T12:39:45.938877+00:00"
       }
     }
   },
@@ -1777432,7 +1777433,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T12:39:38.390864+00:00",
+  "updated_at": "2026-12-22T12:39:45.938894+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
