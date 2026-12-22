@@ -1780861,12 +1780861,6 @@
     },
     "1227:1:11": {
       "episode_key": "pohotovost:s1:e11",
-      "claim": {
-        "worker_id": "632891d3c6bd41c9b744e1aff53be07c-worker-0",
-        "run_id": "51114721603",
-        "claimed_at": "2026-12-22T21:41:54.786966+00:00",
-        "lease_expires_at": "2026-12-23T03:41:54.786977+00:00"
-      },
       "source": {
         "source_id": "34039237",
         "source_url": "https://sdilej.cz/34039237/pohotovost.s01e11..1080p..cz..darek.mkv",
@@ -1780891,22 +1780885,29 @@
         "display_name": "ER S01E11 The Gift 1080p CZ Dabing",
         "prepared_at": "2026-12-22T21:42:03.055161+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32358478",
-        "size_bytes": 1490169904
-      },
-      "transfer_receipt": {
-        "target_video_id": "32358478",
-        "size_bytes": 1490169904,
-        "source_bytes_read": 1490169904,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32358478",
         "source_bytes_read": 1490169904,
         "elapsed_seconds": 278.21,
         "finished_at": "2026-12-22T21:47:21.095974+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32358478",
+          "size_bytes": 1490169904,
+          "source_bytes_read": 1490169904,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34039237",
+        "source_url": "https://sdilej.cz/34039237/pohotovost.s01e11..1080p..cz..darek.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32358478",
+        "display_name": "ER S01E11 The Gift 1080p CZ Dabing",
+        "uploaded_at": "2026-12-22T21:47:29.307351+00:00"
       }
     }
   },
@@ -1780915,7 +1780916,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T21:47:21.095993+00:00",
+  "updated_at": "2026-12-22T21:47:29.307371+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
