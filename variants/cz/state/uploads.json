@@ -1778209,12 +1778209,6 @@
     },
     "1099:3:21": {
       "episode_key": "angel:s3:e21",
-      "claim": {
-        "worker_id": "516e496d5e314243a30e641babeb4ec7-worker-0",
-        "run_id": "51093785179",
-        "claimed_at": "2026-12-22T15:27:05.326292+00:00",
-        "lease_expires_at": "2026-12-22T21:27:05.326299+00:00"
-      },
       "source": {
         "source_id": "34330265",
         "source_url": "https://sdilej.cz/34330265/angel-03x21.mp4",
@@ -1778239,22 +1778233,29 @@
         "display_name": "Angel S03E21 Benediction SD CZ Dabing",
         "prepared_at": "2026-12-22T15:27:12.880619+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32348225",
-        "size_bytes": 158019673
-      },
-      "transfer_receipt": {
-        "target_video_id": "32348225",
-        "size_bytes": 158019673,
-        "source_bytes_read": 158019673,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32348225",
         "source_bytes_read": 158019673,
         "elapsed_seconds": 11.239,
         "finished_at": "2026-12-22T15:28:04.146920+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32348225",
+          "size_bytes": 158019673,
+          "source_bytes_read": 158019673,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34330265",
+        "source_url": "https://sdilej.cz/34330265/angel-03x21.mp4",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32348225",
+        "display_name": "Angel S03E21 Benediction SD CZ Dabing",
+        "uploaded_at": "2026-12-22T15:28:12.298186+00:00"
       }
     }
   },
@@ -1778263,7 +1778264,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T15:28:04.146939+00:00",
+  "updated_at": "2026-12-22T15:28:12.298203+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
