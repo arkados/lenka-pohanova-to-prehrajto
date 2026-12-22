@@ -1776864,12 +1776864,6 @@
     },
     "1227:1:2": {
       "episode_key": "pohotovost:s1:e2",
-      "claim": {
-        "worker_id": "905b22a3de4b4dbeafb273678c527c62-worker-0",
-        "run_id": "51016430440",
-        "claimed_at": "2026-12-22T12:14:05.456646+00:00",
-        "lease_expires_at": "2026-12-22T18:14:05.456655+00:00"
-      },
       "source": {
         "source_id": "34038159",
         "source_url": "https://sdilej.cz/34038159/pohotovost.s01e02..1080p..cz..prvni-den.mkv",
@@ -1776894,22 +1776888,29 @@
         "display_name": "ER S01E02 Day One 1080p CZ Dabing",
         "prepared_at": "2026-12-22T12:14:12.481766+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32343636",
-        "size_bytes": 1537124293
-      },
-      "transfer_receipt": {
-        "target_video_id": "32343636",
-        "size_bytes": 1537124293,
-        "source_bytes_read": 1537124293,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32343636",
         "source_bytes_read": 1537124293,
         "elapsed_seconds": 159.911,
         "finished_at": "2026-12-22T12:17:20.341447+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32343636",
+          "size_bytes": 1537124293,
+          "source_bytes_read": 1537124293,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34038159",
+        "source_url": "https://sdilej.cz/34038159/pohotovost.s01e02..1080p..cz..prvni-den.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32343636",
+        "display_name": "ER S01E02 Day One 1080p CZ Dabing",
+        "uploaded_at": "2026-12-22T12:17:28.048790+00:00"
       }
     }
   },
@@ -1776918,7 +1776919,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T12:17:20.341468+00:00",
+  "updated_at": "2026-12-22T12:17:28.048811+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
