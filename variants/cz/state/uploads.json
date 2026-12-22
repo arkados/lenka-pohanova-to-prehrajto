@@ -1780708,12 +1780708,6 @@
     },
     "1227:1:8": {
       "episode_key": "pohotovost:s1:e8",
-      "claim": {
-        "worker_id": "9664463df8784af1b50eb5aa10e0bebb-worker-0",
-        "run_id": "51114721603",
-        "claimed_at": "2026-12-22T20:01:07.763360+00:00",
-        "lease_expires_at": "2026-12-23T02:01:07.763371+00:00"
-      },
       "source": {
         "source_id": "34039211",
         "source_url": "https://sdilej.cz/34039211/pohotovost.s01e08..1080p..cz..9-1-2-hodiny.mkv",
@@ -1780738,22 +1780732,29 @@
         "display_name": "ER S01E08 9 1/2 Hours 1080p CZ Dabing",
         "prepared_at": "2026-12-22T20:01:18.401248+00:00"
       },
-      "prepared_target": {
-        "target_video_id": "32355487",
-        "size_bytes": 1408582213
-      },
-      "transfer_receipt": {
-        "target_video_id": "32355487",
-        "size_bytes": 1408582213,
-        "source_bytes_read": 1408582213,
-        "http_status": 201
-      },
       "transfer_statistics": {
         "target_video_id": "32355487",
         "source_bytes_read": 1408582213,
         "elapsed_seconds": 150.37,
         "finished_at": "2026-12-22T20:04:23.821533+00:00",
         "environment": "github_actions"
+      },
+      "completion_evidence": {
+        "receipt": {
+          "target_video_id": "32355487",
+          "size_bytes": 1408582213,
+          "source_bytes_read": 1408582213,
+          "http_status": 201
+        },
+        "variant": "cz",
+        "source_id": "34039211",
+        "source_url": "https://sdilej.cz/34039211/pohotovost.s01e08..1080p..cz..9-1-2-hodiny.mkv",
+        "audio_language": "cs"
+      },
+      "upload": {
+        "target_video_id": "32355487",
+        "display_name": "ER S01E08 9 1/2 Hours 1080p CZ Dabing",
+        "uploaded_at": "2026-12-22T20:04:31.719228+00:00"
       }
     }
   },
@@ -1780762,7 +1780763,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-22T20:04:23.821554+00:00",
+  "updated_at": "2026-12-22T20:04:31.719248+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
