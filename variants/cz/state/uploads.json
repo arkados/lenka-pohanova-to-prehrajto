@@ -1782727,12 +1782727,6 @@
     },
     "9708:1:10": {
       "episode_key": "transformers: prime:s1:e10",
-      "claim": {
-        "worker_id": "3f03d2bc600d48da8717b4d0c58efdb2-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T03:50:48.115945+00:00",
-        "lease_expires_at": "2026-12-23T09:50:48.115952+00:00"
-      },
       "source": {
         "source_id": "25180107",
         "source_url": "https://sdilej.cz/25180107/transformers-prime-1x10-deus-ex-machina-cz-.mkv",
@@ -1782757,9 +1782751,16 @@
         "display_name": "Transformers: Prime S01E10 Deus Ex Machina SD CZ Dabing",
         "prepared_at": "2026-12-23T03:50:54.727709+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "25180107:https://sdilej.cz/25180107/transformers-prime-1x10-deus-ex-machina-cz-.mkv",
+        "at": "2026-12-23T03:51:34.091459+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T03:51:34.091516+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782767,7 +1782768,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T03:51:14.472590+00:00",
+  "updated_at": "2026-12-23T03:51:34.091522+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785738,9 +1785739,13 @@
         {
           "identity": "9708:1:9",
           "at": "2026-12-23T03:48:33.936703+00:00"
+        },
+        {
+          "identity": "9708:1:10",
+          "at": "2026-12-23T03:51:34.091459+00:00"
         }
       ],
-      "retry_after": "2026-12-23T03:45:43.842428+00:00"
+      "retry_after": "2026-12-23T04:01:34.091459+00:00"
     },
     "901": {
       "recent_failures": [
