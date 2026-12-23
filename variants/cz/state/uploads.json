@@ -1783806,12 +1783806,6 @@
     },
     "901:2:6": {
       "episode_key": "heuréka – město divů:s2:e6",
-      "claim": {
-        "worker_id": "a709f7e80d68403dbeb63a39bdd45397-worker-0",
-        "run_id": "51305931338",
-        "claimed_at": "2026-12-23T12:40:55.906448+00:00",
-        "lease_expires_at": "2026-12-23T18:40:55.906456+00:00"
-      },
       "source": {
         "source_id": "13328135",
         "source_url": "https://sdilej.cz/13328135/eureka.-2006-.s02e06.1080p.10bit.bluray.ac3.x265.hevc-panda-czaudio-.mkv",
@@ -1783835,7 +1783829,17 @@
         },
         "display_name": "Eureka S02E06 Noche de Sueños 1080p CZ Dabing",
         "prepared_at": "2026-12-23T12:41:02.506995+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "13328135:https://sdilej.cz/13328135/eureka.-2006-.s02e06.1080p.10bit.bluray.ac3.x265.hevc-panda-czaudio-.mkv",
+        "at": "2026-12-23T12:41:22.278727+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T12:41:22.278787+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1783843,7 +1783847,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T12:41:02.507016+00:00",
+  "updated_at": "2026-12-23T12:41:22.278791+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1786851,9 +1786855,13 @@
         {
           "identity": "901:2:5",
           "at": "2026-12-23T12:40:45.848461+00:00"
+        },
+        {
+          "identity": "901:2:6",
+          "at": "2026-12-23T12:41:22.278727+00:00"
         }
       ],
-      "retry_after": "2026-12-23T12:36:09.632279+00:00"
+      "retry_after": "2026-12-23T12:51:22.278727+00:00"
     },
     "1197": {
       "recent_failures": [
