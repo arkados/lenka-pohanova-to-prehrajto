@@ -1781929,12 +1781929,6 @@
     },
     "1197:1:2": {
       "episode_key": "jericho:s1:e2",
-      "claim": {
-        "worker_id": "ad700fa05dd34970b7e0e49fcf28f2e8-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T00:24:02.594342+00:00",
-        "lease_expires_at": "2026-12-23T06:24:02.594350+00:00"
-      },
       "source": {
         "source_id": "33531392",
         "source_url": "https://sdilej.cz/33531392/jericho-2006-s01e02-spad.mkv",
@@ -1781959,9 +1781953,16 @@
         "display_name": "Jericho S01E02 Fallout 1080p CZ Dabing",
         "prepared_at": "2026-12-23T00:24:09.708562+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "33531392:https://sdilej.cz/33531392/jericho-2006-s01e02-spad.mkv",
+        "at": "2026-12-23T00:24:38.951272+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T00:24:38.951307+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781969,7 +1781970,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T00:24:19.396740+00:00",
+  "updated_at": "2026-12-23T00:24:38.951312+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784982,6 +1784983,10 @@
         {
           "identity": "1197:1:1",
           "at": "2026-12-23T00:23:50.367669+00:00"
+        },
+        {
+          "identity": "1197:1:2",
+          "at": "2026-12-23T00:24:38.951272+00:00"
         }
       ]
     }
