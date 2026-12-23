@@ -1783347,12 +1783347,6 @@
     },
     "901:1:12": {
       "episode_key": "heuréka – město divů:s1:e12",
-      "claim": {
-        "worker_id": "8fce9dbd115145a9a2b42dfe87963bad-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T04:20:37.930286+00:00",
-        "lease_expires_at": "2026-12-23T10:20:37.930296+00:00"
-      },
       "source": {
         "source_id": "32452636",
         "source_url": "https://sdilej.cz/32452636/heureka-mesto-divu-s01e12-jednou-za-zivot-1080p-eac3-ces-eng-.mkv",
@@ -1783376,7 +1783370,18 @@
         },
         "display_name": "Eureka S01E12 Once in a Lifetime 1080p CZ Dabing",
         "prepared_at": "2026-12-23T04:20:44.288068+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32452636:https://sdilej.cz/32452636/heureka-mesto-divu-s01e12-jednou-za-zivot-1080p-eac3-ces-eng-.mkv",
+        "at": "2026-12-23T04:20:52.810738+00:00",
+        "retry_after": "2026-12-23T10:20:52.810738+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T04:20:52.810778+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1783384,7 +1783389,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T04:20:44.288086+00:00",
+  "updated_at": "2026-12-23T04:20:52.810782+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1786372,6 +1786377,10 @@
         {
           "identity": "901:1:7",
           "at": "2026-12-23T04:19:02.603819+00:00"
+        },
+        {
+          "identity": "901:1:12",
+          "at": "2026-12-23T04:20:52.810738+00:00"
         }
       ],
       "retry_after": "2026-12-23T04:16:56.939285+00:00"
