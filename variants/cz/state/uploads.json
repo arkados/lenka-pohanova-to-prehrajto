@@ -1783895,12 +1783895,6 @@
     },
     "9708:1:19": {
       "episode_key": "transformers: prime:s1:e19",
-      "claim": {
-        "worker_id": "da89eb216d9049d793344241223d325d-worker-0",
-        "run_id": "51393381363",
-        "claimed_at": "2026-12-23T22:20:51.639846+00:00",
-        "lease_expires_at": "2026-12-24T04:20:51.639853+00:00"
-      },
       "source": {
         "source_id": "6743324",
         "source_url": "https://sdilej.cz/6743324/transformers.prime.s01e19.cz..cz.dab.tv-serial.animovany.pro-deti..avi",
@@ -1783924,7 +1783918,17 @@
         },
         "display_name": "Transformers: Prime S01E19 Rock Bottom SD CZ Dabing",
         "prepared_at": "2026-12-23T22:20:58.591918+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "6743324:https://sdilej.cz/6743324/transformers.prime.s01e19.cz..cz.dab.tv-serial.animovany.pro-deti..avi",
+        "at": "2026-12-23T22:21:18.721458+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T22:21:18.721493+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1783932,7 +1783936,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T22:20:58.591934+00:00",
+  "updated_at": "2026-12-23T22:21:18.721499+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1786903,6 +1786907,10 @@
         {
           "identity": "9708:1:16",
           "at": "2026-12-23T22:20:41.440372+00:00"
+        },
+        {
+          "identity": "9708:1:19",
+          "at": "2026-12-23T22:21:18.721458+00:00"
         }
       ],
       "retry_after": "2026-12-23T22:17:55.644936+00:00"
