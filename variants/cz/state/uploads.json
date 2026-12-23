@@ -1782921,12 +1782921,6 @@
     },
     "1197:1:4": {
       "episode_key": "jericho:s1:e4",
-      "claim": {
-        "worker_id": "10f41961e4f441bb95b14dbfae45bb24-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T04:01:22.258198+00:00",
-        "lease_expires_at": "2026-12-23T10:01:22.258206+00:00"
-      },
       "source": {
         "source_id": "31215901",
         "source_url": "https://sdilej.cz/31215901/jericho-s01e04-hradby-jericha-2006-sci-fi-czdab.mkv",
@@ -1782951,9 +1782945,16 @@
         "display_name": "Jericho S01E04 Walls of Jericho 1080p CZ Dabing",
         "prepared_at": "2026-12-23T04:01:28.653399+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "31215901:https://sdilej.cz/31215901/jericho-s01e04-hradby-jericha-2006-sci-fi-czdab.mkv",
+        "at": "2026-12-23T04:01:57.053393+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T04:01:57.053425+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782961,7 +1782962,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T04:01:37.902941+00:00",
+  "updated_at": "2026-12-23T04:01:57.053429+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785956,8 +1785957,8 @@
     "1197": {
       "recent_failures": [
         {
-          "identity": "1197:1:3",
-          "at": "2026-12-23T03:55:40.517150+00:00"
+          "identity": "1197:1:4",
+          "at": "2026-12-23T04:01:57.053393+00:00"
         }
       ],
       "retry_after": "2026-12-23T03:50:04.952718+00:00"
