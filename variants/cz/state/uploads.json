@@ -1784085,12 +1784085,6 @@
     },
     "1781:5:4": {
       "episode_key": "nemocnice new amsterdam:s5:e4",
-      "claim": {
-        "worker_id": "8dbb1293e577409a9473ad09363f5679-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-23T23:24:07.279163+00:00",
-        "lease_expires_at": "2026-12-24T05:24:07.279168+00:00"
-      },
       "source": {
         "source_id": "29025381",
         "source_url": "https://sdilej.cz/29025381/new-amsterdam-s05e04-cz.mp4",
@@ -1784114,7 +1784108,17 @@
         },
         "display_name": "New Amsterdam S05E04 Heal Thyself 1080p CZ Dabing",
         "prepared_at": "2026-12-23T23:24:14.285664+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29025381:https://sdilej.cz/29025381/new-amsterdam-s05e04-cz.mp4",
+        "at": "2026-12-23T23:24:33.992486+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T23:24:33.992513+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1784122,7 +1784126,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T23:24:14.285683+00:00",
+  "updated_at": "2026-12-23T23:24:33.992517+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1787144,6 +1787148,14 @@
         {
           "identity": "594:1:1",
           "at": "2026-12-23T22:14:40.868158+00:00"
+        }
+      ]
+    },
+    "1781": {
+      "recent_failures": [
+        {
+          "identity": "1781:5:4",
+          "at": "2026-12-23T23:24:33.992486+00:00"
         }
       ]
     }
