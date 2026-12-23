@@ -1781970,12 +1781970,6 @@
     },
     "1227:1:23": {
       "episode_key": "pohotovost:s1:e23",
-      "claim": {
-        "worker_id": "30b037f7406a428d83c8b3c96acc200d-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T00:29:32.193745+00:00",
-        "lease_expires_at": "2026-12-23T06:29:32.193753+00:00"
-      },
       "source": {
         "source_id": "34039336",
         "source_url": "https://sdilej.cz/34039336/pohotovost.s01e23..1080p..cz..laska-mezi-ruinami.mkv",
@@ -1782000,9 +1781994,16 @@
         "display_name": "ER S01E23 Love Among the Ruins 1080p CZ Dabing",
         "prepared_at": "2026-12-23T00:29:38.990931+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "34039336:https://sdilej.cz/34039336/pohotovost.s01e23..1080p..cz..laska-mezi-ruinami.mkv",
+        "at": "2026-12-23T00:30:18.487842+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T00:30:18.487877+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782010,7 +1782011,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T00:29:58.768098+00:00",
+  "updated_at": "2026-12-23T00:30:18.487882+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784955,6 +1784956,10 @@
         {
           "identity": "1227:1:18",
           "at": "2026-12-23T00:29:20.309120+00:00"
+        },
+        {
+          "identity": "1227:1:23",
+          "at": "2026-12-23T00:30:18.487842+00:00"
         }
       ],
       "retry_after": "2026-12-23T00:24:17.929146+00:00"
