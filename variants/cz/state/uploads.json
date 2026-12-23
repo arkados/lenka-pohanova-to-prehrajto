@@ -1782260,12 +1782260,6 @@
     },
     "901:1:5": {
       "episode_key": "heuréka – město divů:s1:e5",
-      "claim": {
-        "worker_id": "5e39954ce45b470f8985267f10b71b60-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T00:59:48.976456+00:00",
-        "lease_expires_at": "2026-12-23T06:59:48.976463+00:00"
-      },
       "source": {
         "source_id": "27204842",
         "source_url": "https://sdilej.cz/27204842/heureka-mesto-divu-s01e05-cz-dabing-1080p.mkv",
@@ -1782289,7 +1782283,17 @@
         },
         "display_name": "Eureka S01E05 Invincible 1080p CZ Dabing",
         "prepared_at": "2026-12-23T00:59:55.468120+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "27204842:https://sdilej.cz/27204842/heureka-mesto-divu-s01e05-cz-dabing-1080p.mkv",
+        "at": "2026-12-23T01:00:14.486659+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T01:00:14.486693+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782297,7 +1782301,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T00:59:55.468137+00:00",
+  "updated_at": "2026-12-23T01:00:14.486697+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785285,6 +1785289,10 @@
         {
           "identity": "901:1:4",
           "at": "2026-12-23T00:59:37.213750+00:00"
+        },
+        {
+          "identity": "901:1:5",
+          "at": "2026-12-23T01:00:14.486659+00:00"
         }
       ],
       "retry_after": "2026-12-23T00:33:11.495005+00:00"
