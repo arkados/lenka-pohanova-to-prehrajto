@@ -1784389,12 +1784389,6 @@
     },
     "1227:5:7": {
       "episode_key": "pohotovost:s5:e7",
-      "claim": {
-        "worker_id": "29b042ddc9694cbe9658760f008a4d8d-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-23T23:40:55.255823+00:00",
-        "lease_expires_at": "2026-12-24T05:40:55.255832+00:00"
-      },
       "source": {
         "source_id": "32060908",
         "source_url": "https://sdilej.cz/32060908/pohotovost-s05e07-trable-zacatecniku.mp4",
@@ -1784418,7 +1784412,18 @@
         },
         "display_name": "ER S05E07 Hazed and Confused SD CZ Dabing",
         "prepared_at": "2026-12-23T23:41:01.968257+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32060908:https://sdilej.cz/32060908/pohotovost-s05e07-trable-zacatecniku.mp4",
+        "at": "2026-12-23T23:41:09.689203+00:00",
+        "retry_after": "2026-12-24T05:41:09.689203+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T23:41:09.689247+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1784426,7 +1784431,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T23:41:01.968277+00:00",
+  "updated_at": "2026-12-23T23:41:09.689251+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1787375,6 +1787380,10 @@
         {
           "identity": "1227:5:6",
           "at": "2026-12-23T23:40:44.816313+00:00"
+        },
+        {
+          "identity": "1227:5:7",
+          "at": "2026-12-23T23:41:09.689203+00:00"
         }
       ],
       "retry_after": "2026-12-23T23:37:48.608254+00:00"
