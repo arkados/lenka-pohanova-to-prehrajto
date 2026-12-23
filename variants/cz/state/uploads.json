@@ -1784048,12 +1784048,6 @@
     },
     "1197:2:5": {
       "episode_key": "jericho:s2:e5",
-      "claim": {
-        "worker_id": "559bb59a0dbd47cda4f7e686c087d0ae-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-23T23:22:44.417108+00:00",
-        "lease_expires_at": "2026-12-24T05:22:44.417113+00:00"
-      },
       "source": {
         "source_id": "33612963",
         "source_url": "https://sdilej.cz/33612963/jericho-s02e05-07-2008-cz-dab-1080p-pricina-ukonceni.mkv",
@@ -1784077,7 +1784071,17 @@
         },
         "display_name": "Jericho S02E05 Termination for Cause 1080p CZ Dabing",
         "prepared_at": "2026-12-23T23:22:50.915530+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33612963:https://sdilej.cz/33612963/jericho-s02e05-07-2008-cz-dab-1080p-pricina-ukonceni.mkv",
+        "at": "2026-12-23T23:23:10.214022+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T23:23:10.214057+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1784085,7 +1784089,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T23:22:50.915549+00:00",
+  "updated_at": "2026-12-23T23:23:10.214062+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1787086,6 +1787090,10 @@
         {
           "identity": "1197:1:6",
           "at": "2026-12-23T23:22:15.610248+00:00"
+        },
+        {
+          "identity": "1197:2:5",
+          "at": "2026-12-23T23:23:10.214022+00:00"
         }
       ],
       "retry_after": "2026-12-23T22:22:30.515656+00:00"
