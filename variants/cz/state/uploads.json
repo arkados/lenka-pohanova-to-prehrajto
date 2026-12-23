@@ -1782768,12 +1782768,6 @@
     },
     "901:1:7": {
       "episode_key": "heuréka – město divů:s1:e7",
-      "claim": {
-        "worker_id": "85b862450fe14f56a6921b6543b480c0-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T03:52:24.135727+00:00",
-        "lease_expires_at": "2026-12-23T09:52:24.135735+00:00"
-      },
       "source": {
         "source_id": "28199060",
         "source_url": "https://sdilej.cz/28199060/heureka-mesto-divu-eureka-s01e07-mzik-720p-bluray-x264-cz.mkv",
@@ -1782798,9 +1782792,16 @@
         "display_name": "Eureka S01E07 Blink 720p CZ Dabing",
         "prepared_at": "2026-12-23T03:52:30.872253+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "28199060:https://sdilej.cz/28199060/heureka-mesto-divu-eureka-s01e07-mzik-720p-bluray-x264-cz.mkv",
+        "at": "2026-12-23T03:52:59.781566+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T03:52:59.781598+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782808,7 +1782809,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T03:52:40.083163+00:00",
+  "updated_at": "2026-12-23T03:52:59.781602+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785792,6 +1785793,10 @@
         {
           "identity": "901:1:5",
           "at": "2026-12-23T03:52:12.267354+00:00"
+        },
+        {
+          "identity": "901:1:7",
+          "at": "2026-12-23T03:52:59.781566+00:00"
         }
       ],
       "retry_after": "2026-12-23T03:43:04.296059+00:00"
