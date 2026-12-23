@@ -1782457,12 +1782457,6 @@
     },
     "1227:2:2": {
       "episode_key": "pohotovost:s2:e2",
-      "claim": {
-        "worker_id": "b7d5e89808924f168e878eb2775cf351-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T02:28:27.354934+00:00",
-        "lease_expires_at": "2026-12-23T08:28:27.354942+00:00"
-      },
       "source": {
         "source_id": "34039400",
         "source_url": "https://sdilej.cz/34039400/pohotovost.s02e02..1080p..cz..letni-jizda.mkv",
@@ -1782486,7 +1782480,17 @@
         },
         "display_name": "ER S02E02 Summer Run 1080p CZ Dabing",
         "prepared_at": "2026-12-23T02:28:35.414139+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34039400:https://sdilej.cz/34039400/pohotovost.s02e02..1080p..cz..letni-jizda.mkv",
+        "at": "2026-12-23T02:28:55.183536+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T02:28:55.183569+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782494,7 +1782498,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T02:28:35.414159+00:00",
+  "updated_at": "2026-12-23T02:28:55.183575+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785411,6 +1785415,10 @@
         {
           "identity": "1227:2:1",
           "at": "2026-12-23T02:27:47.236865+00:00"
+        },
+        {
+          "identity": "1227:2:2",
+          "at": "2026-12-23T02:28:55.183536+00:00"
         }
       ],
       "retry_after": "2026-12-23T02:09:44.488353+00:00"
