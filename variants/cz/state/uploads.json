@@ -1782999,12 +1782999,6 @@
     },
     "9708:1:14": {
       "episode_key": "transformers: prime:s1:e14",
-      "claim": {
-        "worker_id": "e4a8d8518ee649e29a98a9995a49fc3a-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T04:05:02.902275+00:00",
-        "lease_expires_at": "2026-12-23T10:05:02.902283+00:00"
-      },
       "source": {
         "source_id": "6743240",
         "source_url": "https://sdilej.cz/6743240/transformers.prime.s01e14-.cz.cz.dab.tv-serial.animovany.pro-deti..avi",
@@ -1783028,7 +1783022,17 @@
         },
         "display_name": "Transformers: Prime S01E14 Out of His Head SD CZ Dabing",
         "prepared_at": "2026-12-23T04:05:09.999860+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "6743240:https://sdilej.cz/6743240/transformers.prime.s01e14-.cz.cz.dab.tv-serial.animovany.pro-deti..avi",
+        "at": "2026-12-23T04:05:29.619335+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T04:05:29.619396+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1783036,7 +1783040,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T04:05:09.999879+00:00",
+  "updated_at": "2026-12-23T04:05:29.619402+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1786003,9 +1786007,13 @@
         {
           "identity": "9708:1:9",
           "at": "2026-12-23T04:04:49.819406+00:00"
+        },
+        {
+          "identity": "9708:1:14",
+          "at": "2026-12-23T04:05:29.619335+00:00"
         }
       ],
-      "retry_after": "2026-12-23T04:01:34.091459+00:00"
+      "retry_after": "2026-12-23T04:15:29.619335+00:00"
     },
     "901": {
       "recent_failures": [
