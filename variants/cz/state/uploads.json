@@ -1781695,12 +1781695,6 @@
     },
     "7177:2:4": {
       "episode_key": "rod:s2:e4",
-      "claim": {
-        "worker_id": "7475e5e6ee7b4b2d9a3bb4b192d9b67c-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T00:15:32.729928+00:00",
-        "lease_expires_at": "2026-12-23T06:15:32.729936+00:00"
-      },
       "source": {
         "source_id": "30865169",
         "source_url": "https://sdilej.cz/30865169/rod-kin-s02e04.mp4",
@@ -1781724,7 +1781718,17 @@
         },
         "display_name": "Kin S02E04 720p CZ Dabing",
         "prepared_at": "2026-12-23T00:15:39.254743+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30865169:https://sdilej.cz/30865169/rod-kin-s02e04.mp4",
+        "at": "2026-12-23T00:15:59.017688+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T00:15:59.017723+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781732,7 +1781736,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T00:15:39.254762+00:00",
+  "updated_at": "2026-12-23T00:15:59.017727+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784694,6 +1784698,10 @@
         {
           "identity": "7177:2:3",
           "at": "2026-12-23T00:15:22.707608+00:00"
+        },
+        {
+          "identity": "7177:2:4",
+          "at": "2026-12-23T00:15:59.017688+00:00"
         }
       ],
       "retry_after": "2026-12-22T23:54:45.299333+00:00"
