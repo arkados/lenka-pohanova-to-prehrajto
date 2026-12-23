@@ -1781781,12 +1781781,6 @@
     },
     "901:1:2": {
       "episode_key": "heuréka – město divů:s1:e2",
-      "claim": {
-        "worker_id": "e4e404240527412c9f20df801b247cc9-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T00:20:57.875032+00:00",
-        "lease_expires_at": "2026-12-23T06:20:57.875040+00:00"
-      },
       "source": {
         "source_id": "27204672",
         "source_url": "https://sdilej.cz/27204672/heureka-mesto-divu-s01e02-cz-dabing-1080p.mkv",
@@ -1781811,9 +1781805,16 @@
         "display_name": "Eureka S01E02 Many Happy Returns 1080p CZ Dabing",
         "prepared_at": "2026-12-23T00:21:04.181857+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "27204672:https://sdilej.cz/27204672/heureka-mesto-divu-s01e02-cz-dabing-1080p.mkv",
+        "at": "2026-12-23T00:21:44.966353+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T00:21:44.966391+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1781821,7 +1781822,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T00:21:25.533500+00:00",
+  "updated_at": "2026-12-23T00:21:44.966395+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1784815,8 +1784816,8 @@
     "901": {
       "recent_failures": [
         {
-          "identity": "901:1:1",
-          "at": "2026-12-22T23:54:12.177278+00:00"
+          "identity": "901:1:2",
+          "at": "2026-12-23T00:21:44.966353+00:00"
         }
       ]
     }
