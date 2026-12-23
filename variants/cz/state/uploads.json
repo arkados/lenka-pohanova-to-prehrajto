@@ -1783187,12 +1783187,6 @@
     },
     "1197:1:6": {
       "episode_key": "jericho:s1:e6",
-      "claim": {
-        "worker_id": "45b7456f074b419295cae73c8b0d00e9-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T04:08:50.855455+00:00",
-        "lease_expires_at": "2026-12-23T10:08:50.855463+00:00"
-      },
       "source": {
         "source_id": "30225853",
         "source_url": "https://sdilej.cz/30225853/jericho-s01e06.cz.webrip.1080p.10b.hevc.c4u-9.02.mkv",
@@ -1783216,7 +1783210,17 @@
         },
         "display_name": "Jericho S01E06 9:02 1080p CZ Dabing",
         "prepared_at": "2026-12-23T04:08:57.385579+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30225853:https://sdilej.cz/30225853/jericho-s01e06.cz.webrip.1080p.10b.hevc.c4u-9.02.mkv",
+        "at": "2026-12-23T04:09:17.239057+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T04:09:17.239090+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1783224,7 +1783228,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T04:08:57.385596+00:00",
+  "updated_at": "2026-12-23T04:09:17.239094+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1786221,6 +1786225,10 @@
         {
           "identity": "1197:1:5",
           "at": "2026-12-23T04:08:38.721716+00:00"
+        },
+        {
+          "identity": "1197:1:6",
+          "at": "2026-12-23T04:09:17.239057+00:00"
         }
       ],
       "retry_after": "2026-12-23T03:50:04.952718+00:00"
