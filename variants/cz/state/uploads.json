@@ -1782649,12 +1782649,6 @@
     },
     "1227:2:5": {
       "episode_key": "pohotovost:s2:e5",
-      "claim": {
-        "worker_id": "c9b3585621fb4981803dfae6b64e7fd6-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T03:46:31.891687+00:00",
-        "lease_expires_at": "2026-12-23T09:46:31.891695+00:00"
-      },
       "source": {
         "source_id": "24405727",
         "source_url": "https://sdilej.cz/24405727/pohotovost-er.s02e05.and.baby.makes.two.1080p.hmax.web-dl.dd2.0.x265-cz-eng-audio-.mkv",
@@ -1782679,9 +1782673,16 @@
         "display_name": "ER S02E05 And Baby Makes Two 1080p CZ Dabing",
         "prepared_at": "2026-12-23T03:46:39.158749+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "24405727:https://sdilej.cz/24405727/pohotovost-er.s02e05.and.baby.makes.two.1080p.hmax.web-dl.dd2.0.x265-cz-eng-audio-.mkv",
+        "at": "2026-12-23T03:47:08.036359+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T03:47:08.036409+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782689,7 +1782690,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T03:46:48.826158+00:00",
+  "updated_at": "2026-12-23T03:47:08.036414+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785634,9 +1785635,13 @@
         {
           "identity": "1227:2:4",
           "at": "2026-12-23T03:46:18.871537+00:00"
+        },
+        {
+          "identity": "1227:2:5",
+          "at": "2026-12-23T03:47:08.036359+00:00"
         }
       ],
-      "retry_after": "2026-12-23T03:41:04.269083+00:00"
+      "retry_after": "2026-12-23T03:57:08.036359+00:00"
     },
     "7177": {
       "recent_failures": [
