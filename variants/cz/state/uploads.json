@@ -1784310,12 +1784310,6 @@
     },
     "3107:2:6": {
       "episode_key": "moderní láska:s2:e6",
-      "claim": {
-        "worker_id": "e0ec0e46064c4e8ca3d258c48b31500e-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-23T23:29:25.903182+00:00",
-        "lease_expires_at": "2026-12-24T05:29:25.903186+00:00"
-      },
       "source": {
         "source_id": "29667797",
         "source_url": "https://sdilej.cz/29667797/moderni-laska-s02e06-1080p-cz-dabing.mkv",
@@ -1784340,9 +1784334,16 @@
         "display_name": "Modern Love S02E06 In the Waiting Room of Estranged Spouses 1080p CZ Dabing",
         "prepared_at": "2026-12-23T23:29:32.712171+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "29667797:https://sdilej.cz/29667797/moderni-laska-s02e06-1080p-cz-dabing.mkv",
+        "at": "2026-12-23T23:30:02.424486+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T23:30:02.424513+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1784350,7 +1784351,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T23:29:43.031107+00:00",
+  "updated_at": "2026-12-23T23:30:02.424517+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1787391,6 +1787392,14 @@
         }
       ],
       "retry_after": "2026-12-23T23:39:14.090667+00:00"
+    },
+    "3107": {
+      "recent_failures": [
+        {
+          "identity": "3107:2:6",
+          "at": "2026-12-23T23:30:02.424486+00:00"
+        }
+      ]
     }
   }
 }
