@@ -1784160,12 +1784160,6 @@
     },
     "1227:5:4": {
       "episode_key": "pohotovost:s5:e4",
-      "claim": {
-        "worker_id": "8a5e9d02bcd046b180f3809009c5ec1b-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-23T23:27:08.972059+00:00",
-        "lease_expires_at": "2026-12-24T05:27:08.972062+00:00"
-      },
       "source": {
         "source_id": "32060897",
         "source_url": "https://sdilej.cz/32060897/pohotovost-s05e04-zmizeni.mp4",
@@ -1784189,7 +1784183,18 @@
         },
         "display_name": "ER S05E04 Vanishing Act SD CZ Dabing",
         "prepared_at": "2026-12-23T23:27:16.553152+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32060897:https://sdilej.cz/32060897/pohotovost-s05e04-zmizeni.mp4",
+        "at": "2026-12-23T23:27:24.217462+00:00",
+        "retry_after": "2026-12-24T05:27:24.217462+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T23:27:24.217505+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1784197,7 +1784202,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T23:27:16.553170+00:00",
+  "updated_at": "2026-12-23T23:27:24.217509+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1787134,6 +1787139,10 @@
         {
           "identity": "1227:5:2",
           "at": "2026-12-23T23:26:58.486778+00:00"
+        },
+        {
+          "identity": "1227:5:4",
+          "at": "2026-12-23T23:27:24.217462+00:00"
         }
       ],
       "retry_after": "2026-12-23T23:24:57.408529+00:00"
