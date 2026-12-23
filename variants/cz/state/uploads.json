@@ -1782297,12 +1782297,6 @@
     },
     "901:1:6": {
       "episode_key": "heuréka – město divů:s1:e6",
-      "claim": {
-        "worker_id": "a14070e4fd98479eafafb621cfe1d5b6-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T01:00:25.921193+00:00",
-        "lease_expires_at": "2026-12-23T07:00:25.921200+00:00"
-      },
       "source": {
         "source_id": "32452617",
         "source_url": "https://sdilej.cz/32452617/heureka-mesto-divu-s01e06-doktor-nobel-1080p-eac3-ces-eng-.mkv",
@@ -1782326,7 +1782320,18 @@
         },
         "display_name": "Eureka S01E06 Dr. Nobel 1080p CZ Dabing",
         "prepared_at": "2026-12-23T01:00:32.471125+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32452617:https://sdilej.cz/32452617/heureka-mesto-divu-s01e06-doktor-nobel-1080p-eac3-ces-eng-.mkv",
+        "at": "2026-12-23T01:00:41.193829+00:00",
+        "retry_after": "2026-12-23T07:00:41.193829+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T01:00:41.193898+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782334,7 +1782339,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T01:00:32.471143+00:00",
+  "updated_at": "2026-12-23T01:00:41.193903+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785326,9 +1785331,13 @@
         {
           "identity": "901:1:5",
           "at": "2026-12-23T01:00:14.486659+00:00"
+        },
+        {
+          "identity": "901:1:6",
+          "at": "2026-12-23T01:00:41.193829+00:00"
         }
       ],
-      "retry_after": "2026-12-23T00:33:11.495005+00:00"
+      "retry_after": "2026-12-23T01:10:41.193829+00:00"
     },
     "1197": {
       "recent_failures": [
