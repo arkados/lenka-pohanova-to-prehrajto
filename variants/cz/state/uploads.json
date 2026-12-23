@@ -1784624,12 +1784624,6 @@
     },
     "8305:1:2": {
       "episode_key": "quarry:s1:e2",
-      "claim": {
-        "worker_id": "687f1ba896c644a98c58bed31fdf064d-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-23T23:51:53.352671+00:00",
-        "lease_expires_at": "2026-12-24T05:51:53.352677+00:00"
-      },
       "source": {
         "source_id": "14613224",
         "source_url": "https://sdilej.cz/14613224/quarry-s01e02-webrip-czdabing.avi",
@@ -1784653,7 +1784647,17 @@
         },
         "display_name": "Quarry S01E02 Figure Four SD CZ Dabing",
         "prepared_at": "2026-12-23T23:52:00.384690+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "14613224:https://sdilej.cz/14613224/quarry-s01e02-webrip-czdabing.avi",
+        "at": "2026-12-23T23:52:50.034381+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T23:52:50.034412+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1784661,7 +1784665,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T23:52:00.384712+00:00",
+  "updated_at": "2026-12-23T23:52:50.034417+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1787720,6 +1787724,14 @@
         {
           "identity": "3107:2:7",
           "at": "2026-12-23T23:51:41.260680+00:00"
+        }
+      ]
+    },
+    "8305": {
+      "recent_failures": [
+        {
+          "identity": "8305:1:2",
+          "at": "2026-12-23T23:52:50.034381+00:00"
         }
       ]
     }
