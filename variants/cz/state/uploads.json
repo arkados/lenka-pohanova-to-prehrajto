@@ -1782575,12 +1782575,6 @@
     },
     "1197:1:3": {
       "episode_key": "jericho:s1:e3",
-      "claim": {
-        "worker_id": "c71f679ba2c6464c91edfd2b9bff6cbe-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T03:39:19.216312+00:00",
-        "lease_expires_at": "2026-12-23T09:39:19.216318+00:00"
-      },
       "source": {
         "source_id": "34131923",
         "source_url": "https://sdilej.cz/34131923/jericho-2006-s01e03-ctyri-jezdci.mkv",
@@ -1782605,9 +1782599,16 @@
         "display_name": "Jericho S01E03 Four Horsemen 1080p CZ Dabing",
         "prepared_at": "2026-12-23T03:39:25.668142+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "34131923:https://sdilej.cz/34131923/jericho-2006-s01e03-ctyri-jezdci.mkv",
+        "at": "2026-12-23T03:40:04.952718+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T03:40:04.952770+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782615,7 +1782616,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T03:39:45.663673+00:00",
+  "updated_at": "2026-12-23T03:40:04.952774+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785616,8 +1785617,13 @@
         {
           "identity": "1197:1:2",
           "at": "2026-12-23T03:38:18.186346+00:00"
+        },
+        {
+          "identity": "1197:1:3",
+          "at": "2026-12-23T03:40:04.952718+00:00"
         }
-      ]
+      ],
+      "retry_after": "2026-12-23T03:50:04.952718+00:00"
     }
   }
 }
