@@ -1782404,12 +1782404,6 @@
     },
     "9708:1:8": {
       "episode_key": "transformers: prime:s1:e8",
-      "claim": {
-        "worker_id": "c8b1fa6fc006491aab38c5165a71058a-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T01:12:06.949801+00:00",
-        "lease_expires_at": "2026-12-23T07:12:06.949809+00:00"
-      },
       "source": {
         "source_id": "6743121",
         "source_url": "https://sdilej.cz/6743121/transformers.prime.s01e08.con.job..cz.dab.tv-serial.animovany.pro-deti..avi",
@@ -1782433,7 +1782427,17 @@
         },
         "display_name": "Transformers: Prime S01E08 Con Job SD CZ Dabing",
         "prepared_at": "2026-12-23T01:12:13.752930+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "6743121:https://sdilej.cz/6743121/transformers.prime.s01e08.con.job..cz.dab.tv-serial.animovany.pro-deti..avi",
+        "at": "2026-12-23T01:12:33.145838+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T01:12:33.145898+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782441,7 +1782445,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T01:12:13.752948+00:00",
+  "updated_at": "2026-12-23T01:12:33.145904+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785408,9 +1785412,13 @@
         {
           "identity": "9708:1:7",
           "at": "2026-12-23T01:11:56.949979+00:00"
+        },
+        {
+          "identity": "9708:1:8",
+          "at": "2026-12-23T01:12:33.145838+00:00"
         }
       ],
-      "retry_after": "2026-12-23T01:07:26.271606+00:00"
+      "retry_after": "2026-12-23T01:22:33.145838+00:00"
     },
     "901": {
       "recent_failures": [
