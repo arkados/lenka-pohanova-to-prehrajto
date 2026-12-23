@@ -1782093,12 +1782093,6 @@
     },
     "9708:1:6": {
       "episode_key": "transformers: prime:s1:e6",
-      "claim": {
-        "worker_id": "973be0a38856487da13e43ed3551b9d3-worker-0",
-        "run_id": "51180872796",
-        "claimed_at": "2026-12-23T00:36:12.400257+00:00",
-        "lease_expires_at": "2026-12-23T06:36:12.400265+00:00"
-      },
       "source": {
         "source_id": "12262297",
         "source_url": "https://sdilej.cz/12262297/transformers.prime.s01e06.masters.-.students.xvid.cz.avi",
@@ -1782122,7 +1782116,17 @@
         },
         "display_name": "Transformers: Prime S01E06 Masters & Students SD CZ Dabing",
         "prepared_at": "2026-12-23T00:36:19.202703+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "12262297:https://sdilej.cz/12262297/transformers.prime.s01e06.masters.-.students.xvid.cz.avi",
+        "at": "2026-12-23T00:36:40.358133+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T00:36:40.358167+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1782130,7 +1782134,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T00:36:19.202720+00:00",
+  "updated_at": "2026-12-23T00:36:40.358172+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1785109,6 +1785113,10 @@
         {
           "identity": "9708:1:4",
           "at": "2026-12-23T00:33:50.976857+00:00"
+        },
+        {
+          "identity": "9708:1:6",
+          "at": "2026-12-23T00:36:40.358133+00:00"
         }
       ],
       "retry_after": "2026-12-23T00:28:48.992488+00:00"
