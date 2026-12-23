@@ -1783224,12 +1783224,6 @@
     },
     "1197:1:7": {
       "episode_key": "jericho:s1:e7",
-      "claim": {
-        "worker_id": "09ac2547b2a8485b9cd207d5fa9576fe-worker-0",
-        "run_id": "51224116765",
-        "claimed_at": "2026-12-23T04:09:30.725643+00:00",
-        "lease_expires_at": "2026-12-23T10:09:30.725651+00:00"
-      },
       "source": {
         "source_id": "34131964",
         "source_url": "https://sdilej.cz/34131964/jericho-2006-s01e07-at-zije-starosta.mkv",
@@ -1783254,9 +1783248,16 @@
         "display_name": "Jericho S01E07 Long Live the Mayor 1080p CZ Dabing",
         "prepared_at": "2026-12-23T04:09:37.406731+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "34131964:https://sdilej.cz/34131964/jericho-2006-s01e07-at-zije-starosta.mkv",
+        "at": "2026-12-23T04:10:06.776415+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-23T04:10:06.776472+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1783264,7 +1783265,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-23T04:09:47.115569+00:00",
+  "updated_at": "2026-12-23T04:10:06.776477+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1786265,9 +1786266,13 @@
         {
           "identity": "1197:1:6",
           "at": "2026-12-23T04:09:17.239057+00:00"
+        },
+        {
+          "identity": "1197:1:7",
+          "at": "2026-12-23T04:10:06.776415+00:00"
         }
       ],
-      "retry_after": "2026-12-23T03:50:04.952718+00:00"
+      "retry_after": "2026-12-23T04:20:06.776415+00:00"
     }
   }
 }
