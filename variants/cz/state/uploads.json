@@ -1785278,12 +1785278,6 @@
     },
     "1227:6:11": {
       "episode_key": "pohotovost:s6:e11",
-      "claim": {
-        "worker_id": "7b829a5e6ac34f8daa320748ae63f21f-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T00:35:15.106879+00:00",
-        "lease_expires_at": "2026-12-24T06:35:15.106887+00:00"
-      },
       "source": {
         "source_id": "28011045",
         "source_url": "https://sdilej.cz/28011045/pohotovost-6x11.avi",
@@ -1785307,7 +1785301,17 @@
         },
         "display_name": "ER S06E11 The Domino Heart SD CZ Dabing",
         "prepared_at": "2026-12-24T00:35:22.338089+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "28011045:https://sdilej.cz/28011045/pohotovost-6x11.avi",
+        "at": "2026-12-24T00:35:41.754655+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T00:35:41.754690+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1785315,7 +1785319,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T00:35:22.338108+00:00",
+  "updated_at": "2026-12-24T00:35:41.754694+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1788264,6 +1788268,10 @@
         {
           "identity": "1227:6:2",
           "at": "2026-12-24T00:34:27.028024+00:00"
+        },
+        {
+          "identity": "1227:6:11",
+          "at": "2026-12-24T00:35:41.754655+00:00"
         }
       ],
       "retry_after": "2026-12-24T00:33:17.645700+00:00"
