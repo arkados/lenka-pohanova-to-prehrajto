@@ -1789060,12 +1789060,6 @@
     },
     "1158:2:14": {
       "episode_key": "gotham:s2:e14",
-      "claim": {
-        "worker_id": "17ea2744bffb4db8a1b06de3b6e2b69b-worker-0",
-        "run_id": "51560078831",
-        "claimed_at": "2026-12-24T13:23:06.290813+00:00",
-        "lease_expires_at": "2026-12-24T19:23:06.290823+00:00"
-      },
       "source": {
         "source_id": "34337222",
         "source_url": "https://sdilej.cz/34337222/gotham-s02e14.mp4",
@@ -1789090,9 +1789084,16 @@
         "display_name": "Gotham S02E14 Wrath of the Villains: This Ball of Mud and Meanness SD CZ Dabing",
         "prepared_at": "2026-12-24T13:23:13.276501+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "34337222:https://sdilej.cz/34337222/gotham-s02e14.mp4",
+        "at": "2026-12-24T13:23:43.576730+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T13:23:43.576768+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1789100,7 +1789101,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T13:23:23.232709+00:00",
+  "updated_at": "2026-12-24T13:23:43.576773+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1792136,12 +1792137,12 @@
     "1158": {
       "recent_failures": [
         {
-          "identity": "1158:2:7",
-          "at": "2026-12-24T13:18:11.479517+00:00"
-        },
-        {
           "identity": "1158:2:13",
           "at": "2026-12-24T13:22:53.662195+00:00"
+        },
+        {
+          "identity": "1158:2:14",
+          "at": "2026-12-24T13:23:43.576730+00:00"
         }
       ],
       "retry_after": "2026-12-24T13:16:15.050413+00:00"
