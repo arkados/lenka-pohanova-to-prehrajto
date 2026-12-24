@@ -1788062,12 +1788062,6 @@
     },
     "1227:9:14": {
       "episode_key": "pohotovost:s9:e14",
-      "claim": {
-        "worker_id": "72e12c9ce409448d8d6b4bde57e9fc99-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T06:10:13.424212+00:00",
-        "lease_expires_at": "2026-12-24T12:10:13.424226+00:00"
-      },
       "source": {
         "source_id": "22398037",
         "source_url": "https://sdilej.cz/22398037/pohotovost-9x14.avi",
@@ -1788092,9 +1788086,16 @@
         "display_name": "ER S09E14 No Strings Attached SD CZ Dabing",
         "prepared_at": "2026-12-24T06:10:21.715370+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "22398037:https://sdilej.cz/22398037/pohotovost-9x14.avi",
+        "at": "2026-12-24T06:10:54.430193+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T06:10:54.430271+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788102,7 +1788103,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T06:10:32.968311+00:00",
+  "updated_at": "2026-12-24T06:10:54.430282+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790991,9 +1790992,13 @@
         {
           "identity": "1227:9:11",
           "at": "2026-12-24T06:09:57.836968+00:00"
+        },
+        {
+          "identity": "1227:9:14",
+          "at": "2026-12-24T06:10:54.430193+00:00"
         }
       ],
-      "retry_after": "2026-12-24T06:07:44.422187+00:00"
+      "retry_after": "2026-12-24T06:20:54.430193+00:00"
     },
     "7177": {
       "recent_failures": [
