@@ -1788652,12 +1788652,6 @@
     },
     "1227:6:10": {
       "episode_key": "pohotovost:s6:e10",
-      "claim": {
-        "worker_id": "4a31e22149584d32b74f8184e58be872-worker-0",
-        "run_id": "51560078831",
-        "claimed_at": "2026-12-24T11:03:34.572476+00:00",
-        "lease_expires_at": "2026-12-24T17:03:34.572487+00:00"
-      },
       "source": {
         "source_id": "32069820",
         "source_url": "https://sdilej.cz/32069820/pohotovost-s06e10-rodinne-vazby.mp4",
@@ -1788681,7 +1788675,18 @@
         },
         "display_name": "ER S06E10 Family Matters SD CZ Dabing",
         "prepared_at": "2026-12-24T11:03:41.125302+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32069820:https://sdilej.cz/32069820/pohotovost-s06e10-rodinne-vazby.mp4",
+        "at": "2026-12-24T11:03:49.255922+00:00",
+        "retry_after": "2026-12-24T17:03:49.255922+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T11:03:49.255967+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788689,7 +1788694,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T11:03:41.125320+00:00",
+  "updated_at": "2026-12-24T11:03:49.255970+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791580,16 +1791585,8 @@
     "1227": {
       "recent_failures": [
         {
-          "identity": "1227:6:6",
-          "at": "2026-12-24T10:50:30.918582+00:00"
-        },
-        {
-          "identity": "1227:6:7",
-          "at": "2026-12-24T10:51:40.651583+00:00"
-        },
-        {
-          "identity": "1227:6:8",
-          "at": "2026-12-24T10:52:08.575461+00:00"
+          "identity": "1227:6:10",
+          "at": "2026-12-24T11:03:49.255922+00:00"
         }
       ],
       "retry_after": "2026-12-24T11:02:08.575461+00:00"
