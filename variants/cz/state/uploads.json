@@ -1787459,12 +1787459,6 @@
     },
     "1227:5:22": {
       "episode_key": "pohotovost:s5:e22",
-      "claim": {
-        "worker_id": "66d5861d1db346028b559c245f2bd70e-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T03:23:43.745545+00:00",
-        "lease_expires_at": "2026-12-24T09:23:43.745551+00:00"
-      },
       "source": {
         "source_id": "32069798",
         "source_url": "https://sdilej.cz/32069798/pohotovost-s05e22-poznat-te.mp4",
@@ -1787488,7 +1787482,18 @@
         },
         "display_name": "ER S05E22 Getting to Know You SD CZ Dabing",
         "prepared_at": "2026-12-24T03:23:51.738253+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32069798:https://sdilej.cz/32069798/pohotovost-s05e22-poznat-te.mp4",
+        "at": "2026-12-24T03:24:00.075114+00:00",
+        "retry_after": "2026-12-24T09:24:00.075114+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T03:24:00.075179+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787496,7 +1787501,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T03:23:51.738272+00:00",
+  "updated_at": "2026-12-24T03:24:00.075185+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790409,9 +1790414,13 @@
         {
           "identity": "1227:5:11",
           "at": "2026-12-24T03:23:29.891609+00:00"
+        },
+        {
+          "identity": "1227:5:22",
+          "at": "2026-12-24T03:24:00.075114+00:00"
         }
       ],
-      "retry_after": "2026-12-24T02:52:48.556232+00:00"
+      "retry_after": "2026-12-24T03:34:00.075114+00:00"
     },
     "7177": {
       "recent_failures": [
