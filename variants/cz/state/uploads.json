@@ -1788522,12 +1788522,6 @@
     },
     "1126:6:18": {
       "episode_key": "vlčí mládě:s6:e18",
-      "claim": {
-        "worker_id": "3be898c1692a4cceaa813afcafb1b220-worker-0",
-        "run_id": "51499293864",
-        "claimed_at": "2026-12-24T09:42:10.219619+00:00",
-        "lease_expires_at": "2026-12-24T15:42:10.219624+00:00"
-      },
       "source": {
         "source_id": "33539543",
         "source_url": "https://sdilej.cz/33539543/vlci-mlade-s06e18-genotyp.mp4",
@@ -1788551,7 +1788545,17 @@
         },
         "display_name": "Teen Wolf S06E18 Genotype 720p CZ Dabing",
         "prepared_at": "2026-12-24T09:42:18.182454+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "33539543:https://sdilej.cz/33539543/vlci-mlade-s06e18-genotyp.mp4",
+        "at": "2026-12-24T09:42:39.069450+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T09:42:39.069486+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788559,7 +1788563,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T09:42:18.182471+00:00",
+  "updated_at": "2026-12-24T09:42:39.069493+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791679,6 +1791683,14 @@
         {
           "identity": "1359:1:4",
           "at": "2026-12-24T06:07:56.631304+00:00"
+        }
+      ]
+    },
+    "1126": {
+      "recent_failures": [
+        {
+          "identity": "1126:6:18",
+          "at": "2026-12-24T09:42:39.069450+00:00"
         }
       ]
     }
