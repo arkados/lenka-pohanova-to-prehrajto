@@ -1788144,12 +1788144,6 @@
     },
     "1158:2:1": {
       "episode_key": "gotham:s2:e1",
-      "claim": {
-        "worker_id": "5414b2e259994a9d922551266a461368-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T06:14:45.637343+00:00",
-        "lease_expires_at": "2026-12-24T12:14:45.637352+00:00"
-      },
       "source": {
         "source_id": "34337204",
         "source_url": "https://sdilej.cz/34337204/gotham-s02e01.mp4",
@@ -1788173,7 +1788167,17 @@
         },
         "display_name": "Gotham S02E01 Rise of the Villains: Damned If You Do… SD CZ Dabing",
         "prepared_at": "2026-12-24T06:14:53.353678+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34337204:https://sdilej.cz/34337204/gotham-s02e01.mp4",
+        "at": "2026-12-24T06:15:14.675232+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T06:15:14.675294+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788181,7 +1788185,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T06:14:53.353695+00:00",
+  "updated_at": "2026-12-24T06:15:14.675301+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791222,9 +1791226,13 @@
         {
           "identity": "1158:1:18",
           "at": "2026-12-24T06:13:46.973586+00:00"
+        },
+        {
+          "identity": "1158:2:1",
+          "at": "2026-12-24T06:15:14.675232+00:00"
         }
       ],
-      "retry_after": "2026-12-24T06:11:41.650588+00:00"
+      "retry_after": "2026-12-24T06:25:14.675232+00:00"
     },
     "1276": {
       "recent_failures": [
