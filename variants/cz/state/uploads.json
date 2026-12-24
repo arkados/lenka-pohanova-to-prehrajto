@@ -1787834,12 +1787834,6 @@
     },
     "1227:8:4": {
       "episode_key": "pohotovost:s8:e4",
-      "claim": {
-        "worker_id": "b616451bb73d4771a48cf807e68a2d63-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T04:50:55.144076+00:00",
-        "lease_expires_at": "2026-12-24T10:50:55.144086+00:00"
-      },
       "source": {
         "source_id": "22397853",
         "source_url": "https://sdilej.cz/22397853/pohotovost-8x04.avi",
@@ -1787863,7 +1787857,17 @@
         },
         "display_name": "ER S08E04 Never Say Never SD CZ Dabing",
         "prepared_at": "2026-12-24T04:51:03.505117+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "22397853:https://sdilej.cz/22397853/pohotovost-8x04.avi",
+        "at": "2026-12-24T04:51:26.397843+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T04:51:26.397921+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787871,7 +1787875,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T04:51:03.505133+00:00",
+  "updated_at": "2026-12-24T04:51:26.397929+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790764,9 +1790768,13 @@
         {
           "identity": "1227:8:3",
           "at": "2026-12-24T04:50:41.245461+00:00"
+        },
+        {
+          "identity": "1227:8:4",
+          "at": "2026-12-24T04:51:26.397843+00:00"
         }
       ],
-      "retry_after": "2026-12-24T04:48:42.635534+00:00"
+      "retry_after": "2026-12-24T05:01:26.397843+00:00"
     },
     "7177": {
       "recent_failures": [
