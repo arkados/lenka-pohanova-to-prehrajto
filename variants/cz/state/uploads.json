@@ -1788579,12 +1788579,6 @@
     },
     "1227:9:16": {
       "episode_key": "pohotovost:s9:e16",
-      "claim": {
-        "worker_id": "554e0e366311487c892c789d2694ea20-worker-0",
-        "run_id": "51499293864",
-        "claimed_at": "2026-12-24T09:51:01.191334+00:00",
-        "lease_expires_at": "2026-12-24T15:51:01.191341+00:00"
-      },
       "source": {
         "source_id": "22398050",
         "source_url": "https://sdilej.cz/22398050/pohotovost-9x16.avi",
@@ -1788608,7 +1788602,17 @@
         },
         "display_name": "ER S09E16 A Thousand Cranes SD CZ Dabing",
         "prepared_at": "2026-12-24T09:51:08.610255+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "22398050:https://sdilej.cz/22398050/pohotovost-9x16.avi",
+        "at": "2026-12-24T09:51:29.249764+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T09:51:29.249820+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788616,7 +1788620,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T09:51:08.610272+00:00",
+  "updated_at": "2026-12-24T09:51:29.249827+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791517,9 +1791521,13 @@
         {
           "identity": "1227:9:14",
           "at": "2026-12-24T09:50:45.832264+00:00"
+        },
+        {
+          "identity": "1227:9:16",
+          "at": "2026-12-24T09:51:29.249764+00:00"
         }
       ],
-      "retry_after": "2026-12-24T09:47:53.323145+00:00"
+      "retry_after": "2026-12-24T10:01:29.249764+00:00"
     },
     "7177": {
       "recent_failures": [
