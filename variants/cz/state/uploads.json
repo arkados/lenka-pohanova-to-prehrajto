@@ -1785602,12 +1785602,6 @@
     },
     "7290:1:4": {
       "episode_key": "dobré mravy:s1:e4",
-      "claim": {
-        "worker_id": "21503eb3a5e247b2b37f690448c29a08-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T00:54:54.655141+00:00",
-        "lease_expires_at": "2026-12-24T06:54:54.655147+00:00"
-      },
       "source": {
         "source_id": "12219941",
         "source_url": "https://sdilej.cz/12219941/dobre-mravy.s01e04.tvrip.xvid.cz.avi",
@@ -1785632,9 +1785626,16 @@
         "display_name": "Good Behavior S01E04 Your Mama Had a Hard Night SD CZ Dabing",
         "prepared_at": "2026-12-24T00:55:01.294517+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "12219941:https://sdilej.cz/12219941/dobre-mravy.s01e04.tvrip.xvid.cz.avi",
+        "at": "2026-12-24T00:55:30.916195+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T00:55:30.916230+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1785642,7 +1785643,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T00:55:11.001499+00:00",
+  "updated_at": "2026-12-24T00:55:30.916235+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1788722,6 +1788723,10 @@
         {
           "identity": "7290:1:3",
           "at": "2026-12-24T00:52:43.416529+00:00"
+        },
+        {
+          "identity": "7290:1:4",
+          "at": "2026-12-24T00:55:30.916195+00:00"
         }
       ]
     }
