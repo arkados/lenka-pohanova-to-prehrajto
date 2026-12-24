@@ -1787661,12 +1787661,6 @@
     },
     "1227:6:8": {
       "episode_key": "pohotovost:s6:e8",
-      "claim": {
-        "worker_id": "dbccef0d3cf044a2b46f4e11ba1aff93-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T03:48:34.027996+00:00",
-        "lease_expires_at": "2026-12-24T09:48:34.028001+00:00"
-      },
       "source": {
         "source_id": "32069814",
         "source_url": "https://sdilej.cz/32069814/pohotovost-s06e08-velke-ocekavani.mp4",
@@ -1787690,7 +1787684,18 @@
         },
         "display_name": "ER S06E08 Great Expectations SD CZ Dabing",
         "prepared_at": "2026-12-24T03:48:41.479309+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32069814:https://sdilej.cz/32069814/pohotovost-s06e08-velke-ocekavani.mp4",
+        "at": "2026-12-24T03:48:51.494840+00:00",
+        "retry_after": "2026-12-24T09:48:51.494840+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T03:48:51.494915+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787698,7 +1787703,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T03:48:41.479325+00:00",
+  "updated_at": "2026-12-24T03:48:51.494925+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790607,9 +1790612,13 @@
         {
           "identity": "1227:6:7",
           "at": "2026-12-24T03:48:20.438214+00:00"
+        },
+        {
+          "identity": "1227:6:8",
+          "at": "2026-12-24T03:48:51.494840+00:00"
         }
       ],
-      "retry_after": "2026-12-24T03:47:03.783698+00:00"
+      "retry_after": "2026-12-24T03:58:51.494840+00:00"
     },
     "7177": {
       "recent_failures": [
