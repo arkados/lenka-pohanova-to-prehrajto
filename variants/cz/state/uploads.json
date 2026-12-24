@@ -1786167,12 +1786167,6 @@
     },
     "2324:2:5": {
       "episode_key": "chobotnice:s2:e5",
-      "claim": {
-        "worker_id": "142c4b0591db4d4e89961a0dbdded4a0-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T01:36:30.739987+00:00",
-        "lease_expires_at": "2026-12-24T07:36:30.739994+00:00"
-      },
       "source": {
         "source_id": "32455857",
         "source_url": "https://sdilej.cz/32455857/chobotnice-02x05.mp4",
@@ -1786197,9 +1786191,16 @@
         "display_name": "La Piovra S02E05 SD CZ Dabing",
         "prepared_at": "2026-12-24T01:36:37.041246+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "32455857:https://sdilej.cz/32455857/chobotnice-02x05.mp4",
+        "at": "2026-12-24T01:37:06.368044+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T01:37:06.368079+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1786207,7 +1786208,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T01:36:46.950928+00:00",
+  "updated_at": "2026-12-24T01:37:06.368084+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1789270,6 +1789271,10 @@
         {
           "identity": "2324:1:3",
           "at": "2026-12-24T01:36:17.840422+00:00"
+        },
+        {
+          "identity": "2324:2:5",
+          "at": "2026-12-24T01:37:06.368044+00:00"
         }
       ],
       "retry_after": "2026-12-24T01:35:08.403751+00:00"
