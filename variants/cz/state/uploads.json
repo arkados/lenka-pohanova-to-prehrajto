@@ -1789023,12 +1789023,6 @@
     },
     "1158:2:13": {
       "episode_key": "gotham:s2:e13",
-      "claim": {
-        "worker_id": "1d437695e9be4439a57e26a595736564-worker-0",
-        "run_id": "51560078831",
-        "claimed_at": "2026-12-24T13:22:27.129530+00:00",
-        "lease_expires_at": "2026-12-24T19:22:27.129540+00:00"
-      },
       "source": {
         "source_id": "34337220",
         "source_url": "https://sdilej.cz/34337220/gotham-s02e13.mp4",
@@ -1789052,7 +1789046,17 @@
         },
         "display_name": "Gotham S02E13 Wrath of the Villains: A Dead Man Feels No Cold SD CZ Dabing",
         "prepared_at": "2026-12-24T13:22:34.237207+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "34337220:https://sdilej.cz/34337220/gotham-s02e13.mp4",
+        "at": "2026-12-24T13:22:53.662195+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T13:22:53.662230+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1789060,7 +1789064,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T13:22:34.237225+00:00",
+  "updated_at": "2026-12-24T13:22:53.662235+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1792098,6 +1792102,10 @@
         {
           "identity": "1158:2:7",
           "at": "2026-12-24T13:18:11.479517+00:00"
+        },
+        {
+          "identity": "1158:2:13",
+          "at": "2026-12-24T13:22:53.662195+00:00"
         }
       ],
       "retry_after": "2026-12-24T13:16:15.050413+00:00"
