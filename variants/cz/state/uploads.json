@@ -1787188,12 +1787188,6 @@
     },
     "162:2:1": {
       "episode_key": "doom patrol:s2:e1",
-      "claim": {
-        "worker_id": "5941b89204424059a4ee27d8a77118c6-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T02:34:11.350178+00:00",
-        "lease_expires_at": "2026-12-24T08:34:11.350183+00:00"
-      },
       "source": {
         "source_id": "29960890",
         "source_url": "https://sdilej.cz/29960890/doom-patrol-s02e01-fun-size-patrol-s02e01-2020-cz-480p.mp4",
@@ -1787217,7 +1787211,17 @@
         },
         "display_name": "Doom Patrol S02E01 Fun Size Patrol SD CZ Dabing",
         "prepared_at": "2026-12-24T02:34:18.054022+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "29960890:https://sdilej.cz/29960890/doom-patrol-s02e01-fun-size-patrol-s02e01-2020-cz-480p.mp4",
+        "at": "2026-12-24T02:34:37.627086+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T02:34:37.627114+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787225,7 +1787229,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T02:34:18.054041+00:00",
+  "updated_at": "2026-12-24T02:34:37.627120+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790335,6 +1790339,14 @@
         {
           "identity": "1816:1:13",
           "at": "2026-12-24T02:34:01.129584+00:00"
+        }
+      ]
+    },
+    "162": {
+      "recent_failures": [
+        {
+          "identity": "162:2:1",
+          "at": "2026-12-24T02:34:37.627086+00:00"
         }
       ]
     }
