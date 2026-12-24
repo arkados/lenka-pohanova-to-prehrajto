@@ -1787151,12 +1787151,6 @@
     },
     "1816:1:13": {
       "episode_key": "milénium:s1:e13",
-      "claim": {
-        "worker_id": "b83f012ff8c1470c8f24fa226b2d6809-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T02:33:26.372644+00:00",
-        "lease_expires_at": "2026-12-24T08:33:26.372654+00:00"
-      },
       "source": {
         "source_id": "12923727",
         "source_url": "https://sdilej.cz/12923727/milenium-s01e13-vyssi-moc-cz-dab.avi",
@@ -1787181,9 +1787175,16 @@
         "display_name": "Millennium S01E13 Force Majeure SD CZ Dabing",
         "prepared_at": "2026-12-24T02:33:32.820648+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "12923727:https://sdilej.cz/12923727/milenium-s01e13-vyssi-moc-cz-dab.avi",
+        "at": "2026-12-24T02:34:01.129584+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T02:34:01.129613+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787191,7 +1787192,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T02:33:41.946561+00:00",
+  "updated_at": "2026-12-24T02:34:01.129618+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790293,6 +1790294,14 @@
         {
           "identity": "1276:1:7",
           "at": "2026-12-24T02:15:14.247643+00:00"
+        }
+      ]
+    },
+    "1816": {
+      "recent_failures": [
+        {
+          "identity": "1816:1:13",
+          "at": "2026-12-24T02:34:01.129584+00:00"
         }
       ]
     }
