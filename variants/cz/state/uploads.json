@@ -1786085,12 +1786085,6 @@
     },
     "7290:1:6": {
       "episode_key": "dobré mravy:s1:e6",
-      "claim": {
-        "worker_id": "88ce00e63edd475da34101e8bd157634-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T01:30:53.720427+00:00",
-        "lease_expires_at": "2026-12-24T07:30:53.720434+00:00"
-      },
       "source": {
         "source_id": "10138146",
         "source_url": "https://sdilej.cz/10138146/dobre-mravy-s01e06-tvrip-czdab.avi",
@@ -1786114,7 +1786108,17 @@
         },
         "display_name": "Good Behavior S01E06 We Pretend We're Stuck SD CZ Dabing",
         "prepared_at": "2026-12-24T01:31:00.355369+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "10138146:https://sdilej.cz/10138146/dobre-mravy-s01e06-tvrip-czdab.avi",
+        "at": "2026-12-24T01:31:21.392841+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T01:31:21.392875+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1786122,7 +1786126,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T01:31:00.355390+00:00",
+  "updated_at": "2026-12-24T01:31:21.392881+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1789202,6 +1789206,10 @@
         {
           "identity": "7290:1:5",
           "at": "2026-12-24T01:30:42.961704+00:00"
+        },
+        {
+          "identity": "7290:1:6",
+          "at": "2026-12-24T01:31:21.392841+00:00"
         }
       ],
       "retry_after": "2026-12-24T01:06:27.120103+00:00"
