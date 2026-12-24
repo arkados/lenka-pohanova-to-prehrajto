@@ -1786416,12 +1786416,6 @@
     },
     "901:4:4": {
       "episode_key": "heuréka – město divů:s4:e4",
-      "claim": {
-        "worker_id": "339b301f016f46c7b3f22cf58345e54a-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T02:07:44.934892+00:00",
-        "lease_expires_at": "2026-12-24T08:07:44.934906+00:00"
-      },
       "source": {
         "source_id": "25262885",
         "source_url": "https://sdilej.cz/25262885/heureka-mesto.divu.s04e04.720p.bluray.x264.mkv",
@@ -1786445,7 +1786439,17 @@
         },
         "display_name": "Eureka S04E04 The Story of O2 720p CZ Dabing",
         "prepared_at": "2026-12-24T02:07:51.447438+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "25262885:https://sdilej.cz/25262885/heureka-mesto.divu.s04e04.720p.bluray.x264.mkv",
+        "at": "2026-12-24T02:08:10.831924+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T02:08:10.831983+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1786453,7 +1786457,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T02:07:51.447459+00:00",
+  "updated_at": "2026-12-24T02:08:10.831989+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1789449,9 +1789453,13 @@
         {
           "identity": "901:4:1",
           "at": "2026-12-24T02:07:34.933865+00:00"
+        },
+        {
+          "identity": "901:4:4",
+          "at": "2026-12-24T02:08:10.831924+00:00"
         }
       ],
-      "retry_after": "2026-12-24T02:05:57.212569+00:00"
+      "retry_after": "2026-12-24T02:18:10.831924+00:00"
     },
     "1197": {
       "recent_failures": [
