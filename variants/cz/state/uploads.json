@@ -1787299,12 +1787299,6 @@
     },
     "1349:1:12": {
       "episode_key": "dům loutek:s1:e12",
-      "claim": {
-        "worker_id": "0a1697bcc2b94bceb5d5f5e233be5835-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T02:36:31.614700+00:00",
-        "lease_expires_at": "2026-12-24T08:36:31.614706+00:00"
-      },
       "source": {
         "source_id": "11040767",
         "source_url": "https://sdilej.cz/11040767/dollhouse-s01e12-topserialy.to.mp4",
@@ -1787329,9 +1787323,16 @@
         "display_name": "Dollhouse S01E12 Omega SD CZ Dabing",
         "prepared_at": "2026-12-24T02:36:38.093782+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "11040767:https://sdilej.cz/11040767/dollhouse-s01e12-topserialy.to.mp4",
+        "at": "2026-12-24T02:37:07.128620+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T02:37:07.128653+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787339,7 +1787340,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T02:36:47.469040+00:00",
+  "updated_at": "2026-12-24T02:37:07.128658+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790468,6 +1790469,14 @@
         }
       ],
       "retry_after": "2026-12-24T02:46:19.991162+00:00"
+    },
+    "1349": {
+      "recent_failures": [
+        {
+          "identity": "1349:1:12",
+          "at": "2026-12-24T02:37:07.128620+00:00"
+        }
+      ]
     }
   }
 }
