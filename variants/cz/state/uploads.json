@@ -1787797,12 +1787797,6 @@
     },
     "1227:8:3": {
       "episode_key": "pohotovost:s8:e3",
-      "claim": {
-        "worker_id": "45fefdafaaf84ca2808dc3e5984a3d9a-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T04:50:01.136647+00:00",
-        "lease_expires_at": "2026-12-24T10:50:01.136657+00:00"
-      },
       "source": {
         "source_id": "28011247",
         "source_url": "https://sdilej.cz/28011247/pohotovost-8x03.avi",
@@ -1787827,9 +1787821,16 @@
         "display_name": "ER S08E03 Blood Sugar Sex Magic SD CZ Dabing",
         "prepared_at": "2026-12-24T04:50:09.333923+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "28011247:https://sdilej.cz/28011247/pohotovost-8x03.avi",
+        "at": "2026-12-24T04:50:41.245461+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T04:50:41.245496+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787837,7 +1787838,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T04:50:20.194637+00:00",
+  "updated_at": "2026-12-24T04:50:41.245502+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790726,6 +1790727,10 @@
         {
           "identity": "1227:8:1",
           "at": "2026-12-24T04:49:44.064254+00:00"
+        },
+        {
+          "identity": "1227:8:3",
+          "at": "2026-12-24T04:50:41.245461+00:00"
         }
       ],
       "retry_after": "2026-12-24T04:48:42.635534+00:00"
