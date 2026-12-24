@@ -1787539,12 +1787539,6 @@
     },
     "1227:6:4": {
       "episode_key": "pohotovost:s6:e4",
-      "claim": {
-        "worker_id": "ff45cea6bc1f4e1e9913643eb4b7f548-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T03:36:46.720375+00:00",
-        "lease_expires_at": "2026-12-24T09:36:46.720383+00:00"
-      },
       "source": {
         "source_id": "32069806",
         "source_url": "https://sdilej.cz/32069806/pohotovost-s06e04-hrichy-otcu.mp4",
@@ -1787568,7 +1787562,18 @@
         },
         "display_name": "ER S06E04 Sins of the Fathers SD CZ Dabing",
         "prepared_at": "2026-12-24T03:36:55.063695+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32069806:https://sdilej.cz/32069806/pohotovost-s06e04-hrichy-otcu.mp4",
+        "at": "2026-12-24T03:37:03.783698+00:00",
+        "retry_after": "2026-12-24T09:37:03.783698+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T03:37:03.783846+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787576,7 +1787581,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T03:36:55.063711+00:00",
+  "updated_at": "2026-12-24T03:37:03.783857+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790489,9 +1790494,13 @@
         {
           "identity": "1227:6:2",
           "at": "2026-12-24T03:36:32.794649+00:00"
+        },
+        {
+          "identity": "1227:6:4",
+          "at": "2026-12-24T03:37:03.783698+00:00"
         }
       ],
-      "retry_after": "2026-12-24T03:34:00.075114+00:00"
+      "retry_after": "2026-12-24T03:47:03.783698+00:00"
     },
     "7177": {
       "recent_failures": [
