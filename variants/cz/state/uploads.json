@@ -1785084,12 +1785084,6 @@
     },
     "1227:5:21": {
       "episode_key": "pohotovost:s5:e21",
-      "claim": {
-        "worker_id": "47f626aa81be4d0a83d67d2f9adfa156-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T00:23:02.715897+00:00",
-        "lease_expires_at": "2026-12-24T06:23:02.715902+00:00"
-      },
       "source": {
         "source_id": "32069795",
         "source_url": "https://sdilej.cz/32069795/pohotovost-s05e21-odpovedne-strany.mp4",
@@ -1785113,7 +1785107,18 @@
         },
         "display_name": "ER S05E21 Responsible Parties SD CZ Dabing",
         "prepared_at": "2026-12-24T00:23:09.733365+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32069795:https://sdilej.cz/32069795/pohotovost-s05e21-odpovedne-strany.mp4",
+        "at": "2026-12-24T00:23:17.645700+00:00",
+        "retry_after": "2026-12-24T06:23:17.645700+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T00:23:17.650888+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1785121,7 +1785126,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T00:23:09.733384+00:00",
+  "updated_at": "2026-12-24T00:23:17.650908+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1788070,9 +1788075,13 @@
         {
           "identity": "1227:5:20",
           "at": "2026-12-24T00:22:52.089552+00:00"
+        },
+        {
+          "identity": "1227:5:21",
+          "at": "2026-12-24T00:23:17.645700+00:00"
         }
       ],
-      "retry_after": "2026-12-24T00:21:37.581901+00:00"
+      "retry_after": "2026-12-24T00:33:17.645700+00:00"
     },
     "7177": {
       "recent_failures": [
