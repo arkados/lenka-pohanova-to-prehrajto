@@ -1785966,12 +1785966,6 @@
     },
     "1227:6:21": {
       "episode_key": "pohotovost:s6:e21",
-      "claim": {
-        "worker_id": "7b27bea5a70746d6949131c10a26405a-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T01:25:46.346759+00:00",
-        "lease_expires_at": "2026-12-24T07:25:46.346769+00:00"
-      },
       "source": {
         "source_id": "22397644",
         "source_url": "https://sdilej.cz/22397644/pohotovost-6x21.avi",
@@ -1785995,7 +1785989,17 @@
         },
         "display_name": "ER S06E21 Such Sweet Sorrow SD CZ Dabing",
         "prepared_at": "2026-12-24T01:25:52.800536+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "22397644:https://sdilej.cz/22397644/pohotovost-6x21.avi",
+        "at": "2026-12-24T01:26:11.918254+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T01:26:11.918293+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1786003,7 +1786007,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T01:25:52.800554+00:00",
+  "updated_at": "2026-12-24T01:26:11.918298+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1788946,16 +1788950,8 @@
     "1227": {
       "recent_failures": [
         {
-          "identity": "1227:6:14",
-          "at": "2026-12-24T01:13:11.357056+00:00"
-        },
-        {
-          "identity": "1227:6:15",
-          "at": "2026-12-24T01:13:58.745913+00:00"
-        },
-        {
-          "identity": "1227:6:20",
-          "at": "2026-12-24T01:14:36.078351+00:00"
+          "identity": "1227:6:21",
+          "at": "2026-12-24T01:26:11.918254+00:00"
         }
       ],
       "retry_after": "2026-12-24T01:24:36.078351+00:00"
