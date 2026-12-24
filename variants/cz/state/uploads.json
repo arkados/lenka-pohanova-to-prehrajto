@@ -1786342,12 +1786342,6 @@
     },
     "1158:1:2": {
       "episode_key": "gotham:s1:e2",
-      "claim": {
-        "worker_id": "6696c18374474338b39eff98cf3529ac-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T02:05:30.760066+00:00",
-        "lease_expires_at": "2026-12-24T08:05:30.760074+00:00"
-      },
       "source": {
         "source_id": "31979272",
         "source_url": "https://sdilej.cz/31979272/gotham-s01e02.mp4",
@@ -1786372,9 +1786366,16 @@
         "display_name": "Gotham S01E02 Selina Kyle SD CZ Dabing",
         "prepared_at": "2026-12-24T02:05:37.273045+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "31979272:https://sdilej.cz/31979272/gotham-s01e02.mp4",
+        "at": "2026-12-24T02:06:07.069416+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T02:06:07.069444+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1786382,7 +1786383,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T02:05:47.092919+00:00",
+  "updated_at": "2026-12-24T02:06:07.069449+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1789475,6 +1789476,14 @@
         {
           "identity": "9726:1:1",
           "at": "2026-12-24T01:33:23.840185+00:00"
+        }
+      ]
+    },
+    "1158": {
+      "recent_failures": [
+        {
+          "identity": "1158:1:2",
+          "at": "2026-12-24T02:06:07.069416+00:00"
         }
       ]
     }
