@@ -1785241,12 +1785241,6 @@
     },
     "1227:6:2": {
       "episode_key": "pohotovost:s6:e2",
-      "claim": {
-        "worker_id": "06cf972fa9e84f6f91da0497e68b908b-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T00:33:51.452734+00:00",
-        "lease_expires_at": "2026-12-24T06:33:51.452743+00:00"
-      },
       "source": {
         "source_id": "22397525",
         "source_url": "https://sdilej.cz/22397525/pohotovost-6x02.avi",
@@ -1785271,9 +1785265,16 @@
         "display_name": "ER S06E02 Last Rites SD CZ Dabing",
         "prepared_at": "2026-12-24T00:33:57.713122+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "22397525:https://sdilej.cz/22397525/pohotovost-6x02.avi",
+        "at": "2026-12-24T00:34:27.028024+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T00:34:27.028064+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1785281,7 +1785282,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T00:34:07.154779+00:00",
+  "updated_at": "2026-12-24T00:34:27.028068+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1788228,16 +1788229,8 @@
     "1227": {
       "recent_failures": [
         {
-          "identity": "1227:5:19",
-          "at": "2026-12-24T00:22:26.354053+00:00"
-        },
-        {
-          "identity": "1227:5:20",
-          "at": "2026-12-24T00:22:52.089552+00:00"
-        },
-        {
-          "identity": "1227:5:21",
-          "at": "2026-12-24T00:23:17.645700+00:00"
+          "identity": "1227:6:2",
+          "at": "2026-12-24T00:34:27.028024+00:00"
         }
       ],
       "retry_after": "2026-12-24T00:33:17.645700+00:00"
