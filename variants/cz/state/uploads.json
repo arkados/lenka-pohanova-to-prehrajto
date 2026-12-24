@@ -1787984,12 +1787984,6 @@
     },
     "1359:1:4": {
       "episode_key": "otec brown:s1:e4",
-      "claim": {
-        "worker_id": "8ff824630a3841c29bfbc730d1de920a-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T06:07:12.121204+00:00",
-        "lease_expires_at": "2026-12-24T12:07:12.121213+00:00"
-      },
       "source": {
         "source_id": "25116971",
         "source_url": "https://sdilej.cz/25116971/brown-1-04.avi",
@@ -1788014,9 +1788008,16 @@
         "display_name": "Father Brown S01E04 The Man in the Tree SD CZ Dabing",
         "prepared_at": "2026-12-24T06:07:19.982890+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "25116971:https://sdilej.cz/25116971/brown-1-04.avi",
+        "at": "2026-12-24T06:07:56.631304+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T06:07:56.631333+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788024,7 +1788025,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T06:07:35.314239+00:00",
+  "updated_at": "2026-12-24T06:07:56.631339+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791138,6 +1791139,14 @@
         }
       ],
       "retry_after": "2026-12-24T02:49:08.836124+00:00"
+    },
+    "1359": {
+      "recent_failures": [
+        {
+          "identity": "1359:1:4",
+          "at": "2026-12-24T06:07:56.631304+00:00"
+        }
+      ]
     }
   }
 }
