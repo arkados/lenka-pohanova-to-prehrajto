@@ -1785315,12 +1785315,6 @@
     },
     "1227:6:13": {
       "episode_key": "pohotovost:s6:e13",
-      "claim": {
-        "worker_id": "31ba23274a454959936af52ab305301d-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T00:35:53.877147+00:00",
-        "lease_expires_at": "2026-12-24T06:35:53.877155+00:00"
-      },
       "source": {
         "source_id": "22397588",
         "source_url": "https://sdilej.cz/22397588/pohotovost-6x13.avi",
@@ -1785345,9 +1785339,16 @@
         "display_name": "ER S06E13 Be Still My Heart SD CZ Dabing",
         "prepared_at": "2026-12-24T00:35:59.971561+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "22397588:https://sdilej.cz/22397588/pohotovost-6x13.avi",
+        "at": "2026-12-24T00:36:29.148385+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T00:36:29.148440+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1785355,7 +1785356,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T00:36:09.630002+00:00",
+  "updated_at": "2026-12-24T00:36:29.148445+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1788308,9 +1788309,13 @@
         {
           "identity": "1227:6:11",
           "at": "2026-12-24T00:35:41.754655+00:00"
+        },
+        {
+          "identity": "1227:6:13",
+          "at": "2026-12-24T00:36:29.148385+00:00"
         }
       ],
-      "retry_after": "2026-12-24T00:33:17.645700+00:00"
+      "retry_after": "2026-12-24T00:46:29.148385+00:00"
     },
     "7177": {
       "recent_failures": [
