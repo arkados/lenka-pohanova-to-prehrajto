@@ -1787077,12 +1787077,6 @@
     },
     "9708:2:3": {
       "episode_key": "transformers: prime:s2:e3",
-      "claim": {
-        "worker_id": "bc0a581047ac44bbbbb4a49696316630-worker-0",
-        "run_id": "51458872274",
-        "claimed_at": "2026-12-24T02:32:01.268738+00:00",
-        "lease_expires_at": "2026-12-24T08:32:01.268744+00:00"
-      },
       "source": {
         "source_id": "25180272",
         "source_url": "https://sdilej.cz/25180272/transformers-prime-2x03-orion-pax-iii.-cz-.mkv",
@@ -1787107,9 +1787101,16 @@
         "display_name": "Transformers: Prime S02E03 Orion Pax (3) SD CZ Dabing",
         "prepared_at": "2026-12-24T02:32:07.808717+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "25180272:https://sdilej.cz/25180272/transformers-prime-2x03-orion-pax-iii.-cz-.mkv",
+        "at": "2026-12-24T02:32:38.431470+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T02:32:38.431504+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787117,7 +1787118,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T02:32:17.528128+00:00",
+  "updated_at": "2026-12-24T02:32:38.431509+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790084,6 +1790085,10 @@
         {
           "identity": "9708:2:1",
           "at": "2026-12-24T02:31:49.763516+00:00"
+        },
+        {
+          "identity": "9708:2:3",
+          "at": "2026-12-24T02:32:38.431470+00:00"
         }
       ],
       "retry_after": "2026-12-24T02:30:46.796183+00:00"
