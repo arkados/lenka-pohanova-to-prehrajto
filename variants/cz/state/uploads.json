@@ -1787501,12 +1787501,6 @@
     },
     "1227:6:1": {
       "episode_key": "pohotovost:s6:e1",
-      "claim": {
-        "worker_id": "cf8699866ca04db78fd03c1edcd32fc3-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T03:35:33.048390+00:00",
-        "lease_expires_at": "2026-12-24T09:35:33.048400+00:00"
-      },
       "source": {
         "source_id": "32069800",
         "source_url": "https://sdilej.cz/32069800/pohotovost-s06e01-weaverova-to-zaridi.mp4",
@@ -1787530,7 +1787524,18 @@
         },
         "display_name": "ER S06E01 Leave It to Weaver SD CZ Dabing",
         "prepared_at": "2026-12-24T03:35:40.573309+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "32069800:https://sdilej.cz/32069800/pohotovost-s06e01-weaverova-to-zaridi.mp4",
+        "at": "2026-12-24T03:35:50.192457+00:00",
+        "retry_after": "2026-12-24T09:35:50.192457+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T03:35:50.192506+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1787538,7 +1787543,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T03:35:40.573327+00:00",
+  "updated_at": "2026-12-24T03:35:50.192512+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1790445,16 +1790450,8 @@
     "1227": {
       "recent_failures": [
         {
-          "identity": "1227:5:8",
-          "at": "2026-12-24T03:22:48.433590+00:00"
-        },
-        {
-          "identity": "1227:5:11",
-          "at": "2026-12-24T03:23:29.891609+00:00"
-        },
-        {
-          "identity": "1227:5:22",
-          "at": "2026-12-24T03:24:00.075114+00:00"
+          "identity": "1227:6:1",
+          "at": "2026-12-24T03:35:50.192457+00:00"
         }
       ],
       "retry_after": "2026-12-24T03:34:00.075114+00:00"
