@@ -1788107,12 +1788107,6 @@
     },
     "1158:1:18": {
       "episode_key": "gotham:s1:e18",
-      "claim": {
-        "worker_id": "8020591a87094c6aa8810dfe5c2dcd11-worker-0",
-        "run_id": "51494457842",
-        "claimed_at": "2026-12-24T06:13:07.179048+00:00",
-        "lease_expires_at": "2026-12-24T12:13:07.179056+00:00"
-      },
       "source": {
         "source_id": "31979748",
         "source_url": "https://sdilej.cz/31979748/gotham-s01e18.mp4",
@@ -1788137,9 +1788131,16 @@
         "display_name": "Gotham S01E18 Everyone Has a Cobblepot SD CZ Dabing",
         "prepared_at": "2026-12-24T06:13:15.117425+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "31979748:https://sdilej.cz/31979748/gotham-s01e18.mp4",
+        "at": "2026-12-24T06:13:46.973586+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T06:13:46.973621+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788147,7 +1788148,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T06:13:25.896606+00:00",
+  "updated_at": "2026-12-24T06:13:46.973626+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791184,6 +1791185,10 @@
         {
           "identity": "1158:1:12",
           "at": "2026-12-24T06:12:51.730416+00:00"
+        },
+        {
+          "identity": "1158:1:18",
+          "at": "2026-12-24T06:13:46.973586+00:00"
         }
       ],
       "retry_after": "2026-12-24T06:11:41.650588+00:00"
