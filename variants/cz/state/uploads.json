@@ -1788237,12 +1788237,6 @@
     },
     "901:4:5": {
       "episode_key": "heuréka – město divů:s4:e5",
-      "claim": {
-        "worker_id": "5a2b6e48b34d4d159da63de1cc94ffdf-worker-0",
-        "run_id": "51499293864",
-        "claimed_at": "2026-12-24T07:56:47.642258+00:00",
-        "lease_expires_at": "2026-12-24T13:56:47.642264+00:00"
-      },
       "source": {
         "source_id": "25264882",
         "source_url": "https://sdilej.cz/25264882/heureka-mesto.divu.s04e05.720p.bluray.x264.mkv",
@@ -1788266,7 +1788260,17 @@
         },
         "display_name": "Eureka S04E05 Crossing Over 720p CZ Dabing",
         "prepared_at": "2026-12-24T07:56:55.155206+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "25264882:https://sdilej.cz/25264882/heureka-mesto.divu.s04e05.720p.bluray.x264.mkv",
+        "at": "2026-12-24T07:57:17.287228+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-24T07:57:17.287282+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1788274,7 +1788278,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-24T07:56:55.155222+00:00",
+  "updated_at": "2026-12-24T07:57:17.287289+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1791214,9 +1791218,13 @@
         {
           "identity": "901:4:4",
           "at": "2026-12-24T07:56:34.169546+00:00"
+        },
+        {
+          "identity": "901:4:5",
+          "at": "2026-12-24T07:57:17.287228+00:00"
         }
       ],
-      "retry_after": "2026-12-24T07:41:30.698657+00:00"
+      "retry_after": "2026-12-24T08:07:17.287228+00:00"
     },
     "1197": {
       "recent_failures": [
