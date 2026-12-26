@@ -1789760,12 +1789760,6 @@
     },
     "9708:2:11": {
       "episode_key": "transformers: prime:s2:e11",
-      "claim": {
-        "worker_id": "aaea6642fb6f41968af913078e1c7d09-worker-0",
-        "run_id": "51921196580",
-        "claimed_at": "2026-12-26T11:53:06.130253+00:00",
-        "lease_expires_at": "2026-12-26T17:53:06.130263+00:00"
-      },
       "source": {
         "source_id": "25180325",
         "source_url": "https://sdilej.cz/25180325/transformers-prime-2x11-flying-mind-cz-.mkv",
@@ -1789789,7 +1789783,17 @@
         },
         "display_name": "Transformers: Prime S02E11 Flying Mind SD CZ Dabing",
         "prepared_at": "2026-12-26T11:53:13.883755+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "25180325:https://sdilej.cz/25180325/transformers-prime-2x11-flying-mind-cz-.mkv",
+        "at": "2026-12-26T11:53:34.086612+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-26T11:53:34.086674+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1789797,7 +1789801,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-26T11:53:13.883773+00:00",
+  "updated_at": "2026-12-26T11:53:34.086681+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1792716,9 +1792720,13 @@
         {
           "identity": "9708:2:8",
           "at": "2026-12-26T11:52:54.935978+00:00"
+        },
+        {
+          "identity": "9708:2:11",
+          "at": "2026-12-26T11:53:34.086612+00:00"
         }
       ],
-      "retry_after": "2026-12-26T11:50:49.854858+00:00"
+      "retry_after": "2026-12-26T12:03:34.086612+00:00"
     },
     "901": {
       "recent_failures": [
