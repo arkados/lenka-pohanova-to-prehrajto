@@ -1789842,12 +1789842,6 @@
     },
     "9726:1:9": {
       "episode_key": "byl jednou jeden... život:s1:e9",
-      "claim": {
-        "worker_id": "dd9bb7818455484eb0f8141c2c71c879-worker-0",
-        "run_id": "51952588718",
-        "claimed_at": "2026-12-26T17:46:17.233541+00:00",
-        "lease_expires_at": "2026-12-26T23:46:17.233547+00:00"
-      },
       "source": {
         "source_id": "26655605",
         "source_url": "https://sdilej.cz/26655605/byl-jednou-jeden-zivot-s01e09-1986-sd-mozek-sd-.mp4",
@@ -1789872,9 +1789866,16 @@
         "display_name": "Il était une fois… la Vie S01E09 720p CZ Dabing",
         "prepared_at": "2026-12-26T17:46:23.576660+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "26655605:https://sdilej.cz/26655605/byl-jednou-jeden-zivot-s01e09-1986-sd-mozek-sd-.mp4",
+        "at": "2026-12-26T17:46:51.203597+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-26T17:46:51.203625+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1789882,7 +1789883,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-26T17:46:32.504345+00:00",
+  "updated_at": "2026-12-26T17:46:51.203629+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1792921,8 +1792922,8 @@
     "9726": {
       "recent_failures": [
         {
-          "identity": "9726:1:8",
-          "at": "2026-12-26T17:41:05.801028+00:00"
+          "identity": "9726:1:9",
+          "at": "2026-12-26T17:46:51.203597+00:00"
         }
       ],
       "retry_after": "2026-12-25T19:56:47.269167+00:00"
