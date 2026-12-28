@@ -1790034,12 +1790034,6 @@
     },
     "901:4:10": {
       "episode_key": "heuréka – město divů:s4:e10",
-      "claim": {
-        "worker_id": "c46f156f86da4d96aa0a6a3395af8016-worker-0",
-        "run_id": "52254446581",
-        "claimed_at": "2026-12-28T13:28:46.320268+00:00",
-        "lease_expires_at": "2026-12-28T19:28:46.320276+00:00"
-      },
       "source": {
         "source_id": "25262917",
         "source_url": "https://sdilej.cz/25262917/heureka-mesto.divu.s04e10.720p.bluray.x264.mkv",
@@ -1790063,7 +1790057,17 @@
         },
         "display_name": "Eureka S04E10 O Little Town 720p CZ Dabing",
         "prepared_at": "2026-12-28T13:28:54.575632+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "25262917:https://sdilej.cz/25262917/heureka-mesto.divu.s04e10.720p.bluray.x264.mkv",
+        "at": "2026-12-28T13:29:16.970843+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-28T13:29:16.970902+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1790071,7 +1790075,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-28T13:28:54.575647+00:00",
+  "updated_at": "2026-12-28T13:29:16.970908+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1793011,9 +1793015,13 @@
         {
           "identity": "901:3:12",
           "at": "2026-12-28T13:28:34.203680+00:00"
+        },
+        {
+          "identity": "901:4:10",
+          "at": "2026-12-28T13:29:16.970843+00:00"
         }
       ],
-      "retry_after": "2026-12-28T13:26:19.813358+00:00"
+      "retry_after": "2026-12-28T13:39:16.970843+00:00"
     },
     "1197": {
       "recent_failures": [
