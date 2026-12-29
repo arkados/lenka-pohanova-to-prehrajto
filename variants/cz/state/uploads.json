@@ -1790112,12 +1790112,6 @@
     },
     "1227:8:5": {
       "episode_key": "pohotovost:s8:e5",
-      "claim": {
-        "worker_id": "c8882927514243889543d9a601748e17-worker-0",
-        "run_id": "52415918495",
-        "claimed_at": "2026-12-29T02:23:20.665287+00:00",
-        "lease_expires_at": "2026-12-29T08:23:20.665292+00:00"
-      },
       "source": {
         "source_id": "22397858",
         "source_url": "https://sdilej.cz/22397858/pohotovost-8x05.avi",
@@ -1790141,7 +1790135,17 @@
         },
         "display_name": "ER S08E05 Start All Over Again SD CZ Dabing",
         "prepared_at": "2026-12-29T02:23:28.309202+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "22397858:https://sdilej.cz/22397858/pohotovost-8x05.avi",
+        "at": "2026-12-29T02:23:48.375687+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-29T02:23:48.375748+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1790149,7 +1790153,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-29T02:23:28.309219+00:00",
+  "updated_at": "2026-12-29T02:23:48.375756+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1793058,9 +1793062,13 @@
         {
           "identity": "1227:8:4",
           "at": "2026-12-29T02:23:08.884532+00:00"
+        },
+        {
+          "identity": "1227:8:5",
+          "at": "2026-12-29T02:23:48.375687+00:00"
         }
       ],
-      "retry_after": "2026-12-29T02:21:37.628318+00:00"
+      "retry_after": "2026-12-29T02:33:48.375687+00:00"
     },
     "7177": {
       "recent_failures": [
