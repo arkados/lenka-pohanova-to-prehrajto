@@ -1790158,12 +1790158,6 @@
     },
     "1457:1:12": {
       "episode_key": "pomsta:s1:e12",
-      "claim": {
-        "worker_id": "82a9d4691e8c494ead0b0c53ed9eafec-worker-0",
-        "run_id": "52590202487",
-        "claimed_at": "2026-12-30T00:42:45.743994+00:00",
-        "lease_expires_at": "2026-12-30T06:42:45.744003+00:00"
-      },
       "source": {
         "source_id": "26419112",
         "source_url": "https://sdilej.cz/26419112/pomsta-revenge-01x12-2011-cz-dabing.avi",
@@ -1790187,7 +1790181,17 @@
         },
         "display_name": "Revenge S01E12 Infamy SD CZ Dabing",
         "prepared_at": "2026-12-30T00:42:52.441821+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "26419112:https://sdilej.cz/26419112/pomsta-revenge-01x12-2011-cz-dabing.avi",
+        "at": "2026-12-30T00:43:12.302918+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-30T00:43:12.302947+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1790195,7 +1790199,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-30T00:42:52.441837+00:00",
+  "updated_at": "2026-12-30T00:43:12.302952+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1793316,6 +1793320,14 @@
         {
           "identity": "5275:2:5",
           "at": "2026-12-27T14:24:05.152895+00:00"
+        }
+      ]
+    },
+    "1457": {
+      "recent_failures": [
+        {
+          "identity": "1457:1:12",
+          "at": "2026-12-30T00:43:12.302918+00:00"
         }
       ]
     }
