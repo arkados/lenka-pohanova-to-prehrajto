@@ -1790337,12 +1790337,6 @@
     },
     "9708:2:12": {
       "episode_key": "transformers: prime:s2:e12",
-      "claim": {
-        "worker_id": "b7105e6974c0410a91600dcbb317c2ed-worker-0",
-        "run_id": "52888708969",
-        "claimed_at": "2026-12-31T06:43:05.444312+00:00",
-        "lease_expires_at": "2026-12-31T12:43:05.444323+00:00"
-      },
       "source": {
         "source_id": "25180330",
         "source_url": "https://sdilej.cz/25180330/transformers-prime-2x12-tunnel-vision-cz-.mkv",
@@ -1790367,9 +1790361,16 @@
         "display_name": "Transformers: Prime S02E12 Tunnel Vision SD CZ Dabing",
         "prepared_at": "2026-12-31T06:43:12.091610+00:00"
       },
-      "prepared_target": {
-        "creation_intent": true
-      }
+      "source_repair_requested": {
+        "base": "25180330:https://sdilej.cz/25180330/transformers-prime-2x12-tunnel-vision-cz-.mkv",
+        "at": "2026-12-31T06:43:41.205326+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2026-12-31T06:43:41.205386+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1790377,7 +1790378,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2026-12-31T06:43:21.429922+00:00",
+  "updated_at": "2026-12-31T06:43:41.205390+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1793292,9 +1793293,13 @@
         {
           "identity": "9708:2:11",
           "at": "2026-12-31T06:42:52.374495+00:00"
+        },
+        {
+          "identity": "9708:2:12",
+          "at": "2026-12-31T06:43:41.205326+00:00"
         }
       ],
-      "retry_after": "2026-12-31T06:41:31.924568+00:00"
+      "retry_after": "2026-12-31T06:53:41.205326+00:00"
     },
     "901": {
       "recent_failures": [
