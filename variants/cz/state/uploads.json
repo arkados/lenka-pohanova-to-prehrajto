@@ -1790389,12 +1790389,6 @@
     },
     "1126:5:20": {
       "episode_key": "vlčí mládě:s5:e20",
-      "claim": {
-        "worker_id": "48cd7dcdc62d4a46b078e705ffb179a8-worker-0",
-        "run_id": "53311191410",
-        "claimed_at": "2027-01-02T19:26:37.238169+00:00",
-        "lease_expires_at": "2027-01-03T01:26:37.238176+00:00"
-      },
       "source": {
         "source_id": "30118835",
         "source_url": "https://sdilej.cz/30118835/vlci-mlade-s05e20-apoteoza.mp4",
@@ -1790418,7 +1790412,17 @@
         },
         "display_name": "Teen Wolf S05E20 Apotheosis 720p CZ Dabing",
         "prepared_at": "2027-01-02T19:26:46.320450+00:00"
-      }
+      },
+      "source_repair_requested": {
+        "base": "30118835:https://sdilej.cz/30118835/vlci-mlade-s05e20-apoteoza.mp4",
+        "at": "2027-01-02T19:27:00.793345+00:00"
+      },
+      "attempts": [
+        {
+          "at": "2027-01-02T19:27:00.793381+00:00",
+          "error": "SourceUnavailable"
+        }
+      ]
     }
   },
   "binding": {
@@ -1790426,7 +1790430,7 @@
     "variant": "cz",
     "policy": "lenka-series-variants-v1"
   },
-  "updated_at": "2027-01-02T19:26:46.320470+00:00",
+  "updated_at": "2027-01-02T19:27:00.793387+00:00",
   "source_outages": {
     "673": {
       "recent_failures": [
@@ -1793527,6 +1793531,10 @@
         {
           "identity": "1126:5:14",
           "at": "2027-01-02T19:26:24.318626+00:00"
+        },
+        {
+          "identity": "1126:5:20",
+          "at": "2027-01-02T19:27:00.793345+00:00"
         }
       ]
     },
